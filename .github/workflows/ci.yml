@@ -29,8 +29,9 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        # 22: äldsta som Vercel erbjuder (npm 10). 24: utvecklarmaskinen (npm 11).
-        # 26: Vercels standard, och det Vercel väljer för engines ">=20.9" (npm 11).
+        # 22: äldsta LTS som stöds (npm 10). 24: utvecklarmaskinen (npm 11).
+        # 26: senaste versionen (npm 11). Appen körs på Cloudflare Workers, så
+        # Node används bara för bygget och testerna.
         node: [22, 24, 26]
     steps:
       - uses: actions/checkout@v7
@@ -62,6 +63,10 @@ jobs:
       # Bygget går utan .env.local och utan hemligheter.
       - name: Build
         run: npm run build
+
+      # Produktionsbygget för Cloudflare Workers (vinext). Kör next typegen efteråt.
+      - name: Build (Cloudflare)
+        run: npm run build:vinext
 
   audit:
     name: npm audit

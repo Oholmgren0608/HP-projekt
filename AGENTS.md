@@ -36,8 +36,11 @@ If a task seems to need one of these, stop and ask.
 ## 3. Stack
 - Next.js 16 (App Router), React 19, TypeScript (strict), Tailwind CSS
 - Supabase: Postgres, Auth, Storage, RLS
-- Hosted on Vercel. A Cloudflare Workers build through vinext (`vite.config.ts`, `cloudflare.config.ts`, `src/worker.ts`)
-  runs alongside it until the switch, so `next build` and the vinext build must both keep working.
+- Hosted on **Cloudflare Workers** (Oscar, 2026-12-19; Vercel is no longer used). The Worker is built with vinext
+  (`vite.config.ts`, `cloudflare.config.ts`, `src/worker.ts`) and deployed with `npm run deploy:vinext`. `next build` is still
+  run as a check, so both builds must keep working. Secrets (`SUPABASE_SERVICE_ROLE_KEY`, `ANTHROPIC_API_KEY`,
+  `REVIEW_ALLOWED_EMAILS`, `CRON_SECRET`) are Worker secrets; plain variables such as `LARARE_DAGLIGT_TAK` are in
+  `cloudflare.config.ts`.
 - Name: **HP Topp** (Oscar, 2026-11-21; it was called HP Lift, a name another app already uses). Keys and ids keep the old
   name on purpose: the localStorage keys `hp-lift-*`, the auth storage key `hp-lift-auth` and the IndexedDB `hp-lift`
   (renaming them logs users out and loses guest data), and the Cloudflare Worker `hp-lift` until the domain switch.
@@ -54,7 +57,7 @@ If a task seems to need one of these, stop and ask.
   the built Worker locally. `npm run typecheck:cloudflare` type-checks `src/worker.ts` and
   `src/lib/avatar/reencode.workers.ts`, which `tsconfig.json` excludes because they need the generated Workers types.
   `vite.config.ts` swaps `@/lib/avatar/reencode` (sharp) for the Workers variant (Cloudflare Images); sharp cannot run on
-  Workers. The Vercel cron in `vercel.json` is the `scheduled()` handler in `src/worker.ts` on Cloudflare. vinext
+  Workers. Scheduled jobs are Cron Triggers in `cloudflare.config.ts`, run by the `scheduled()` handler in `src/worker.ts`. vinext
   overwrites `.next/types/routes.d.ts` with its own version, which breaks `npx tsc --noEmit`; `build:vinext` runs
   `next typegen` afterwards to restore it, and after `dev:vinext` run `npx next typegen` yourself.
 - Tests: Vitest. `npm test` runs all tests once; `npm run test:watch` watches. Test files are `*.test.ts` next to the code
@@ -63,7 +66,7 @@ If a task seems to need one of these, stop and ask.
   tests you ran and whether they passed.
 - CI: GitHub Actions (`.github/workflows/ci.yml`) runs the checks on Node 22, 24 and 26 for every pull request, every push to
   `main` and every Monday: `npm ci`, lint, `npx next typegen` before `tsc` (a fresh checkout has no `.next/types` or
-  `next-env.d.ts`), `npm test` and `npm run build`, without secrets. A separate job runs `npm audit`: moderate or worse in
+  `next-env.d.ts`), `npm test`, `npm run build` and `npm run build:vinext`, without secrets. A separate job runs `npm audit`: moderate or worse in
   production dependencies fails it, and the full audit (dev included) only reports.
 - DB migrations: add a new file `supabase/migrations/NNNN_<name>.sql` by hand, numbered after the highest one
   (not `supabase migration new`, which names files by timestamp). Never edit a migration that is already applied.
@@ -89,7 +92,7 @@ If a task seems to need one of these, stop and ask.
   map), but the code and Swedish prompts are our own: Learn Harness is AGPL, so never copy its code or prompts.
   `/alla-mot-alla` is the multiplayer game (migration 0038, `ama_*` RPCs; the server owns timing and scoring),
   `/review` is where questions are spot-checked and published (and moved between practice and the game pool), `/studiehjalp` is the staff-only pilot, and
-  `api/cron/studiehjalp-purge` is its cleanup job (scheduled in `vercel.json`). `api/profilbild` uploads profile pictures
+  `api/cron/studiehjalp-purge` is its cleanup job (a Cron Trigger in `cloudflare.config.ts`). `api/profilbild` uploads profile pictures
   (re-encoded with `sharp`, checked by Claude Opus 5.5 in `src/lib/avatar/moderation.ts`, needs `ANTHROPIC_API_KEY` on the server)
   and `/admin/profilbilder` is the staff review queue (admin/moderator roles, migration 0039, `docs/profilbild/plan.md`).
 - `src/components/` — shared UI. `ui/` holds the shadcn primitives; `app-shell.tsx` is the sidebar (desktop) and tab bar (mobile).

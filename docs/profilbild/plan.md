@@ -15,7 +15,7 @@ Status: byggd 2026-11-07 (Oscar har gett klartecken att bygga planer utan ny god
 
 1. **I webbläsaren** väljer användaren en bild (JPEG, PNG eller WebP, högst 5 MB). Den beskärs till en kvadrat och
    förhandsvisas.
-2. **`POST /api/profilbild`** (Node, Vercel):
+2. **`POST /api/profilbild`** (Cloudflare Worker; på Workers kodas bilden om med Cloudflare Images i stället för `sharp`):
    - Verifierar inloggningen med användarens access-token.
    - Läser bilden med `sharp`, beskär den till 256×256, kodar om den till WebP och tar bort all metadata
      (EXIF, plats).
@@ -68,7 +68,7 @@ droger, inga hatsymboler eller extremistsymboler, inget kränkande eller grovt s
 
 ## Driftsättning
 
-- `ANTHROPIC_API_KEY` behöver läggas in i Vercel. Utan den hamnar alla nya bilder hos teamet (`pending`).
+- `ANTHROPIC_API_KEY` behöver läggas in som hemlighet i Cloudflare-Workern `hp-lift`. Utan den hamnar alla nya bilder hos teamet (`pending`).
 - Migration 0039 appliceras med `push_migrations`.
 
 ## Tester

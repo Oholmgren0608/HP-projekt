@@ -8,10 +8,9 @@ type VinextApp = { fetch(request: Request, env: unknown, ctx: unknown): Promise<
 
 /**
  * Worker-ingången på Cloudflare: vinexts fetch-hanterare plus gallringsjobbet
- * för Studiehjälp, som på Vercel körs av Vercel Cron (vercel.json). Cron
- * Triggern i cloudflare.config.ts anropar scheduled(), som kör
- * /api/cron/studiehjalp-purge genom appen med CRON_SECRET som Bearer-token,
- * precis som Vercel Cron gör. Ett fel gör att körningen syns som misslyckad i
+ * för Studiehjälp. Cron Triggern i cloudflare.config.ts anropar scheduled(),
+ * som kör /api/cron/studiehjalp-purge genom appen med CRON_SECRET som
+ * Bearer-token. Ett fel gör att körningen syns som misslyckad i
  * Cloudflares logg.
  */
 const worker = {
