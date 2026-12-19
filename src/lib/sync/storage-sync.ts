@@ -63,11 +63,11 @@ export const SYNCED_KEYS = [
   "hp-lift-seen-questions-v1",
   "hp-lift-practice-mode-v1",
   "hp-lift-provpass-mode-v1",
-  "hp-studieplan-scores-v1",
   "hp-flashcards-progress-v1",
   "hp-reading-done-v1",
   "hp-lift-gamification-v1",
   "hp-lift-reported-duels-v1",
+  "hp-lift-larare-karta-v1",
 ] as const;
 
 const SYNCED = new Set<string>(SYNCED_KEYS);
@@ -83,10 +83,13 @@ const LOCAL_ONLY_KEYS = [
   "hp-lift-duel-questions-v2",
   "hp-lift-duel-bot-answers-v1",
   "hp-lift-duel-bot-decisions-v1",
+  // AI-lärarens lektioner (stora, stannar på enheten)
+  "hp-lift-larare-lektioner-v1",
   // Veckoplanen och nivåtestet (borttagna 2026-12-19)
   "hp-lift-nivatest-counts-v1",
   "hp-lift-nivatest-timer-v1",
   "hp-studieplan-progress-v2",
+  "hp-studieplan-scores-v1",
   "hp-lift-locked-weeks-v1",
   "hp-lift-weeks-rewarded-v1",
   "hp-lift-study-days-v1",

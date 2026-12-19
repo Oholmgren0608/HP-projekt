@@ -21,6 +21,7 @@
  */
 
 import { isAllowedUhrQuestion, isUhrQuestionId } from "@/lib/uhr";
+import { KNOWLEDGE_KEY, mergeKnowledge, parseKnowledge } from "@/lib/larare/knowledge";
 
 /** Reserverad markör för en raderad nyckel (samma som i storage-sync). */
 export const TOMBSTONE = "__hp_lift_deleted__";
@@ -215,33 +216,6 @@ function mergeDoneSet(base: Base, local: string, remote: string): string {
   return JSON.stringify(out);
 }
 
-/** Poäng per veckouppgift: som bockarna, och det senast sparade vinner. */
-function mergeWeekScores(base: Base, local: string, remote: string): string {
-  const l = objectOr(parse(local));
-  const r = objectOr(parse(remote));
-  const out: JsonObject = {};
-  for (const key of mergeKeySets(baseObject(base), l, r)) {
-    const a = l[key];
-    const c = r[key];
-    if (isObject(a) && isObject(c)) {
-      const order = String(a.at ?? "").localeCompare(String(c.at ?? "")) || canonical(a).localeCompare(canonical(c));
-      out[key] = order >= 0 ? a : c;
-    } else {
-      out[key] = a ?? c ?? null;
-    }
-  }
-  return JSON.stringify(out);
-}
-
-/** Låsta veckor: trevägs. Har båda sidor låst samma vecka olika vinner molnet. */
-function mergeLockedWeeks(base: Base, local: string, remote: string): string {
-  const l = objectOr(parse(local));
-  const r = objectOr(parse(remote));
-  const out: JsonObject = {};
-  for (const key of mergeKeySets(baseObject(base), l, r)) out[key] = r[key] ?? l[key] ?? null;
-  return JSON.stringify(out);
-}
-
 /** Flashcards: union av kort, räknarna som bas + ändringar. */
 function mergeFlashcards(base: Base, local: string, remote: string): string {
   const b = baseObject(base);
@@ -400,16 +374,9 @@ function mergeGamification(base: Base, local: string, remote: string): string {
   return JSON.stringify(out);
 }
 
-/** Överhoppade pass ({ taskKey: datum }): union, senaste datumet vinner. */
-function mergeLatestDate(_base: Base, local: string, remote: string): string {
-  const l = objectOr(parse(local));
-  const r = objectOr(parse(remote));
-  const out: JsonObject = { ...r };
-  for (const [key, value] of Object.entries(l)) {
-    const other = out[key];
-    out[key] = typeof other === "string" && typeof value === "string" && other > value ? other : value;
-  }
-  return JSON.stringify(out);
+/** AI-lärarens kunskapskarta: per rad vinner den senast uppdaterade. */
+function mergeLarareKnowledge(_base: Base, local: string, remote: string): string {
+  return JSON.stringify(mergeKnowledge(parseKnowledge(parse(local)), parseKnowledge(parse(remote))));
 }
 
 const MERGERS: Record<string, Merger> = {
@@ -417,22 +384,16 @@ const MERGERS: Record<string, Merger> = {
   "hp-lift-seen-questions-v1": mergeSeen,
   "hp-lift-mastery-v2": mergeMastery,
   "hp-lift-srs-v1": mergeSrs,
-  "hp-studieplan-progress-v2": mergeDoneSet,
-  "hp-studieplan-scores-v1": mergeWeekScores,
-  "hp-lift-locked-weeks-v1": mergeLockedWeeks,
   "hp-flashcards-progress-v1": mergeFlashcards,
   "hp-reading-done-v1": mergeDoneSet,
   "hp-lift-gamification-v1": mergeGamification,
   "hp-lift-reported-duels-v1": mergeUnionSet,
-  "hp-lift-skipped-tasks-v1": mergeLatestDate,
+  [KNOWLEDGE_KEY]: mergeLarareKnowledge,
 };
 
 /** Nycklar vars regel behöver värdet vid förra synken (basen). */
 export const NEEDS_BASE: ReadonlySet<string> = new Set([
   "hp-lift-mastery-v2",
-  "hp-studieplan-progress-v2",
-  "hp-studieplan-scores-v1",
-  "hp-lift-locked-weeks-v1",
   "hp-flashcards-progress-v1",
   "hp-reading-done-v1",
   "hp-lift-gamification-v1",

@@ -82,37 +82,13 @@ describe("felkort", () => {
   });
 });
 
-describe("veckoplanens bockar och lästa texter", () => {
-  it("behåller det båda gjort och respekterar en återställd vecka", () => {
-    const out = merge(
-      "hp-studieplan-progress-v2",
-      base({ "w1:a": true, "w1:b": true }),
-      { "w1:a": true, "w1:b": true, "w2:c": true },
-      { "w3:d": true },
-    );
-    expect(out).toEqual({ "w2:c": true, "w3:d": true });
+describe("lästa texter", () => {
+  it("behåller det båda gjort och respekterar en borttagen bock", () => {
+    const out = merge("hp-reading-done-v1", base({ a: true, b: true }), { a: true, b: true, c: true }, { d: true });
+    expect(out).toEqual({ c: true, d: true });
   });
   it("blir union när basen är okänd", () => {
     expect(merge("hp-reading-done-v1", unknown, { t1: true }, { t2: true })).toEqual({ t1: true, t2: true });
-  });
-});
-
-describe("poäng per veckouppgift", () => {
-  it("tar det senast sparade resultatet", () => {
-    const out = merge(
-      "hp-studieplan-scores-v1",
-      empty,
-      { "w1:a": { correct: 3, total: 5, at: "2026-11-02T10:00:00.000Z" } },
-      { "w1:a": { correct: 4, total: 5, at: "2026-11-02T11:00:00.000Z" } },
-    );
-    expect(out["w1:a"].correct).toBe(4);
-  });
-});
-
-describe("låsta veckor", () => {
-  it("låter molnet vinna när båda låst samma vecka olika", () => {
-    const out = merge("hp-lift-locked-weeks-v1", empty, { "1": { week: 1, theme: "lokal" } }, { "1": { week: 1, theme: "moln" } });
-    expect(out["1"].theme).toBe("moln");
   });
 });
 
@@ -219,10 +195,18 @@ describe("canonical", () => {
   });
 });
 
-describe("överhoppade pass", () => {
-  it("är unionen och behåller det senaste datumet", () => {
-    expect(
-      merge("hp-lift-skipped-tasks-v1", empty, { "w1:a": "2026-11-02", "w1:b": "2026-11-03" }, { "w1:a": "2026-11-04", "w1:c": "2026-11-05" }),
-    ).toEqual({ "w1:a": "2026-11-04", "w1:b": "2026-11-03", "w1:c": "2026-11-05" });
+describe("AI-lärarens kunskapskarta", () => {
+  it("behåller rader från båda enheterna och tar den senast uppdaterade", () => {
+    const row = (id: string, status: string, updatedAt: string) => ({
+      id, delprov: "NOG", pastaende: id, status, belagg: "b", updatedAt,
+    });
+    const out = merge(
+      "hp-lift-larare-karta-v1",
+      empty,
+      { a: row("a", "osaker", "2026-12-01T10:00:00.000Z"), b: row("b", "sitter", "2026-12-01T10:00:00.000Z") },
+      { a: row("a", "sitter", "2026-12-02T10:00:00.000Z"), c: row("c", "missuppfattning", "2026-12-01T10:00:00.000Z") },
+    );
+    expect(Object.keys(out).sort()).toEqual(["a", "b", "c"]);
+    expect(out.a.status).toBe("sitter");
   });
 });
