@@ -1,7 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
 import { AppShell } from "@/components/app-shell";
-import { PlanProvider } from "@/components/plan-context";
+import { ScoresProvider } from "@/components/scores-context";
 import { AuthProvider } from "@/lib/supabase/auth-context";
 import { StudiehjalpAccessProvider } from "@/lib/studiehjalp/access";
 import { PreferencesProvider } from "@/lib/preferences";
@@ -114,10 +114,10 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           <AuthProvider>
             <StudiehjalpAccessProvider>
               <GamificationProvider>
-                <PlanProvider>
+                <ScoresProvider>
                   <AppShell>{children}</AppShell>
                   <CelebrationLayer />
-                </PlanProvider>
+                </ScoresProvider>
               </GamificationProvider>
             </StudiehjalpAccessProvider>
           </AuthProvider>

@@ -1,5 +1,5 @@
 import { DELPROV_META, type ScoreInput } from "@/lib/hp-scores";
-import { priorityFromPercent } from "@/lib/plan-generator";
+import { priorityFromPercent } from "@/lib/score-profile";
 import { pct } from "@/lib/format";
 import type { Priority, SectionId } from "@/lib/study-plan";
 import { sectionShort } from "@/lib/subtests";

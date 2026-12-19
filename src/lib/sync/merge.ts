@@ -423,7 +423,6 @@ const MERGERS: Record<string, Merger> = {
   "hp-flashcards-progress-v1": mergeFlashcards,
   "hp-reading-done-v1": mergeDoneSet,
   "hp-lift-gamification-v1": mergeGamification,
-  "hp-lift-weeks-rewarded-v1": mergeUnionSet,
   "hp-lift-reported-duels-v1": mergeUnionSet,
   "hp-lift-skipped-tasks-v1": mergeLatestDate,
 };

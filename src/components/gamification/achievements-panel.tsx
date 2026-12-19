@@ -36,7 +36,7 @@ export function AchievementsPanel({ className }: { className?: string }) {
       className={cn("shadow-soft", className)}
       hint={
         <span className="rounded-md bg-[var(--accent-soft)] px-2.5 py-1 text-xs font-semibold text-[var(--accent-foreground)]">
-          {Object.keys(state.achievements).length} / {ACHIEVEMENTS.length}
+          {ACHIEVEMENTS.filter((a) => state.achievements[a.id]).length} / {ACHIEVEMENTS.length}
         </span>
       }
     >

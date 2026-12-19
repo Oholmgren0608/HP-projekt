@@ -73,7 +73,6 @@ export const XP_VALUES = {
   mockExam: 50,
   levelTest: 40,
   reading: 20,
-  planWeek: 25,
 } as const;
 
 /** Bonus-XP vid streak-milstolpar. */
@@ -136,7 +135,6 @@ export type AchievementDefinition = {
     mockExams: number;
     levelTests: number;
     readings: number;
-    planWeeks: number;
     srsReviews: number;
     questsCompleted: number;
     level: number;
@@ -160,7 +158,6 @@ export const ACHIEVEMENTS: AchievementDefinition[] = [
   { id: "mock_5", emoji: "🎓", title: "Provproffs", desc: "Genomför 5 simulerade prov", check: (s) => s.mockExams >= 5 },
   { id: "leveltest_1", emoji: "🧭", title: "Självinsikt", desc: "Gör nivåtestet", check: (s) => s.levelTests >= 1 },
   { id: "reading_5", emoji: "📚", title: "Bokmal", desc: "Läs 5 texter i biblioteket", check: (s) => s.readings >= 5 },
-  { id: "week_1", emoji: "🗓️", title: "Planeraren", desc: "Klar med en vecka i planen", check: (s) => s.planWeeks >= 1 },
   { id: "srs_10", emoji: "🔁", title: "Minnesmästare", desc: "Kör 10 repetitioner", check: (s) => s.srsReviews >= 10 },
   { id: "quest_10", emoji: "🧩", title: "Uppdragsexpert", desc: "Klar med 10 dagliga uppdrag", check: (s) => s.questsCompleted >= 10 },
   { id: "level_5", emoji: "🌟", title: "Halvvägs mot toppen", desc: "Nå nivå 5", check: (s) => s.level >= 5 },

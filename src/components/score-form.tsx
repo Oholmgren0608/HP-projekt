@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { ExamDateField } from "@/components/exam-date-field";
-import { usePlan } from "@/components/plan-context";
+import { useScores } from "@/components/scores-context";
 import { isDateKey, todayKey } from "@/lib/exam-date";
 import {
   DELPROV_META,
@@ -58,7 +58,7 @@ function parseNumber(value: string): number | null {
 }
 
 export function ScoreForm() {
-  const { scores, plan, updateScores, clearScores, ready } = usePlan();
+  const { scores, profile: plan, updateScores, clearScores, ready } = useScores();
   // Dagens datum först efter hydrering, så att server och klient renderar lika.
   const today = useHydrated() ? todayKey() : "";
   const [draft, setDraft] = useState<Draft>(() => toDraft(scores));
@@ -160,18 +160,17 @@ export function ScoreForm() {
     setConfirmClear(false);
     setPendingSave(false);
     setMessage(
-      "Sparade resultat raderade. Din träningsprogress och historik ligger kvar under Plan.",
+      "Sparade resultat raderade. Din träningsprogress och historik ligger kvar.",
     );
   }
 
   const invalidClass = "border-[var(--destructive)] ring-2 ring-[var(--destructive)]/30";
 
-  // Meddelandet läses från planen som providern just byggde, så att det visar
-  // samma fokus som /plan (tidigare byggdes en egen plan här bara för texten,
-  // vilket kunde visa fel fokus när anpassningsläget var på).
+  // Meddelandet läses från profilen som providern just byggde, så att det visar
+  // samma fokus som resten av appen.
   const successText =
     pendingSave && plan
-      ? `Planen uppdaterad. Fokus: ${plan.focusIds.slice(0, 2).join(" · ")} — se veckoplanen under Plan.`
+      ? `Resultaten sparade. Fokus: ${plan.focusIds.slice(0, 2).join(" · ")}.`
       : null;
   const shownMessage = message ?? successText;
 
@@ -249,7 +248,7 @@ export function ScoreForm() {
           Råpoäng per delprov
         </h3>
         <p className="mt-1 text-sm text-[var(--ink-muted)]">
-          Planen rangordnar flaskhalsar automatiskt.
+          Flaskhalsarna rangordnas automatiskt.
         </p>
         <div className="mt-4 grid gap-3 sm:grid-cols-2">
           {DELPROV_META.map((m) => (
@@ -285,7 +284,7 @@ export function ScoreForm() {
           type="submit"
           className="inline-flex min-h-11 items-center rounded-md bg-[var(--brand)] px-5 text-sm font-medium text-primary-foreground transition-colors hover:bg-[var(--brand-deep)]"
         >
-          Skapa ny plan
+          Spara resultat
         </button>
         {confirmClear ? (
           <button
@@ -301,7 +300,7 @@ export function ScoreForm() {
             onClick={() => {
               setConfirmClear(true);
               setMessage(
-                "Radera dina sparade resultat? Planen försvinner då — klicka en gång till för att bekräfta.",
+                "Radera dina sparade resultat? Prioriteringarna försvinner då — klicka en gång till för att bekräfta.",
               );
             }}
             className="inline-flex min-h-11 items-center rounded-lg border border-[var(--line-strong)] px-4 text-sm text-[var(--ink-muted)] hover:border-[var(--ink-soft)]"

@@ -1,6 +1,5 @@
 import type { PracticeKind } from "@/lib/practice-types";
 import type { SectionId } from "@/lib/subtests";
-import { SUBTEST_BY_ID } from "@/lib/subtests";
 
 export type { SectionId } from "@/lib/subtests";
 
@@ -15,14 +14,6 @@ export type StudyTask = {
   /** Interaktiva övningar som körs på webbsidan */
   practiceKinds: PracticeKind[];
   questionCount?: number;
-};
-
-export type WeekPlan = {
-  week: number;
-  phase: string;
-  theme: string;
-  focus: string;
-  tasks: StudyTask[];
 };
 
 export type SectionGuide = {
@@ -43,10 +34,6 @@ export type DelprovScore = {
   total: number;
   block: "kvant" | "verbal";
 };
-
-export function sectionLabel(id: SectionId): string {
-  return SUBTEST_BY_ID[id].short;
-}
 
 export function priorityLabel(p: Priority): string {
   if (p === "kritiskt") return "Kritiskt";
