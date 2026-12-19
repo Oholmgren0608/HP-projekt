@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import { Disclosure } from "@/components/disclosure";
 import { ProgressChart } from "@/components/progress-chart";
-import { usePlan } from "@/components/plan-context";
+import { useScores } from "@/components/scores-context";
 import { useHydrated } from "@/lib/use-hydrated";
 import { formatNorm } from "@/lib/hp-scores";
 import { kindBadge } from "@/lib/practice";
@@ -30,7 +30,7 @@ function load(): HistoryEvent[] {
 }
 
 export function ProgressPanel({ compact = false }: { compact?: boolean }) {
-  const { plan } = usePlan();
+  const { profile: scoreProfile } = useScores();
   const [events, setEvents] = useState<HistoryEvent[]>(load);
   const mounted = useHydrated();
 
@@ -52,7 +52,7 @@ export function ProgressPanel({ compact = false }: { compact?: boolean }) {
     );
   }
 
-  const savedOverall = plan?.profile.overall ?? null;
+  const savedOverall = scoreProfile?.profile.overall ?? null;
   const points = chartPoints(events);
   const prognosis = prognosisFromExercises(events);
   const verbal = rollingQuizPercent(events, "verbal");
@@ -103,7 +103,7 @@ export function ProgressPanel({ compact = false }: { compact?: boolean }) {
   const suggestBanner = suggest ? (
     <div className="mt-4 rounded-lg border border-[var(--brand)]/40 bg-[var(--accent-soft)] px-4 py-3">
       <p className="text-sm font-medium text-[var(--ink)]">
-        Övningsnivån skiljer sig från din inmatade norm. Skapa en ny plan från uppdaterade resultat.
+        Övningsnivån skiljer sig från din inmatade norm. Uppdatera dina resultat.
       </p>
       <Link
         href="/resultat"

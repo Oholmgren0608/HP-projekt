@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 };
 
 const CONTACT = "oholmgren32@gmail.com";
-const UPDATED = "7 november 2026";
+const UPDATED = "19 december 2026";
 
 function Section({ id, title, children }: { id: string; title: string; children: ReactNode }) {
   return (
@@ -120,8 +120,16 @@ export default function IntegritetspolicyPage() {
             {
               title: "Studiedata",
               fields: [
-                ["Exempel", "Övningsresultat, provresultat, historik, veckoplan, repetitionskort, vilka frågor du har sett, XP och streak"],
+                ["Exempel", "Övningsresultat, provresultat, historik, repetitionskort, vilka frågor du har sett, XP och streak"],
                 ["Varför", "Så att dina framsteg följer med mellan enheter"],
+                ["Rättslig grund", "Avtal"],
+              ],
+            },
+            {
+              title: "AI-läraren",
+              fields: [
+                ["Exempel", "Det du skriver till läraren och dina svar på lärarens frågor. Med varje meddelande skickas också ett underlag: dina inmatade HP-resultat, andel rätt per delprov, antal repetitionskort och lärarens kunskapskarta (vad läraren har sett att du kan eller missförstår). Kunskapskartan sparas med ditt konto; lektionerna sparas bara i din webbläsare. Vi räknar också hur många svar du har fått per dag."],
+                ["Varför", "För att läraren ska kunna undervisa utifrån vad du redan kan, och för att hålla ett dagligt tak"],
                 ["Rättslig grund", "Avtal"],
               ],
             },
@@ -233,7 +241,7 @@ export default function IntegritetspolicyPage() {
         <Rows
           rows={[
             {
-              title: "Konto, profil, studiedata, dueller, Alla mot alla och topplistor",
+              title: "Konto, profil, studiedata, AI-lärarens kunskapskarta och dagliga räkning, dueller, Alla mot alla och topplistor",
               fields: [["Hur länge", "Så länge du har kontot. Raderas när du tar bort kontot."]],
             },
             {
@@ -292,15 +300,15 @@ export default function IntegritetspolicyPage() {
             {
               title: "Anthropic, PBC",
               fields: [
-                ["Vad", "Kontrollerar automatiskt profilbilder du laddar upp innan andra ser dem. Bara den förminskade bilden skickas, inte ditt namn eller din e-post. Anthropic använder inte uppgifterna för att träna sina modeller."],
+                ["Vad", "Två saker: kontrollerar automatiskt profilbilder du laddar upp innan andra ser dem (bara den förminskade bilden skickas, inte ditt namn eller din e-post), och skriver AI-lärarens svar (då skickas lektionen och underlaget som beskrivs i avsnitt 3, men inte ditt namn eller din e-post). Anthropic använder inte uppgifterna för att träna sina modeller."],
                 ["Var", "USA. Överföringen skyddas av standardavtalsklausuler i Anthropics villkor för personuppgiftsbiträden."],
               ],
             },
             {
-              title: "Vercel Inc.",
+              title: "Cloudflare, Inc.",
               fields: [
                 ["Vad", "Webbhotell, serverfunktioner och schemalagda jobb. Tar emot IP-adress och teknisk information när du besöker sidan."],
-                ["Var", "USA och EU. Vercel omfattas av EU–US Data Privacy Framework och standardavtalsklausuler."],
+                ["Var", "Cloudflares globala nätverk: sidan körs i det datacenter som ligger närmast dig, vilket kan vara utanför EU. Cloudflare omfattas av EU–US Data Privacy Framework, och standardavtalsklausuler i Cloudflares personuppgiftsbiträdesavtal gäller om det ramverket upphör."],
               ],
             },
           ]}

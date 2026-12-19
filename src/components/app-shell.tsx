@@ -9,13 +9,12 @@ import { useEffect, useRef, useState, type ReactNode, type RefObject } from "rea
 import {
   BarChart3,
   BookOpen,
-  CalendarDays,
   ChevronDown,
   LayoutDashboard,
   ClipboardCheck,
   FileText,
-  Gauge,
   GraduationCap,
+  Sparkles,
   Layers,
   Library,
   Lightbulb,
@@ -177,11 +176,10 @@ const HOME: NavLeaf = { href: "/", label: "Översikt", icon: LayoutDashboard };
 
 const NAV: readonly (NavLeaf | NavGroup)[] = [
   {
-    label: "Plan",
-    icon: CalendarDays,
+    label: "Lär dig",
+    icon: Sparkles,
     children: [
-      { href: "/plan", label: "Veckoplan", icon: CalendarDays },
-      { href: "/nivatest", label: "Nivåtest", icon: Gauge },
+      { href: "/larare", label: "AI-läraren", icon: Sparkles },
       { href: "/resultat", label: "Poäng", icon: BarChart3 },
     ],
   },

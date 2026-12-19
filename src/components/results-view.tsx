@@ -1,17 +1,16 @@
 "use client";
 
-import Link from "next/link";
 import { Disclosure } from "@/components/disclosure";
 import { ScoreBar } from "@/components/plan-badges";
-import { usePlan } from "@/components/plan-context";
+import { useScores } from "@/components/scores-context";
 import { ProgressPanel } from "@/components/progress-panel";
 import { ScoreForm } from "@/components/score-form";
 import { StudyTimeNotice } from "@/components/study-time-notice";
 import { pct } from "@/lib/format";
-import type { GeneratedPlan } from "@/lib/plan-generator";
+import type { ScoreProfile } from "@/lib/score-profile";
 
 export function ResultsView() {
-  const { plan, ready } = usePlan();
+  const { profile: plan, ready } = useScores();
 
   if (!ready) {
     return (
@@ -29,24 +28,14 @@ export function ResultsView() {
           {plan ? "Poäng och prognos" : "Mata in dina HP-resultat"}
         </h1>
         <p className="mt-3 max-w-2xl text-[var(--ink-muted)]">
-          Fyll i norm och råpoäng per delprov. När du sparar byggs planen om.
-        </p>
-        <p className="mt-3 rounded-lg border border-[var(--line)] bg-card px-4 py-3 text-sm text-[var(--ink-muted)]">
-          Osäker på dina poäng?{" "}
-          <Link
-            href="/nivatest"
-            className="font-medium text-[var(--brand)] hover:underline"
-          >
-            Gör ett nivåtest
-          </Link>{" "}
-          så fyller vi i dem åt dig.
+          Fyll i norm och råpoäng per delprov. När du sparar räknas prioriteringarna per delprov om.
         </p>
       </div>
 
       <StudyTimeNotice />
 
       <section className="rounded-[10px] border border-[var(--line)] bg-card p-5 sm:p-6">
-        {/* Utan plan säger sidrubriken redan "Mata in dina HP-resultat". */}
+        {/* Utan sparade resultat säger sidrubriken redan "Mata in dina HP-resultat". */}
         <h2 className="font-[family-name:var(--font-display)] font-semibold text-2xl text-[var(--ink)]">
           {plan ? "Mata in dina HP-resultat" : "Dina poäng per delprov"}
         </h2>
@@ -63,7 +52,7 @@ export function ResultsView() {
 }
 
 /** Delprovs-prioritering och tidfördelning — kräver ett sparat underlag. */
-function PlanBreakdown({ plan }: { plan: GeneratedPlan }) {
+function PlanBreakdown({ plan }: { plan: ScoreProfile }) {
   const { profile, delprovScores, timeSplit } = plan;
   return (
     <>

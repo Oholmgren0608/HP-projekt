@@ -4,7 +4,7 @@
 > Texten beskriver hur appen faktiskt fungerar den 1 november 2026 (migration `0031`). När något ändras måste policyn också uppdateras, till exempel annonser, betalning eller nya tjänster.
 > Punkterna märkta **Kontrollera** är interna anteckningar och visas inte på sidan. Låt gärna en jurist läsa texten.
 
-**Senast uppdaterad:** 7 november 2026
+**Senast uppdaterad:** 19 december 2026
 
 Den här policyn förklarar vilka personuppgifter HP Lift behandlar, varför vi gör det och vilka rättigheter du har.
 
@@ -26,7 +26,8 @@ För att visa sidan måste vår webbhotelltjänst ta emot din IP-adress och tekn
 |---|---|---|---|
 | Kontouppgifter | E-postadress, lösenord (lagras krypterat som hash), namn och eventuell profilbild från Google om du loggar in med Google, när kontot skapades | För att du ska kunna logga in | Avtal: för att tillhandahålla tjänsten du har bett om |
 | Profil | Användarnamn, visningsnamn | Visas i dueller, Alla mot alla, topplistor och forumet | Avtal |
-| Studiedata | Övningsresultat, provresultat, historik, veckoplan, repetitionskort, vilka frågor du har sett, XP och streak | Så att dina framsteg följer med mellan enheter | Avtal |
+| Studiedata | Övningsresultat, provresultat, historik, repetitionskort, vilka frågor du har sett, XP och streak | Så att dina framsteg följer med mellan enheter | Avtal |
+| AI-läraren | Det du skriver till läraren och dina svar på lärarens frågor. Med varje meddelande skickas också ett underlag: dina inmatade HP-resultat, andel rätt per delprov, antal repetitionskort och lärarens kunskapskarta (vad läraren har sett att du kan eller missförstår). Kunskapskartan sparas med ditt konto; lektionerna sparas bara i din webbläsare. Vi räknar också hur många svar du har fått per dag. | För att läraren ska kunna undervisa utifrån vad du redan kan, och för att hålla ett dagligt tak | Avtal |
 | Dueller, Alla mot alla och topplista | Matcher och spel, svar, tider, poäng, ELO-poäng, vinster och förluster, vilka tävlingsfrågor du har fått, betyg och anmälningar efter en duell | För att dueller, Alla mot alla och topplistor ska fungera, för att inte ge dig samma frågor igen och för att stoppa fusk | Avtal; berättigat intresse (fusk och missbruk) |
 | Profilbild | Bilden du laddar upp (förminskad till 256×256 pixlar, utan metadata som plats), om den godkändes, rapporter från andra och teamets beslut | Visas för andra i menyn, forumet, dueller och Alla mot alla; kontrolleras så att olämpliga bilder inte syns | Avtal; berättigat intresse (skydda användare, särskilt minderåriga) |
 | Forum | Inlägg, röster, anmälningar, rykte | För att forumet ska fungera och kunna modereras | Avtal; berättigat intresse (moderering) |
@@ -78,7 +79,7 @@ Ditt konto-id och din e-postadress visas aldrig.
 
 | Uppgifter | Hur länge |
 |---|---|
-| Konto, profil, studiedata, dueller, Alla mot alla och topplistor | Så länge du har kontot. Raderas när du tar bort kontot. |
+| Konto, profil, studiedata, AI-lärarens kunskapskarta och dagliga räkning, dueller, Alla mot alla och topplistor | Så länge du har kontot. Raderas när du tar bort kontot. |
 | Profilbild | Tills du byter eller tar bort bilden eller kontot. En bild som teamet underkänner raderas direkt. Rapporter om en bild sparas tills teamet har granskat den. |
 | Foruminlägg | Tills du tar bort inlägget eller kontot. När kontot tas bort raderas texten och inlägget visas som "Raderat konto", så att andras svar i tråden finns kvar. |
 | Underlag i expertansökan | Högst 90 dagar, högst 30 dagar efter beslut, och direkt om du drar tillbaka ansökan |
@@ -96,8 +97,8 @@ Vi säljer aldrig dina uppgifter. Vi använder följande leverantörer, som beha
 | Leverantör | Vad | Var |
 |---|---|---|
 | Supabase Pte. Ltd. (Singapore, del av amerikanska Supabase Inc.) | Databas, inloggning, lagring av filer, e-post vid inloggning och lösenordsåterställning | Data lagras inom EU (Irland). Överföring utanför EU skyddas av EU-kommissionens standardavtalsklausuler, som ingår i Supabases personuppgiftsbiträdesavtal. [**Kontrollera:** se `a6-personuppgiftsbitraden.md`] |
-| Anthropic, PBC | Kontrollerar automatiskt profilbilder du laddar upp innan andra ser dem. Bara den förminskade bilden skickas, inte ditt namn eller din e-post. Anthropic använder inte uppgifterna för att träna sina modeller. | USA. Överföringen skyddas av standardavtalsklausuler i Anthropics villkor för personuppgiftsbiträden. [**Kontrollera:** se `a6-personuppgiftsbitraden.md`] |
-| Vercel Inc. | Webbhotell, serverfunktioner och schemalagda jobb. Tar emot IP-adress och teknisk information när du besöker sidan. | USA och EU. Vercel omfattas av EU–US Data Privacy Framework och standardavtalsklausuler. [**Kontrollera:** gäller bara på Vercels Pro-plan, se `a6-personuppgiftsbitraden.md`] |
+| Anthropic, PBC | Två saker: kontrollerar automatiskt profilbilder du laddar upp innan andra ser dem (bara den förminskade bilden skickas, inte ditt namn eller din e-post), och skriver AI-lärarens svar (då skickas lektionen och underlaget som beskrivs i avsnitt 3, men inte ditt namn eller din e-post). Anthropic använder inte uppgifterna för att träna sina modeller. | USA. Överföringen skyddas av standardavtalsklausuler i Anthropics villkor för personuppgiftsbiträden. [**Kontrollera:** se `a6-personuppgiftsbitraden.md`] |
+| Cloudflare, Inc. | Webbhotell, serverfunktioner och schemalagda jobb. Tar emot IP-adress och teknisk information när du besöker sidan. | Cloudflares globala nätverk: sidan körs i det datacenter som ligger närmast dig, vilket kan vara utanför EU. Cloudflare omfattas av EU–US Data Privacy Framework, och standardavtalsklausuler i Cloudflares personuppgiftsbiträdesavtal gäller om det ramverket upphör. [**Kontrollera:** se `a6-personuppgiftsbitraden.md`] |
 
 Om du väljer att logga in med Google får vi ditt namn, din e-postadress och eventuellt din profilbild från Google. Google behandlar då uppgifter enligt sin egen integritetspolicy.
 

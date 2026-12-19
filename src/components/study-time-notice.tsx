@@ -1,14 +1,14 @@
 "use client";
 
 import Link from "next/link";
-import { usePlan } from "@/components/plan-context";
+import { useScores } from "@/components/scores-context";
 import { todayKey, weeksLeft } from "@/lib/exam-date";
 import { recommendStudyTime } from "@/lib/study-time-recommendation";
 import type { StudyTimeVerdict } from "@/lib/study-time-recommendation";
 import { sectionShort } from "@/lib/subtests";
 
 export function StudyTimeNotice() {
-  const { scores, ready } = usePlan();
+  const { scores, ready } = useScores();
   if (!ready || !scores) return null;
   // Med provdatum räknas rådet på veckorna som faktiskt är kvar, inte planens längd.
   const left = scores.examDate ? weeksLeft(scores.examDate, todayKey()) : null;

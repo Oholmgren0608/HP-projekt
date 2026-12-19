@@ -18,18 +18,18 @@ contact experts, so age and guardian questions matter there (`docs/juridik/`).
 
 ## Product Purpose
 
-HP Topp is a study tool for HP: the user enters their level (scores or the nivåtest), gets a prioritised veckoplan
-towards their provdatum, and practises against it with original questions, error cards ("Dagens repetition"), mock
+HP Topp is a study tool for HP: the user enters their level (scores), sees which delprov to prioritise, learns with
+the AI-lärare and practises with original questions, error cards ("Dagens repetition"), mock
 tests and a score forecast. Success is a user who knows what to do today and raises their normerad poäng.
 
 ## Positioning
 
 Confirmed differentiators against hpguiden, HP-appen and similar:
 
-- **A personal veckoplan** built from the user's level, provdatum and pluggdagar, showing what to do today and adapting
-  when sessions are missed.
-- **Free without an account:** practice, nivåtest, results and forecast work for guests; data syncs after login. Only
-  the veckoplan requires an account (later a subscription).
+- **An AI-lärare** that maps what the user already knows, then teaches one step at a time with a question before and
+  after each step, and remembers what it saw in a knowledge map. Requires an account; meant to become a subscriber feature.
+- **Free without an account:** practice, results and forecast work for guests; data syncs after login. The AI-lärare
+  requires an account (later a subscription).
 - **Community and experts:** duels with ELO, a question forum, and Studiehjälp with verified experts.
 - **"Alla mot alla":** a Kahoot-style live quiz on HP questions for 2–30 players, in private rooms or a random
   lobby (`docs/alla-mot-alla/spec.md`, built 2026-11-07).

@@ -2,14 +2,14 @@ import { timingSafeEqual } from "node:crypto";
 import { createAdminClient } from "@/lib/supabase/server";
 
 /**
- * Schemalagd gallring av Studiehjälps underlag (Vercel Cron, se vercel.json):
+ * Schemalagd gallring av Studiehjälps underlag (Cron Trigger i cloudflare.config.ts):
  * filer vars lagringstid har gått ut (30 dagar efter beslut, högst 90 dagar),
  * uppladdningar som aldrig bekräftades och filer i bucketen som saknar en rad.
  * Därefter gamla ansökningar och revisionsloggen (0031): avslagna och
  * tillbakadragna efter 12 månader, orörda utkast efter 6 månader, loggen
  * efter 24 månader.
  *
- * Kräver miljövariabeln CRON_SECRET; Vercel skickar den som Bearer-token.
+ * Kräver miljövariabeln CRON_SECRET; scheduled() i src/worker.ts skickar den som Bearer-token.
  * Utan den svarar routen 503 och gör ingenting.
  */
 

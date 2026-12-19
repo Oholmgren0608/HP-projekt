@@ -29,7 +29,7 @@ Svar på frågorna i Fas 0-auditen §4:
 | `/studiehjalp/bli-expert` | Ansökan via HP-vägen eller lärarvägen, uppladdning av underlag, skicka in och dra tillbaka. | `experts_apply` |
 | `/studiehjalp/creator-studio` | Profilredigering och publicering för godkända experter. Videor kommer i Fas 3. | `studiehjalp` |
 | `/studiehjalp/admin` | Granskningskö och beslut, roller, flaggor och revisionslogg. Sidan visas bara för personalen. | Kräver roll |
-| `/api/cron/studiehjalp-purge` | Gallrar underlag dagligen klockan 03.30 UTC, styrt av `vercel.json`. | `CRON_SECRET` |
+| `/api/cron/studiehjalp-purge` | Gallrar underlag dagligen klockan 03.30 UTC, styrt av en Cron Trigger i `cloudflare.config.ts`. | `CRON_SECRET` |
 
 Menyn visar "Studiehjälp" efter Forum när flaggan släpper igenom användaren. På mobil har flikraden då fem platser.
 
@@ -83,7 +83,7 @@ Alla skrivningar går via `SECURITY DEFINER`-funktioner som kontrollerar `auth.u
 
 ## Drift
 
-- **`CRON_SECRET` måste finnas i Vercel** (Production). Annars svarar gallringsjobbet `503` och underlagen gallras inte automatiskt. Jobbet använder också `SUPABASE_SERVICE_ROLE_KEY`, som redan används vid kontoradering.
+- **`CRON_SECRET` måste finnas som hemlighet i Cloudflare-Workern `hp-lift`.** Annars svarar gallringsjobbet `503` och underlagen gallras inte automatiskt. Jobbet använder också `SUPABASE_SERVICE_ROLE_KEY`, som redan används vid kontoradering.
 - **Roller** ges i `/studiehjalp/admin` med e-postadress. Kontot måste ha bekräftad e-post. Granskare behöver både `verify_expert` och `view_sensitive_document`.
 - **Testläge utan underlag** (Oscar, 2026-11-13; migration 0042): flaggan `experts_require_documents` är `off`, så en ansökan kan skickas in och godkännas utan resultatbesked, legitimation och ID-handling, och utan identitetskontroll. Allt annat gäller: bara teamet når Studiehjälp, ingen granskar sin egen ansökan, och beslutet loggas med `documents_required: false`. Slå på kravet igen under Studiehjälp → Admin → Flaggor (läge "på"). Experter som godkänts i testläget bör granskas om eller återkallas innan profilerna visas för alla.
 - **Rollback:** [`supabase/manual/0029_studiehjalp_experter_rollback.sql`](../../supabase/manual/0029_studiehjalp_experter_rollback.sql). Töm bucketen via Storage-API:t först.
@@ -93,7 +93,7 @@ Alla skrivningar går via `SECURITY DEFINER`-funktioner som kontrollerar `auth.u
 1. Integritetspolicy, expertvillkor och användarvillkor finns och länkas från ansökan (beslut 7). Integritetspolicyn är klar: [`docs/juridik/integritetspolicy.md`](../juridik/integritetspolicy.md), publicerad på `/integritetspolicy` och länkad från samtycket, inloggningen och sidfoten (2026-11-01). Expert- och användarvillkor saknas fortfarande.
 2. En DPIA är gjord för behandlingen av HP-resultat, lärarlegitimationer och ID-handlingar. Utkast: [`docs/juridik/dpia-studiehjalp-experter.md`](../juridik/dpia-studiehjalp-experter.md). Där finns åtgärderna A1–A11.
 3. "Confirm email" är påslaget i Supabase Auth.
-4. `CRON_SECRET` är satt och gallringsjobbet har gått utan fel i Vercels cron-logg.
+4. `CRON_SECRET` är satt och gallringsjobbet har gått utan fel i Workerns logg för Cron Triggers.
 5. Minst en granskare utöver ägaren har fått sina roller.
 6. `experts_require_documents` är påslagen igen (testläget avslutat).
 

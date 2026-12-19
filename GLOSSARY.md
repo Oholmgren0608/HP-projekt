@@ -1,6 +1,6 @@
 # HP Topp
 
-Ett studieverktyg för den som läser inför Högskoleprovet (HP): användaren matar in sin nivå, får en prioriterad veckoplan och övar mot den.
+Ett studieverktyg för den som läser inför Högskoleprovet (HP): användaren matar in sin nivå, ser vilka delprov som är prioriterade och övar, på egen hand eller med AI-läraren.
 
 ## Language
 
@@ -24,17 +24,17 @@ _Avoid_: Mini-prov, test
 Ett helt officiellt gammalt Högskoleprov från UHR, tillgängligt som PDF.
 _Avoid_: Gammalt HP, tentamen
 
-**Nivåtest**:
-Ett kort, otidsatt test med frågor från alla delprov som uppskattar användarens nivå per delprov när riktiga HP-resultat saknas.
-_Avoid_: Diagnostiskt test, placeringstest
-
 **Resultatformulär**:
-Formuläret där användaren själv matar in sina HP-resultat (normpoäng per block, råpoäng per delprov) som indata till planen.
+Formuläret där användaren själv matar in sina HP-resultat (normpoäng per block, råpoäng per delprov) som underlag för prioriteringarna per delprov.
 _Avoid_: Poängformulär
 
-**Veckoplan**:
-Den genererade studieplanen med övningar per delprov, byggd på nivå, timmar per vecka och provdatumet. Veckorna följer kalendern fram till provet, högst 16 veckor. Varje veckas uppgifter fördelas på elevens pluggdagar. Missade pass flyttas till nästa pluggdag; får de inte plats krymper veckan (pass med lägst prioritet tas bort) i stället för att staplas. På söndagen visas en veckoavstämning. Kräver konto; en gäst ser vecka 1 som förhandsvisning.
-_Avoid_: Schema, studieplan (som synonym för veckoplanen)
+**AI-läraren**:
+En lärare byggd på Claude Haiku 5.5 på `/larare`. I en lektion kartlägger den först vad eleven kan, gör sedan en plan och undervisar ett steg i taget med en gissa-först-fråga före och en kontrollfråga efter varje steg. I en övning ger den uppgifter ur frågebanken med ledtrådar i steg. Kräver konto och har ett dagligt tak. (Veckoplanen och nivåtestet togs bort 2026-12-19.)
+_Avoid_: Chattbot, AI-assistent
+
+**Kunskapskarta**:
+Det AI-läraren har sett om elevens förståelse, ett sant påstående per rad med status (sitter, osäker eller missuppfattning). Läraren läser den i början av varje lektion. Synkas med kontot.
+_Avoid_: Kunskapsgraf
 
 ## Resultat och nivå
 
@@ -47,7 +47,7 @@ Provets normerade poäng för ett block, i appen kvantitativ eller verbal norm. 
 _Avoid_: Normerad poäng, HP-poäng
 
 **Nivå**:
-Användarens utgångsläge som veckoplanen bygger på: normpoäng per block och råpoäng per delprov, inmatade i resultatformuläret eller uppskattade av nivåtestet. Har inget med spelnivå att göra.
+Användarens utgångsläge som prioriteringarna och AI-läraren utgår från: normpoäng per block och råpoäng per delprov, inmatade i resultatformuläret. Har inget med spelnivå att göra.
 _Avoid_: Level, färdighetsnivå
 
 ## Övning

@@ -138,6 +138,12 @@ export type Database = {
         };
         Relationships: [];
       };
+      larare_anvandning: {
+        Row: { user_id: string; dag: string; anrop: number };
+        Insert: { user_id: string; dag: string; anrop?: number };
+        Update: { anrop?: number };
+        Relationships: [];
+      };
       avatar_upload_attempts: {
         Row: { user_id: string; created_at: string };
         Insert: { user_id: string; created_at?: string };
@@ -721,6 +727,10 @@ export type Database = {
       };
     };
     Functions: {
+      larare_forbruka: {
+        Args: { p_user: string; p_tak: number };
+        Returns: { tillatet: boolean; kvar: number }[];
+      };
       duel_ensure_profile: {
         Args: { p_display_name: string };
         Returns: null;

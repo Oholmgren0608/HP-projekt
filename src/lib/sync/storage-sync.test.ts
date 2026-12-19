@@ -17,7 +17,6 @@ const HISTORY = "hp-lift-history-v1";
 const GAMIFICATION = "hp-lift-gamification-v1";
 const SRS = "hp-lift-srs-v1";
 const PRACTICE_MODE = "hp-lift-practice-mode-v1";
-const WEEKS_REWARDED = "hp-lift-weeks-rewarded-v1";
 const REPORTED_DUELS = "hp-lift-reported-duels-v1";
 /** Måndag 2 november 2026 kl. 08.00 UTC. */
 const START = Date.UTC(2026, 10, 2, 8, 0, 0);
@@ -128,11 +127,10 @@ describe("synk mellan två enheter", () => {
     expect(answered(world.cloud(UID, HISTORY))).toBe(11);
   });
 
-  it("T5: belönade veckor och rapporterade dueller följer med kontot och rensas vid utloggning", async () => {
+  it("T5: rapporterade dueller följer med kontot och rensas vid utloggning", async () => {
     const a = world.device("A");
     await world.openApp(a);
     await world.login(a, UID);
-    a.mods.engine.recordEvent({ type: "plan_week_complete", week: "3" });
     a.mods.engine.recordEvent({
       type: "duel_end",
       result: "win",
@@ -145,11 +143,9 @@ describe("synk mellan två enheter", () => {
     const b = world.device("B");
     await world.openApp(b);
     await world.login(b, UID);
-    expect(objectKeys(b.storage.getItem(WEEKS_REWARDED))).toContain("3");
     expect(objectKeys(b.storage.getItem(REPORTED_DUELS))).toContain("match-1");
 
     await world.logout(b);
-    expect(b.storage.getItem(WEEKS_REWARDED)).toBeNull();
     expect(b.storage.getItem(REPORTED_DUELS)).toBeNull();
   });
 

@@ -115,8 +115,7 @@ export type GameEvent =
     }
   | { type: "mock_exam_complete" }
   | { type: "level_test_complete" }
-  | { type: "reading_done" }
-    | { type: "plan_week_complete"; week: string };
+  | { type: "reading_done" };
 
 export type GameNotification =
   | { kind: "levelup"; level: number; title: string }
@@ -176,28 +175,6 @@ function emptyToday(): TodayState {
 function makeQuests(): GamificationState["quests"] {
   const items = questsForDay(dayIndex()).map((q) => ({ ...q, progress: 0, done: false }));
   return { date: dateKey(), items, allDone: false };
-}
-
-const REWARDED_WEEKS_KEY = "hp-lift-weeks-rewarded-v1";
-
-function readRewardedWeeks(): Record<string, true> {
-  try {
-    const raw = storageGet(REWARDED_WEEKS_KEY);
-    if (!raw) return {};
-    const parsed: unknown = JSON.parse(raw);
-    if (!parsed || typeof parsed !== "object" || Array.isArray(parsed)) return {};
-    return parsed as Record<string, true>;
-  } catch {
-    return {};
-  }
-}
-
-function writeRewardedWeeks(weeks: Record<string, true>) {
-  try {
-    storageSet(REWARDED_WEEKS_KEY, JSON.stringify(weeks));
-  } catch {
-    /* ignorera — gamification får aldrig krascha appen */
-  }
 }
 
 function defaultState(): GamificationState {
@@ -392,7 +369,6 @@ function checkAchievements(s: GamificationState): { state: GamificationState; un
     mockExams: s.stats.mockExams,
     levelTests: s.stats.levelTests,
     readings: s.stats.readingsDone,
-    planWeeks: s.stats.planWeeksCompleted,
     srsReviews: s.stats.srsReviews,
     questsCompleted: s.stats.questsCompleted,
     level,
@@ -549,19 +525,6 @@ export function recordEvent(event: GameEvent): void {
         ...s,
         stats: { ...s.stats, readingsDone: s.stats.readingsDone + 1 },
         today: { ...s.today, reading: s.today.reading + 1 },
-      };
-      break;
-    }
-        case "plan_week_complete": {
-      // Samma vecka får bara belönas en gång — annars kan man farma XP genom
-      // att nollställa veckan och göra om den.
-      const rewarded = readRewardedWeeks();
-      if (rewarded[event.week]) return;
-      writeRewardedWeeks({ ...rewarded, [event.week]: true });
-      xpGain += XP_VALUES.planWeek;
-      s = {
-        ...s,
-        stats: { ...s.stats, planWeeksCompleted: s.stats.planWeeksCompleted + 1 },
       };
       break;
     }

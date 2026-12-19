@@ -11,7 +11,7 @@ export default defineConfig({
       notFoundHandling: "none",
       runWorkerFirst: ["/*", "!/_next/static/*", "!/*/_next/static/*"],
     },
-    // Gallringen av Studiehjälps underlag, dagligen 03.30 UTC som i vercel.json.
+    // Gallringen av Studiehjälps underlag, dagligen 03.30 UTC (src/worker.ts).
     triggers: [triggers.scheduled({ schedule: "30 3 * * *" })],
     env: {
       ASSETS: bindings.assets(),
@@ -24,6 +24,8 @@ export default defineConfig({
       ANTHROPIC_API_KEY: bindings.secret(),
       REVIEW_ALLOWED_EMAILS: bindings.secret(),
       CRON_SECRET: bindings.secret(),
+      // AI-lärarens tak: svar per inloggad användare och dygn (src/lib/larare/limits.ts).
+      LARARE_DAGLIGT_TAK: bindings.text("60"),
     },
   }),
 });
