@@ -7,9 +7,7 @@
  * - Alla aktiviteter rapporteras genom recordEvent(...). Motorn räknar
  *   XP, uppdaterar dagens mätare, streak, uppdrag och achievements och
  *   lägger notiser (levelup/achievement/questdone/streak) i en kö som
- *   CelebrationsLayer konsumerar.
- * - Veckans XP skickas till topplistan av GamificationProvider när
- *   användaren är inloggad.
+ *   CelebrationLayer konsumerar.
  */
 
 import {

@@ -5,8 +5,8 @@ import { countdownWarning, type CountdownWarning } from "@/lib/countdown";
 
 /**
  * Räknar ned mot en deadline medan quizet pågår och anropar `onExpire` exakt en
- * gång när tiden tar slut. Delas av nivåtestet, övningen och provpasset så att
- * tick, varningar och avslut beter sig likadant i alla tidsatta lägen.
+ * gång när tiden tar slut. Delas av övningen och provpasset så att tick,
+ * varningar och avslut beter sig likadant i båda.
  *
  * Klockan uppdateras bara inifrån timers (aldrig synkront i en effekt eller
  * under render), och första ticket sker direkt så att en ny omgång visar rätt

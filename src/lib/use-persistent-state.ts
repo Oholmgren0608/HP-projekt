@@ -24,8 +24,8 @@ export function usePersistentState<T>(
 
   useEffect(() => {
     if (!ready) return;
-    // Skriv bara när något faktiskt ändrats: annars får nyckeln ny tidsstämpel
-    // vid varje sidladdning och sync-mergen tror att lokalt är nyare än molnet.
+    // Skriv bara när något faktiskt ändrats: annars markeras nyckeln
+    // som ändrad och laddas upp vid varje sidladdning.
     const serialized = JSON.stringify(value);
     if (serialized === savedRef.current) return;
     savedRef.current = serialized;

@@ -4,7 +4,7 @@
  * Allt skrivande går via RPC:er (se `supabase/migrations/0012_forum.sql`) -
  * röster, bästa svar och rykte räknas atomiskt i databasen och kan aldrig
  * sättas direkt av klienten. Läsning är publik och no-opar tyst när Supabase
- * saknas, precis som topplistan.
+ * saknas.
  */
 
 import { getSupabase } from "@/lib/supabase/client";

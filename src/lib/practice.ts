@@ -60,7 +60,7 @@ function getBanks(): Record<Exclude<PracticeKind, "reflect">, ChoiceQuestion[]> 
   return banks;
 }
 
-/** Antal frågor per övningstyp i den laddade banken (för veckoplanens passlängder). */
+/** Antal frågor per övningstyp i den laddade banken. */
 export function bankSizes(): Record<Exclude<PracticeKind, "reflect">, number> {
   const banks = getBanks();
   return Object.fromEntries(

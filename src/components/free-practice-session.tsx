@@ -88,7 +88,7 @@ export function FreePracticeSession({
     goPrevious,
   } = quiz;
 
-  // Nedräkning, varningar och avslut delas med nivåtestet och provpasset.
+  // Nedräkning, varningar och avslut delas med provpasset.
   const { remainingSeconds, warning } = useQuizCountdown({
     deadline,
     active: phase === "quiz",

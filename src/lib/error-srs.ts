@@ -59,9 +59,8 @@ function hydrateCard(card: SrsCard): SrsCard {
   if (!card.passage && q.passage) next.passage = q.passage;
   // Alternativ, rätt svar och prompt kan ha ändrats i banken sedan kortet skapades
   // — kortet måste rätta mot aktuellt facit, annars lär det ut ett gammalt svar.
-  // Jämför innehållet, inte referensen: ett nytt array varje gång fick loadSrs
-  // att skriva (och stämpla om synk-tiden) vid varje läsning, så att den här
-  // enhetens gamla kort skrev över nyare repetitioner från andra enheter.
+  // Jämför innehållet, inte referensen: ett nytt array varje gång får loadSrs
+  // att skriva, och korten att laddas upp, vid varje läsning.
   if (q.options.length && !sameOptions(card.options, q.options)) next.options = q.options;
   if (q.prompt !== card.front) next.front = q.prompt;
   const liveBack = q.options[q.correctIndex];

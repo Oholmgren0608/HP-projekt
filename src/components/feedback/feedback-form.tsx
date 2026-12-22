@@ -54,7 +54,7 @@ export function FeedbackForm() {
   const sendingRef = useRef(false);
 
   // Följ URL:en även vid bakåt/framåt i historiken (justering under render,
-  // samma mönster som WeekTracker/ScoreForm använder i stället för effekt).
+  // samma mönster som ScoreForm använder i stället för effekt).
   const [syncedKindParam, setSyncedKindParam] = useState(kindParam);
   if (kindParam !== syncedKindParam) {
     setSyncedKindParam(kindParam);
