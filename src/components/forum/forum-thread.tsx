@@ -123,6 +123,8 @@ export function ForumThreadScreen({ questionId }: { questionId: string }) {
   const info = forumKindInfo(thread?.kind ?? question?.kind ?? "");
   const tree = useMemo(() => buildTree(posts), [posts]);
   const titel = thread?.title ?? question?.prompt ?? questionId;
+  // Samma gräns som i listan: frågan ensam är obesvarad, med svar är den inte det.
+  const antalInlägg = posts.filter((p) => !p.is_deleted).length;
   const ärTrådstartare = Boolean(user && thread && user.id === thread.created_by);
   const ärModerator = Boolean(thread?.is_moderator);
 
@@ -270,7 +272,7 @@ export function ForumThreadScreen({ questionId }: { questionId: string }) {
             <MessageSquare size={18} aria-hidden />
             Diskussion
             <span className="text-sm font-normal text-[var(--ink-muted)]">
-              {posts.filter((p) => !p.is_deleted).length} inlägg
+              {antalInlägg} inlägg
             </span>
           </h2>
           <div className="flex items-center gap-2 text-xs font-medium">
@@ -278,11 +280,11 @@ export function ForumThreadScreen({ questionId }: { questionId: string }) {
               <span className="rounded-md bg-[var(--accent-soft)] px-2.5 py-1 text-[var(--brand)]">
                 Löst
               </span>
-            ) : (
+            ) : antalInlägg <= 1 ? (
               <span className="rounded-md bg-[var(--mist)] px-2.5 py-1 text-[var(--ink-soft)]">
                 Obesvarad
               </span>
-            )}
+            ) : null}
             {ärModerator ? (
               <span className="inline-flex items-center gap-1 rounded-md border border-[var(--line-strong)] px-2.5 py-1 text-[var(--ink-muted)]">
                 <ShieldCheck size={13} aria-hidden />
