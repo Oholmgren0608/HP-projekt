@@ -2,7 +2,7 @@
 
 import { Check, Flame } from "lucide-react";
 import { useGamification } from "@/lib/gamification/provider";
-import { dateKey } from "@/lib/gamification/engine";
+import { dateKey, visibleStreak } from "@/lib/gamification/engine";
 import { cn } from "@/lib/utils";
 
 const WEEKDAY_LABELS = ["M", "T", "O", "T", "F", "L", "S"];
@@ -13,7 +13,8 @@ const WEEKDAY_LABELS = ["M", "T", "O", "T", "F", "L", "S"];
  */
 export function StreakCard() {
   const { state } = useGamification();
-  const { current, best } = state.streak;
+  const { best } = state.streak;
+  const current = visibleStreak(state.streak);
 
   const days: { key: string; label: string; active: boolean; isToday: boolean }[] = [];
   for (let i = 6; i >= 0; i--) {

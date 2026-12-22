@@ -113,7 +113,12 @@ export type GameEvent =
       /** Antal frågor som den här spelaren besvarade. */
       answers: number;
     }
-  | { type: "mock_exam_complete" }
+  | {
+      type: "mock_exam_complete";
+      /** Frågor som fick ett svar; överhoppade räknas inte. */
+      answered: number;
+      correct: number;
+    }
   | { type: "level_test_complete" }
   | { type: "reading_done" };
 
@@ -137,6 +142,15 @@ export function dayIndex(d: Date = new Date()): number {
   // rotation följer lokal tid (inte UTC) precis som resten av datumlogiken.
   const localMidnight = new Date(d.getFullYear(), d.getMonth(), d.getDate());
   return Math.floor(localMidnight.getTime() / 86400000);
+}
+
+/**
+ * Streaken att visa. Det sparade värdet nollställs först vid nästa aktivitet,
+ * så en dag utan plugg syns bara om man jämför med den senaste aktiva dagen.
+ */
+export function visibleStreak(streak: GamificationState["streak"], now: Date = new Date()): number {
+  const yesterday = new Date(now.getFullYear(), now.getMonth(), now.getDate() - 1);
+  return streak.lastActive !== null && streak.lastActive >= dateKey(yesterday) ? streak.current : 0;
 }
 
 // ---- Default-tillstånd -------------------------------------------------------
@@ -396,19 +410,33 @@ export const serverSnapshot: GamificationState = defaultState();
 /** Annan flik skrev till nyckeln — läs om och meddela prenumeranterna. */
 function onStorageEvent(event: StorageEvent) {
   if (event.key && event.key !== GAMIFICATION_KEY) return;
-  state = loadState();
+  state = rolloverIfNeeded(loadState());
   for (const fn of listeners) fn();
+}
+
+/** Byter till dagens uppdrag om dygnet har skiftat medan appen låg öppen. */
+export function refreshToday(): void {
+  const next = rolloverIfNeeded(state);
+  if (next === state) return;
+  state = next;
+  for (const fn of listeners) fn();
+}
+
+function onVisibilityChange() {
+  if (document.visibilityState === "visible") refreshToday();
 }
 
 export function subscribeGamification(fn: Listener): () => void {
   listeners.add(fn);
   if (typeof window !== "undefined" && listeners.size === 1) {
     window.addEventListener("storage", onStorageEvent);
+    document.addEventListener("visibilitychange", onVisibilityChange);
   }
   return () => {
     listeners.delete(fn);
     if (typeof window !== "undefined" && listeners.size === 0) {
       window.removeEventListener("storage", onStorageEvent);
+      document.removeEventListener("visibilitychange", onVisibilityChange);
     }
   };
 }
@@ -505,8 +533,18 @@ export function recordEvent(event: GameEvent): void {
       xpGain += XP_VALUES.mockExam;
       s = {
         ...s,
-        stats: { ...s.stats, mockExams: s.stats.mockExams + 1 },
-        today: { ...s.today, practice: s.today.practice + 1 },
+        stats: {
+          ...s.stats,
+          mockExams: s.stats.mockExams + 1,
+          questionsAnswered: s.stats.questionsAnswered + event.answered,
+          correctAnswers: s.stats.correctAnswers + event.correct,
+        },
+        today: {
+          ...s.today,
+          practice: s.today.practice + 1,
+          questions: s.today.questions + event.answered,
+          correct: s.today.correct + event.correct,
+        },
       };
       break;
     }

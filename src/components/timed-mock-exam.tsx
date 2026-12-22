@@ -14,6 +14,7 @@ import { QuestionReviewList } from "@/components/question-review";
 import { PaceNotice } from "@/components/pace-notice";
 import { paceVerdict } from "@/lib/practice-pace";
 import { estimateNormFromPercent } from "@/lib/progress-history";
+import { tallyAnswered } from "@/lib/quiz";
 import { recordQuizOutcome } from "@/lib/quiz-outcome";
 import { useQuiz } from "@/lib/use-quiz";
 import { ExamQuiz } from "@/components/quiz/exam-quiz";
@@ -51,7 +52,7 @@ export function TimedMockExam({
     window.scrollTo({ top: 0 });
     if (loggedRef.current || questions.length === 0) return;
     loggedRef.current = true;
-    recordEvent({ type: "mock_exam_complete" });
+    recordEvent({ type: "mock_exam_complete", ...tallyAnswered(questions, locked) });
     const kinds = [...new Set(questions.map((q) => q.kind))] as PracticeKind[];
     const durationMs = startTsRef.current ? Date.now() - startTsRef.current : undefined;
     if (durationMs && durationMs > 0) setLoggedDurationMs(durationMs);
