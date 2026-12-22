@@ -43,6 +43,8 @@ import { mergeValues, NEEDS_BASE, TOMBSTONE, type Base } from "./merge";
 /** Synkposterna. Ersätter `hp-lift-sync-meta-v1` (lokala skrivtider). */
 const RECORDS_KEY = "hp-lift-sync-v2";
 const LEGACY_META_KEY = "hp-lift-sync-meta-v1";
+/** Kontot som den lokala kopian hör till. Finns kvar om sessionen går ut. */
+const OWNER_KEY = "hp-lift-sync-owner-v1";
 
 /** Uppladdning så här länge efter senaste skrivningen. */
 const PUSH_DELAY_MS = 2_000;
@@ -516,6 +518,7 @@ function clearSyncedLocalState() {
   for (const key of LOCAL_ONLY_KEYS) safeRemoveItem(key);
   safeRemoveItem(RECORDS_KEY);
   safeRemoveItem(LEGACY_META_KEY);
+  safeRemoveItem(OWNER_KEY);
   writeSeq.clear();
 }
 
@@ -535,6 +538,9 @@ export function forgetAccountOnDevice(userId: string): void {
  * med samma användare, t.ex. INITIAL_SESSION och TOKEN_REFRESHED).
  * - Inloggad: lägger tillbaka undanlagd data och stämmer av mot molnet.
  *   Ändrades lokal data laddas sidan om.
+ * - Inloggad på ett annat konto än det som den lokala kopian hör till (sessionen
+ *   gick ut, så utloggningen kördes aldrig): lägger undan det förra kontots data
+ *   och laddar om innan något synkas.
  * - Utloggad: lägger undan kontots data, rensar och laddar om.
  */
 export function onAuthChanged(userId: string | null) {
@@ -553,6 +559,15 @@ export function onAuthChanged(userId: string | null) {
   }
   if (activeUserId === userId) return;
   activeUserId = userId;
+  const owner = safeGetItem(OWNER_KEY);
+  if (owner !== null && owner !== userId) {
+    archiveLocalState(owner);
+    clearSyncedLocalState();
+    safeSetItem(OWNER_KEY, userId);
+    window.location.reload();
+    return;
+  }
+  safeSetItem(OWNER_KEY, userId);
   installListeners();
   restoreArchivedState(userId);
   if (!isSupabaseConfigured()) return;
