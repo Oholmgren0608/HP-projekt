@@ -1,4 +1,5 @@
 import { isBankFromDatabase } from "@/lib/content/questions-provider";
+import { todayKey } from "@/lib/exam-date";
 import { findQuestionById, type ChoiceQuestion } from "@/lib/practice";
 import { isCorrect } from "@/lib/quiz";
 import { storageSet } from "@/lib/sync/storage-sync";
@@ -29,23 +30,16 @@ function emitSrsChanged() {
   emitEvent(SRS_EVENT);
 }
 
-function localDateKey(date = new Date()): string {
-  const y = date.getFullYear();
-  const m = String(date.getMonth() + 1).padStart(2, "0");
-  const d = String(date.getDate()).padStart(2, "0");
-  return `${y}-${m}-${d}`;
-}
-
 /** Local calendar day, whether stored as YYYY-MM-DD or a legacy ISO timestamp. */
 function toLocalDateKey(isoOrKey: string): string {
   if (DATE_KEY.test(isoOrKey)) return isoOrKey;
-  return localDateKey(new Date(isoOrKey));
+  return todayKey(new Date(isoOrKey));
 }
 
 function addDays(dateKey: string, days: number): string {
   const key = toLocalDateKey(dateKey);
   const [y, m, d] = key.split("-").map(Number);
-  return localDateKey(new Date(y, m - 1, d + days));
+  return todayKey(new Date(y, m - 1, d + days));
 }
 
 function sameOptions(a: string[] | undefined, b: string[]): boolean {
@@ -131,7 +125,7 @@ function isShowable(card: SrsCard): boolean {
 }
 
 export function dueCards(map = loadSrs()): SrsCard[] {
-  const today = localDateKey();
+  const today = todayKey();
   return Object.values(map)
     .filter((c) => isShowable(c) && toLocalDateKey(c.due) <= today)
     .sort((a, b) => toLocalDateKey(a.due).localeCompare(toLocalDateKey(b.due)));
@@ -139,7 +133,7 @@ export function dueCards(map = loadSrs()): SrsCard[] {
 
 export function recordMissedQuestions(questions: ChoiceQuestion[], answers: Record<string, number>) {
   const map = loadSrs();
-  const today = localDateKey();
+  const today = todayKey();
   for (const q of questions) {
     if (isCorrect(q, answers)) continue;
     const existing = map[q.id];
@@ -165,7 +159,7 @@ export function reviewSrsCard(id: string, remembered: boolean) {
   const map = loadSrs();
   const card = map[id];
   if (!card) return;
-  const today = localDateKey();
+  const today = todayKey();
   if (!remembered) {
     map[id] = {
       ...card,

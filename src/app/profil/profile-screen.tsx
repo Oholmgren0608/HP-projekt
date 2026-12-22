@@ -15,6 +15,8 @@ import {
   parseMasteryStreaks,
 } from "@/lib/question-mastery";
 import { isBlockedUhrCard } from "@/lib/error-srs";
+import { todayKey } from "@/lib/exam-date";
+import { formatNorm } from "@/lib/hp-scores";
 import { REQUEST_CHANNELS } from "@/lib/feedback/feature-request";
 import { deleteAccount } from "./actions";
 
@@ -59,22 +61,7 @@ function toDayKey(due: string): string {
   if (/^\d{4}-\d{2}-\d{2}$/.test(due)) return due;
   const d = new Date(due);
   if (Number.isNaN(d.getTime())) return due;
-  const y = d.getFullYear();
-  const m = String(d.getMonth() + 1).padStart(2, "0");
-  const dd = String(d.getDate()).padStart(2, "0");
-  return `${y}-${m}-${dd}`;
-}
-
-function todayKey(): string {
-  const d = new Date();
-  const y = d.getFullYear();
-  const m = String(d.getMonth() + 1).padStart(2, "0");
-  const dd = String(d.getDate()).padStart(2, "0");
-  return `${y}-${m}-${dd}`;
-}
-
-function formatNorm(n: number): string {
-  return n.toFixed(1).replace(".", ",");
+  return todayKey(d);
 }
 
 /** Hämtar synkad statistik från user_state, med localStorage som fallback. */

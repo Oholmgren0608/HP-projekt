@@ -20,6 +20,7 @@ import {
   XP_VALUES,
   type QuestDefinition,
 } from "./config";
+import { todayKey } from "@/lib/exam-date";
 import { storageGet, storageSet } from "@/lib/sync/storage-sync";
 
 export const GAMIFICATION_KEY = "hp-lift-gamification-v1";
@@ -128,15 +129,8 @@ export type GameNotification =
 
 // ---- Datum-hjälpare ---------------------------------------------------------
 
-export function dateKey(d: Date = new Date()): string {
-  const y = d.getFullYear();
-  const m = String(d.getMonth() + 1).padStart(2, "0");
-  const day = String(d.getDate()).padStart(2, "0");
-  return `${y}-${m}-${day}`;
-}
-
 export function dayIndex(d: Date = new Date()): number {
-  // Lokal midnatt — samma kalenderdag som dateKey() — så att uppdragens
+  // Lokal midnatt — samma kalenderdag som todayKey() — så att uppdragens
   // rotation följer lokal tid (inte UTC) precis som resten av datumlogiken.
   const localMidnight = new Date(d.getFullYear(), d.getMonth(), d.getDate());
   return Math.floor(localMidnight.getTime() / 86400000);
@@ -148,7 +142,7 @@ export function dayIndex(d: Date = new Date()): number {
  */
 export function visibleStreak(streak: GamificationState["streak"], now: Date = new Date()): number {
   const yesterday = new Date(now.getFullYear(), now.getMonth(), now.getDate() - 1);
-  return streak.lastActive !== null && streak.lastActive >= dateKey(yesterday) ? streak.current : 0;
+  return streak.lastActive !== null && streak.lastActive >= todayKey(yesterday) ? streak.current : 0;
 }
 
 // ---- Default-tillstånd -------------------------------------------------------
@@ -172,7 +166,7 @@ function emptyStats(): GameStats {
 
 function emptyToday(): TodayState {
   return {
-    date: dateKey(),
+    date: todayKey(),
     questions: 0,
     correct: 0,
     flashcards: 0,
@@ -186,7 +180,7 @@ function emptyToday(): TodayState {
 
 function makeQuests(): GamificationState["quests"] {
   const items = questsForDay(dayIndex()).map((q) => ({ ...q, progress: 0, done: false }));
-  return { date: dateKey(), items, allDone: false };
+  return { date: todayKey(), items, allDone: false };
 }
 
 function defaultState(): GamificationState {
@@ -268,7 +262,7 @@ function persist() {
 }
 
 function rolloverIfNeeded(s: GamificationState): GamificationState {
-  const today = dateKey();
+  const today = todayKey();
   if (s.today.date === today && s.quests.date === today) return s;
   let next: GamificationState = {
     ...s,
@@ -295,14 +289,14 @@ function touchStreak(s: GamificationState): {
   gained: number;
   milestone: number | null;
 } {
-  const today = dateKey();
+  const today = todayKey();
   const last = s.streak.lastActive;
   if (last === today) return { state: s, gained: 0, milestone: null };
 
   // Gårdagens nyckel
   const y = new Date();
   y.setDate(y.getDate() - 1);
-  const yesterday = dateKey(y);
+  const yesterday = todayKey(y);
 
   const current = last === yesterday ? s.streak.current + 1 : 1;
   const best = Math.max(s.streak.best, current);
@@ -313,7 +307,7 @@ function touchStreak(s: GamificationState): {
   cutoff.setDate(cutoff.getDate() - 13);
   const activeDays: Record<string, true> = {};
   for (const key of Object.keys(s.activeDays)) {
-    if (key >= dateKey(cutoff)) activeDays[key] = true;
+    if (key >= todayKey(cutoff)) activeDays[key] = true;
   }
   activeDays[today] = true;
 

@@ -42,7 +42,7 @@ function fromDay(day: number): string {
   return new Date(day * DAY_MS).toISOString().slice(0, 10);
 }
 
-/** Dagens datum i lokal kalender. */
+/** Datumet i lokal kalender, dagens om inget anges. */
 export function todayKey(now: Date = new Date()): string {
   const y = now.getFullYear();
   const m = String(now.getMonth() + 1).padStart(2, "0");

@@ -2,7 +2,8 @@
 
 import { Check, Flame } from "lucide-react";
 import { useGamification } from "@/lib/gamification/provider";
-import { dateKey, visibleStreak } from "@/lib/gamification/engine";
+import { todayKey } from "@/lib/exam-date";
+import { visibleStreak } from "@/lib/gamification/engine";
 import { cn } from "@/lib/utils";
 
 const WEEKDAY_LABELS = ["M", "T", "O", "T", "F", "L", "S"];
@@ -20,7 +21,7 @@ export function StreakCard() {
   for (let i = 6; i >= 0; i--) {
     const d = new Date();
     d.setDate(d.getDate() - i);
-    const key = dateKey(d);
+    const key = todayKey(d);
     days.push({
       key,
       label: WEEKDAY_LABELS[(d.getDay() + 6) % 7], // måndag först
