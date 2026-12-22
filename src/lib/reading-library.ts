@@ -18,7 +18,6 @@ export type LibraryText = {
   id: string;
   title: string;
   kind: string;
-  minutes: number;
   teaser: string;
   body: string[];
   focusWords: { word: string; meaning: string }[];
@@ -26,12 +25,22 @@ export type LibraryText = {
   summaryPrompt: string;
 };
 
+/** Lugn läsning av en tät text, ord per minut. */
+const READING_WPM = 130;
+/** Tid för orden, konnektorerna och sammanfattningen efter läsningen. */
+const AFTER_READING_MINUTES = 2;
+
+/** Ungefärlig tid för en text, räknad på hur lång den faktiskt är. */
+export function libraryTextMinutes(text: Pick<LibraryText, "body">): number {
+  const words = text.body.join(" ").split(/\s+/).filter(Boolean).length;
+  return Math.max(1, Math.round(words / READING_WPM)) + AFTER_READING_MINUTES;
+}
+
 export const LIBRARY_TEXTS: LibraryText[] = [
   {
     id: "info-overflod",
     title: "När mer information gör oss sämre informerade",
     kind: "Essä · medier",
-    minutes: 8,
     teaser: "Om urval, inramning och varför tålamod slår snabb googling.",
     body: [
       "När medier talar om informationsöverflöd är problemet sällan mängden fakta i sig. Snarare handlar det om att urval och inramning styr vad som uppfattas som viktigt. Den som bara samlar mer data utan att pröva källor och perspektiv riskerar att bli sämre informerad, inte bättre.",
@@ -50,9 +59,8 @@ export const LIBRARY_TEXTS: LibraryText[] = [
   },
   {
     id: "forskning-negativa",
-    title: "Varför negativa forskningsfynd också är värde",
+    title: "Varför negativa forskningsfynd också har värde",
     kind: "Essä · vetenskap",
-    minutes: 9,
     teaser: "Om metoddisciplin, publiceringsbias och tillit till kunskap.",
     body: [
       "I debatten om forskningsfinansiering framställs ofta nyttiga resultat som det enda måttet på framgång. Men forskningens värde sitter lika mycket i metoddisciplin: att formulera frågor precist, att redovisa osäkerhet och att låta negativa fynd synas.",
@@ -73,7 +81,6 @@ export const LIBRARY_TEXTS: LibraryText[] = [
     id: "gronska-stad",
     title: "Städers grönska är mer än dekoration",
     kind: "Sakprosa · samhällsplanering",
-    minutes: 8,
     teaser: "Temperatur, hälsa och rättvisa i fördelningen av vegetation.",
     body: [
       "Städers grönska beskrivs ibland som ren dekoration. Forskning visar dock att träd och parker påverkar temperatur, luftkvalitet och människors stressnivåer. Effekten är störst i täta områden där hårdgjorda ytor annars samlar värme.",
@@ -83,7 +90,7 @@ export const LIBRARY_TEXTS: LibraryText[] = [
     focusWords: [
       { word: "vegetation", meaning: "växtlighet" },
       { word: "socioekonomiskt", meaning: "som rör både sociala och ekonomiska villkor" },
-      { word: "förankring", meaning: "förankrad stöd / lokal acceptans" },
+      { word: "förankring", meaning: "förankrat stöd / lokal acceptans" },
       { word: "urholkas", meaning: "försvagas inifrån / töms på innehåll" },
       { word: "hårdgjorda", meaning: "asfalterade eller belagda ytor" },
     ],
@@ -94,7 +101,6 @@ export const LIBRARY_TEXTS: LibraryText[] = [
     id: "koncist-sprak",
     title: "Koncision är inte samma sak som enkelhet",
     kind: "Språkessä",
-    minutes: 7,
     teaser: "Om precist skriftspråk, register och varför korta meningar kan vara svåra.",
     body: [
       "Koncist språk uppfattas ibland som barnsligt eller tunt. Tvärtom kräver god koncision att man har valt bort det överflödiga utan att tappa precision. En mening kan vara kort och ändå dens: varje ord bär last.",
@@ -115,7 +121,6 @@ export const LIBRARY_TEXTS: LibraryText[] = [
     id: "remote-mentor",
     title: "Distansarbete och den tysta kostnaden",
     kind: "Essä · arbetsliv",
-    minutes: 8,
     teaser: "Informellt lärande försvinner när korridoren försvinner.",
     body: [
       "Distansarbete framställs ofta som ett enkelt byte mellan flexibilitet och produktivitet. Det mer intressanta skiftet är emellertid kulturellt: när kollegor inte längre delar samma korridor krymper det informella lärandet.",
@@ -136,7 +141,6 @@ export const LIBRARY_TEXTS: LibraryText[] = [
     id: "klimat-berattelse",
     title: "Klimatjournalistiken och tidens problem",
     kind: "Essä · medier",
-    minutes: 9,
     teaser: "Plötsliga katastrofer syns — långsamma processer gör det inte.",
     body: [
       "Klimatrapportering har blivit skickligare på att beskriva extremväder, men den brottas fortfarande med tid. Läsaren får se en översvämning eller en brand som dramatiskt skeende, varefter berättelsen tar slut.",
@@ -157,7 +161,6 @@ export const LIBRARY_TEXTS: LibraryText[] = [
     id: "ambivalens-beslut",
     title: "Ambivalens som intellektuell dygd",
     kind: "Filosofisk essä",
-    minutes: 8,
     teaser: "Att hålla två tankar samtidigt är inte samma sak som att vara handlingsförlamad.",
     body: [
       "Ambivalens beskrivs ofta som svaghet: den som tvekar sägs sakna ryggrad. I komplexa frågor kan emellertid den snabba säkerheten vara farligare. Den som redan vet svaret letar bara efter bekräftelse.",
@@ -178,12 +181,11 @@ export const LIBRARY_TEXTS: LibraryText[] = [
     id: "statistik-tolkning",
     title: "Siffror utan sammanhang ljuger vänligt",
     kind: "Sakprosa · samhällsdata",
-    minutes: 8,
     teaser: "Om procent, baslinjer och varför DTK-tänk hjälper även utanför provet.",
     body: [
       "En ökning på 50 procent låter dramatisk tills man frågar: 50 procent av vad? Från 2 till 3 är samma relativa hopp som från 200 till 300, men den absoluta skillnaden är en annan sak.",
       "Därför är baslinjen avgörande. Diagram utan tydliga axlar, enheter eller tidsperioder bjuder in till feltolkning — ibland oavsiktligt, ibland medvetet. Den som läser tabeller under tid, som i DTK, tränar just att stryka det irrelevanta innan räkningen börjar.",
-      "Emellertid räcker inte teknisk läskunnighet. Man måste också fråga vilket urval som döljs. En statistik kan vara intern korrekt och ändå missvisande om den lämnar bort den grupp som förändrar bilden.",
+      "Emellertid räcker inte teknisk läskunnighet. Man måste också fråga vilket urval som döljs. En statistik kan vara internt korrekt och ändå missvisande om den lämnar bort den grupp som förändrar bilden.",
     ],
     focusWords: [
       { word: "baslinjen", meaning: "utgångsvärdet man jämför mot" },
@@ -199,7 +201,6 @@ export const LIBRARY_TEXTS: LibraryText[] = [
     id: "tillit-institutioner",
     title: "Tillit byggs långsamt och rivs snabbt",
     kind: "Ledare-stil",
-    minutes: 7,
     teaser: "Om institutioner, transparens och kostnaden för genvägar.",
     body: [
       "Tillit till institutioner är ingen naturlag. Den byggs genom förutsägbarhet, transparens och att fel rättas öppet. När genvägar belönas — hemliga undantag, otydliga beslut, selektiv redovisning — eroderar tilliten snabbare än den kan lagas.",
@@ -220,7 +221,6 @@ export const LIBRARY_TEXTS: LibraryText[] = [
     id: "lasning-aktiv",
     title: "Aktiv läsning slår passiv genomläsning",
     kind: "Studieteknik",
-    minutes: 6,
     teaser: "En metod för LÄS, ORD och MEK i samma pass.",
     body: [
       "Passiv läsning — ögonen rör sig, huvudet är någon annanstans — ger nästan ingen transfer till provsituationen. Aktiv läsning betyder att man gör något med texten: sammanfattar, markerar bindningar, plockar ord.",
@@ -241,7 +241,6 @@ export const LIBRARY_TEXTS: LibraryText[] = [
     id: "koherent-argument",
     title: "Vad som gör ett resonemang koherent",
     kind: "Språk · argumentation",
-    minutes: 7,
     teaser: "Premiss, mellansteg, slutsats — och var tautologin smyger in.",
     body: [
       "Ett koherent resonemang hänger ihop: premisserna leder till slutsatsen utan hopp som läsaren måste fylla i själv. Motsatsen är inte bara kaos, utan skenbar ordning — formuleringar som låter strama men upprepar samma påstående med nya ord.",
@@ -262,7 +261,6 @@ export const LIBRARY_TEXTS: LibraryText[] = [
     id: "tid-under-prov",
     title: "Tid är också en del av uppgiften",
     kind: "Provstrategi",
-    minutes: 6,
     teaser: "Om tempo, eliminering och varför MEK ofta dippar sent.",
     body: [
       "På högskoleprovet är tid en begränsning lika verklig som kunskap. Den som kan alla ord men fastnar i varje tvekan hinner inte visa det. Därför är elimineringsteknik avgörande: stryk det omöjliga först, välj sedan bland det rimliga.",
