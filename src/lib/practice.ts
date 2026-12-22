@@ -30,6 +30,7 @@ export const MOCK_KINDS: Exclude<PracticeKind, "reflect">[] = [
 
 let banksCache: Record<Exclude<PracticeKind, "reflect">, ChoiceQuestion[]> | null = null;
 let banksCacheSource: ChoiceQuestion[] | null = null;
+let questionsById = new Map<string, ChoiceQuestion>();
 
 /**
  * Frågebanken grupperad per delprov, hämtad från runtime-providern (Supabase
@@ -55,6 +56,7 @@ function getBanks(): Record<Exclude<PracticeKind, "reflect">, ChoiceQuestion[]> 
   }
   banksCache = banks;
   banksCacheSource = questions;
+  questionsById = new Map(questions.map((q) => [q.id, q]));
   return banks;
 }
 
@@ -66,12 +68,10 @@ export function bankSizes(): Record<Exclude<PracticeKind, "reflect">, number> {
   ) as Record<Exclude<PracticeKind, "reflect">, number>;
 }
 
+/** Slås upp för varje felkort, så banken får inte sökas igenom från början varje gång. */
 export function findQuestionById(id: string): ChoiceQuestion | undefined {
-  for (const bank of Object.values(getBanks())) {
-    const found = bank.find((q) => q.id === id);
-    if (found) return found;
-  }
-  return undefined;
+  getBanks();
+  return questionsById.get(id);
 }
 
 /**

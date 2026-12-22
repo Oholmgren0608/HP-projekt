@@ -1,10 +1,10 @@
 import { describe, expect, it, vi } from "vitest";
 import type { ChoiceQuestion } from "@/lib/practice-types";
 
-const bank: ChoiceQuestion[] = [];
+let bank: ChoiceQuestion[] = [];
 vi.mock("@/lib/content/questions-provider", () => ({ getQuestions: () => bank }));
 
-const { buildQuiz } = await import("./practice");
+const { buildQuiz, findQuestionById } = await import("./practice");
 
 function q(id: string): ChoiceQuestion {
   return { id, kind: "xyz", prompt: "p", options: ["a", "b", "c", "d"], correctIndex: 0, explain: "e" };
@@ -34,5 +34,18 @@ describe("buildQuiz med UHR-frågor", () => {
     const seen = ["hp-2019-10-20-p1-q1", "hp-2019-10-20-p1-q2", "hp-2019-10-20-p1-q3"];
     const ids = buildQuiz("xyz", "seed", 4, seen).map((x) => x.id);
     expect(uhr(ids)).toHaveLength(0);
+  });
+});
+
+describe("findQuestionById", () => {
+  it("hittar frågan och följer med när banken byts ut", () => {
+    expect(findQuestionById("ovn-xyz-2")?.id).toBe("ovn-xyz-2");
+    expect(findQuestionById("ovn-xyz-9")).toBeUndefined();
+
+    const before = bank;
+    bank = [q("ovn-xyz-9")];
+    expect(findQuestionById("ovn-xyz-9")?.id).toBe("ovn-xyz-9");
+    expect(findQuestionById("ovn-xyz-2")).toBeUndefined();
+    bank = before;
   });
 });
