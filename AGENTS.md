@@ -150,7 +150,20 @@ If a task seems to need one of these, stop and ask.
   only holds ORD (`CLOSED_POOL_KINDS`). UHR answers are public (practice bank and UHR's own facit), which Oscar accepted;
   the server still picks, times and grades them.
 
-## 7. Design system "Lugn"
+## 7. Design systems: "Fjäll" (new) and "Lugn"
+The app is moving from Lugn to **Fjäll**, a drawn mountain look with day and night, based on a clickable prototype
+(2026-12-22). So far only the start page (`/`) and the menus (sidebar, mobile top bar, tab bar) use it; every other page keeps
+Lugn until it is moved.
+- The class `.fjall` in `src/app/fjall.css` swaps the theme variables for everything inside it, so shared components follow.
+  Cards used in both looks have the class `kort`. Every new tone gets a light and a dark value there.
+- Drawings are in `src/components/fjall/`: `climber.tsx` (the companion: an adult mountaineer who raises the axe on a right
+  answer and looks down on a wrong one; it replaced the prototype's goat, which felt too young), `landscape.tsx` and
+  `summit-trail.tsx` (the trail on the start page).
+- Fonts: Fredoka for headings and Nunito for text, both in `src/app/fonts/`. Gold marks progress along the trail.
+- Unlike Lugn it has a hero gradient, raised buttons, 22px cards and drawn colour fields. Green and red still mean **only**
+  right and wrong answers, there is one solid blue button per view, and motion stops under `prefers-reduced-motion`.
+
+The rest of this section describes Lugn.
 Full reference: `DESIGN.md` (tokens, components, rules) with its sidecar `.impeccable/design.json`; product context in `PRODUCT.md`.
 - Flat surfaces, no heavy shadows or gradients. One exception (Oscar, 2026-11-09; climber on K2 since 2026-11-20): the muted background
   scene (a mountaineer in profile front-pointing up an ice step with two ice axes, a K2-like mountain behind it drawn as flat sunlit and
@@ -161,7 +174,7 @@ Full reference: `DESIGN.md` (tokens, components, rules) with its sidecar `.impec
   (`bg-primary`, `text-primary`; `ring` and `chart-1` also point to `--brand`); components also use `[var(--brand)]` directly.
   The shadcn `accent` token is only the pale tint `--accent-soft`, not the accent colour.
 - Green and red are used **only** for right and wrong answers — never for buttons, badges or decoration. One exception (Oscar, 2026-11-06): the per-delprov priority badges ("Kritiskt" red, "Styrka" green).
-- Font: IBM Plex Sans.
+- Font: IBM Plex Sans (Lugn).
 - Logo: a mountaineer in profile with helmet, backpack, crampons and two ice axes, climbing the ridge of a K2-like mountain with
   snow on the summit, on a Skymningsblå square (Oscar, 2026-11-20; it replaced the hiker from 2026-11-10 and the cable car from
   2026-11-08). In the app it is

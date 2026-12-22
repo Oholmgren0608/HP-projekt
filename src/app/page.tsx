@@ -4,7 +4,7 @@ import { DashboardHome } from "@/components/dashboard-home";
 export const metadata: Metadata = {
   title: "Översikt",
   description:
-    "Din personliga översikt: planstatus, poängprognos och nästa uppgift i veckoplanen.",
+    "Din personliga översikt: dagens uppdrag, repetition, poängprognos och vägen vidare i appen.",
 };
 
 export default function Home() {

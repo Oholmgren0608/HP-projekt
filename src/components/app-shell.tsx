@@ -2,6 +2,7 @@
 
 import { Avatar } from "@/components/avatar";
 import { LogoMark } from "@/components/logo-mark";
+import { Valley } from "@/components/fjall/landscape";
 import { MountainBackdrop } from "@/components/mountain-backdrop";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
@@ -243,16 +244,16 @@ function Wordmark() {
   return (
     <Link
       href="/"
-      className="flex items-center gap-2.5 rounded-md text-base font-semibold text-[var(--ink)]"
+      className="flex items-center gap-2.5 rounded-md font-[family-name:var(--font-display)] text-xl font-semibold text-[var(--ink)]"
     >
-      <LogoMark className="size-7 shrink-0" />
+      <LogoMark className="size-8 shrink-0" />
       HP Topp
     </Link>
   );
 }
 
 const NAV_ITEM =
-  "flex h-9 w-full items-center gap-2.5 rounded-md px-2.5 text-sm font-medium transition-colors";
+  "flex min-h-11 w-full items-center gap-3 rounded-[14px] px-3 text-[15px] font-bold transition-colors";
 
 function SidebarNav({ pathname, items }: { pathname: string; items: readonly (NavLeaf | NavGroup)[] }) {
   const link = (item: NavLeaf) => {
@@ -271,8 +272,8 @@ function SidebarNav({ pathname, items }: { pathname: string; items: readonly (Na
         )}
       >
         <Icon
-          className={cn("size-[18px]", active ? "text-[var(--brand)]" : "text-[var(--ink-muted)]")}
-          strokeWidth={1.5}
+          className={cn("size-5", active ? "text-[var(--brand)]" : "text-[var(--ink-muted)]")}
+          strokeWidth={2}
           aria-hidden
         />
         {item.label}
@@ -286,7 +287,7 @@ function SidebarNav({ pathname, items }: { pathname: string; items: readonly (Na
       {items.map((item) =>
         "children" in item ? (
           <div key={item.label} className="mt-5 flex flex-col gap-0.5">
-            <p className="px-2.5 pb-1 text-[13px] text-[var(--ink-muted)]">{item.label}</p>
+            <p className="px-3 pb-1 text-sm font-bold text-[var(--ink-muted)]">{item.label}</p>
             {item.children.map(link)}
           </div>
         ) : (
@@ -325,11 +326,11 @@ function MobileGroup({
         aria-haspopup="menu"
         aria-expanded={open}
         className={cn(
-          "flex min-h-14 w-full flex-col items-center justify-center gap-1 text-xs font-medium",
+          "flex min-h-14 w-full flex-col items-center justify-center gap-1 text-xs font-bold",
           active ? "text-[var(--brand)]" : "text-[var(--ink-muted)]",
         )}
       >
-        <Icon className="size-5" strokeWidth={1.5} aria-hidden />
+        <Icon className="size-[22px]" strokeWidth={2} aria-hidden />
         {item.label}
       </button>
       {open ? (
@@ -370,6 +371,8 @@ export function AppShell({ children }: { children: ReactNode }) {
   const { resolvedTheme, toggleTheme, sound, setSound } = usePreferences();
   const mounted = useHydrated();
   const navItems = useNavItems();
+  // Översikten är den första sidan i det nya utseendet (fjall.css). Menyn har det överallt.
+  const home = pathname === "/";
 
   const soundLabel = !mounted ? "Ljud" : sound ? "Stäng av ljud" : "Sätt på ljud";
   const themeLabel = !mounted ? "Tema" : resolvedTheme === "dark" ? "Ljust läge" : "Mörkt läge";
@@ -377,11 +380,11 @@ export function AppShell({ children }: { children: ReactNode }) {
   const ThemeIcon = mounted && resolvedTheme === "dark" ? Sun : Moon;
 
   return (
-    <div className="flex min-h-full flex-col md:pl-60">
-      <MountainBackdrop />
+    <div className={cn("flex min-h-full flex-1 flex-col md:pl-60", home && "fjall bg-[var(--paper)]")}>
+      {home ? null : <MountainBackdrop />}
 
       {/* Sidomeny (dator) */}
-      <aside aria-label="Sidomeny" className="fixed inset-y-0 left-0 z-40 hidden w-60 flex-col border-r border-[var(--line)] bg-[var(--sidebar)] md:flex">
+      <aside aria-label="Sidomeny" className="fjall fixed inset-y-0 left-0 z-40 hidden w-60 flex-col border-r-2 border-[var(--line)] bg-[var(--sidebar)] md:flex">
         <div className="flex h-14 shrink-0 items-center px-5">
           <Wordmark />
         </div>
@@ -403,7 +406,7 @@ export function AppShell({ children }: { children: ReactNode }) {
 
       {/* Toppfält (mobil) */}
       <header
-        className="sticky top-0 z-40 border-b border-[var(--line)] bg-[var(--sidebar)] md:hidden"
+        className="fjall sticky top-0 z-40 border-b-2 border-[var(--line)] bg-[var(--sidebar)] md:hidden"
         style={{ paddingTop: "env(safe-area-inset-top)" }}
       >
         <div className="flex h-14 items-center justify-between gap-3 px-4">
@@ -429,35 +432,45 @@ export function AppShell({ children }: { children: ReactNode }) {
           ned när sidans innehåll laddats klart (layoutskift). */}
       <main
         key={pathname}
-        className="animate-fade-in mx-auto min-h-[calc(100dvh-3.5rem)] w-full min-w-0 max-w-[1080px] flex-1 px-4 pb-10 pt-6 sm:px-8 sm:pt-10 md:min-h-dvh md:pb-16"
+        className={cn(
+          "animate-fade-in min-h-[calc(100dvh-3.5rem)] w-full min-w-0 flex-1 md:min-h-dvh",
+          !home && "mx-auto max-w-[1080px] px-4 pb-10 pt-6 sm:px-8 sm:pt-10 md:pb-16",
+        )}
       >
         {children}
       </main>
 
       {/* Sidfot: samma två kanaler som i profilen (Hjälp & feedback). */}
-      <footer className="mx-auto w-full max-w-[1080px] px-4 pb-28 pt-6 sm:px-8 md:pb-10">
-        <div className="flex flex-col gap-3 border-t border-[var(--line)] pt-5 sm:flex-row sm:items-center sm:justify-between">
-          <p className="text-sm text-[var(--ink-muted)]">HP Topp byggs vidare med dina förslag</p>
-          <div className="flex flex-wrap gap-x-5 gap-y-2">
-            <Link href="/feedback" className="inline-flex min-h-6 items-center text-sm font-medium text-[var(--brand)] hover:underline">
-              Skicka önskemål
-            </Link>
-            <Link
-              href="/feedback?typ=problem"
-              className="inline-flex min-h-6 items-center text-sm font-medium text-[var(--ink-muted)] hover:underline"
-            >
-              Rapportera ett problem
-            </Link>
-            <Link href="/integritetspolicy" className="inline-flex min-h-6 items-center text-sm font-medium text-[var(--ink-muted)] hover:underline">
-              Integritetspolicy
-            </Link>
+      {home ? (
+        <div className="relative z-[1] -mt-36">
+          <Valley />
+        </div>
+      ) : null}
+      <footer className={cn("w-full", home && "bg-[var(--valley)]")}>
+        <div className="mx-auto w-full max-w-[1080px] px-4 pb-28 pt-6 sm:px-8 md:pb-10">
+          <div className="flex flex-col gap-3 border-t border-[var(--line)] pt-5 sm:flex-row sm:items-center sm:justify-between">
+            <p className="text-sm text-[var(--ink-muted)]">HP Topp byggs vidare med dina förslag</p>
+            <div className="flex flex-wrap gap-x-5 gap-y-2">
+              <Link href="/feedback" className="inline-flex min-h-6 items-center text-sm font-medium text-[var(--brand)] hover:underline">
+                Skicka önskemål
+              </Link>
+              <Link
+                href="/feedback?typ=problem"
+                className="inline-flex min-h-6 items-center text-sm font-medium text-[var(--ink-muted)] hover:underline"
+              >
+                Rapportera ett problem
+              </Link>
+              <Link href="/integritetspolicy" className="inline-flex min-h-6 items-center text-sm font-medium text-[var(--ink-muted)] hover:underline">
+                Integritetspolicy
+              </Link>
+            </div>
           </div>
         </div>
       </footer>
 
       {/* Bottenmeny (mobil) */}
       <nav
-        className="fixed inset-x-0 bottom-0 z-40 border-t border-[var(--line)] bg-[var(--sidebar)] md:hidden"
+        className="fjall fixed inset-x-0 bottom-0 z-40 border-t-2 border-[var(--line)] bg-[var(--sidebar)] md:hidden"
         style={{ paddingBottom: "env(safe-area-inset-bottom)" }}
         aria-label="Huvudmeny"
       >
@@ -476,11 +489,11 @@ export function AppShell({ children }: { children: ReactNode }) {
                   aria-current={active ? "page" : undefined}
                   onClick={() => active && play("click")}
                   className={cn(
-                    "flex min-h-14 flex-col items-center justify-center gap-1 text-xs font-medium",
+                    "flex min-h-14 flex-col items-center justify-center gap-1 text-xs font-bold",
                     active ? "text-[var(--brand)]" : "text-[var(--ink-muted)]",
                   )}
                 >
-                  <Icon className="size-5" strokeWidth={1.5} aria-hidden />
+                  <Icon className="size-[22px]" strokeWidth={2} aria-hidden />
                   {item.label}
                 </Link>
               </li>

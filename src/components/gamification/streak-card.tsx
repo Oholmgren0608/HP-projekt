@@ -11,7 +11,7 @@ const WEEKDAY_LABELS = ["M", "T", "O", "T", "F", "L", "S"];
  * Streak-kort: flammikon + antal dagar i rad + senaste 7 dagarnas aktivitet.
  * Dagens ruta fylls när man pluggar.
  */
-export function StreakCard() {
+export function StreakCard({ className }: { className?: string }) {
   const { state } = useGamification();
   const { current, best } = state.streak;
 
@@ -29,7 +29,7 @@ export function StreakCard() {
   }
 
   return (
-    <div className="rounded-[10px] border border-[var(--line)] bg-[var(--card)] p-5 shadow-soft">
+    <div className={cn("kort p-5 shadow-soft", className)}>
       <div className="flex items-center justify-between">
         <div className="flex items-center gap-3">
           <span
@@ -43,11 +43,11 @@ export function StreakCard() {
           <div>
             <p className="text-2xl leading-none font-semibold text-[var(--ink)] tabular-nums">
               {current}
-              <span className="ml-1 text-sm font-semibold text-[var(--ink-muted)]">
+              <span className="ml-1 text-sm font-semibold text-[var(--ink-soft)]">
                 {current === 1 ? "dag i rad" : "dagar i rad"}
               </span>
             </p>
-            <p className="mt-0.5 text-xs font-medium text-[var(--ink-muted)]">Bästa: {best} dagar</p>
+            <p className="mt-0.5 text-sm font-medium text-[var(--ink-soft)]">Bästa: {best} dagar</p>
           </div>
         </div>
       </div>
@@ -60,13 +60,13 @@ export function StreakCard() {
                 "flex size-7 items-center justify-center rounded-lg text-[10px] font-semibold",
                 d.active
                   ? "bg-[var(--brand)] text-primary-foreground"
-                  : "bg-[var(--mist)] text-[var(--ink-muted)]",
+                  : "bg-[var(--streak-off,var(--mist))] text-[var(--ink-muted)]",
                 d.isToday && !d.active && "border border-dashed border-[var(--brand)]",
               )}
             >
               {d.active ? <Check className="size-3.5" strokeWidth={2} aria-label="Aktiv" /> : null}
             </span>
-            <span className={cn("text-[9px] font-semibold", d.isToday ? "text-[var(--brand)]" : "text-[var(--ink-muted)]")}>
+            <span className={cn("text-xs font-semibold", d.isToday ? "text-[var(--ink)]" : "text-[var(--ink-soft)]")}>
               {d.label}
             </span>
           </div>
@@ -74,7 +74,7 @@ export function StreakCard() {
       </div>
 
       {current === 0 && (
-        <p className="mt-3 text-center text-xs font-semibold text-[var(--ink-muted)]">
+        <p className="mt-3 text-center text-sm font-semibold text-[var(--ink-soft)]">
           Gör en uppgift idag och tänd din streak
         </p>
       )}

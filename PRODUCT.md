@@ -61,9 +61,11 @@ Confirmed differentiators against hpguiden, HP-appen and similar:
   "HP Topp" in IBM Plex Sans SemiBold. Files and rules in `docs/logga/`.
 - Background scene (Oscar, 2026-11-09; climber on K2, 2026-11-20): the same mountaineer seen from the side,
   front-pointing up an ice step with ice axes and crampons, roped to an ice screw, with a K2-like mountain behind
-  (summit snowfield, serac, Bottleneck, Shoulder) as flat sunlit and shadowed planes, muted at the bottom of every page.
+  (summit snowfield, serac, Bottleneck, Shoulder) as flat sunlit and shadowed planes, muted at the bottom of every page except the start page.
 - Voice: calm and matter-of-fact ("lugn och saklig", confirmed 2026-11-06). Direct, no guilt or hype, e.g. "Veckan har
   krympt så att dagarna inte blir för tunga".
+- The start page and the menus use the new look "Fjäll" (2026-12-22, AGENTS.md §7): a drawn mountain with day and night, and
+  an adult mountaineer as companion. The other pages follow later.
 - The existing visual system is "Lugn" (`.superdesign/design-system.md`, AGENTS.md §7); green and red mean right and
   wrong answers only.
 

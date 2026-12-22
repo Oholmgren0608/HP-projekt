@@ -1,0 +1,446 @@
+/* ------------------------------------------------------------------ */
+/*  Fjäll: det nya utseendet. Än så länge bara Översikten och menyn.    */
+/*  Klassen .fjall byter temats variabler för allt inuti, så gemensamma */
+/*  komponenter följer med. Övriga sidor har kvar Lugn (globals.css).   */
+/* ------------------------------------------------------------------ */
+:root {
+  --kort-radie: 10px;
+  --kort-linje: 1px;
+}
+
+/* Kort som delas av båda utseendena. */
+@layer components {
+  .kort {
+    border: var(--kort-linje) solid var(--line);
+    border-radius: var(--kort-radie);
+    background: var(--card);
+  }
+}
+
+.fjall {
+  --kort-radie: 22px;
+  --kort-linje: 2px;
+  --font-display: var(--font-fjall-display), var(--font-fjall-body), ui-rounded, system-ui, sans-serif;
+
+  --ink: #22283a;
+  --ink-soft: #4d5468;
+  --ink-muted: #5e657a;
+  --paper: #fffdf9;
+  --fog: #f3f0e8;
+  --mist: #f3f0e8;
+  --line: #ebe5d8;
+  --line-strong: #d9d1c0;
+  --brand: #2566d8;
+  --brand-deep: #1a4aa3;
+  --accent-soft: #e3eeff;
+  --energy: #8f5e00;
+  --energy-soft: #fff1cc;
+  --energy-ink: #8f5e00;
+  --coral: #b93a1f;
+  --coral-soft: #ffe6dd;
+  --coral-ink: #b93a1f;
+  --success: #1b7a48;
+  --success-soft: #dff6e8;
+  --success-ink: #1b7a48;
+  --card: #ffffff;
+  --popover: #ffffff;
+  --primary-foreground: #ffffff;
+  --destructive: #b93a1f;
+  --sidebar: #ffffff;
+
+  /* Bara i bilder och framsteg, aldrig i text. */
+  --gold: #f0a400;
+  --gold-glow: #ffdf94;
+  --on-gold: #3a2600;
+  --sun-field: #ffe3a1;
+  --streak-off: #fff6dc;
+  --scene-sky: #cfe8ff;
+  --scene-mint: #c9f0d8;
+  --scene-sun: #ffe3a1;
+  --scene-lilac: #dcd6ff;
+  --scene-peach: #ffd3c2;
+  --scene-ground: #f3f9ff;
+  --sky-1: #9fd2ff;
+  --sky-2: #d9efff;
+  --sky-3: #fff3d9;
+  --hero-ink: #173462;
+  --hero-soft: #2b466f;
+  --orb: #ffc94d;
+  --cloud: #ffffff;
+  --far-hill: #c3daf4;
+  --peak-1: #a9c6ea;
+  --peak-2: #7296ca;
+  --peak-shade: #5f84bb;
+  --hill-1: #dcecfb;
+  --hill-2: #ffffff;
+  --valley: #e9f3fd;
+  --scene-rock: #8fb0d8;
+  --snow: #ffffff;
+  --snow-shade: #dbe8f8;
+  --pole: #5b4350;
+  --flag: #ff6b4a;
+  --tree-1: #3f9a72;
+  --tree-2: #2f7f5e;
+  --trunk: #8a5f41;
+  --trail-bed: rgb(255 255 255 / 0.53);
+  --trail-dots: #cfc5b0;
+
+  --climber-jacket: #f2613f;
+  --climber-jacket-shade: #cf4727;
+  --climber-trousers: #34436b;
+  --climber-trousers-shade: #27345a;
+  --climber-pack: #3f7de8;
+  --climber-pack-shade: #2a5cb8;
+  --climber-boot: #4a3a35;
+  --climber-skin: #e3ab84;
+  --climber-skin-shade: #c98c66;
+  --climber-helmet: #fffaf0;
+  --climber-helmet-shade: #dcd3c2;
+  --climber-steel: #8391ad;
+  --climber-steel-shade: #5d6883;
+  --climber-stone: #8ea6c8;
+  --climber-stone-shade: #6d89b2;
+
+  color: var(--ink);
+  font-family: var(--font-fjall-body), ui-rounded, system-ui, sans-serif;
+}
+
+.dark .fjall {
+  --ink: #f2f4fb;
+  --ink-soft: #c3cade;
+  --ink-muted: #a4aeca;
+  --paper: #141a2c;
+  --fog: #28314b;
+  --mist: #28314b;
+  --line: #2e3855;
+  --line-strong: #435070;
+  --brand: #8db6ff;
+  --brand-deep: #a9c8ff;
+  --accent-soft: #263659;
+  --energy: #ffd36b;
+  --energy-soft: #3d3420;
+  --energy-ink: #ffd36b;
+  --coral: #ff9f86;
+  --coral-soft: #45262a;
+  --coral-ink: #ff9f86;
+  --success: #7fdca4;
+  --success-soft: #1d3d37;
+  --success-ink: #7fdca4;
+  --card: #1d253b;
+  --popover: #1d253b;
+  --primary-foreground: #0f1a33;
+  --destructive: #ff9f86;
+  --sidebar: #1d253b;
+
+  --gold: #ffd36b;
+  --gold-glow: #5a5f8f;
+  --sun-field: #3d4775;
+  --streak-off: #53609c;
+  --scene-sky: #22304f;
+  --scene-mint: #1f4240;
+  --scene-sun: #3d4775;
+  --scene-lilac: #352f5c;
+  --scene-peach: #4b2f38;
+  --scene-ground: #3a4a6d;
+  --sky-1: #0d1330;
+  --sky-2: #223056;
+  --sky-3: #36406e;
+  --hero-ink: #ffffff;
+  --hero-soft: #d5def5;
+  --orb: #f6eecb;
+  --cloud: #33425f;
+  --far-hill: #2b3963;
+  --peak-1: #5a6fa3;
+  --peak-2: #34446e;
+  --peak-shade: #26345a;
+  --hill-1: #3b4d78;
+  --hill-2: #2a3759;
+  --valley: #1b2640;
+  --scene-rock: #3f5480;
+  --snow: #d5e0f7;
+  --snow-shade: #9fb2da;
+  --pole: #e8ecf8;
+  --tree-1: #1f4a4d;
+  --tree-2: #173a40;
+  --trunk: #37304a;
+  --trail-bed: rgb(13 19 48 / 0.53);
+  --trail-dots: #56648c;
+
+  --climber-trousers: #41527f;
+  --climber-trousers-shade: #2f3d66;
+  --climber-boot: #6b554c;
+  --climber-helmet: #f3ecdf;
+  --climber-helmet-shade: #c9bea9;
+  --climber-steel: #b4c0db;
+  --climber-steel-shade: #8c98b8;
+  --climber-stone: #566a97;
+  --climber-stone-shade: #40527c;
+}
+
+/* Värden som pekar på andra variabler räknas ut där de deklareras, så de
+   behöver stå här också för att följa bytet ovan. */
+.fjall,
+.dark .fjall {
+  --background: var(--paper);
+  --foreground: var(--ink);
+  --card-foreground: var(--ink);
+  --popover-foreground: var(--ink);
+  --primary: var(--brand);
+  --secondary: var(--mist);
+  --secondary-foreground: var(--ink);
+  --muted: var(--mist);
+  --muted-foreground: var(--ink-muted);
+  --accent: var(--accent-soft);
+  --accent-foreground: var(--brand);
+  --border: var(--line);
+  --input: var(--line-strong);
+  --ring: var(--brand);
+  --chart-1: var(--brand);
+  --sidebar-border: var(--line);
+}
+
+.fjall :is(h1, h2, h3) {
+  font-family: var(--font-display);
+}
+
+/* ---- Knappar ----------------------------------------------------------- */
+.fjall-btn {
+  display: inline-flex;
+  min-height: 48px;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 20px;
+  border: 2px solid var(--line-strong);
+  border-radius: 14px;
+  background: var(--card);
+  box-shadow: 0 3px 0 var(--line-strong);
+  color: var(--ink);
+  font-size: 1rem;
+  font-weight: 700;
+  transition:
+    transform 0.12s ease-out,
+    box-shadow 0.12s ease-out,
+    background-color 0.16s;
+}
+.fjall-btn:hover {
+  background: var(--mist);
+}
+.fjall-btn:active {
+  transform: translateY(3px);
+  box-shadow: none;
+}
+.fjall-btn-primary {
+  border-color: var(--brand);
+  background: var(--brand);
+  box-shadow: 0 4px 0 color-mix(in oklab, var(--brand) 70%, #000);
+  color: var(--primary-foreground);
+}
+.fjall-btn-primary:hover {
+  border-color: var(--brand-deep);
+  background: var(--brand-deep);
+}
+
+/* ---- Hjältebilden ------------------------------------------------------ */
+.fjall-hero {
+  container: fjall-hero / inline-size;
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(var(--sky-1), var(--sky-2) 62%, var(--sky-3));
+}
+.fjall-hero-text {
+  position: relative;
+  z-index: 2;
+  min-height: 250px;
+  padding: 28px 18px 0;
+}
+.fjall-land-wide {
+  display: none;
+}
+.fjall-land-narrow {
+  display: block;
+  width: 100%;
+  height: 440px;
+  overflow: visible;
+}
+.fjall-hero-climber {
+  position: absolute;
+  z-index: 2;
+  right: 8px;
+  bottom: 84px;
+  width: auto;
+  height: 150px;
+  pointer-events: none;
+}
+@container fjall-hero (min-width: 760px) {
+  .fjall-hero-text {
+    position: absolute;
+    top: clamp(26px, 9%, 70px);
+    left: clamp(18px, 5cqw, 64px);
+    max-width: min(500px, 48%);
+    min-height: 0;
+    padding: 0;
+  }
+  .fjall-land-narrow {
+    display: none;
+  }
+  .fjall-land-wide {
+    display: block;
+    width: 100%;
+    height: clamp(520px, 74vh, 680px);
+  }
+  .fjall-hero-climber {
+    right: 4px;
+    bottom: 12%;
+    height: 210px;
+  }
+}
+@container fjall-hero (min-width: 1000px) {
+  .fjall-hero-climber {
+    right: clamp(10px, 3.5cqw, 70px);
+    height: clamp(250px, 46%, 320px);
+  }
+}
+.fjall-night {
+  display: none;
+}
+.dark .fjall-night {
+  display: inline;
+}
+.dark .fjall-day {
+  display: none;
+}
+.fjall-stop rect {
+  fill: var(--card);
+  stroke: var(--line-strong);
+  stroke-width: 2;
+}
+.fjall-stop circle {
+  fill: var(--gold);
+  stroke: var(--card);
+  stroke-width: 4.5;
+}
+.fjall-stop text {
+  fill: var(--ink);
+  font-size: 16.5px;
+  font-weight: 700;
+  text-anchor: middle;
+  dominant-baseline: central;
+}
+.fjall-stop .hit {
+  fill: transparent;
+  stroke: none;
+}
+.fjall-stop:focus-visible {
+  outline: none;
+}
+.fjall-stop:is(:hover, :focus-visible) .label {
+  stroke: var(--brand);
+  stroke-width: 3;
+}
+
+/* ---- Leden ------------------------------------------------------------- */
+.fjall-trail {
+  container: fjall-trail / inline-size;
+  position: relative;
+}
+.fjall-trail > svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  pointer-events: none;
+}
+.fjall-trail > svg path {
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.fjall-step {
+  position: relative;
+  display: grid;
+  gap: 16px;
+  margin-top: 56px;
+  padding-left: 72px;
+}
+.fjall-step .scene {
+  position: relative;
+  display: block;
+  height: clamp(170px, 44cqw, 260px);
+  overflow: hidden;
+  border-radius: 26px;
+}
+.fjall-node,
+.fjall-marker {
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  pointer-events: none;
+}
+.fjall-node {
+  width: 46px;
+  height: 46px;
+  margin: -23px 0 0 -23px;
+  border: 4px solid var(--line-strong);
+  background: var(--card);
+  color: var(--ink-muted);
+  transition:
+    background-color 0.2s,
+    color 0.2s;
+}
+.fjall-node[data-reached="true"] {
+  border-color: var(--card);
+  background: var(--gold);
+  color: var(--on-gold);
+}
+.fjall-marker {
+  width: 66px;
+  height: 66px;
+  margin: -33px 0 0 -33px;
+  overflow: hidden;
+  border: 4px solid var(--gold);
+  background: var(--card);
+}
+.fjall-summit {
+  position: relative;
+  height: 170px;
+  margin-top: 110px;
+}
+.fjall-summit svg {
+  position: absolute;
+  bottom: -2px;
+  left: 50%;
+  width: min(620px, 100%);
+  overflow: visible;
+  transform: translateX(-50%);
+}
+@container fjall-trail (min-width: 700px) {
+  .fjall-step {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: clamp(90px, 14cqw, 160px);
+    align-items: center;
+    margin-top: 96px;
+    padding-left: 0;
+  }
+  .fjall-step:nth-of-type(even) .scene {
+    order: 2;
+  }
+  .fjall-step .scene {
+    height: clamp(210px, 27cqw, 290px);
+    border-radius: 34px;
+  }
+  .fjall-summit {
+    height: 210px;
+    margin-top: 140px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .fjall-btn,
+  .fjall-node {
+    transition: none;
+  }
+}
