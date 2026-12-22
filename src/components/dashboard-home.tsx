@@ -7,6 +7,7 @@ import { useScores } from "@/components/scores-context";
 import { ProgressPanel } from "@/components/progress-panel";
 import { useHydrated } from "@/lib/use-hydrated";
 import { formatNorm } from "@/lib/hp-scores";
+import { sectionShort } from "@/lib/subtests";
 import { XpBar } from "@/components/gamification/xp-bar";
 import { StreakCard } from "@/components/gamification/streak-card";
 import { DailyQuests } from "@/components/gamification/daily-quests";
@@ -122,7 +123,7 @@ export function DashboardHome() {
                     key={id}
                     className="rounded-md bg-[var(--accent-soft)] px-3 py-1 text-sm font-semibold text-[var(--accent-foreground)]"
                   >
-                    {id}
+                    {sectionShort(id)}
                   </span>
                 ))}
               </div>

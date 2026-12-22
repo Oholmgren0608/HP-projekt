@@ -13,6 +13,7 @@ import {
   type ScoreInput,
 } from "@/lib/hp-scores";
 import { useHydrated } from "@/lib/use-hydrated";
+import { sectionShort } from "@/lib/subtests";
 import type { SectionId } from "@/lib/study-plan";
 
 /** Formuläret håller strängar: tomt fält är ett giltigt läge (inget sparat). */
@@ -128,7 +129,7 @@ export function ScoreForm() {
       setMissing(missingKeys);
       setPendingSave(false);
       setMessage(
-        "Fyll i alla fält — eller kör nivåtestet, då fylls de i åt dig. Inget sparas förrän allt är ifyllt.",
+        "Fyll i alla fält. Inget sparas förrän allt är ifyllt.",
       );
       return;
     }
@@ -170,7 +171,7 @@ export function ScoreForm() {
   // samma fokus som resten av appen.
   const successText =
     pendingSave && plan
-      ? `Resultaten sparade. Fokus: ${plan.focusIds.slice(0, 2).join(" · ")}.`
+      ? `Resultaten sparade. Fokus: ${plan.focusIds.slice(0, 2).map(sectionShort).join(" · ")}.`
       : null;
   const shownMessage = message ?? successText;
 
@@ -178,8 +179,8 @@ export function ScoreForm() {
     <form onSubmit={handleSubmit} className="space-y-6">
       {!scores ? (
         <p className="rounded-lg border border-[var(--line)] bg-card px-4 py-3 text-sm text-[var(--ink-muted)]">
-          Inget underlag sparat än. Fyll i dina senaste resultat — eller kör ett
-          nivåtest — först då byggs veckoplanen och prognosen.
+          Inget underlag sparat än. Fyll i dina senaste resultat, så ser du vilka
+          delprov du ska prioritera.
         </p>
       ) : null}
 
@@ -257,7 +258,7 @@ export function ScoreForm() {
               className="flex items-center justify-between gap-3 rounded-lg border border-[var(--line-strong)] bg-[var(--paper)] px-3 py-2"
             >
               <span className="min-w-0">
-                <span className="font-medium text-[var(--ink)]">{m.id}</span>
+                <span className="font-medium text-[var(--ink)]">{sectionShort(m.id)}</span>
                 <span className="mt-0.5 block truncate text-xs text-[var(--ink-muted)]">
                   {m.name}
                 </span>

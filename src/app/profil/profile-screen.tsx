@@ -542,7 +542,7 @@ function LocalDataCard({ signedIn }: { signedIn: boolean }) {
   function handleClear() {
     if (
       !window.confirm(
-        "Radera all träningsdata som sparats lokalt i den här webbläsaren? Resultat, veckoplan, historik och flashcards försvinner permanent. Ett konto i molnet påverkas inte.",
+        "Radera all träningsdata som sparats lokalt i den här webbläsaren? Resultat, historik och flashcards försvinner permanent. Ett konto i molnet påverkas inte.",
       )
     ) {
       return;

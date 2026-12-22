@@ -47,7 +47,7 @@ export function StreakCard() {
                 {current === 1 ? "dag i rad" : "dagar i rad"}
               </span>
             </p>
-            <p className="mt-0.5 text-xs font-medium text-[var(--ink-muted)]">Bästa: {best} dagar</p>
+            <p className="mt-0.5 text-xs font-medium text-[var(--ink-muted)]">Bästa: {best} {best === 1 ? "dag" : "dagar"}</p>
           </div>
         </div>
       </div>

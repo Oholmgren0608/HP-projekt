@@ -24,7 +24,7 @@ export function ExamsView() {
             Prov
           </h1>
           <p className="mt-2 max-w-2xl text-[var(--ink-muted)]">
-            Träna i provets tempo med appens egna frågor, eller läs gamla provhäften från UHR.
+            Träna i provets tempo med frågor från gamla högskoleprov och appens egna, eller läs gamla provhäften från UHR.
           </p>
         </div>
       ) : null}

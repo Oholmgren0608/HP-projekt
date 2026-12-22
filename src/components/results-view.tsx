@@ -8,6 +8,7 @@ import { ScoreForm } from "@/components/score-form";
 import { StudyTimeNotice } from "@/components/study-time-notice";
 import { pct } from "@/lib/format";
 import type { ScoreProfile } from "@/lib/score-profile";
+import { sectionShort } from "@/lib/subtests";
 
 export function ResultsView() {
   const { profile: plan, ready } = useScores();
@@ -86,7 +87,7 @@ function PlanBreakdown({ plan }: { plan: ScoreProfile }) {
                       <div className="flex items-baseline justify-between gap-3">
                         <div>
                           <span className="font-medium text-[var(--ink)]">
-                            {s.id}
+                            {sectionShort(s.id)}
                           </span>
                           <span className="ml-2 text-sm text-[var(--ink-muted)]">
                             {s.name}
