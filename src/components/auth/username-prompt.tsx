@@ -48,7 +48,8 @@ export function UsernamePrompt() {
           Välj ett användarnamn
         </h2>
         <p className="mt-1.5 text-sm text-[var(--ink-muted)]">
-          Ditt användarnamn är unikt och visas i dueller och på din profil.
+          Ditt användarnamn är unikt och visas i dueller, i Alla mot alla, vid dina inlägg i forumet
+          och på din profil. Utan användarnamn visas du som Spelare.
         </p>
 
         <form onSubmit={handleSubmit} noValidate className="mt-4 space-y-3">
