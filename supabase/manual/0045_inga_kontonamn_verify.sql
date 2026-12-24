@@ -6,6 +6,9 @@ begin;
 -- 1. Ingen utan användarnamn har något annat visningsnamn än "Spelare".
 select count(*) from public.player_profiles where username is null and display_name <> 'Spelare'; -- 0
 
+-- 1b. Inte heller gamla matcher i Alla mot alla har kvar något annat namn.
+select count(*) from public.ama_players where user_id is not null and display_name <> public.ama_player_name(user_id); -- 0
+
 -- 2. Klienter får inte köra hjälpfunktionerna.
 select has_function_privilege('authenticated', 'public.player_profiles_visningsnamn()', 'EXECUTE'); -- false
 select has_function_privilege('authenticated', 'public.ama_player_name(uuid)', 'EXECUTE');          -- false

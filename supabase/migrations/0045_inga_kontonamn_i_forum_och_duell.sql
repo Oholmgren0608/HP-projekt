@@ -56,3 +56,8 @@ update public.player_profiles
        updated_at = now()
  where username is null
    and display_name <> 'Spelare';
+
+update public.ama_players
+   set display_name = public.ama_player_name(user_id)
+ where user_id is not null
+   and display_name <> public.ama_player_name(user_id);
