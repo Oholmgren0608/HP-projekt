@@ -47,8 +47,7 @@ export function PracticeSubtestSelector({ subtest }: Props) {
   const effectiveCount = Math.min(Math.max(questionCount, range.min), range.max);
   const [sessionActive, setSessionActive] = useState(false);
 
-  // Inställningarna (tid och rättning) läses efter hydrering och sparas lokalt,
-  // precis som antalet frågor i nivåtestet.
+  // Inställningarna (tid och rättning) läses efter hydrering och sparas lokalt.
   const hydrated = useHydrated();
   const [settings, setSettings] = useState<PracticeModeSettings>(DEFAULT_PRACTICE_MODE);
   const [settingsLoaded, setSettingsLoaded] = useState(false);

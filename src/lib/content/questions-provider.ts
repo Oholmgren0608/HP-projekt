@@ -142,7 +142,7 @@ function reflectFromRow(row: Record<string, unknown>): ReflectPrompt | null {
   return { id: id as string, title: title as string, prompts: prompts as string[] };
 }
 
-// ---- localStorage-cache ----------------------------------------------------
+// ---- Cache (IndexedDB) -----------------------------------------------------
 
 type CacheEntry = {
   fetchedAt?: number;
@@ -303,8 +303,7 @@ async function withDeadline<T>(
 
 /**
  * Id och delprov för alla frågor som är publicerade just nu, direkt från
- * databasen (dueller: båda spelarna väljer ur samma aktuella lista även om
- * deras sidor laddades vid olika tidpunkter). Null utan Supabase eller vid fel.
+ * databasen. Null utan Supabase eller vid fel.
  */
 export async function fetchPublishedQuestionIds(
   kinds: readonly ChoiceQuestion["kind"][],

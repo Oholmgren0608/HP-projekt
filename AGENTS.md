@@ -186,8 +186,12 @@ Full reference: `DESIGN.md` (tokens, components, rules) with its sidecar `.impec
 ## 8. How to work
 1. For anything bigger than a small fix: read the relevant files and **propose a plan first. Don't write code until I approve.**
 2. Keep changes small and focused on the task. No drive-by refactors.
-3. Reuse existing components and helpers before writing new ones.
+3. Reuse existing components and helpers before writing new ones: search for one first, and don't add a near copy.
 4. Ask instead of guessing when requirements are unclear.
+5. No comments that excuse or justify a shortcut: the next agent takes them as the way things are done here and copies them.
+   Fix the cause, or write it down in `docs/KNOWN_ISSUES.md`. Lint stops the usual words (`no-warning-comments`).
+6. Comment only when the code can't show why, and keep it short. When you change code, correct or remove the comment next to it.
+7. A bug fix has a test that fails without it.
 
 ## 9. Definition of done
 A task is done only when all of these hold:

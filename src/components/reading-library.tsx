@@ -7,6 +7,7 @@ import { recordEvent } from "@/lib/gamification/engine";
 import {
   LIBRARY_TEXTS,
   READING_PROGRESS_KEY,
+  libraryTextMinutes,
   type LibraryText,
   type ReadMap,
 } from "@/lib/reading-library";
@@ -86,7 +87,7 @@ export function ReadingLibrary() {
                     ) : null}
                   </div>
                   <div className="mt-1 text-xs text-[var(--ink-muted)]">
-                    {item.kind} · ~{item.minutes} min
+                    {item.kind} · ~{libraryTextMinutes(item)} min
                   </div>
                 </button>
               );
@@ -96,7 +97,7 @@ export function ReadingLibrary() {
 
         <article className="rounded-[10px] border border-[var(--line)] bg-card p-5 sm:p-6">
           <p className="text-xs font-medium text-[var(--brand)]">
-            {text.kind} · ~{text.minutes} min
+            {text.kind} · ~{libraryTextMinutes(text)} min
           </p>
           <h2 className="mt-2 font-[family-name:var(--font-display)] font-semibold text-3xl text-[var(--ink)]">
             {text.title}

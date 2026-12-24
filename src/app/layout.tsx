@@ -43,7 +43,7 @@ export const metadata: Metadata = {
     template: "%s · HP Topp",
   },
   description:
-    "Mata in dina HP-resultat och få en personlig studieplan med prioritering, tidsfördelning och veckoplan.",
+    "Öva på alla åtta delprov i högskoleprovet, se vilka du ska fokusera på och följ hur det går. Gratis och utan konto.",
   other: {
     // Be Dark Reader att hoppa över sidan — tillägget lägger annars till
     // data-darkreader-*-attribut som ger hydreringsvarningar (se scriptet).

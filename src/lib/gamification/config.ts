@@ -125,6 +125,8 @@ export type AchievementDefinition = {
   emoji: string;
   title: string;
   desc: string;
+  /** Går inte att ta längre. Visas bara för den som redan har märket. */
+  retired?: boolean;
   check: (s: {
     xp: number;
     streakBest: number;
@@ -156,9 +158,14 @@ export const ACHIEVEMENTS: AchievementDefinition[] = [
   { id: "flash_100", emoji: "🃏", title: "Kortmästare", desc: "Öva 100 flashcards", check: (s) => s.flashcards >= 100 },
   { id: "mock_1", emoji: "⏱️", title: "Provsimulator", desc: "Genomför ett simulerat prov", check: (s) => s.mockExams >= 1 },
   { id: "mock_5", emoji: "🎓", title: "Provproffs", desc: "Genomför 5 simulerade prov", check: (s) => s.mockExams >= 5 },
-  { id: "leveltest_1", emoji: "🧭", title: "Självinsikt", desc: "Gör nivåtestet", check: (s) => s.levelTests >= 1 },
+  { id: "leveltest_1", emoji: "🧭", title: "Självinsikt", desc: "Gör nivåtestet", retired: true, check: (s) => s.levelTests >= 1 },
   { id: "reading_5", emoji: "📚", title: "Bokmal", desc: "Läs 5 texter i biblioteket", check: (s) => s.readings >= 5 },
   { id: "srs_10", emoji: "🔁", title: "Minnesmästare", desc: "Kör 10 repetitioner", check: (s) => s.srsReviews >= 10 },
   { id: "quest_10", emoji: "🧩", title: "Uppdragsexpert", desc: "Klar med 10 dagliga uppdrag", check: (s) => s.questsCompleted >= 10 },
   { id: "level_5", emoji: "🌟", title: "Halvvägs mot toppen", desc: "Nå nivå 5", check: (s) => s.level >= 5 },
 ];
+
+/** Prestationerna att visa: alla som går att ta, och de utgångna man redan har. */
+export function visibleAchievements(unlocked: Record<string, unknown>): AchievementDefinition[] {
+  return ACHIEVEMENTS.filter((a) => !a.retired || unlocked[a.id]);
+}

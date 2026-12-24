@@ -9,6 +9,7 @@ import { formatNorm } from "@/lib/hp-scores";
 import { Climber } from "@/components/fjall/climber";
 import { HeroLandscape } from "@/components/fjall/landscape";
 import { SummitTrail } from "@/components/fjall/summit-trail";
+import { sectionShort } from "@/lib/subtests";
 import { XpBar } from "@/components/gamification/xp-bar";
 import { StreakCard } from "@/components/gamification/streak-card";
 import { DailyQuests } from "@/components/gamification/daily-quests";
@@ -93,7 +94,7 @@ export function DashboardHome() {
                         key={id}
                         className="rounded-lg bg-[var(--accent-soft)] px-3 py-1 text-sm font-bold text-[var(--accent-foreground)]"
                       >
-                        {id}
+                        {sectionShort(id)}
                       </span>
                     ))}
                   </div>

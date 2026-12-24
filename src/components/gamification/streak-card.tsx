@@ -2,7 +2,8 @@
 
 import { Check, Flame } from "lucide-react";
 import { useGamification } from "@/lib/gamification/provider";
-import { dateKey } from "@/lib/gamification/engine";
+import { todayKey } from "@/lib/exam-date";
+import { visibleStreak } from "@/lib/gamification/engine";
 import { cn } from "@/lib/utils";
 
 const WEEKDAY_LABELS = ["M", "T", "O", "T", "F", "L", "S"];
@@ -13,13 +14,14 @@ const WEEKDAY_LABELS = ["M", "T", "O", "T", "F", "L", "S"];
  */
 export function StreakCard({ className }: { className?: string }) {
   const { state } = useGamification();
-  const { current, best } = state.streak;
+  const { best } = state.streak;
+  const current = visibleStreak(state.streak);
 
   const days: { key: string; label: string; active: boolean; isToday: boolean }[] = [];
   for (let i = 6; i >= 0; i--) {
     const d = new Date();
     d.setDate(d.getDate() - i);
-    const key = dateKey(d);
+    const key = todayKey(d);
     days.push({
       key,
       label: WEEKDAY_LABELS[(d.getDay() + 6) % 7], // måndag först
@@ -47,7 +49,7 @@ export function StreakCard({ className }: { className?: string }) {
                 {current === 1 ? "dag i rad" : "dagar i rad"}
               </span>
             </p>
-            <p className="mt-0.5 text-sm font-medium text-[var(--ink-soft)]">Bästa: {best} dagar</p>
+            <p className="mt-0.5 text-sm font-medium text-[var(--ink-soft)]">Bästa: {best} {best === 1 ? "dag" : "dagar"}</p>
           </div>
         </div>
       </div>

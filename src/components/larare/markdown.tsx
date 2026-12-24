@@ -1,4 +1,4 @@
-import { Fragment, type ReactNode } from "react";
+import { Fragment, memo, type ReactNode } from "react";
 
 /**
  * Minimal markdown för lärarens svar: stycken, punkt- och nummerlistor,
@@ -63,7 +63,8 @@ function parse(source: string): Block[] {
   return blocks.filter((b) => b.kind !== "p" || b.lines.length > 0);
 }
 
-export function Markdown({ text }: { text: string }) {
+/** memo: hela samtalet ritas om för varje bit som strömmar in, men tidigare svar är oförändrade. */
+export const Markdown = memo(function Markdown({ text }: { text: string }) {
   return (
     <div className="space-y-3 leading-relaxed text-[var(--ink)]">
       {parse(text).map((b, i) => {
@@ -98,4 +99,4 @@ export function Markdown({ text }: { text: string }) {
       })}
     </div>
   );
-}
+});
