@@ -40,7 +40,7 @@ type Stop = {
 };
 
 export const TRAIL_STOPS: readonly Stop[] = [
-  { href: "/larare", label: "AI-läraren", x: 786, y: 524, width: 104, wide: 1, narrow: -1 },
+  { href: "/larare", label: "Sherpan", x: 786, y: 524, width: 86, wide: 1, narrow: -1 },
   { href: "/ova", label: "Öva delprov", x: 616, y: 446, width: 116, wide: -1, narrow: 1 },
   { href: "/#repetition", label: "Dagens repetition", x: 772, y: 372, width: 160, wide: 1, narrow: -1 },
   { href: "/prov", label: "Prov", x: 678, y: 304, width: 60, wide: -1, narrow: -1 },

@@ -26,7 +26,7 @@ tests and a score forecast. Success is a user who knows what to do today and rai
 
 Confirmed differentiators against hpguiden, HP-appen and similar:
 
-- **An AI-lärare** that maps what the user already knows, then teaches one step at a time with a question before and
+- **Sherpan, an AI-lärare** (renamed by Oscar, 2026-12-25; a knowledgeable guide, never drawn or written as a caricature of a person) that maps what the user already knows, then teaches one step at a time with a question before and
   after each step, and remembers what it saw in a knowledge map. Requires an account; meant to become a subscriber feature.
 - **Free without an account:** practice, results and forecast work for guests; data syncs after login. The AI-lärare
   requires an account (later a subscription).

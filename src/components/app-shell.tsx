@@ -180,7 +180,7 @@ const NAV: readonly (NavLeaf | NavGroup)[] = [
     label: "Lär dig",
     icon: Sparkles,
     children: [
-      { href: "/larare", label: "AI-läraren", icon: Sparkles },
+      { href: "/larare", label: "Sherpan", icon: Sparkles },
       { href: "/resultat", label: "Poäng", icon: BarChart3 },
     ],
   },

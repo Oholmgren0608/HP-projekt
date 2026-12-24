@@ -35,8 +35,8 @@ export function DashboardHome() {
               </h1>
               <p className="mb-5 mt-3 max-w-[38ch] text-lg font-semibold leading-snug text-[var(--hero-soft)]">
                 {profile
-                  ? `Ditt snitt är ${formatNorm(profile.overall)}. Öva på dina fokusdelprov eller lär dig nytt med läraren.`
-                  : "Börja med en lektion hos AI-läraren, eller mata in ditt resultat och se vad du ska fokusera på."}
+                  ? `Ditt snitt är ${formatNorm(profile.overall)}. Öva på dina fokusdelprov eller lär dig nytt med Sherpan.`
+                  : "Börja med en lektion hos Sherpan, din AI-lärare, eller mata in ditt resultat och se vad du ska fokusera på."}
               </p>
               <div className="flex flex-wrap gap-3">
                 {plan ? (
@@ -45,13 +45,13 @@ export function DashboardHome() {
                       Börja öva
                     </Link>
                     <Link href="/larare" className="fjall-btn">
-                      Träffa läraren
+                      Träffa Sherpan
                     </Link>
                   </>
                 ) : (
                   <>
                     <Link href="/larare" className="fjall-btn fjall-btn-primary">
-                      Träffa läraren
+                      Träffa Sherpan
                     </Link>
                     <Link href="/resultat" className="fjall-btn">
                       Mata in resultat

@@ -1,3 +1,4 @@
+import { isFigurePath } from "./figures";
 import type { ContentBlock, LarareMessage, LarareRequest } from "./types";
 
 /**
@@ -49,11 +50,13 @@ function parseBlock(raw: unknown, role: "user" | "assistant"): ContentBlock | nu
     case "tool_result":
       if (role !== "user") return null;
       if (typeof raw.tool_use_id !== "string" || typeof raw.content !== "string") return null;
+      if (raw.figur !== undefined && !isFigurePath(raw.figur)) return null;
       return {
         type: "tool_result",
         tool_use_id: raw.tool_use_id,
         content: raw.content,
         ...(raw.is_error === true ? { is_error: true } : {}),
+        ...(isFigurePath(raw.figur) ? { figur: raw.figur } : {}),
       };
     case "thinking":
       if (role !== "assistant") return null;

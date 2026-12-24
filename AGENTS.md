@@ -60,7 +60,7 @@ If a task seems to need one of these, stop and ask.
 - Lint: `npm run lint`
 - Cloudflare Workers (vinext): `npm run dev:vinext` (port 43124), `npm run build:vinext`, and `npm run start:vinext` to run
   the built Worker locally. `npm run typecheck:cloudflare` type-checks `src/worker.ts` and
-  `src/lib/avatar/reencode.workers.ts`, which `tsconfig.json` excludes because they need the generated Workers types.
+  `src/lib/avatar/reencode.workers.ts` and `src/lib/larare/load-figure.workers.ts`, which `tsconfig.json` excludes because they need the generated Workers types.
   `vite.config.ts` swaps `@/lib/avatar/reencode` (sharp) for the Workers variant (Cloudflare Images); sharp cannot run on
   Workers. Scheduled jobs are Cron Triggers in `cloudflare.config.ts`, run by the `scheduled()` handler in `src/worker.ts`. vinext
   overwrites `.next/types/routes.d.ts` with its own version, which breaks `npx tsc --noEmit`; `build:vinext` runs
@@ -91,8 +91,10 @@ If a task seems to need one of these, stop and ask.
 
 ## 5. Project map
 - `src/app/` — routes and pages, with Swedish route names (`/larare`, `/ova`, `/prov`, `/resultat`, `/duell`, `/forum`, `/profil`, …).
-  `/larare` is the AI-lärare (`src/components/larare/`, `src/lib/larare/`; `api/larare` calls Claude Haiku 5.5 with
-  `ANTHROPIC_API_KEY` and counts a daily cap per user, `LARARE_DAGLIGT_TAK`, default 60, migration 0044). Its behaviour is modelled
+  `/larare` is the AI-lärare, called **Sherpan** in the UI (Oscar, 2026-12-25; code, route and storage keys keep `larare`; always say
+  somewhere on the page that it is an AI-lärare, and never caricature a person). It sees question figures: the client sends only the path and the server attaches the image
+  (`src/lib/larare/figures.ts`; never accept images from the client). Files: `src/components/larare/`, `src/lib/larare/`; `api/larare` calls Claude Haiku 5.5 with
+  `ANTHROPIC_API_KEY` and counts a daily cap per user, `LARARE_DAGLIGT_TAK`, default 60, migration 0044. Its behaviour is modelled
   on Learn Harness (probe → plan → teach, predict and check questions with confidence, practice with a hint ladder, a knowledge
   map), but the code and Swedish prompts are our own: Learn Harness is AGPL, so never copy its code or prompts.
   `/alla-mot-alla` is the multiplayer game (migration 0038, `ama_*` RPCs; the server owns timing and scoring),
