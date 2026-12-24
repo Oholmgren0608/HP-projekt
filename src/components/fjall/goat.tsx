@@ -1,9 +1,10 @@
 /**
- * Fjällgeten i det nya utseendet: en vuxen get i profil, lätt tecknad (stort
- * huvud, tydligt öga och ögonbryn) men med verklig kroppsbyggnad. Platta ytor
- * med ljuset från vänster som i landskapet. Den är appens följeslagare och
+ * Fjällgeten i det nya utseendet: en tecknad get i profil med stort huvud, stort
+ * öga, korta ben och mörk kontur. Hornen och skägget visar att den är vuxen. Platta ytor med ljuset från vänster som i landskapet. Den är appens följeslagare och
  * reagerar på svar. Färgerna sätts per läge i fjall.css (--goat-*).
  */
+
+import type { ReactNode } from "react";
 
 /** ready = väntar, cheer = rätt svar, reflect = fel svar. */
 export type GoatPose = "ready" | "cheer" | "reflect";
@@ -20,9 +21,9 @@ const MOUTH: Record<GoatPose, string> = {
   reflect: "M39 89 Q49 88 59 90",
 };
 const BROW: Record<GoatPose, string> = {
-  ready: "M69 50 Q77 44 87 47",
-  cheer: "M70 49 Q78 41 88 45",
-  reflect: "M68 47 Q77 47 87 53",
+  ready: "M67 46 Q77 40 88 45",
+  cheer: "M67 43 Q78 35 89 42",
+  reflect: "M66 43 Q77 43 89 51",
 };
 
 function Rock() {
@@ -139,6 +140,9 @@ function Scarf() {
   );
 }
 
+/** Hornen är nedskalade kring roten så att de inte tar över det stora huvudet. */
+const HORN = "translate(94 47) scale(0.8) translate(-94 -47)";
+
 /** Hornets årsringar, från roten och utåt. */
 const RIDGES = "M85 30 L99 34 M91 13 L104 21 M109 -1 L117 11 M130 -5 L132 8";
 
@@ -146,7 +150,9 @@ function Head({ pose }: { pose: GoatPose }) {
   return (
     <>
       {/* Bortre hornet */}
-      <path d="M92 46 Q92 8 126 -2 Q156 -8 180 20 Q154 6 132 12 Q108 20 106 48Z" fill={c("horn-shade")} />
+      <g transform={HORN}>
+        <path d="M92 46 Q92 8 126 -2 Q156 -8 180 20 Q154 6 132 12 Q108 20 106 48Z" fill={c("horn-shade")} />
+      </g>
       {/* Skägget */}
       <path d="M58 91 Q66 97 76 92 Q78 110 70 130 Q67 120 64 122 Q58 106 58 91Z" fill={c("coat-shade")} />
       <path d="M58 91 Q64 95 69 95 Q70 108 64 122 Q58 106 58 91Z" fill={c("light")} />
@@ -162,16 +168,18 @@ function Head({ pose }: { pose: GoatPose }) {
       <path d="M40 79 q4 -2 5 2" stroke={c("hoof")} strokeWidth={2.6} fill="none" strokeLinecap="round" />
       <path d={MOUTH[pose]} stroke={c("hoof")} strokeWidth={2.4} fill="none" strokeLinecap="round" />
       {/* Ögat: stort och runt, med getens liggande pupill */}
-      <ellipse cx={78} cy={62} rx={9.5} ry={10} fill={c("hoof")} />
-      <ellipse cx={77.5} cy={62} rx={7.8} ry={8.4} fill="#fffaf0" />
-      <circle cx={75.5} cy={62.5} r={5.8} fill={c("eye")} />
-      <rect x={71} y={60} width={9} height={5} rx={2.5} fill="#1d1614" />
-      <circle cx={78} cy={59.5} r={1.8} fill="#fff" />
+      <ellipse cx={78} cy={61} rx={12} ry={13} fill={c("hoof")} />
+      <ellipse cx={77.5} cy={61} rx={10.4} ry={11.4} fill="#fffaf0" />
+      <circle cx={74.5} cy={62} r={7.4} fill={c("eye")} />
+      <rect x={69} y={58.5} width={11} height={7.5} rx={3.75} fill="#1d1614" />
+      <circle cx={77.5} cy={58} r={2.6} fill="#fff" />
       <path d={BROW[pose]} stroke={c("far")} strokeWidth={4} fill="none" strokeLinecap="round" />
       {/* Närmaste hornet */}
+      <g transform={HORN}>
       <path d="M82 46 Q78 6 114 -5 Q146 -12 170 18 Q144 2 122 10 Q100 20 99 47Q90 42 82 46Z" fill={c("horn")} />
       <path d="M99 47 Q100 20 122 10 Q144 2 170 18 Q144 7 125 15 Q107 24 104 48Z" fill={c("horn-shade")} />
       <path d={RIDGES} stroke={c("horn-shade")} strokeWidth={3.6} strokeLinecap="round" />
+      </g>
       <g transform={`rotate(${EAR[pose]} 102 54)`}>
         <path d="M100 50 Q118 42 136 52 Q124 66 102 61Z" fill={c("coat")} />
         <path d="M106 54 Q118 48 130 53 Q120 60 106 58Z" fill={c("far")} />
@@ -184,7 +192,7 @@ function NeckAndHead({ pose }: { pose: GoatPose }) {
   return (
     <g transform={`rotate(${NECK[pose]} 124 140)`}>
       <Neck />
-      <g transform={`rotate(${HEAD[pose]} 100 66) translate(100 72) scale(1.22) translate(-100 -72)`}>
+      <g transform={`rotate(${HEAD[pose]} 100 66) translate(104 84) scale(1.5) translate(-104 -84)`}>
         <Head pose={pose} />
       </g>
       <Scarf />
@@ -192,16 +200,46 @@ function NeckAndHead({ pose }: { pose: GoatPose }) {
   );
 }
 
+/** Benen är hoptryckta mot marken och kroppen nedflyttad lika mycket. */
+function Figure({ pose }: { pose: GoatPose }) {
+  return (
+    <>
+      <g transform="translate(0 259) scale(1 0.72) translate(0 -259)">
+        <FarLegs />
+      </g>
+      <g transform={SHORTER}>
+        <Body />
+      </g>
+      <g transform="translate(0 259) scale(1 0.72) translate(0 -259)">
+        <NearHindLeg />
+        <NearFrontLeg raised={pose === "cheer"} />
+      </g>
+      <g transform={SHORTER}>
+        <NeckAndHead pose={pose} />
+      </g>
+    </>
+  );
+}
+const SHORTER = "translate(0 28)";
+
+/** Konturen: samma figur en gång till underst, med en tjock mörk linje runt varje del. */
+function Outline({ children }: { children: ReactNode }) {
+  return (
+    <g stroke={c("outline")} strokeWidth={7} strokeLinejoin="round">
+      {children}
+    </g>
+  );
+}
+
 /** Hela figuren. Dekorativ: det den visar sägs alltid också i text. */
 export function Goat({ pose = "ready", className }: { pose?: GoatPose; className?: string }) {
   return (
-    <svg viewBox="16 -32 242 322" className={className} data-pose={pose} aria-hidden="true" overflow="visible">
+    <svg viewBox="-10 -26 270 316" className={className} data-pose={pose} aria-hidden="true" overflow="visible">
       <Rock />
-      <FarLegs />
-      <Body />
-      <NearHindLeg />
-      <NearFrontLeg raised={pose === "cheer"} />
-      <NeckAndHead pose={pose} />
+      <Outline>
+        <Figure pose={pose} />
+      </Outline>
+      <Figure pose={pose} />
     </svg>
   );
 }
@@ -209,9 +247,11 @@ export function Goat({ pose = "ready", className }: { pose?: GoatPose; className
 /** Bara huvud och hals, till markören på leden. */
 export function GoatPortrait({ className }: { className?: string }) {
   return (
-    <svg viewBox="10 -34 176 176" className={className} aria-hidden="true">
-      <Body />
-      <NeckAndHead pose="ready" />
+    <svg viewBox="-22 -36 196 196" className={className} aria-hidden="true">
+      <Outline>
+        <Figure pose="ready" />
+      </Outline>
+      <Figure pose="ready" />
     </svg>
   );
 }

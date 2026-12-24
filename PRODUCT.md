@@ -65,7 +65,7 @@ Confirmed differentiators against hpguiden, HP-appen and similar:
 - Voice: calm and matter-of-fact ("lugn och saklig", confirmed 2026-11-06). Direct, no guilt or hype, e.g. "Veckan har
   krympt så att dagarna inte blir för tunga".
 - The start page and the menus use the new look "Fjäll" (2026-12-22, AGENTS.md §7): a drawn mountain with day and night, and
-  a slightly cartoonish but adult mountain goat as companion (Oscar, 2026-12-25). The other pages follow later.
+  a clearly cartoonish mountain goat as companion (Oscar, 2026-12-25). The other pages follow later.
 - The existing visual system is "Lugn" (`.superdesign/design-system.md`, AGENTS.md §7); green and red mean right and
   wrong answers only.
 

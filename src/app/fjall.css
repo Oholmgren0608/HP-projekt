@@ -94,6 +94,7 @@
   --goat-horn: #9a8468;
   --goat-horn-shade: #6e5b46;
   --goat-eye: #e0a030;
+  --goat-outline: #3a2a26;
   --goat-scarf: #e2583a;
   --goat-scarf-shade: #b8402a;
   --goat-stone: #8ea6c8;
@@ -172,6 +173,7 @@
   --goat-hoof: #2a2326;
   --goat-horn: #b39c7e;
   --goat-horn-shade: #7f6b55;
+  --goat-outline: #17131c;
   --goat-stone: #566a97;
   --goat-stone-shade: #40527c;
 }
@@ -268,7 +270,7 @@
   right: 2px;
   bottom: 84px;
   width: auto;
-  height: clamp(72px, 42cqw - 62px, 118px);
+  height: clamp(64px, 37cqw - 54px, 112px);
   pointer-events: none;
 }
 @container fjall-hero (min-width: 760px) {
@@ -301,7 +303,7 @@
   .fjall-hero-goat {
     right: clamp(8px, 1cqw, 24px);
     left: auto;
-    height: clamp(160px, 30cqw - 145px, 260px);
+    height: clamp(142px, 26cqw - 125px, 240px);
     transform: none;
   }
 }
