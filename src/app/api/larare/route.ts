@@ -19,10 +19,10 @@ function json(status: number, body: Record<string, unknown>) {
 export async function POST(request: Request) {
   const token = (request.headers.get("authorization") ?? "").replace(/^Bearer\s+/i, "");
   const userId = await verifyUser(token);
-  if (!userId) return json(401, { error: "Logga in för att använda läraren." });
+  if (!userId) return json(401, { error: "Logga in för att använda Sherpan." });
 
   const admin = createAdminClient();
-  if (!admin || !isLarareConfigured()) return json(503, { error: "Läraren är inte konfigurerad." });
+  if (!admin || !isLarareConfigured()) return json(503, { error: "Sherpan är inte konfigurerad." });
 
   let body: unknown;
   try {
@@ -37,11 +37,11 @@ export async function POST(request: Request) {
   const { data, error } = await admin.rpc("larare_forbruka", { p_user: userId, p_tak: limit });
   if (error || !data?.[0]) {
     console.error("[larare] kunde inte räkna användning", error?.message);
-    return json(503, { error: "Läraren svarar inte just nu. Försök igen om en stund." });
+    return json(503, { error: "Sherpan svarar inte just nu. Försök igen om en stund." });
   }
   if (!data[0].tillatet) {
     return json(429, {
-      error: `Du har använt dagens ${limit} meddelanden till läraren. Taket nollställs vid midnatt.`,
+      error: `Du har använt dagens ${limit} meddelanden till Sherpan. Taket nollställs vid midnatt.`,
       kvar: 0,
     });
   }

@@ -1,6 +1,6 @@
 # HP Topp — Studieplan för Högskoleprovet
 
-Mata in dina HP-resultat (normpoäng + råpoäng per delprov) så ser du vilka delprov du ska prioritera. Öva själv eller med AI-läraren.
+Mata in dina HP-resultat (normpoäng + råpoäng per delprov) så ser du vilka delprov du ska prioritera. Öva själv eller med Sherpan, appens AI-lärare.
 
 ## Kom igång
 
@@ -17,7 +17,7 @@ För lokal utveckling med hot reload: `npm run dev` (samma port).
 
 ## Vad appen innehåller
 
-- **AI-läraren** (`/larare`) — kartlägger vad du kan och undervisar ett steg i taget med frågor före och efter varje steg,
+- **Sherpan** (AI-läraren, `/larare`) — kartlägger vad du kan och undervisar ett steg i taget med frågor före och efter varje steg,
   eller ger dig övningsuppgifter med ledtrådar i steg. Kräver konto och har ett dagligt tak (Claude Haiku 5.5)
 - **Resultatformulär** — spara normpoäng, delprovspoäng, timmar/vecka och provdatum; prioriteringarna per delprov räknas om lokalt
 - Övningshubbar per delprov med valfritt antal frågor, tidtaget mini-prov och daglig repetition (SRS)

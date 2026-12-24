@@ -8,6 +8,6 @@
     "lib": ["esnext"],
     "incremental": false
   },
-  "include": ["src/worker.ts", "src/lib/avatar/reencode.workers.ts", ".cloudflare/types"],
+  "include": ["src/worker.ts", "src/lib/avatar/reencode.workers.ts", "src/lib/larare/load-figure.workers.ts", ".cloudflare/types"],
   "exclude": ["node_modules"]
 }

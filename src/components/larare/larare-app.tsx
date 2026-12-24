@@ -67,10 +67,10 @@ export function LarareApp() {
   if (!user) {
     return (
       <div className="mx-auto max-w-xl space-y-6 text-center">
-        <h1 className="font-[family-name:var(--font-display)] font-semibold text-2xl text-[var(--ink)]">AI-läraren</h1>
+        <h1 className="font-[family-name:var(--font-display)] font-semibold text-2xl text-[var(--ink)]">Sherpan</h1>
         <p className="text-[var(--ink-muted)]">
-          En lärare som tar reda på vad du redan kan och sedan går igenom ett moment i taget, med frågor
-          längs vägen. Logga in för att använda läraren.
+          Din AI-lärare, som tar reda på vad du redan kan och sedan går igenom ett moment i taget, med frågor
+          längs vägen. Logga in för att använda Sherpan.
         </p>
         <LoginPanel />
       </div>
@@ -121,11 +121,11 @@ export function LarareApp() {
     <div className="space-y-8 sm:space-y-10">
       <div>
         <h1 className="font-[family-name:var(--font-display)] font-semibold text-3xl tracking-tight text-[var(--ink)] sm:text-4xl">
-          AI-läraren
+          Sherpan
         </h1>
         <p className="mt-2 max-w-2xl text-[var(--ink-muted)]">
-          Läraren börjar med att ta reda på vad du redan kan. Sedan går ni igenom ett steg i taget, med en
-          fråga före och efter varje steg. Det läraren lär sig om dig sparas till nästa gång.
+          Din AI-lärare börjar med att ta reda på vad du redan kan. Sedan går ni igenom ett steg i taget, med en
+          fråga före och efter varje steg. Det Sherpan lär sig om dig sparas till nästa gång.
         </p>
       </div>
 

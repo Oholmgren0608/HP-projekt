@@ -17,7 +17,7 @@ async function accessToken(): Promise<string> {
   const supabase = getSupabase();
   const { data } = (await supabase?.auth.getSession()) ?? { data: { session: null } };
   const t = data.session?.access_token;
-  if (!t) throw new LarareApiError("Logga in för att använda läraren.", 401);
+  if (!t) throw new LarareApiError("Logga in för att använda Sherpan.", 401);
   return t;
 }
 
@@ -35,7 +35,7 @@ export async function askLarare(
   });
   if (!res.ok || !res.body) {
     const body = (await res.json().catch(() => ({}))) as { error?: string; kvar?: number };
-    throw new LarareApiError(body.error ?? "Läraren svarar inte just nu.", res.status, body.kvar);
+    throw new LarareApiError(body.error ?? "Sherpan svarar inte just nu.", res.status, body.kvar);
   }
   const reader = res.body.getReader();
   const decoder = new TextDecoder();
