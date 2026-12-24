@@ -13,8 +13,8 @@ import { clamp } from "@/lib/utils";
  * och om inte, vilken veckodos som vore rimlig.
  *
  * Modellen är en transparent tumregel, inte en garanti:
- * - Varje delprov får en veckodos utifrån sin prioritetsnivå (samma trösklar
- *   som planens prioritering): en "kritisk" del behöver mer tid än en styrka.
+ * - Varje delprov får en veckodos utifrån sin prioritetsnivå (trösklarna i
+ *   priorityFromPercent): en "kritisk" del behöver mer tid än en styrka.
  * - Total mängd arbete antas vara ungefär konstant, så kortare tid till provet
  *   ger en högre veckodos (och tvärtom). Standardhorisonten är 8 veckor.
  * - Resultatet är bara en rekommendation — användaren bestämmer själv.

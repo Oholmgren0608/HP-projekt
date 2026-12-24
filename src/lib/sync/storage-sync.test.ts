@@ -236,4 +236,27 @@ describe("synk mellan två enheter", () => {
     expect(a.storage.getItem(`hp-lift-archive-${UID}`)).toBeNull();
     expect(a.storage.getItem(HISTORY)).toBeNull();
   });
+
+  it("T11: gick sessionen ut när appen var stängd hamnar datan inte hos nästa konto", async () => {
+    const world = new World(hoisted, START);
+    const shared = world.device("familjens dator");
+    await world.openApp(shared);
+    await world.login(shared, "user-a");
+    world.practice(shared, "ord", 10, "t11-a");
+    await world.settle(shared);
+    const cloudA = world.cloud("user-a", HISTORY);
+    expect(answered(cloudA)).toBe(10);
+
+    // Sessionen har gått ut: appen startar som gäst utan någon utloggning.
+    shared.userId = null;
+    await world.openApp(shared);
+
+    await world.login(shared, "user-b");
+    expect(answered(world.cloud("user-b", HISTORY))).toBe(0);
+    expect(xpOf(world.cloud("user-b", GAMIFICATION)).xp).toBe(0);
+
+    await world.logout(shared);
+    await world.login(shared, "user-a");
+    expect(answered(shared.storage.getItem(HISTORY))).toBe(10);
+  });
 });

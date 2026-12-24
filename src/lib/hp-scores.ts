@@ -24,10 +24,7 @@ export type ScoreInput = {
   examDate?: string;
   /** Planens första måndag, "YYYY-MM-DD". Sätts tillsammans med examDate. */
   planStart?: string;
-  /**
-   * Dagen planen skapades, "YYYY-MM-DD". Skapas den mitt i en vecka räknas
-   * veckans tidigare dagar inte som missade.
-   */
+  /** Dagen provdatumet sparades, "YYYY-MM-DD". */
   planCreated?: string;
   /** correct answers per delprov id */
   delprov: Record<SectionId, number>;
@@ -102,7 +99,7 @@ export function clampWeeksUntilExam(value: unknown): number {
   if (value === null || value === undefined) return DEFAULT_SCORES.weeksUntilExam;
   const n = Number(value);
   if (!Number.isFinite(n)) return DEFAULT_SCORES.weeksUntilExam;
-  // 1-3 veckor är giltiga: planen lägger då nedtrappningen på sista veckan.
+  // 1–3 veckor är giltiga: provet kan ligga nära.
   return Math.round(Math.max(1, Math.min(16, n)));
 }
 
@@ -160,7 +157,7 @@ export function saveScores(scores: ScoreInput) {
   storageSet(SCORES_STORAGE_KEY, JSON.stringify(scores));
 }
 
-/** Sätts en gång när användaren sparar sina egna resultat (formulär eller nivåtest). */
+/** Sätts när användaren sparar sina egna resultat i formuläret. */
 export const SCORES_SAVED_FLAG_KEY = "hp-lift-scores-saved-v1";
 
 function loadHasSavedScores(): boolean {

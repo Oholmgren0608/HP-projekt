@@ -190,7 +190,6 @@ function allocateTime(ranked: Ranked[]): TimeSplitItem[] {
   return items;
 }
 
-/** Minsta tid för en uppgift i planen. */
 function selectFocus(ranking: Ranked[]): { focus: SectionId[]; rotation: SectionId[] } {
   const primary = ranking[0];
   const secondary = ranking.find((r) => r.block !== primary.block) ?? ranking[1];
@@ -201,10 +200,7 @@ function selectFocus(ranking: Ranked[]): { focus: SectionId[]; rotation: Section
 
 
 export function buildScoreProfile(scores: ScoreInput): ScoreProfile {
-  // Veckorna normaliseras en gång här, så att planens längd och profilen alltid
-  // visar samma sak. Förr kunde profilen säga 20 veckor medan planen hade 16,
-  // och ett icke-numeriskt värde gav en tom plan. Korta horisonter (1-3 veckor)
-  // är tillåtna: då blir sista veckan alltid nedtrappningen.
+  // Ett icke-numeriskt sparat värde får inte bli NaN i profilen.
   const weeks = Number.isFinite(scores.weeksUntilExam)
     ? Math.min(Math.max(Math.round(scores.weeksUntilExam), 1), 16)
     : 8;
@@ -298,9 +294,8 @@ export function buildScoreProfile(scores: ScoreInput): ScoreProfile {
   const focusIds = selectFocus(ranked).focus;
   const weakestQuant = ranked.filter((r) => r.block === "kvant")[0];
 
-  // Samma rangordning som fokus och veckoplan använder. Annars kunde
-  // strategikorten och tidfördelningen peka på andra delprov än planen
-  // faktiskt prioriterar (t.ex. "ORD först" samtidigt som fokus var NOG).
+  // Samma rangordning som fokus använder, så att strategikorten inte pekar på
+  // andra delprov (t.ex. "ORD först" samtidigt som fokus är NOG).
   const weakestVerbal = ranked.filter((r) => r.block === "verbal")[0];
   const strongestVerbal = [...ranked]
     .filter((r) => r.block === "verbal")

@@ -4,11 +4,11 @@
  * Används när både den här enheten och molnet har ändrat samma nyckel sedan
  * förra synken. Reglerna ska aldrig tappa något som någon av sidorna har gjort:
  *
- * - Loggar och mängder (historik, visade frågor, felkort, belönade veckor och
- *   dueller) slås ihop som union.
- * - Där en borttagning är något användaren gjort (mastery, veckoplanens bockar
- *   och poäng, låsta veckor, lästa texter) jämförs båda sidor med värdet vid
- *   förra synken ("basen"), så att en borttagning på ena sidan respekteras.
+ * - Loggar och mängder (historik, visade frågor, felkort, belönade dueller)
+ *   slås ihop som union.
+ * - Där en borttagning är något användaren gjort (mastery, lästa texter)
+ *   jämförs båda sidor med värdet vid förra synken ("basen"), så att en
+ *   borttagning på ena sidan respekteras.
  * - Räknare (XP, statistik, flashcards) blir bas + ändringen på varje sida.
  * - Inställningar och inmatade poäng slås inte ihop: den som synkar sist
  *   vinner, alltså den här enheten (molnets ändring kom före).
@@ -207,7 +207,7 @@ function mergeSrs(_base: Base, local: string, remote: string): string {
   return JSON.stringify(out);
 }
 
-/** Veckoplanens bockar och lästa texter: vilka som är gjorda, trevägs. */
+/** Lästa texter: vilka som är gjorda, trevägs. */
 function mergeDoneSet(base: Base, local: string, remote: string): string {
   const l = objectOr(parse(local));
   const r = objectOr(parse(remote));

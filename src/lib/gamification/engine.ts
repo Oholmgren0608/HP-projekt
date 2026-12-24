@@ -7,9 +7,7 @@
  * - Alla aktiviteter rapporteras genom recordEvent(...). Motorn räknar
  *   XP, uppdaterar dagens mätare, streak, uppdrag och achievements och
  *   lägger notiser (levelup/achievement/questdone/streak) i en kö som
- *   CelebrationsLayer konsumerar.
- * - Veckans XP skickas till topplistan av GamificationProvider när
- *   användaren är inloggad.
+ *   CelebrationLayer konsumerar.
  */
 
 import {
@@ -22,6 +20,7 @@ import {
   XP_VALUES,
   type QuestDefinition,
 } from "./config";
+import { todayKey } from "@/lib/exam-date";
 import { storageGet, storageSet } from "@/lib/sync/storage-sync";
 
 export const GAMIFICATION_KEY = "hp-lift-gamification-v1";
@@ -113,7 +112,12 @@ export type GameEvent =
       /** Antal frågor som den här spelaren besvarade. */
       answers: number;
     }
-  | { type: "mock_exam_complete" }
+  | {
+      type: "mock_exam_complete";
+      /** Frågor som fick ett svar; överhoppade räknas inte. */
+      answered: number;
+      correct: number;
+    }
   | { type: "level_test_complete" }
   | { type: "reading_done" };
 
@@ -125,18 +129,20 @@ export type GameNotification =
 
 // ---- Datum-hjälpare ---------------------------------------------------------
 
-export function dateKey(d: Date = new Date()): string {
-  const y = d.getFullYear();
-  const m = String(d.getMonth() + 1).padStart(2, "0");
-  const day = String(d.getDate()).padStart(2, "0");
-  return `${y}-${m}-${day}`;
-}
-
 export function dayIndex(d: Date = new Date()): number {
-  // Lokal midnatt — samma kalenderdag som dateKey() — så att uppdragens
+  // Lokal midnatt — samma kalenderdag som todayKey() — så att uppdragens
   // rotation följer lokal tid (inte UTC) precis som resten av datumlogiken.
   const localMidnight = new Date(d.getFullYear(), d.getMonth(), d.getDate());
   return Math.floor(localMidnight.getTime() / 86400000);
+}
+
+/**
+ * Streaken att visa. Det sparade värdet nollställs först vid nästa aktivitet,
+ * så en dag utan plugg syns bara om man jämför med den senaste aktiva dagen.
+ */
+export function visibleStreak(streak: GamificationState["streak"], now: Date = new Date()): number {
+  const yesterday = new Date(now.getFullYear(), now.getMonth(), now.getDate() - 1);
+  return streak.lastActive !== null && streak.lastActive >= todayKey(yesterday) ? streak.current : 0;
 }
 
 // ---- Default-tillstånd -------------------------------------------------------
@@ -160,7 +166,7 @@ function emptyStats(): GameStats {
 
 function emptyToday(): TodayState {
   return {
-    date: dateKey(),
+    date: todayKey(),
     questions: 0,
     correct: 0,
     flashcards: 0,
@@ -174,7 +180,7 @@ function emptyToday(): TodayState {
 
 function makeQuests(): GamificationState["quests"] {
   const items = questsForDay(dayIndex()).map((q) => ({ ...q, progress: 0, done: false }));
-  return { date: dateKey(), items, allDone: false };
+  return { date: todayKey(), items, allDone: false };
 }
 
 function defaultState(): GamificationState {
@@ -256,7 +262,7 @@ function persist() {
 }
 
 function rolloverIfNeeded(s: GamificationState): GamificationState {
-  const today = dateKey();
+  const today = todayKey();
   if (s.today.date === today && s.quests.date === today) return s;
   let next: GamificationState = {
     ...s,
@@ -283,14 +289,14 @@ function touchStreak(s: GamificationState): {
   gained: number;
   milestone: number | null;
 } {
-  const today = dateKey();
+  const today = todayKey();
   const last = s.streak.lastActive;
   if (last === today) return { state: s, gained: 0, milestone: null };
 
   // Gårdagens nyckel
   const y = new Date();
   y.setDate(y.getDate() - 1);
-  const yesterday = dateKey(y);
+  const yesterday = todayKey(y);
 
   const current = last === yesterday ? s.streak.current + 1 : 1;
   const best = Math.max(s.streak.best, current);
@@ -301,7 +307,7 @@ function touchStreak(s: GamificationState): {
   cutoff.setDate(cutoff.getDate() - 13);
   const activeDays: Record<string, true> = {};
   for (const key of Object.keys(s.activeDays)) {
-    if (key >= dateKey(cutoff)) activeDays[key] = true;
+    if (key >= todayKey(cutoff)) activeDays[key] = true;
   }
   activeDays[today] = true;
 
@@ -396,19 +402,33 @@ export const serverSnapshot: GamificationState = defaultState();
 /** Annan flik skrev till nyckeln — läs om och meddela prenumeranterna. */
 function onStorageEvent(event: StorageEvent) {
   if (event.key && event.key !== GAMIFICATION_KEY) return;
-  state = loadState();
+  state = rolloverIfNeeded(loadState());
   for (const fn of listeners) fn();
+}
+
+/** Byter till dagens uppdrag om dygnet har skiftat medan appen låg öppen. */
+export function refreshToday(): void {
+  const next = rolloverIfNeeded(state);
+  if (next === state) return;
+  state = next;
+  for (const fn of listeners) fn();
+}
+
+function onVisibilityChange() {
+  if (document.visibilityState === "visible") refreshToday();
 }
 
 export function subscribeGamification(fn: Listener): () => void {
   listeners.add(fn);
   if (typeof window !== "undefined" && listeners.size === 1) {
     window.addEventListener("storage", onStorageEvent);
+    document.addEventListener("visibilitychange", onVisibilityChange);
   }
   return () => {
     listeners.delete(fn);
     if (typeof window !== "undefined" && listeners.size === 0) {
       window.removeEventListener("storage", onStorageEvent);
+      document.removeEventListener("visibilitychange", onVisibilityChange);
     }
   };
 }
@@ -505,8 +525,18 @@ export function recordEvent(event: GameEvent): void {
       xpGain += XP_VALUES.mockExam;
       s = {
         ...s,
-        stats: { ...s.stats, mockExams: s.stats.mockExams + 1 },
-        today: { ...s.today, practice: s.today.practice + 1 },
+        stats: {
+          ...s.stats,
+          mockExams: s.stats.mockExams + 1,
+          questionsAnswered: s.stats.questionsAnswered + event.answered,
+          correctAnswers: s.stats.correctAnswers + event.correct,
+        },
+        today: {
+          ...s.today,
+          practice: s.today.practice + 1,
+          questions: s.today.questions + event.answered,
+          correct: s.today.correct + event.correct,
+        },
       };
       break;
     }

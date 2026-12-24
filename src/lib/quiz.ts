@@ -29,3 +29,12 @@ export function tallyByKind(
   }
   return map;
 }
+
+/** Som tally, men räknar bara frågor som fick ett svar. */
+export function tallyAnswered(
+  questions: readonly ChoiceQuestion[],
+  answers: Record<string, number>,
+): { answered: number; correct: number } {
+  const answered = questions.filter((q) => answers[q.id] !== undefined);
+  return { answered: answered.length, correct: tally(answered, answers).correct };
+}

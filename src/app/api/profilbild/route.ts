@@ -15,6 +15,7 @@ export const runtime = "nodejs";
 export const maxDuration = 60;
 
 const BUCKET = "avatars";
+const UNAVAILABLE = "Det går inte att byta bild just nu. Försök igen om en stund.";
 
 function json(status: number, body: Record<string, unknown>) {
   return Response.json(body, { status });
@@ -33,12 +34,15 @@ export async function POST(request: Request) {
   if (!admin) return json(503, { error: "Profilbilder är inte konfigurerade." });
 
   const since = new Date(Date.now() - 24 * 60 * 60 * 1000).toISOString();
-  const { count } = await admin
+  const { count, error: countError } = await admin
     .from("avatar_upload_attempts")
     .select("user_id", { count: "exact", head: true })
     .eq("user_id", userId)
     .gte("created_at", since);
-  if ((count ?? 0) >= AVATAR_DAILY_LIMIT) {
+  // Går räkningen inte att läsa eller spara stoppas uppladdningen: varje bild
+  // kostar ett anrop till Claude, så gränsen får inte falla bort vid ett fel.
+  if (countError || count === null) return json(503, { error: UNAVAILABLE });
+  if (count >= AVATAR_DAILY_LIMIT) {
     return json(429, { error: "Du har bytt bild många gånger i dag. Försök igen i morgon." });
   }
 
@@ -61,7 +65,8 @@ export async function POST(request: Request) {
   }
   const webp = reencoded.webp;
 
-  await admin.from("avatar_upload_attempts").insert({ user_id: userId });
+  const attempt = await admin.from("avatar_upload_attempts").insert({ user_id: userId });
+  if (attempt.error) return json(503, { error: UNAVAILABLE });
   const outcome = await moderateAvatar(webp);
   if (outcome.decision === "rejected") {
     return json(422, { status: "rejected", error: `Bilden godkändes inte: ${outcome.reason}` });

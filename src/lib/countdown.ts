@@ -1,6 +1,6 @@
 /**
- * Delade hjälpare för nedräkning i de tidsatta lägena (nivåtest, övning,
- * provpass). Ren logik utan React så att den kan återanvändas och testas.
+ * Delade hjälpare för nedräkningen i övningen och provpasset. Ren logik utan
+ * React så att den kan återanvändas och testas.
  */
 
 /** Diskret varning när så här många sekunder återstår. */

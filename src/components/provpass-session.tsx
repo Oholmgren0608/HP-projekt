@@ -26,6 +26,7 @@ import { useQuiz } from "@/lib/use-quiz";
 import { recordEvent } from "@/lib/gamification/engine";
 import { estimateNormFromPercent } from "@/lib/progress-history";
 import { formatNorm } from "@/lib/hp-scores";
+import { tallyAnswered } from "@/lib/quiz";
 import { recordQuizOutcome } from "@/lib/quiz-outcome";
 import { ExamQuiz } from "@/components/quiz/exam-quiz";
 
@@ -103,7 +104,7 @@ export function ProvpassSession({
       // för missade frågor och mot "bemästrad". Samma källa som snabbprovet.
       if (loggedRef.current || questions.length === 0) return;
       loggedRef.current = true;
-      recordEvent({ type: "mock_exam_complete" });
+      recordEvent({ type: "mock_exam_complete", ...tallyAnswered(questions, locked) });
       recordQuizOutcome({
         source: "mock",
         questions,

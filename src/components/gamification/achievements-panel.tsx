@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import { motion, useReducedMotion } from "motion/react";
 import { Check, Lock } from "lucide-react";
 import { Disclosure } from "@/components/disclosure";
-import { ACHIEVEMENTS } from "@/lib/gamification/config";
+import { visibleAchievements } from "@/lib/gamification/config";
 import { useGamification } from "@/lib/gamification/provider";
 import { cn } from "@/lib/utils";
 
@@ -15,12 +15,13 @@ export function AchievementsPanel({ className }: { className?: string }) {
   const { state, markAchievementsSeen } = useGamification();
   const [expanded, setExpanded] = useState(false);
   const reduceMotion = useReducedMotion();
+  const achievements = visibleAchievements(state.achievements);
 
   // Stängd panel animerar klart utan att någon ser markeringen; kvittera därför
   // "NY" först när panelen faktiskt är öppen och användaren hunnit se den.
   useEffect(() => {
     if (!expanded) return;
-    const unseen = ACHIEVEMENTS.filter((a) => {
+    const unseen = visibleAchievements(state.achievements).filter((a) => {
       const entry = state.achievements[a.id];
       return entry && !entry.seen;
     }).map((a) => a.id);
@@ -36,12 +37,12 @@ export function AchievementsPanel({ className }: { className?: string }) {
       className={cn("shadow-soft", className)}
       hint={
         <span className="rounded-md bg-[var(--accent-soft)] px-2.5 py-1 text-xs font-semibold text-[var(--accent-foreground)]">
-          {ACHIEVEMENTS.filter((a) => state.achievements[a.id]).length} / {ACHIEVEMENTS.length}
+          {achievements.filter((a) => state.achievements[a.id]).length} / {achievements.length}
         </span>
       }
     >
       <ul className="grid grid-cols-2 gap-2 sm:grid-cols-3">
-        {ACHIEVEMENTS.map((a, i) => {
+        {achievements.map((a, i) => {
           const unlocked = state.achievements[a.id];
           const isNew = unlocked && !unlocked.seen;
           return (

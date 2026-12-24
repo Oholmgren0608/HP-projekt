@@ -1,17 +1,17 @@
 /**
- * Provdatum och veckoplanens kalender.
+ * Provdatum och antalet veckor till provet.
  *
- * Veckoplanen räknas fram ur två datum i ScoreInput: provdatumet och
- * planens start (måndagen i veckan då planen skapades). Antalet veckor i planen
- * är antalet kalenderveckor från starten till och med provveckan, högst 16.
- * Ligger provet längre bort täcker planen de sista 16 veckorna, och den börjar
- * då en senare måndag.
+ * Veckorna räknas ur två datum i ScoreInput: provdatumet och planStart
+ * (måndagen i veckan då provdatumet sparades). Antalet är kalenderveckorna från
+ * planStart till och med provveckan, högst 16. Ligger provet längre bort är
+ * planStart en senare måndag. "Planen" i namnen nedan är den perioden, inte
+ * veckoplanen, som är borttagen.
  *
  * Alla datum är "YYYY-MM-DD" i lokal kalender. Räkningen sker i UTC på de
  * strängarna, så att sommartid aldrig flyttar en vecka.
  */
 
-/** Högsta antalet veckor i en plan (samma tak som plan-generator.ts). */
+/** Högsta antalet veckor i en plan (samma tak som i hp-scores.ts och score-profile.ts). */
 export const MAX_PLAN_WEEKS = 16;
 
 /**
@@ -42,7 +42,7 @@ function fromDay(day: number): string {
   return new Date(day * DAY_MS).toISOString().slice(0, 10);
 }
 
-/** Dagens datum i lokal kalender. */
+/** Datumet i lokal kalender, dagens om inget anges. */
 export function todayKey(now: Date = new Date()): string {
   const y = now.getFullYear();
   const m = String(now.getMonth() + 1).padStart(2, "0");
