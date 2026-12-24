@@ -1,3 +1,4 @@
+import { isDrawingTool, parseDrawing, type Drawing, type DrawingToolName } from "./drawings";
 import { INTERACTIVE_TOOLS, TOOL_NAMES, type ToolName } from "./tools";
 import type {
   ContentBlock,
@@ -19,7 +20,10 @@ export type ToolCall =
   | { id: string; name: "stall_fraga"; input: StallFragaInput }
   | { id: string; name: "ovningsfraga"; input: OvningsfragaInput }
   | { id: string; name: "lektionsplan"; input: LektionsplanInput }
-  | { id: string; name: "spara_kunskap"; input: SparaKunskapInput };
+  | { id: string; name: "spara_kunskap"; input: SparaKunskapInput }
+  | DrawingCall;
+
+export type DrawingCall = { id: string; name: DrawingToolName; input: Drawing };
 
 export type InvalidToolCall = { id: string; name: string; error: string };
 
@@ -29,7 +33,11 @@ const isStrArr = (v: unknown): v is string[] => Array.isArray(v) && v.every(isSt
 export function parseToolCall(block: Extract<ContentBlock, { type: "tool_use" }>): ToolCall | InvalidToolCall {
   const { id, name, input: i } = block;
   if (!(TOOL_NAMES as readonly string[]).includes(name)) return { id, name, error: "Okänt verktyg." };
-  switch (name as ToolName) {
+  if (isDrawingTool(name)) {
+    const drawing = parseDrawing(name, i);
+    return "error" in drawing ? { id, name, error: drawing.error } : { id, name, input: drawing };
+  }
+  switch (name as Exclude<ToolName, DrawingToolName>) {
     case "stall_fraga": {
       const ok =
         (i.syfte === "gissa" || i.syfte === "kontroll" || i.syfte === "kartlaggning") &&
@@ -75,6 +83,10 @@ export function isInvalid(call: ToolCall | InvalidToolCall): call is InvalidTool
   return "error" in call;
 }
 
+export function isDrawing(call: ToolCall): call is DrawingCall {
+  return isDrawingTool(call.name);
+}
+
 export function isInteractive(call: ToolCall): boolean {
   return (INTERACTIVE_TOOLS as readonly string[]).includes(call.name);
 }
@@ -106,6 +118,16 @@ export function toolResultMessage(calls: { id: string }[], results: PendingResul
       ...(results[c.id]?.figur ? { figur: results[c.id].figur } : {}),
     })),
   };
+}
+
+/**
+ * Elevens fria text. Väntar det senaste svaret på resultat (läraren har t.ex.
+ * visat flera bilder i rad utan fråga) skickas de i samma meddelande, annars
+ * nekar API:et samtalet.
+ */
+export function textMessage(text: string, calls: { id: string }[], results: PendingResults): LarareMessage {
+  if (calls.length === 0) return { role: "user", content: text };
+  return { role: "user", content: [...(toolResultMessage(calls, results).content as ContentBlock[]), { type: "text", text }] };
 }
 
 /** Texten i ett meddelande (för titlar och visning). */

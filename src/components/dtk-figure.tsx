@@ -10,6 +10,8 @@ import { DtkTableScroll } from "@/components/dtk-table-scroll";
  */
 
 const W = 520;
+/** Smalare ritning, så att texten blir läsbar på en mobil (Sherpans bilder). */
+const COMPACT_W = 360;
 const SERIES_COLORS = ["var(--viz-1)", "var(--viz-2)", "var(--viz-3)", "var(--viz-4)"];
 // Samma färger som Tailwind-klasser, för förklaringarnas rutor i HTML.
 const SERIES_BG = ["bg-[var(--viz-1)]", "bg-[var(--viz-2)]", "bg-[var(--viz-3)]", "bg-[var(--viz-4)]"];
@@ -35,13 +37,16 @@ function fmt(value: number, decimals = 0) {
   return `${value < 0 ? "−" : ""}${grouped}${fraction ? `,${fraction}` : ""}`;
 }
 
+/** Decimaler på axeln: 0 för hela steg, 1 för 0,5 och så vidare. */
+const stepDecimals = (step: number) => (String(step).split(".")[1] ?? "").length;
+
 function ticks(min: number, max: number, step: number) {
   const out: number[] = [];
-  for (let v = min; v <= max + 1e-9; v += step) out.push(Math.round(v * 1000) / 1000);
+  for (let v = min; v <= max + 1e-9; v += step) out.push(Number(v.toPrecision(10)));
   return out;
 }
 
-export function DtkFigure({ figure }: { figure: DtkFigureData }) {
+export function DtkFigure({ figure, compact = false }: { figure: DtkFigureData; compact?: boolean }) {
   return (
     <figure className="rounded-lg border border-[var(--line)] bg-card p-4 text-[var(--ink)] sm:p-5">
       <figcaption className="text-[15px] font-semibold leading-snug">{figure.title}</figcaption>
@@ -50,14 +55,14 @@ export function DtkFigure({ figure }: { figure: DtkFigureData }) {
       ) : null}
       <div className="mt-4 space-y-6">
         {figure.parts.map((part, i) => (
-          <Part key={i} part={part} figureTitle={figure.title} />
+          <Part key={i} part={part} figureTitle={figure.title} width={compact ? COMPACT_W : W} />
         ))}
       </div>
     </figure>
   );
 }
 
-function Part({ part, figureTitle }: { part: FigurePart; figureTitle: string }) {
+function Part({ part, figureTitle, width }: { part: FigurePart; figureTitle: string; width: number }) {
   switch (part.kind) {
     case "table":
       return (
@@ -70,7 +75,7 @@ function Part({ part, figureTitle }: { part: FigurePart; figureTitle: string }) 
       return (
         <Section title={part.title}>
           <Legend series={part.series} />
-          <VerticalChart {...part} kind={part.kind} />
+          <VerticalChart {...part} kind={part.kind} width={width} />
           <SeriesTable categories={part.categories} series={part.series} decimals={part.decimals} />
         </Section>
       );
@@ -78,17 +83,17 @@ function Part({ part, figureTitle }: { part: FigurePart; figureTitle: string }) 
       return (
         <Section title={part.title}>
           <Legend series={part.series} />
-          <HorizontalBars {...part} />
+          <HorizontalBars {...part} width={width} />
           <SeriesTable categories={part.categories} series={part.series} decimals={part.decimals} />
         </Section>
       );
     case "pie":
       return (
         <Section title={part.title}>
-          <Pie slices={part.slices} unit={part.unit} />
+          <Pie slices={part.slices} unit={part.unit} decimals={part.decimals} width={width} />
           <SrTable
             head={["Kategori", part.unit]}
-            rows={part.slices.map((slice) => [slice.name, fmt(slice.value)])}
+            rows={part.slices.map((slice) => [slice.name, fmt(slice.value, part.decimals)])}
           />
         </Section>
       );
@@ -253,6 +258,7 @@ function VerticalChart({
   series,
   axis,
   decimals,
+  width,
 }: {
   kind: "columns" | "line";
   title: string;
@@ -260,10 +266,11 @@ function VerticalChart({
   series: SeriesData[];
   axis: { min?: number; max: number; step: number };
   decimals?: number;
+  width: number;
 }) {
   const H = 230;
   const pad = { top: 18, right: 8, bottom: 26, left: 40 };
-  const plotW = W - pad.left - pad.right;
+  const plotW = width - pad.left - pad.right;
   const plotH = H - pad.top - pad.bottom;
   const min = axis.min ?? 0;
   const y = (v: number) => pad.top + ((axis.max - v) / (axis.max - min)) * plotH;
@@ -272,18 +279,18 @@ function VerticalChart({
   const base = y(Math.max(min, 0));
 
   return (
-    <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label={title} className="h-auto w-full">
+    <svg viewBox={`0 0 ${width} ${H}`} role="img" aria-label={title || "Diagram"} className="h-auto w-full">
       {ticks(min, axis.max, axis.step).map((t) => (
         <g key={t}>
           <line
             x1={pad.left}
-            x2={W - pad.right}
+            x2={width - pad.right}
             y1={y(t)}
             y2={y(t)}
             stroke={t === 0 ? "var(--line-strong)" : "var(--line)"}
           />
           <text x={pad.left - 6} y={y(t)} textAnchor="end" dominantBaseline="middle" {...axisText}>
-            {fmt(t)}
+            {fmt(t, stepDecimals(axis.step))}
           </text>
         </g>
       ))}
@@ -380,12 +387,14 @@ function HorizontalBars({
   series,
   axis,
   decimals,
+  width,
 }: {
   title: string;
   categories: string[];
   series: SeriesData[];
   axis: { max: number; step: number };
   decimals?: number;
+  width: number;
 }) {
   const barH = 14;
   const gap = 2;
@@ -393,12 +402,12 @@ function HorizontalBars({
   const rowH = series.length * barH + (series.length - 1) * gap + groupGap;
   const pad = { top: 6, right: 44, bottom: 22, left: 112 };
   const H = pad.top + categories.length * rowH - groupGap + 8 + pad.bottom;
-  const plotW = W - pad.left - pad.right;
+  const plotW = width - pad.left - pad.right;
   const x = (v: number) => pad.left + (v / axis.max) * plotW;
   const axisY = H - pad.bottom;
 
   return (
-    <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label={title} className="h-auto w-full">
+    <svg viewBox={`0 0 ${width} ${H}`} role="img" aria-label={title || "Diagram"} className="h-auto w-full">
       {ticks(0, axis.max, axis.step).map((t) => (
         <g key={t}>
           <line
@@ -409,7 +418,7 @@ function HorizontalBars({
             stroke={t === 0 ? "var(--line-strong)" : "var(--line)"}
           />
           <text x={x(t)} y={axisY + 15} textAnchor="middle" {...axisText}>
-            {fmt(t)}
+            {fmt(t, stepDecimals(axis.step))}
           </text>
         </g>
       ))}
@@ -455,11 +464,11 @@ function HorizontalBars({
 }
 
 /** Cirkeldiagram med namn och värde utanför varje sektor (ingen färgnyckel behövs). */
-function Pie({ slices, unit }: { slices: { name: string; value: number }[]; unit: string }) {
+function Pie({ slices, unit, decimals, width }: { slices: { name: string; value: number }[]; unit: string; decimals?: number; width: number }) {
   const H = 240;
-  const cx = W / 2;
+  const cx = width / 2;
   const cy = H / 2;
-  const r = 86;
+  const r = width === W ? 86 : 66;
   const total = slices.reduce((sum, s) => sum + s.value, 0);
   // Varje sektor börjar där summan av de föregående slutar (klockan 12, medurs).
   const starts = slices.map((_, i) =>
@@ -471,7 +480,7 @@ function Pie({ slices, unit }: { slices: { name: string; value: number }[]; unit
   ];
 
   return (
-    <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label={`Cirkeldiagram, ${unit}`} className="h-auto w-full max-w-md">
+    <svg viewBox={`0 0 ${width} ${H}`} role="img" aria-label={`Cirkeldiagram, ${unit}`} className="h-auto w-full max-w-md">
       {slices.map((slice, i) => {
         const start = starts[i];
         const angle = (slice.value / total) * Math.PI * 2;
@@ -485,7 +494,7 @@ function Pie({ slices, unit }: { slices: { name: string; value: number }[]; unit
         return (
           <g key={slice.name}>
             <path d={d} fill={SERIES_COLORS[i % SERIES_COLORS.length]} stroke="var(--card)" strokeWidth={2}>
-              <title>{`${slice.name}: ${fmt(slice.value)} ${unit}`}</title>
+              <title>{`${slice.name}: ${fmt(slice.value, decimals)} ${unit}`}</title>
             </path>
             <text
               x={lx}
@@ -495,7 +504,7 @@ function Pie({ slices, unit }: { slices: { name: string; value: number }[]; unit
               fontSize={12}
               fill="var(--ink)"
             >
-              {slice.name}: {fmt(slice.value)}
+              {slice.name}: {fmt(slice.value, decimals)}
             </text>
           </g>
         );
