@@ -6,7 +6,7 @@ import { useScores } from "@/components/scores-context";
 import { ProgressPanel } from "@/components/progress-panel";
 import { useHydrated } from "@/lib/use-hydrated";
 import { formatNorm } from "@/lib/hp-scores";
-import { Climber } from "@/components/fjall/climber";
+import { Goat } from "@/components/fjall/goat";
 import { HeroLandscape } from "@/components/fjall/landscape";
 import { SummitTrail } from "@/components/fjall/summit-trail";
 import { sectionShort } from "@/lib/subtests";
@@ -63,7 +63,7 @@ export function DashboardHome() {
           ) : null}
         </div>
         <HeroLandscape />
-        <Climber className="fjall-hero-climber" />
+        <Goat className="fjall-hero-goat" />
       </section>
 
       <div className="relative z-[3] mx-auto -mt-14 max-w-[1080px] space-y-5 px-4 sm:px-8 lg:space-y-6">

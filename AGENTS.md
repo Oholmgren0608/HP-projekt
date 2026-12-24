@@ -156,8 +156,9 @@ The app is moving from Lugn to **Fjäll**, a drawn mountain look with day and ni
 Lugn until it is moved.
 - The class `.fjall` in `src/app/fjall.css` swaps the theme variables for everything inside it, so shared components follow.
   Cards used in both looks have the class `kort`. Every new tone gets a light and a dark value there.
-- Drawings are in `src/components/fjall/`: `climber.tsx` (the companion: an adult mountaineer who raises the axe on a right
-  answer and looks down on a wrong one; it replaced the prototype's goat, which felt too young), `landscape.tsx` and
+- Drawings are in `src/components/fjall/`: `goat.tsx` (the companion, Oscar, 2026-12-25: a slightly cartoonish but adult mountain goat in
+  profile that lifts its head and a foreleg on a right answer and lowers its head on a wrong one; keep it grown-up, never
+  childish), `landscape.tsx` and
   `summit-trail.tsx` (the trail on the start page).
 - Fonts: Fredoka for headings and Nunito for text, both in `src/app/fonts/`. Gold marks progress along the trail.
 - Unlike Lugn it has a hero gradient, raised buttons, 22px cards and drawn colour fields. Green and red still mean **only**

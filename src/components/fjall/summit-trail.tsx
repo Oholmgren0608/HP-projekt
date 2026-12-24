@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useEffect, useRef, type ReactNode } from "react";
 import { BarChart3, BookOpen, FileText, RotateCcw, Sparkles, type LucideIcon } from "lucide-react";
-import { Climber, ClimberPortrait } from "@/components/fjall/climber";
+import { Goat, GoatPortrait } from "@/components/fjall/goat";
 import { Scene, type SceneSky } from "@/components/fjall/landscape";
 import { progressAt, trailPath, trailPoints, type Point } from "@/components/fjall/trail-geometry";
 
@@ -120,7 +120,7 @@ const STEPS: readonly Step[] = [
   {
     href: "/resultat",
     sky: "peach",
-    picture: <Climber pose="cheer" className="absolute bottom-[3%] left-1/2 h-[84%] w-auto -translate-x-1/2" />,
+    picture: <Goat pose="cheer" className="absolute bottom-[3%] left-1/2 h-[84%] w-auto -translate-x-1/2" />,
     title: "Poäng",
     text: "Fyll i dina resultat och se vilka delprov du ska lägga tiden på.",
     action: "Se dina poäng",
@@ -133,7 +133,7 @@ const WIDE = 700;
 const SAMPLES = 400;
 
 /**
- * "Vägen till toppen": appens delar längs en led. Klättraren följer med när
+ * "Vägen till toppen": appens delar längs en led. Geten följer med när
  * man skrollar, och varje nod tänds när den är passerad. Utan JavaScript, eller
  * innan leden har mätts, visas bara korten.
  */
@@ -273,7 +273,7 @@ export function SummitTrail() {
           </span>
         ))}
         <span data-marker className="fjall-marker">
-          <ClimberPortrait className="size-full" />
+          <GoatPortrait className="size-full" />
         </span>
       </div>
     </section>

@@ -85,21 +85,19 @@
   --trail-bed: rgb(255 255 255 / 0.53);
   --trail-dots: #cfc5b0;
 
-  --climber-jacket: #f2613f;
-  --climber-jacket-shade: #cf4727;
-  --climber-trousers: #34436b;
-  --climber-trousers-shade: #27345a;
-  --climber-pack: #3f7de8;
-  --climber-pack-shade: #2a5cb8;
-  --climber-boot: #4a3a35;
-  --climber-skin: #e3ab84;
-  --climber-skin-shade: #c98c66;
-  --climber-helmet: #fffaf0;
-  --climber-helmet-shade: #dcd3c2;
-  --climber-steel: #8391ad;
-  --climber-steel-shade: #5d6883;
-  --climber-stone: #8ea6c8;
-  --climber-stone-shade: #6d89b2;
+  --goat-coat: #d9c19c;
+  --goat-coat-shade: #b89a74;
+  --goat-far: #846850;
+  --goat-light: #fbf3e4;
+  --goat-sock: #6b5342;
+  --goat-hoof: #332b2c;
+  --goat-horn: #9a8468;
+  --goat-horn-shade: #6e5b46;
+  --goat-eye: #e0a030;
+  --goat-scarf: #e2583a;
+  --goat-scarf-shade: #b8402a;
+  --goat-stone: #8ea6c8;
+  --goat-stone-shade: #6d89b2;
 
   color: var(--ink);
   font-family: var(--font-fjall-body), ui-rounded, system-ui, sans-serif;
@@ -166,15 +164,16 @@
   --trail-bed: rgb(13 19 48 / 0.53);
   --trail-dots: #56648c;
 
-  --climber-trousers: #41527f;
-  --climber-trousers-shade: #2f3d66;
-  --climber-boot: #6b554c;
-  --climber-helmet: #f3ecdf;
-  --climber-helmet-shade: #c9bea9;
-  --climber-steel: #b4c0db;
-  --climber-steel-shade: #8c98b8;
-  --climber-stone: #566a97;
-  --climber-stone-shade: #40527c;
+  --goat-coat: #ccb591;
+  --goat-coat-shade: #a48a6b;
+  --goat-far: #755e4b;
+  --goat-light: #efe5d3;
+  --goat-sock: #8a7059;
+  --goat-hoof: #2a2326;
+  --goat-horn: #b39c7e;
+  --goat-horn-shade: #7f6b55;
+  --goat-stone: #566a97;
+  --goat-stone-shade: #40527c;
 }
 
 /* Värden som pekar på andra variabler räknas ut där de deklareras, så de
@@ -263,13 +262,13 @@
   height: 440px;
   overflow: visible;
 }
-.fjall-hero-climber {
+.fjall-hero-goat {
   position: absolute;
   z-index: 2;
-  right: 8px;
+  right: 2px;
   bottom: 84px;
   width: auto;
-  height: 150px;
+  height: clamp(72px, 42cqw - 62px, 118px);
   pointer-events: none;
 }
 @container fjall-hero (min-width: 760px) {
@@ -289,16 +288,21 @@
     width: 100%;
     height: clamp(520px, 74vh, 680px);
   }
-  .fjall-hero-climber {
-    right: 4px;
-    bottom: 12%;
-    height: 210px;
+  /* Här når ledens skyltar nästan fram till kanten, så geten står till vänster om berget, vänd mot det. */
+  .fjall-hero-goat {
+    right: auto;
+    left: 4cqw;
+    bottom: 13%;
+    height: 180px;
+    transform: scaleX(-1);
   }
 }
 @container fjall-hero (min-width: 1000px) {
-  .fjall-hero-climber {
-    right: clamp(10px, 3.5cqw, 70px);
-    height: clamp(250px, 46%, 320px);
+  .fjall-hero-goat {
+    right: clamp(8px, 1cqw, 24px);
+    left: auto;
+    height: clamp(160px, 30cqw - 145px, 260px);
+    transform: none;
   }
 }
 .fjall-night {

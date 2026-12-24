@@ -16,7 +16,7 @@ import { QuestionPassage } from "@/components/question-passage";
 import { ExplainFigure } from "@/lib/content/explain-figures";
 import { findQuestionById } from "@/lib/practice";
 import { QuestionSource } from "@/components/question-source";
-import { Climber } from "@/components/fjall/climber";
+import { Goat } from "@/components/fjall/goat";
 
 export function DailySrsReview() {
   const [cards, setCards] = useState<SrsCard[]>(dueCards);
@@ -92,12 +92,12 @@ export function DailySrsReview() {
     setRevealed(true);
   }
 
-  // Utan alternativ rättar användaren sig själv, och då väntar klättraren.
+  // Utan alternativ rättar användaren sig själv, och då väntar geten.
   const pose = !revealed || !hasOptions || selected === null ? "ready" : pickedCorrect ? "cheer" : "reflect";
 
   return (
     <div className="pt-10">
-      <Climber pose={pose} className="pointer-events-none relative z-[1] -mb-1.5 ml-auto mr-5 h-36 w-auto" />
+      <Goat pose={pose} className="pointer-events-none relative z-[1] -mb-1.5 ml-auto mr-5 h-36 w-auto" />
       <div className="kort p-5 sm:p-6">
         <div className="flex flex-wrap items-end justify-between gap-3">
           <div>
