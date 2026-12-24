@@ -1,12 +1,14 @@
+import { DRAWING_TOOLS } from "./drawing-tools";
+import { DRAWING_TOOL_NAMES } from "./drawings";
 import { LARARE_DELPROV } from "./types";
 
 /**
  * Lärarens verktyg. Alla körs i webbläsaren: servern skickar bara anropet
  * vidare, klienten visar ett kort eller sparar något lokalt och skickar
- * resultatet i nästa anrop. `strict` gör att indata alltid följer schemat.
+ * resultatet i nästa anrop. Bildverktygen ligger i drawing-tools.ts. `strict` gör att indata alltid följer schemat.
  */
 
-export const TOOL_NAMES = ["stall_fraga", "ovningsfraga", "lektionsplan", "spara_kunskap"] as const;
+export const TOOL_NAMES = ["stall_fraga", "ovningsfraga", "lektionsplan", "spara_kunskap", ...DRAWING_TOOL_NAMES] as const;
 export type ToolName = (typeof TOOL_NAMES)[number];
 
 /** Verktyg där läraren väntar på elevens svar innan samtalet går vidare. */
@@ -93,4 +95,5 @@ export const LARARE_TOOLS = [
       },
     },
   },
+  ...DRAWING_TOOLS,
 ] as const;

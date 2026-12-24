@@ -39,6 +39,7 @@ export type FigurePart =
       title?: string;
       slices: { name: string; value: number }[];
       unit: string;
+      decimals?: number;
     }
   | {
       kind: "map";
