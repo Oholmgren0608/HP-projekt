@@ -31,7 +31,7 @@ export function recordPracticeAnswer(question: ChoiceQuestion, answerIndex: numb
 /** Resultatet till läraren: frågan, elevens svar och bankens förklaring. */
 export function practiceResultText(
   question: ChoiceQuestion,
-  answer: { index: number | null; sakerhet: number | null },
+  answer: { index: number | null; sakerhet: number | null; tanke?: string },
 ): string {
   const letters = "ABCDEFGH";
   const lines = [
@@ -45,6 +45,7 @@ export function practiceResultText(
       ? "Eleven valde \"vet inte\"."
       : `Elevens svar: ${letters[answer.index]}. ${answer.index === question.correctIndex ? "Rätt." : `Fel. Rätt svar: ${letters[question.correctIndex]}.`}`,
     answer.sakerhet === null ? null : `Säkerhet: ${answer.sakerhet}/100`,
+    answer.tanke ? `Så tänkte eleven: ${answer.tanke}` : null,
     `Bankens förklaring: ${question.explain}`,
   ];
   return lines.filter((l): l is string => l !== null).join("\n");
@@ -53,7 +54,7 @@ export function practiceResultText(
 /** Hela svaret till läraren: texten och, om frågan har en, figuren. */
 export function practiceResult(
   question: ChoiceQuestion,
-  answer: { index: number | null; sakerhet: number | null },
+  answer: { index: number | null; sakerhet: number | null; tanke?: string },
 ): { content: string; figur?: string } {
   return {
     content: practiceResultText(question, answer),

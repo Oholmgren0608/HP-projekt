@@ -17,6 +17,8 @@ export type QuizOptionsProps = {
    */
   correctIndex?: number;
   ariaLabel?: string;
+  /** Tätare rader, och korta svar i två kolumner (Sherpans chattruta). */
+  compact?: boolean;
 };
 
 /**
@@ -32,12 +34,15 @@ export function QuizOptions({
   disabled,
   correctIndex,
   ariaLabel = "Svarsalternativ",
+  compact = false,
 }: QuizOptionsProps) {
   const isReview = correctIndex !== undefined;
+  const longest = Math.max(0, ...options.map((o) => o.length));
+  const columns = longest <= 12 ? "grid-cols-2" : longest <= 28 ? "sm:grid-cols-2" : "";
 
   return (
     <div
-      className="space-y-2.5 sm:space-y-3"
+      className={compact ? `grid gap-2 ${columns}` : "space-y-2.5 sm:space-y-3"}
       role={isReview ? "list" : "radiogroup"}
       aria-label={isReview ? undefined : ariaLabel}
     >
@@ -82,7 +87,7 @@ export function QuizOptions({
             aria-checked={active}
             disabled={disabled}
             onClick={() => onSelect?.(i)}
-            className={`flex w-full items-start gap-3 rounded-lg border px-3 py-3 text-left transition sm:px-4 ${
+            className={`flex w-full items-start gap-3 rounded-lg border px-3 text-left transition ${compact ? "min-h-11 py-2" : "py-3 sm:px-4"} ${
               active
                 ? "border-[var(--brand)] bg-[var(--accent-soft)]"
                 : "border-[var(--line-strong)] bg-[var(--paper)] hover:border-[var(--ink-soft)]"

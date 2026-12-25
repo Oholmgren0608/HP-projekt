@@ -1,7 +1,7 @@
 "use client";
 
-import { useEffect, useState } from "react";
-import { Trash2 } from "lucide-react";
+import { useEffect, useRef, useState } from "react";
+import { PanelLeft } from "lucide-react";
 import { LoginPanel } from "@/components/auth/login-panel";
 import { useScores } from "@/components/scores-context";
 import { useAuth } from "@/lib/supabase/auth-context";
@@ -11,9 +11,12 @@ import { loadSrs } from "@/lib/error-srs";
 import { buildLearnerContext } from "@/lib/larare/context";
 import { loadKnowledge } from "@/lib/larare/knowledge";
 import { deleteLesson, loadLessons, saveLesson, type Lesson } from "@/lib/larare/lessons";
-import { LARARE_DELPROV, type LarareDelprov, type LarareMode } from "@/lib/larare/types";
+import type { LarareDelprov, LarareMode } from "@/lib/larare/types";
 import { SUBTEST_BY_ID } from "@/lib/subtests";
+import { Drawer } from "./drawer";
 import { LessonView } from "./lesson-view";
+import { LessonsPanel } from "./lessons-panel";
+import { StartView } from "./start-view";
 
 function newId() {
   return `l${Date.now().toString(36)}${Math.random().toString(36).slice(2, 8)}`;
@@ -43,7 +46,18 @@ export function LarareApp() {
   const [bankReady, setBankReady] = useState(false);
   // Lektionerna ligger i webbläsaren och visas först när inloggningen är klar.
   const [lessons, setLessons] = useState<Lesson[]>(loadLessons);
+  const [now, setNow] = useState(() => Date.now());
   const [activeId, setActiveId] = useState<string | null>(null);
+  /**
+   * Lektioner som öppnats ligger kvar (dolda), så att ett svar som strömmar in
+   * och ett påbörjat utkast överlever ett byte. Ordningen är fast: flyttas en
+   * vy i sidan tappar den sin rullning.
+   */
+  const [opened, setOpened] = useState<string[]>([]);
+  const [mode, setMode] = useState<LarareMode>("lektion");
+  const [listOpen, setListOpen] = useState(false);
+  const [kvar, setKvar] = useState<number | null>(null);
+  const deleted = useRef(new Set<string>());
 
   useEffect(() => {
     let cancelled = false;
@@ -77,17 +91,33 @@ export function LarareApp() {
     );
   }
 
-  const active = lessons.find((l) => l.id === activeId) ?? null;
+  function open(id: string) {
+    setOpened((ids) => (ids.includes(id) ? ids : [...ids, id]));
+    setActiveId(id);
+    setListOpen(false);
+    setNow(Date.now());
+  }
 
-  if (active) {
-    return (
-      <LessonView
-        key={active.id}
-        lesson={active}
-        onChange={(next) => setLessons(saveLesson(next))}
-        onBack={() => setActiveId(null)}
-      />
-    );
+  function change(next: Lesson) {
+    // Ett svar kan komma efter att lektionen togs bort; spara den inte igen.
+    if (deleted.current.has(next.id)) return;
+    setLessons(saveLesson(next));
+    setNow(Date.now());
+  }
+
+  function remove(id: string) {
+    const title = lessons.find((l) => l.id === id)?.title ?? "lektionen";
+    if (!window.confirm(`Ta bort "${title}"? Det går inte att ångra.`)) return;
+    deleted.current.add(id);
+    setLessons(deleteLesson(id));
+    setOpened((ids) => ids.filter((i) => i !== id));
+    if (activeId === id) setActiveId(null);
+  }
+
+  function startNew(nextMode: LarareMode) {
+    setMode(nextMode);
+    setActiveId(null);
+    setListOpen(false);
   }
 
   function start(mode: LarareMode, delprov: LarareDelprov | null, topic: string) {
@@ -113,131 +143,56 @@ export function LarareApp() {
       createdAt: at,
       updatedAt: at,
     };
-    setLessons(saveLesson(lesson));
-    setActiveId(lesson.id);
+    change(lesson);
+    open(lesson.id);
   }
 
-  return (
-    <div className="space-y-8 sm:space-y-10">
-      <div>
-        <h1 className="font-[family-name:var(--font-display)] font-semibold text-3xl tracking-tight text-[var(--ink)] sm:text-4xl">
-          Sherpan
-        </h1>
-        <p className="mt-2 max-w-2xl text-[var(--ink-muted)]">
-          Din AI-lärare börjar med att ta reda på vad du redan kan. Sedan går ni igenom ett steg i taget, med en
-          fråga före och efter varje steg. Det Sherpan lär sig om dig sparas till nästa gång.
-        </p>
-      </div>
-
-      <StartPanel disabled={!bankReady} onStart={start} />
-
-      {lessons.length > 0 ? (
-        <section>
-          <h2 className="font-[family-name:var(--font-display)] font-semibold text-lg text-[var(--ink)]">
-            Tidigare lektioner
-          </h2>
-          <ul className="mt-3 divide-y divide-[var(--line)] rounded-[10px] border border-[var(--line)] bg-card">
-            {lessons.map((l) => (
-              <li key={l.id} className="flex items-center gap-2 px-2">
-                <button
-                  type="button"
-                  onClick={() => setActiveId(l.id)}
-                  className="flex min-h-12 flex-1 flex-col items-start justify-center px-2 py-2 text-left"
-                >
-                  <span className="font-medium text-[var(--ink)]">{l.title}</span>
-                  <span className="text-xs text-[var(--ink-muted)]">
-                    {l.mode === "ovning" ? "Övning" : "Lektion"} ·{" "}
-                    {new Date(l.updatedAt).toLocaleDateString("sv-SE", { day: "numeric", month: "short" })}
-                  </span>
-                </button>
-                <button
-                  type="button"
-                  onClick={() => setLessons(deleteLesson(l.id))}
-                  aria-label={`Ta bort ${l.title}`}
-                  className="inline-flex size-11 items-center justify-center rounded-md text-[var(--ink-muted)] hover:bg-[var(--mist)] hover:text-[var(--ink)]"
-                >
-                  <Trash2 className="size-4" aria-hidden />
-                </button>
-              </li>
-            ))}
-          </ul>
-        </section>
-      ) : null}
-    </div>
+  const panel = (
+    <LessonsPanel lessons={lessons} activeId={activeId} now={now} onNew={startNew} onOpen={open} onDelete={remove} />
   );
-}
-
-function StartPanel({
-  disabled,
-  onStart,
-}: {
-  disabled: boolean;
-  onStart: (mode: LarareMode, delprov: LarareDelprov | null, topic: string) => void;
-}) {
-  const [mode, setMode] = useState<LarareMode>("lektion");
-  const [delprov, setDelprov] = useState<LarareDelprov | null>(null);
-  const [topic, setTopic] = useState("");
-
-  const chip = (selected: boolean) =>
-    `inline-flex min-h-10 items-center rounded-md border px-3 text-sm font-medium transition-colors ${
-      selected
-        ? "border-[var(--brand)] bg-[var(--accent-soft)] text-[var(--brand)]"
-        : "border-[var(--line-strong)] text-[var(--ink)] hover:bg-[var(--mist)]"
-    }`;
+  const listButton = (
+    <button
+      type="button"
+      onClick={() => setListOpen(true)}
+      aria-label="Visa lektioner"
+      className="inline-flex size-11 shrink-0 items-center justify-center rounded-md text-[var(--ink-muted)] hover:bg-[var(--mist)] hover:text-[var(--ink)] lg:hidden"
+    >
+      <PanelLeft className="size-5" aria-hidden />
+    </button>
+  );
 
   return (
-    <section className="rounded-[10px] border border-[var(--line)] bg-card p-5 sm:p-6">
-      <h2 className="font-[family-name:var(--font-display)] font-semibold text-lg text-[var(--ink)]">Ny lektion</h2>
+    <div className="flex h-full min-h-0">
+      <aside aria-label="Lektioner" className="hidden w-64 shrink-0 border-r border-[var(--line)] lg:block">
+        {panel}
+      </aside>
+      <Drawer open={listOpen} onClose={() => setListOpen(false)} side="left" label="Lektioner">
+        {panel}
+      </Drawer>
 
-      <fieldset className="mt-4">
-        <legend className="text-sm font-medium text-[var(--ink-muted)]">Vad vill du göra?</legend>
-        <div className="mt-2 flex flex-wrap gap-2">
-          <button type="button" className={chip(mode === "lektion")} aria-pressed={mode === "lektion"} onClick={() => setMode("lektion")}>
-            Lära mig något
-          </button>
-          <button type="button" className={chip(mode === "ovning")} aria-pressed={mode === "ovning"} onClick={() => setMode("ovning")}>
-            Öva på uppgifter
-          </button>
-        </div>
-      </fieldset>
-
-      <fieldset className="mt-4">
-        <legend className="text-sm font-medium text-[var(--ink-muted)]">Delprov (valfritt)</legend>
-        <div className="mt-2 flex flex-wrap gap-2">
-          {LARARE_DELPROV.map((id) => (
-            <button
+      <div className="flex min-w-0 flex-1 flex-col">
+        {opened.map((id) => {
+          const lesson = lessons.find((l) => l.id === id);
+          return lesson ? (
+            <LessonView
               key={id}
-              type="button"
-              className={chip(delprov === id)}
-              aria-pressed={delprov === id}
-              onClick={() => setDelprov(delprov === id ? null : id)}
-            >
-              {SUBTEST_BY_ID[id].short}
-            </button>
-          ))}
-        </div>
-      </fieldset>
-
-      <label htmlFor="larare-topic" className="mt-4 block text-sm font-medium text-[var(--ink-muted)]">
-        {mode === "lektion" ? "Vad vill du lära dig? (valfritt)" : "Något särskilt? (valfritt)"}
-      </label>
-      <textarea
-        id="larare-topic"
-        value={topic}
-        onChange={(e) => setTopic(e.target.value.slice(0, 500))}
-        rows={2}
-        placeholder={mode === "lektion" ? "Till exempel: hur man snabbt avgör NOG-uppgifter" : "Till exempel: bara procentuppgifter"}
-        className="mt-2 w-full rounded-lg border border-[var(--line-strong)] bg-card px-3 py-2.5 text-[var(--ink)] outline-none focus:ring-2 focus:ring-[var(--ring)]"
-      />
-
-      <button
-        type="button"
-        disabled={disabled}
-        onClick={() => onStart(mode, delprov, topic.trim())}
-        className="mt-4 inline-flex min-h-11 items-center rounded-md bg-[var(--brand)] px-6 text-sm font-medium text-primary-foreground transition-colors hover:bg-[var(--brand-deep)] disabled:opacity-50"
-      >
-        {disabled ? "Laddar frågebanken …" : "Starta"}
-      </button>
-    </section>
+              lesson={lesson}
+              visible={id === activeId}
+              bankReady={bankReady}
+              onChange={change}
+              kvar={kvar}
+              onKvar={setKvar}
+              listButton={listButton}
+            />
+          ) : null;
+        })}
+        {activeId === null ? (
+          <>
+            <div className="px-2 pt-1 lg:hidden">{listButton}</div>
+            <StartView mode={mode} onMode={setMode} ready={bankReady} onStart={start} />
+          </>
+        ) : null}
+      </div>
+    </div>
   );
 }
