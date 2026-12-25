@@ -26,6 +26,9 @@ export type Lesson = {
   updatedAt: string;
 };
 
+/** Högsta längd på ett svar eller en tanke i frågerutan. */
+export const MAX_THOUGHT_CHARS = 2000;
+
 export type CardAnswer = {
   /** Valt alternativ vid flerval, annars null. */
   index: number | null;
@@ -33,6 +36,8 @@ export type CardAnswer = {
   text: string;
   /** 0–100, eller null för "vet inte". */
   sakerhet: number | null;
+  /** Hur eleven tänkte, om hen skrev det bredvid sitt svar. */
+  tanke?: string;
 };
 
 function isLesson(v: unknown): v is Lesson {
