@@ -9,9 +9,16 @@ import { Composer } from "./composer";
 const MODES: { id: LarareMode; label: string }[] = [
   { id: "lektion", label: "Lära" },
   { id: "ovning", label: "Öva" },
+  { id: "planering", label: "Planera" },
 ];
 
-/** Ny lektion: en chattruta med Lära/Öva och delprov under. */
+const TEXTS: Record<LarareMode, { title: string; example: string }> = {
+  lektion: { title: "Vad vill du lära dig?", example: "Till exempel: räta linjens ekvation" },
+  ovning: { title: "Vad vill du öva på?", example: "Till exempel: bara procentuppgifter" },
+  planering: { title: "Hur vill du plugga?", example: "Till exempel: tre dagar i veckan, 45 minuter" },
+};
+
+/** Ny lektion: en chattruta med Lära/Öva/Planera och delprov under. */
 export function StartView({
   mode,
   onMode,
@@ -31,25 +38,26 @@ export function StartView({
     <div className="flex min-h-0 flex-1 flex-col px-4 pb-4 sm:px-6">
       <div className="mx-auto flex min-h-0 w-full max-w-[46rem] flex-1 flex-col justify-center overflow-y-auto py-6 text-center">
         <h1 className="font-[family-name:var(--font-display)] text-3xl font-semibold tracking-tight text-[var(--ink)] sm:text-4xl">
-          {mode === "lektion" ? "Vad vill du lära dig?" : "Vad vill du öva på?"}
+          {TEXTS[mode].title}
         </h1>
         <p className="mx-auto mt-3 max-w-md text-[var(--ink-soft)]">
-          Sherpan är din AI-lärare. Den tar först reda på vad du redan kan och går sedan ett steg i taget. Skriv vad du
-          vill, eller skicka tomt så föreslår Sherpan något.
+          {mode === "planering"
+            ? "Sherpan, din AI-lärare, gör en studieplan utifrån dina resultat och den tid du har. Du godkänner planen innan den sparas."
+            : "Sherpan är din AI-lärare. Den tar först reda på vad du redan kan och går sedan ett steg i taget. Skriv vad du vill, eller skicka tomt så föreslår Sherpan något."}
         </p>
       </div>
       <div className="mx-auto w-full max-w-[46rem]">
         <Composer
           value={topic}
           onChange={setTopic}
-          onSend={() => onStart(mode, delprov, topic.trim())}
+          onSend={() => onStart(mode, mode === "planering" ? null : delprov, topic.trim())}
           canSend={ready}
-          label={mode === "lektion" ? "Till exempel: räta linjens ekvation" : "Till exempel: bara procentuppgifter"}
+          label={TEXTS[mode].example}
           sendLabel={ready ? "Starta" : "Laddar frågebanken"}
           maxLength={500}
         >
           <div className="mt-2 flex flex-wrap items-center gap-2 border-t border-[var(--line)] pt-2">
-            <div role="group" aria-label="Lära eller öva" className="flex rounded-md border border-[var(--line-strong)] p-0.5">
+            <div role="group" aria-label="Lära, öva eller planera" className="flex rounded-md border border-[var(--line-strong)] p-0.5">
               {MODES.map((m) => (
                 <button
                   key={m.id}
@@ -65,7 +73,7 @@ export function StartView({
                 </button>
               ))}
             </div>
-            <div role="group" aria-label="Delprov (valfritt)" className="flex flex-wrap gap-1">
+            <div role="group" aria-label="Delprov (valfritt)" className={cn("flex-wrap gap-1", mode === "planering" ? "hidden" : "flex")}>
               {LARARE_DELPROV.map((id) => (
                 <button
                   key={id}

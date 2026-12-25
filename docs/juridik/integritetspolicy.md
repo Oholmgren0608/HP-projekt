@@ -27,7 +27,7 @@ För att visa sidan måste vår webbhotelltjänst ta emot din IP-adress och tekn
 | Kontouppgifter | E-postadress, lösenord (lagras krypterat som hash), namn och eventuell profilbild från Google om du loggar in med Google, när kontot skapades | För att du ska kunna logga in | Avtal: för att tillhandahålla tjänsten du har bett om |
 | Profil | Användarnamn, visningsnamn | Visas i dueller, Alla mot alla, topplistor och forumet | Avtal |
 | Studiedata | Övningsresultat, provresultat, historik, repetitionskort, vilka frågor du har sett, XP och streak | Så att dina framsteg följer med mellan enheter | Avtal |
-| Sherpan (AI-läraren) | Det du skriver till Sherpan och dina svar på Sherpans frågor. Med varje meddelande skickas också ett underlag: dina inmatade HP-resultat, andel rätt per delprov, antal repetitionskort och Sherpans kunskapskarta (vad Sherpan har sett att du kan eller missförstår). Kunskapskartan sparas med ditt konto; lektionerna sparas bara i din webbläsare. Vi räknar också hur många svar du har fått per dag. | För att Sherpan ska kunna undervisa utifrån vad du redan kan, och för att hålla ett dagligt tak | Avtal |
+| Sherpan (AI-läraren) | Det du skriver till Sherpan och dina svar på Sherpans frågor. Med varje meddelande skickas också ett underlag: dina inmatade HP-resultat, andel rätt per delprov, antal repetitionskort, Sherpans kunskapskarta (vad Sherpan har sett att du kan eller missförstår) och din studieplan om du har en (mål, provdatum, dagar du kan plugga och pass). Kunskapskartan och studieplanen sparas med ditt konto; lektionerna sparas bara i din webbläsare. Vi räknar också hur många svar du har fått per dag. | För att Sherpan ska kunna undervisa utifrån vad du redan kan, och för att hålla ett dagligt tak | Avtal |
 | Dueller, Alla mot alla och topplista | Matcher och spel, svar, tider, poäng, ELO-poäng, vinster och förluster, vilka tävlingsfrågor du har fått, betyg och anmälningar efter en duell | För att dueller, Alla mot alla och topplistor ska fungera, för att inte ge dig samma frågor igen och för att stoppa fusk | Avtal; berättigat intresse (fusk och missbruk) |
 | Profilbild | Bilden du laddar upp (förminskad till 256×256 pixlar, utan metadata som plats), om den godkändes, rapporter från andra och teamets beslut | Visas för andra i menyn, forumet, dueller och Alla mot alla; kontrolleras så att olämpliga bilder inte syns | Avtal; berättigat intresse (skydda användare, särskilt minderåriga) |
 | Forum | Inlägg, röster, anmälningar, rykte | För att forumet ska fungera och kunna modereras | Avtal; berättigat intresse (moderering) |
@@ -79,7 +79,7 @@ Ditt konto-id och din e-postadress visas aldrig.
 
 | Uppgifter | Hur länge |
 |---|---|
-| Konto, profil, studiedata, Sherpans kunskapskarta och dagliga räkning, dueller, Alla mot alla och topplistor | Så länge du har kontot. Raderas när du tar bort kontot. |
+| Konto, profil, studiedata, Sherpans kunskapskarta, studieplanen och Sherpans dagliga räkning, dueller, Alla mot alla och topplistor | Så länge du har kontot. Raderas när du tar bort kontot. |
 | Profilbild | Tills du byter eller tar bort bilden eller kontot. En bild som teamet underkänner raderas direkt. Rapporter om en bild sparas tills teamet har granskat den. |
 | Foruminlägg | Tills du tar bort inlägget eller kontot. När kontot tas bort raderas texten och inlägget visas som "Raderat konto", så att andras svar i tråden finns kvar. |
 | Underlag i expertansökan | Högst 90 dagar, högst 30 dagar efter beslut, och direkt om du drar tillbaka ansökan |

@@ -33,8 +33,16 @@ En bild som Sherpan visar i en lektion: geometrisk figur, koordinatsystem, talli
 _Undvik_: AI-genererad bild, illustration
 
 **Sherpan**:
-Appens AI-lärare (hette "AI-läraren" till 2026-12-25; koden och adressen säger fortfarande `larare`), en lärare byggd på Claude Haiku 5.5 på `/larare`. I en lektion kartlägger den först vad eleven kan, gör sedan en plan och undervisar ett steg i taget med en gissa-först-fråga före och en kontrollfråga efter varje steg. I en övning ger den uppgifter ur frågebanken med ledtrådar i steg, och den ser frågornas figurer. Kräver konto och har ett dagligt tak. (Veckoplanen och nivåtestet togs bort 2026-12-19.)
+Appens AI-lärare (hette "AI-läraren" till 2026-12-25; koden och adressen säger fortfarande `larare`), en lärare byggd på Claude Haiku 5.5 på `/larare`. I en lektion kartlägger den först vad eleven kan, gör sedan en plan och undervisar ett steg i taget med en gissa-först-fråga före och en kontrollfråga efter varje steg. I en övning ger den uppgifter ur frågebanken med ledtrådar i steg, och den ser frågornas figurer. Kräver konto och har ett dagligt tak. I läget Planera föreslår den en studieplan. (Den gamla veckoplanen och nivåtestet togs bort 2026-12-19.)
 _Avoid_: Chattbot, AI-assistent, "en sherpa" om en person
+
+**Studieplan**:
+Elevens plan som Sherpan föreslår och eleven godkänner: pass de närmaste två veckorna och grova drag fram till provet. Visas under "Min plan". Missade pass flyttas fram. Synkas med kontot.
+_Avoid_: Veckoplan (den borttagna funktionen), lektionsplan (stegen i en enskild lektion)
+
+**Pass** (i studieplanen):
+En lektion eller övning med dag, delprov och längd. Bockas av när arbetet är gjort.
+_Avoid_: Uppgift, task
 
 **Kunskapskarta**:
 Det Sherpan har sett om elevens förståelse, ett sant påstående per rad med status (sitter, osäker eller missuppfattning). Sherpan läser den i början av varje lektion. Synkas med kontot.

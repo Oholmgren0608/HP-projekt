@@ -128,7 +128,7 @@ export default function IntegritetspolicyPage() {
             {
               title: "Sherpan (AI-läraren)",
               fields: [
-                ["Exempel", "Det du skriver till Sherpan och dina svar på Sherpans frågor. Med varje meddelande skickas också ett underlag: dina inmatade HP-resultat, andel rätt per delprov, antal repetitionskort och Sherpans kunskapskarta (vad Sherpan har sett att du kan eller missförstår). Kunskapskartan sparas med ditt konto; lektionerna sparas bara i din webbläsare. Vi räknar också hur många svar du har fått per dag."],
+                ["Exempel", "Det du skriver till Sherpan och dina svar på Sherpans frågor. Med varje meddelande skickas också ett underlag: dina inmatade HP-resultat, andel rätt per delprov, antal repetitionskort, Sherpans kunskapskarta (vad Sherpan har sett att du kan eller missförstår) och din studieplan om du har en (mål, provdatum, dagar du kan plugga och pass). Kunskapskartan och studieplanen sparas med ditt konto; lektionerna sparas bara i din webbläsare. Vi räknar också hur många svar du har fått per dag."],
                 ["Varför", "För att Sherpan ska kunna undervisa utifrån vad du redan kan, och för att hålla ett dagligt tak"],
                 ["Rättslig grund", "Avtal"],
               ],
@@ -241,7 +241,7 @@ export default function IntegritetspolicyPage() {
         <Rows
           rows={[
             {
-              title: "Konto, profil, studiedata, Sherpans kunskapskarta och dagliga räkning, dueller, Alla mot alla och topplistor",
+              title: "Konto, profil, studiedata, Sherpans kunskapskarta, studieplanen och Sherpans dagliga räkning, dueller, Alla mot alla och topplistor",
               fields: [["Hur länge", "Så länge du har kontot. Raderas när du tar bort kontot."]],
             },
             {

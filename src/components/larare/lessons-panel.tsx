@@ -1,7 +1,7 @@
 "use client";
 
 import { useId, useState } from "react";
-import { Plus, Search, Target, Trash2 } from "lucide-react";
+import { CalendarDays, Plus, Search, Target, Trash2 } from "lucide-react";
 import { filterLessons, lessonAge, openQuestions, type LessonFilter } from "@/lib/larare/lesson-list";
 import type { Lesson } from "@/lib/larare/lessons";
 import type { LarareMode } from "@/lib/larare/types";
@@ -19,6 +19,8 @@ export function LessonsPanel({
   activeId,
   now,
   onNew,
+  planOpen,
+  onPlan,
   onOpen,
   onDelete,
 }: {
@@ -26,6 +28,9 @@ export function LessonsPanel({
   activeId: string | null;
   now: number;
   onNew: (mode: LarareMode) => void;
+  /** "Min plan" visas just nu. */
+  planOpen: boolean;
+  onPlan: () => void;
   onOpen: (id: string) => void;
   onDelete: (id: string) => void;
 }) {
@@ -47,6 +52,15 @@ export function LessonsPanel({
           <button type="button" className={newClass} onClick={() => onNew("ovning")}>
             <Target className="size-4 text-[var(--brand)]" aria-hidden />
             Ny övning
+          </button>
+          <button
+            type="button"
+            aria-current={planOpen ? "true" : undefined}
+            className={cn(newClass, planOpen && "bg-[var(--accent-soft)]")}
+            onClick={onPlan}
+          >
+            <CalendarDays className="size-4 text-[var(--brand)]" aria-hidden />
+            Min plan
           </button>
         </div>
         <div className="relative">

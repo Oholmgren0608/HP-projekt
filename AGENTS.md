@@ -20,7 +20,8 @@ Read this before every task. If anything here conflicts with a task request, STO
    require login unless the task explicitly says so. Practice, results and the per-delprov priorities stay open. Exceptions:
    the multiplayer mode "Alla mot alla" requires an account and a connection (Oscar, 2026-11-07, `docs/alla-mot-alla/spec.md`),
    and the AI-lärare at `/larare` requires an account (Oscar, 2026-12-19). The lärare's gate and its daily cap are checked on
-   the server (`api/larare`, migration 0044), not only in the UI. The veckoplan and the nivåtest were removed on 2026-12-19.
+   the server (`api/larare`, migration 0044), not only in the UI. The old veckoplan and the nivåtest were removed on 2026-12-19;
+   Sherpan's studieplan replaces the veckoplan (Oscar, 2026-12-25).
 6. **Don't change database security silently.** Any change to RLS policies, roles or storage rules goes in a migration,
    gets called out in your summary, and gets a test.
 7. **Every audit-logged action stays audit-logged.** Admin and review actions write to the audit log.
@@ -104,6 +105,9 @@ If a task seems to need one of these, stop and ask.
   Its page is a full-height chat laid out like LearnHarness (Oscar, 2026-12-25; our own code and HP Topp's colours, nothing copied):
   lesson list on the left, plan on the right, and the open question answered in the chat box (`question-dock.tsx`). `AppShell` drops the
   footer and backdrop there when logged in, and opened lessons stay mounted so a running answer survives switching.
+  The mode Planera makes a studieplan (tool `studieplan`): two weeks of passes from the student's results, saved only when the student
+  approves it. The rules (missed passes move forward, when to suggest a review, sync merge) are pure functions in `plan.ts`; storage is in
+  `plan-store.ts` (key `hp-lift-larare-plan-v1`, synced). Sherpan never changes a saved plan without the student's yes.
   `/alla-mot-alla` is the multiplayer game (migration 0038, `ama_*` RPCs; the server owns timing and scoring),
   `/review` is where questions are spot-checked and published (and moved between practice and the game pool), `/studiehjalp` is the staff-only pilot, and
   `api/cron/studiehjalp-purge` is its cleanup job (a Cron Trigger in `cloudflare.config.ts`). `api/profilbild` uploads profile pictures

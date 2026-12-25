@@ -6,16 +6,20 @@ import { LoginPanel } from "@/components/auth/login-panel";
 import { useScores } from "@/components/scores-context";
 import { useAuth } from "@/lib/supabase/auth-context";
 import { loadQuestions } from "@/lib/content/questions-provider";
+import { todayKey } from "@/lib/exam-date";
 import { loadHistory } from "@/lib/progress-history";
 import { loadSrs } from "@/lib/error-srs";
 import { buildLearnerContext } from "@/lib/larare/context";
 import { loadKnowledge } from "@/lib/larare/knowledge";
 import { deleteLesson, loadLessons, saveLesson, type Lesson } from "@/lib/larare/lessons";
-import type { LarareDelprov, LarareMode } from "@/lib/larare/types";
+import { calendarText, createPlan, keepPlan, lessonFinishesPass, setPass, summarizePlan, type PlanPass } from "@/lib/larare/plan";
+import { loadPlan, planBasis, savePlan, updatePlan } from "@/lib/larare/plan-store";
+import type { LarareDelprov, LarareMode, StudieplanInput } from "@/lib/larare/types";
 import { SUBTEST_BY_ID } from "@/lib/subtests";
 import { Drawer } from "./drawer";
 import { LessonView } from "./lesson-view";
 import { LessonsPanel } from "./lessons-panel";
+import { PlanView } from "./plan-view";
 import { StartView } from "./start-view";
 
 function newId() {
@@ -23,6 +27,7 @@ function newId() {
 }
 
 function firstMessage(mode: LarareMode, delprov: LarareDelprov | null, topic: string): string {
+  if (mode === "planering") return `Gör en studieplan åt mig.${topic ? ` ${topic}` : ""}`;
   if (mode === "ovning") {
     return delprov
       ? `Jag vill öva på ${delprov}.${topic ? ` ${topic}` : ""}`
@@ -35,6 +40,7 @@ function firstMessage(mode: LarareMode, delprov: LarareDelprov | null, topic: st
 }
 
 function lessonTitle(mode: LarareMode, delprov: LarareDelprov | null, topic: string): string {
+  if (mode === "planering") return "Studieplan";
   if (topic) return topic.length > 60 ? `${topic.slice(0, 57)}…` : topic;
   if (mode === "ovning") return delprov ? `Övning: ${SUBTEST_BY_ID[delprov].short}` : "Övning";
   return delprov ? `Lektion: ${SUBTEST_BY_ID[delprov].short}` : "Lektion";
@@ -42,7 +48,7 @@ function lessonTitle(mode: LarareMode, delprov: LarareDelprov | null, topic: str
 
 export function LarareApp() {
   const { user, loading } = useAuth();
-  const { profile } = useScores();
+  const { profile, scores } = useScores();
   const [bankReady, setBankReady] = useState(false);
   // Lektionerna ligger i webbläsaren och visas först när inloggningen är klar.
   const [lessons, setLessons] = useState<Lesson[]>(loadLessons);
@@ -55,6 +61,8 @@ export function LarareApp() {
    */
   const [opened, setOpened] = useState<string[]>([]);
   const [mode, setMode] = useState<LarareMode>("lektion");
+  const [plan, setPlan] = useState(loadPlan);
+  const [planOpen, setPlanOpen] = useState(false);
   const [listOpen, setListOpen] = useState(false);
   const [kvar, setKvar] = useState<number | null>(null);
   const deleted = useRef(new Set<string>());
@@ -94,6 +102,7 @@ export function LarareApp() {
   function open(id: string) {
     setOpened((ids) => (ids.includes(id) ? ids : [...ids, id]));
     setActiveId(id);
+    setPlanOpen(false);
     setListOpen(false);
     setNow(Date.now());
   }
@@ -101,7 +110,13 @@ export function LarareApp() {
   function change(next: Lesson) {
     // Ett svar kan komma efter att lektionen togs bort; spara den inte igen.
     if (deleted.current.has(next.id)) return;
+    // Läs lagringen, inte tillståndet: ett svar kan ha strömmat länge.
+    const before = loadLessons().find((l) => l.id === next.id);
     setLessons(saveLesson(next));
+    const pass = next.passId ? loadPlan()?.pass.find((p) => p.id === next.passId) : undefined;
+    if (pass && !pass.klar && lessonFinishesPass(next, pass) && !lessonFinishesPass(before, pass)) {
+      setPlan(updatePlan((p) => setPass(p, pass.id, { klar: todayKey() }, new Date().toISOString())));
+    }
     setNow(Date.now());
   }
 
@@ -114,13 +129,60 @@ export function LarareApp() {
     if (activeId === id) setActiveId(null);
   }
 
+  function openPlan() {
+    setPlan(loadPlan());
+    setActiveId(null);
+    setPlanOpen(true);
+    setListOpen(false);
+    setNow(Date.now());
+  }
+
+  function approvePlan(input: StudieplanInput) {
+    const at = new Date();
+    setPlan(
+      savePlan(
+        createPlan(input, loadPlan(), planBasis(profile, loadHistory()), { id: newId(), today: todayKey(at), now: at.toISOString() }),
+      ),
+    );
+  }
+
+  function adjustPlan(reason?: string) {
+    if (!plan) {
+      startNew("planering");
+      return;
+    }
+    start("planering", null, "", {
+      message: reason ? `${reason} Se över min studieplan och föreslå vad som bör ändras.` : "Jag vill ändra min studieplan. Fråga mig vad som ska ändras.",
+    });
+  }
+
+  function startPass(pass: PlanPass) {
+    if (pass.lektionId && lessons.some((l) => l.id === pass.lektionId)) {
+      open(pass.lektionId);
+      return;
+    }
+    const id = start(pass.typ, pass.delprov, pass.titel, { title: pass.titel, passId: pass.id });
+    setPlan(updatePlan((p) => setPass(p, pass.id, { lektionId: id }, new Date().toISOString())));
+  }
+
+  function togglePass(pass: PlanPass) {
+    setPlan(updatePlan((p) => setPass(p, pass.id, { klar: pass.klar ? null : todayKey() }, new Date().toISOString())));
+  }
+
   function startNew(nextMode: LarareMode) {
     setMode(nextMode);
     setActiveId(null);
+    setPlanOpen(false);
     setListOpen(false);
   }
 
-  function start(mode: LarareMode, delprov: LarareDelprov | null, topic: string) {
+  function start(
+    mode: LarareMode,
+    delprov: LarareDelprov | null,
+    topic: string,
+    extra: { title?: string; message?: string; passId?: string } = {},
+  ): string {
+    const saved = loadPlan();
     const context = buildLearnerContext({
       profile,
       history: loadHistory(),
@@ -128,15 +190,18 @@ export function LarareApp() {
       knowledge: loadKnowledge(),
       focus: delprov,
       topic,
+      plan: saved && summarizePlan(saved),
+      calendar: mode === "planering" ? calendarText(todayKey(), scores?.examDate ?? null) : undefined,
     });
     const at = new Date().toISOString();
     const lesson: Lesson = {
       id: newId(),
       mode,
-      title: lessonTitle(mode, delprov, topic),
+      title: extra.title ?? lessonTitle(mode, delprov, topic),
       context,
-      messages: [{ role: "user", content: firstMessage(mode, delprov, topic) }],
+      messages: [{ role: "user", content: extra.message ?? firstMessage(mode, delprov, topic) }],
       plan: null,
+      ...(extra.passId ? { passId: extra.passId } : {}),
       answers: {},
       picked: {},
       pending: {},
@@ -145,10 +210,20 @@ export function LarareApp() {
     };
     change(lesson);
     open(lesson.id);
+    return lesson.id;
   }
 
   const panel = (
-    <LessonsPanel lessons={lessons} activeId={activeId} now={now} onNew={startNew} onOpen={open} onDelete={remove} />
+    <LessonsPanel
+      lessons={lessons}
+      activeId={activeId}
+      now={now}
+      onNew={startNew}
+      planOpen={activeId === null && planOpen}
+      onPlan={openPlan}
+      onOpen={open}
+      onDelete={remove}
+    />
   );
   const listButton = (
     <button
@@ -183,10 +258,27 @@ export function LarareApp() {
               kvar={kvar}
               onKvar={setKvar}
               listButton={listButton}
+              hasPlan={plan !== null}
+              onSavePlan={approvePlan}
+              onOpenPlan={openPlan}
             />
           ) : null;
         })}
-        {activeId === null ? (
+        {activeId === null && planOpen ? (
+          <PlanView
+            plan={plan}
+            basis={planBasis(profile, loadHistory())}
+            today={todayKey(new Date(now))}
+            ready={bankReady}
+            listButton={listButton}
+            onAdjust={adjustPlan}
+            onKeep={() => setPlan(updatePlan((p) => keepPlan(p, planBasis(profile, loadHistory()), todayKey(), new Date().toISOString())))}
+            onStart={startPass}
+            onToggle={togglePass}
+            canResume={(p) => Boolean(p.lektionId && lessons.some((l) => l.id === p.lektionId))}
+          />
+        ) : null}
+        {activeId === null && !planOpen ? (
           <>
             <div className="px-2 pt-1 lg:hidden">{listButton}</div>
             <StartView mode={mode} onMode={setMode} ready={bankReady} onStart={start} />
