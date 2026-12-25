@@ -1,4 +1,4 @@
-import { createElement, type ComponentProps } from "react";
+import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import { describe, expect, it } from "vitest";
 import { LessonsPanel } from "@/components/larare/lessons-panel";
@@ -97,7 +97,7 @@ describe("svaret från frågerutan", () => {
       passage: "Text",
     } as unknown as ChoiceQuestion;
     const card = renderToStaticMarkup(createElement(PracticeCard, { question, anledning: "", answer: undefined }));
-    const dockProps = { id: "q", label: "KVA", options: question.options, onAnswer: () => {} } as ComponentProps<typeof QuestionDock>;
+    const dockProps = { id: "q", label: "KVA", options: question.options, onAnswer: () => {}, children: null };
     const dock = renderToStaticMarkup(
       createElement(QuestionDock, dockProps, question.prompt),
     );
