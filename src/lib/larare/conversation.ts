@@ -1,4 +1,5 @@
 import { isDrawingTool, parseDrawing, type Drawing, type DrawingToolName } from "./drawings";
+import { parsePlanInput } from "./plan";
 import { INTERACTIVE_TOOLS, TOOL_NAMES, type ToolName } from "./tools";
 import type {
   ContentBlock,
@@ -7,6 +8,7 @@ import type {
   OvningsfragaInput,
   SparaKunskapInput,
   StallFragaInput,
+  StudieplanInput,
 } from "./types";
 import { LARARE_DELPROV } from "./types";
 
@@ -21,6 +23,7 @@ export type ToolCall =
   | { id: string; name: "ovningsfraga"; input: OvningsfragaInput }
   | { id: string; name: "lektionsplan"; input: LektionsplanInput }
   | { id: string; name: "spara_kunskap"; input: SparaKunskapInput }
+  | { id: string; name: "studieplan"; input: StudieplanInput }
   | DrawingCall;
 
 export type DrawingCall = { id: string; name: DrawingToolName; input: Drawing };
@@ -66,6 +69,10 @@ export function parseToolCall(block: Extract<ContentBlock, { type: "tool_use" }>
         return { id, name, error: "Ogiltig plan." };
       }
       return { id, name: "lektionsplan", input: i as unknown as LektionsplanInput };
+    case "studieplan": {
+      const input = parsePlanInput(i);
+      return "error" in input ? { id, name, error: input.error } : { id, name: "studieplan", input };
+    }
     case "spara_kunskap":
       if (
         !((LARARE_DELPROV as readonly unknown[]).includes(i.delprov) || i.delprov === "ALLMANT") ||

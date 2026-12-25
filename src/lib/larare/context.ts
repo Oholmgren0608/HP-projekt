@@ -21,6 +21,10 @@ export function buildLearnerContext(input: {
   focus?: string | null;
   /** Elevens egen beskrivning av vad lektionen ska handla om. */
   topic?: string;
+  /** Sparad studieplan som text (summarizePlan). */
+  plan?: string | null;
+  /** Dagens datum och provdatum (calendarText), bara när eleven planerar. */
+  calendar?: string;
 }): string {
   const parts: string[] = [];
 
@@ -30,6 +34,9 @@ export function buildLearnerContext(input: {
     if (input.topic) lines.push(`Eleven skrev: "${input.topic.slice(0, 500)}"`);
     parts.push(lines.join("\n"));
   }
+
+  if (input.calendar) parts.push(`## Datum\n${input.calendar}`);
+  if (input.plan) parts.push(`## Studieplan (godkänd av eleven)\n${input.plan}`);
 
   if (input.profile) {
     const p = input.profile;

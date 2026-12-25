@@ -16,6 +16,8 @@ export type Lesson = {
   context: string;
   messages: LarareMessage[];
   plan: LektionsplanInput | null;
+  /** Passet i studieplanen som lektionen startades från. */
+  passId?: string;
   /** Elevens svar på frågekort, per verktygsanrop (för att visa korten som besvarade). */
   answers: Record<string, CardAnswer>;
   /** Vilken bankfråga varje ovningsfraga visade. */
@@ -45,7 +47,7 @@ function isLesson(v: unknown): v is Lesson {
   const o = v as Record<string, unknown>;
   return (
     typeof o.id === "string" &&
-    (o.mode === "lektion" || o.mode === "ovning") &&
+    (o.mode === "lektion" || o.mode === "ovning" || o.mode === "planering") &&
     typeof o.title === "string" &&
     typeof o.context === "string" &&
     Array.isArray(o.messages) &&

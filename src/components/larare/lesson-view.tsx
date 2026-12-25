@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { Route } from "lucide-react";
+import { todayKey } from "@/lib/exam-date";
 import { findQuestionById } from "@/lib/practice";
 import { askLarare, LarareApiError } from "@/lib/larare/api";
 import {
@@ -19,15 +20,17 @@ import {
 import { recordKnowledge } from "@/lib/larare/knowledge";
 import { lastCalls, openQuestions } from "@/lib/larare/lesson-list";
 import type { CardAnswer, Lesson } from "@/lib/larare/lessons";
+import { planDateError } from "@/lib/larare/plan";
 import { pickPracticeQuestion, practiceResult, recordPracticeAnswer } from "@/lib/larare/practice-pick";
 import { MAX_USER_TEXT_CHARS } from "@/lib/larare/request";
-import type { ContentBlock, LarareMessage } from "@/lib/larare/types";
+import type { ContentBlock, LarareMessage, StudieplanInput } from "@/lib/larare/types";
 import { cn } from "@/lib/utils";
 import { Composer } from "./composer";
 import { Drawer } from "./drawer";
 import { DrawingCard } from "./drawing-card";
 import { Markdown } from "./markdown";
 import { PlanMap } from "./plan-map";
+import { PlanDock, PlanProposal } from "./plan-proposal";
 import { PracticeCard } from "./practice-card";
 import { QuestionCard, SYFTE_LABEL } from "./question-card";
 import { QuestionDock } from "./question-dock";
@@ -47,6 +50,9 @@ export function LessonView({
   kvar,
   onKvar,
   listButton,
+  hasPlan,
+  onSavePlan,
+  onOpenPlan,
 }: {
   lesson: Lesson;
   /** Dolda lektioner ligger kvar så att ett pågående svar inte avbryts. */
@@ -58,6 +64,10 @@ export function LessonView({
   kvar: number | null;
   onKvar: (kvar: number) => void;
   listButton: ReactNode;
+  /** Eleven har redan en plan, som ett nytt förslag ersätter. */
+  hasPlan: boolean;
+  onSavePlan: (plan: StudieplanInput) => void;
+  onOpenPlan: () => void;
 }) {
   const [busy, setBusy] = useState(false);
   const [streaming, setStreaming] = useState("");
@@ -118,6 +128,9 @@ export function LessonView({
       } else if (call.name === "spara_kunskap") {
         recordKnowledge(call.input);
         pending[call.id] = { content: "Sparat i kunskapskartan." };
+      } else if (call.name === "studieplan") {
+        const problem = planDateError(call.input, todayKey());
+        if (problem) pending[call.id] = { content: problem, isError: true };
       } else if (call.name === "ovningsfraga") {
         const question = pickPracticeQuestion(call.input.delprov, Object.values(next.picked));
         if (question) next.picked[call.id] = question.id;
@@ -165,6 +178,11 @@ export function LessonView({
     let result: PendingResults[string];
     if (call.name === "stall_fraga") {
       result = { content: answerText(call.input, answer) };
+    } else if (call.name === "studieplan") {
+      if (answer.index === 0) onSavePlan(call.input);
+      result = {
+        content: answer.index === 0 ? "Eleven godkände planen och den är sparad." : `Planen är inte sparad. Eleven vill ändra: ${answer.text}`,
+      };
     } else if (call.name === "ovningsfraga") {
       const question = findQuestionById(current.picked[callId] ?? "");
       if (question) {
@@ -212,7 +230,7 @@ export function LessonView({
           <h1 className="min-w-0 flex-1 truncate font-[family-name:var(--font-display)] text-lg font-semibold tracking-tight text-[var(--ink)] sm:text-xl">
             {lesson.title}
           </h1>
-          <span className="hidden text-[13px] text-[var(--ink-muted)] sm:inline">{lesson.mode === "ovning" ? "Övning" : "Lektion"}</span>
+          <span className="hidden text-[13px] text-[var(--ink-muted)] sm:inline">{{ lektion: "Lektion", ovning: "Övning", planering: "Planering" }[lesson.mode]}</span>
           {lesson.plan ? (
             <button
               type="button"
@@ -235,7 +253,7 @@ export function LessonView({
         >
           <div className="mx-auto max-w-[46rem] space-y-5 py-6">
             {lesson.messages.map((message, index) => (
-              <MessageView key={index} message={message} lesson={lesson} />
+              <MessageView key={index} message={message} lesson={lesson} onOpenPlan={onOpenPlan} />
             ))}
             {busy ? (
               <div className="text-[var(--ink)]" aria-live="polite">
@@ -262,7 +280,7 @@ export function LessonView({
         <div className="shrink-0 px-2 pb-2 sm:px-6 sm:pb-3">
           <div className="mx-auto max-w-[46rem]">
             {waiting ? (
-              <PendingQuestion key={questions[0].id} call={questions[0]} lesson={lesson} left={questions.length} bankReady={bankReady} onAnswer={answerCard} />
+              <PendingQuestion key={questions[0].id} call={questions[0]} lesson={lesson} left={questions.length} bankReady={bankReady} hasPlan={hasPlan} onAnswer={answerCard} />
             ) : (
               <Composer
                 value={draft}
@@ -303,6 +321,7 @@ function PendingQuestion({
   lesson,
   left,
   bankReady,
+  hasPlan,
   onAnswer,
 }: {
   call: ToolCall;
@@ -310,6 +329,7 @@ function PendingQuestion({
   /** Antal obesvarade frågor, den här inräknad. */
   left: number;
   bankReady: boolean;
+  hasPlan: boolean;
   onAnswer: (callId: string, answer: CardAnswer) => void;
 }) {
   const more = left > 1 ? ` · ${left - 1} till efter den här` : "";
@@ -325,6 +345,7 @@ function PendingQuestion({
       </QuestionDock>
     );
   }
+  if (call.name === "studieplan") return <PlanDock replaces={hasPlan} onAnswer={(a) => onAnswer(call.id, a)} />;
   const question = call.name === "ovningsfraga" ? findQuestionById(lesson.picked[call.id] ?? "") : null;
   if (!question) {
     return (
@@ -358,9 +379,11 @@ function PendingQuestion({
 function MessageView({
   message,
   lesson,
+  onOpenPlan,
 }: {
   message: LarareMessage;
   lesson: Lesson;
+  onOpenPlan: () => void;
 }) {
   if (message.role === "user") {
     const text = textOf(message);
@@ -397,6 +420,12 @@ function MessageView({
               answer={lesson.answers[call.id]}
             />
           );
+        }
+        if (call.name === "studieplan") {
+          // Ett förslag med omöjliga datum gick tillbaka till Sherpan och visas inte.
+          const answer = lesson.answers[call.id];
+          if (!answer && !openQuestions(lesson).some((c) => c.id === call.id)) return null;
+          return <PlanProposal key={call.id} plan={call.input} answer={answer} onOpenPlan={onOpenPlan} />;
         }
         if (isDrawing(call)) return <DrawingCard key={call.id} name={call.name} input={block.input} />;
         if (call.name === "spara_kunskap") {

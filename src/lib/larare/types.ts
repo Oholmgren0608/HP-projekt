@@ -3,7 +3,7 @@
  * Anthropic Messages-formatet så att historiken kan skickas tillbaka oförändrad.
  */
 
-export type LarareMode = "lektion" | "ovning";
+export type LarareMode = "lektion" | "ovning" | "planering";
 
 /** Delprov som läraren känner till. Samma id:n som i subtests.ts. */
 export const LARARE_DELPROV = ["XYZ", "KVA", "NOG", "DTK", "ORD", "LAS", "MEK", "ELF"] as const;
@@ -58,6 +58,26 @@ export type LektionsplanInput = {
   mal: string;
   steg: string[];
   aktuellt_steg: number;
+};
+
+/** Ett pass i studieplanen. */
+export type StudieplanPass = {
+  /** YYYY-MM-DD */
+  datum: string;
+  delprov: LarareDelprov;
+  typ: "lektion" | "ovning";
+  titel: string;
+  minuter: number;
+  varfor: string;
+};
+
+export type StudieplanInput = {
+  mal: string;
+  provdatum: string | null;
+  tillganglighet: string;
+  pass: StudieplanPass[];
+  /** Tiden efter de planerade passen, i grova drag. */
+  senare: { period: string; fokus: string }[];
 };
 
 export type SparaKunskapInput = {
