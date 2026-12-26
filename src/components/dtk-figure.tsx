@@ -269,7 +269,7 @@ function VerticalChart({
   width: number;
 }) {
   const H = 230;
-  const pad = { top: 18, right: 8, bottom: 26, left: 40 };
+  const pad = { top: 18, right: 8, bottom: 26, left: 44 };
   const plotW = width - pad.left - pad.right;
   const plotH = H - pad.top - pad.bottom;
   const min = axis.min ?? 0;
@@ -277,6 +277,9 @@ function VerticalChart({
   const slot = plotW / categories.length;
   const center = (i: number) => pad.left + (i + 0.5) * slot;
   const base = y(Math.max(min, 0));
+  // Staplarna får bli så breda som sina värden, så att talen inte skriver över varandra.
+  const longestValue = Math.max(...series.flatMap((s) => s.values.map((v) => fmt(v, decimals).length)));
+  const maxBarW = Math.max(26, longestValue * 6.1);
 
   return (
     <svg viewBox={`0 0 ${width} ${H}`} role="img" aria-label={title || "Diagram"} className="h-auto w-full">
@@ -303,7 +306,7 @@ function VerticalChart({
       {kind === "columns"
         ? series.map((s, si) => {
             const gap = 2;
-            const barW = Math.min(26, (slot * 0.72 - gap * (series.length - 1)) / series.length);
+            const barW = Math.min(maxBarW, (slot * 0.8 - gap * (series.length - 1)) / series.length);
             const groupW = barW * series.length + gap * (series.length - 1);
             return s.values.map((v, i) => {
               const x = center(i) - groupW / 2 + si * (barW + gap);
@@ -400,7 +403,10 @@ function HorizontalBars({
   const gap = 2;
   const groupGap = 12;
   const rowH = series.length * barH + (series.length - 1) * gap + groupGap;
-  const pad = { top: 6, right: 44, bottom: 22, left: 112 };
+  // Marginalen följer det längsta namnet, men staplarna får minst halva bredden.
+  const longestName = Math.max(...categories.map((c) => c.length));
+  const left = Math.min(width / 2, Math.max(112, longestName * 6.2 + 12));
+  const pad = { top: 6, right: 44, bottom: 22, left };
   const H = pad.top + categories.length * rowH - groupGap + 8 + pad.bottom;
   const plotW = width - pad.left - pad.right;
   const x = (v: number) => pad.left + (v / axis.max) * plotW;

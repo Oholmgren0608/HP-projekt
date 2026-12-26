@@ -104,7 +104,7 @@ export function OfficialExamsBrowser() {
         .
       </p>
 
-      <ul className="mt-4 divide-y divide-[var(--line)] overflow-hidden rounded-[10px] border border-[var(--line)] bg-card">
+      <ul className="kort mt-4 divide-y divide-[var(--line)] overflow-hidden">
         {exams.map((exam, i) => {
           const { booklets, extras } = splitDocuments(exam);
           return (
@@ -143,7 +143,7 @@ export function OfficialExamsBrowser() {
           type="button"
           onClick={() => setShowAll((v) => !v)}
           aria-expanded={showAll}
-          className="mt-3 inline-flex min-h-10 items-center rounded-md border border-[var(--line-strong)] bg-card px-4 text-sm font-medium text-[var(--ink)] transition-colors hover:bg-[var(--mist)]"
+          className="fjall-btn mt-4"
         >
           {showAll ? "Visa färre" : `Visa alla ${OFFICIAL_EXAMS.length} provtillfällen`}
         </button>

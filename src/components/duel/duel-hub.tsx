@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import { useAuth } from "@/lib/supabase/auth-context";
 import { getSupabase } from "@/lib/supabase/client";
+import { cn } from "@/lib/utils";
 import { LoginPanel } from "@/components/auth/login-panel";
 import {
   duelModeLabel,
@@ -135,7 +136,7 @@ export function DuelHub({ initialCode }: { initialCode: string }) {
     return (
       <div className="space-y-8 sm:space-y-10">
         <div className="h-8 w-48 animate-pulse rounded-lg bg-[var(--mist)]" />
-        <div className="h-40 animate-pulse rounded-[10px] bg-card" />
+        <div className="kort h-40 animate-pulse" />
       </div>
     );
   }
@@ -143,7 +144,7 @@ export function DuelHub({ initialCode }: { initialCode: string }) {
   if (!user) {
     return (
       <div className="mx-auto max-w-xl space-y-6 text-center">
-        <h1 className="font-[family-name:var(--font-display)] font-semibold text-2xl text-[var(--ink)]">
+        <h1 className="text-3xl font-semibold text-[var(--ink)] sm:text-4xl">
           Duellera i realtid
         </h1>
         <p className="text-[var(--ink-muted)]">
@@ -181,7 +182,7 @@ export function DuelHub({ initialCode }: { initialCode: string }) {
   return (
     <div className="space-y-8 sm:space-y-10">
       <div>
-        <h1 className="mt-2 font-[family-name:var(--font-display)] font-semibold text-3xl tracking-tight text-[var(--ink)] sm:text-4xl">
+        <h1 className="text-3xl font-semibold text-[var(--ink)] sm:text-4xl">
           Frågedueller
         </h1>
         <p className="mt-2 max-w-xl text-[var(--ink-muted)]">
@@ -207,7 +208,7 @@ export function DuelHub({ initialCode }: { initialCode: string }) {
       ) : null}
 
       {/* Mina stats */}
-      <section className="grid gap-5 sm:gap-6 sm:grid-cols-4">
+      <section className="grid grid-cols-2 gap-5 sm:gap-6 lg:grid-cols-4">
         <StatCard label="Ranking (ELO)" value={String(profile?.elo ?? 1200)} />
         <StatCard label="Vinster" value={String(profile?.wins ?? 0)} />
         <StatCard label="Förluster" value={String(profile?.losses ?? 0)} />
@@ -215,9 +216,10 @@ export function DuelHub({ initialCode }: { initialCode: string }) {
       </section>
 
       {/* Spellägen */}
-      <section className="grid gap-5 sm:gap-6 md:grid-cols-2 lg:grid-cols-4">
+      <section className="grid gap-5 sm:gap-6 md:grid-cols-2 xl:grid-cols-4">
         <ModeCard
           title="Ranked"
+          primary
           description={
             profile?.flagged
               ? "Avstängt medan ditt konto är under granskning."
@@ -241,7 +243,7 @@ export function DuelHub({ initialCode }: { initialCode: string }) {
           disabled={busy}
           onClick={() => void handleStartBot()}
         />
-        <div className="flex flex-col rounded-[10px] border border-[var(--line)] bg-card p-5">
+        <div className="kort flex flex-col p-5">
           <h3 className="font-[family-name:var(--font-display)] font-semibold text-xl text-[var(--ink)]">
             Privat duell
           </h3>
@@ -252,23 +254,23 @@ export function DuelHub({ initialCode }: { initialCode: string }) {
             type="button"
             disabled={busy}
             onClick={() => void handleCreatePrivate()}
-            className="mt-4 inline-flex min-h-11 items-center justify-center rounded-md bg-[var(--brand)] px-5 text-sm font-medium text-primary-foreground transition-colors hover:bg-[var(--brand-deep)] disabled:opacity-50"
+            className="fjall-btn mt-4 px-3"
           >
             Skapa privat match
           </button>
-          <div className="mt-3 flex gap-2">
+          <div className="mt-3 flex flex-wrap gap-2">
             <input
               value={joinCode}
               onChange={(e) => setJoinCode(e.target.value.toUpperCase())}
               placeholder="MATCHKOD"
               maxLength={6}
-              className="w-full rounded-lg border border-[var(--line-strong)] bg-[var(--paper)] px-3 py-2 text-sm st text-[var(--ink)] outline-none ring-[var(--brand)] focus:ring-2"
+              className="fjall-input w-auto min-w-32 flex-1"
             />
             <button
               type="button"
               disabled={busy || joinCode.trim().length < 6}
               onClick={() => void joinByCode(joinCode)}
-              className="shrink-0 rounded-lg border border-[var(--line-strong)] px-4 py-2 text-sm font-medium text-[var(--ink)] transition hover:border-[var(--ink-soft)] disabled:opacity-50"
+              className="fjall-btn shrink-0 grow basis-20"
             >
               Gå med
             </button>
@@ -278,7 +280,7 @@ export function DuelHub({ initialCode }: { initialCode: string }) {
 
       <section className="grid gap-6 lg:grid-cols-2">
         {/* Topplista */}
-        <div className="rounded-[10px] border border-[var(--line)] bg-card p-5">
+        <div className="kort p-5">
           <h2 className="font-[family-name:var(--font-display)] font-semibold text-xl text-[var(--ink)]">
             Topplista
           </h2>
@@ -314,7 +316,7 @@ export function DuelHub({ initialCode }: { initialCode: string }) {
         </div>
 
         {/* Historik */}
-        <div className="rounded-[10px] border border-[var(--line)] bg-card p-5">
+        <div className="kort p-5">
           <h2 className="font-[family-name:var(--font-display)] font-semibold text-xl text-[var(--ink)]">
             Matchhistorik
           </h2>
@@ -325,7 +327,7 @@ export function DuelHub({ initialCode }: { initialCode: string }) {
               Inga matcher ännu — dags att duellera!
             </p>
           ) : (
-            <ul className="mt-3 divide-y divide-[var(--line)]">
+            <ul className="@container mt-3 divide-y divide-[var(--line)]">
               {history.map((m) => (
                 <HistoryItem
                   key={m.id}
@@ -344,7 +346,7 @@ export function DuelHub({ initialCode }: { initialCode: string }) {
 
 function StatCard({ label, value }: { label: string; value: string }) {
   return (
-    <div className="rounded-[10px] border border-[var(--line)] bg-card p-5">
+    <div className="kort p-5">
       <p className="text-sm text-[var(--ink-muted)]">{label}</p>
       <p className="mt-1 font-[family-name:var(--font-display)] font-semibold text-2xl tabular-nums text-[var(--ink)]">
         {value}
@@ -359,15 +361,17 @@ function ModeCard({
   cta,
   onClick,
   disabled,
+  primary,
 }: {
   title: string;
   description: string;
   cta: string;
   onClick: () => void;
   disabled?: boolean;
+  primary?: boolean;
 }) {
   return (
-    <div className="flex flex-col rounded-[10px] border border-[var(--line)] bg-card p-5">
+    <div className="kort flex flex-col p-5">
       <h3 className="font-[family-name:var(--font-display)] font-semibold text-xl text-[var(--ink)]">
         {title}
       </h3>
@@ -376,7 +380,7 @@ function ModeCard({
         type="button"
         disabled={disabled}
         onClick={onClick}
-        className="mt-4 inline-flex min-h-11 items-center justify-center rounded-md bg-[var(--brand)] px-5 text-sm font-medium text-primary-foreground transition-colors hover:bg-[var(--brand-deep)] disabled:opacity-50"
+        className={cn("fjall-btn mt-4 px-3", primary && "fjall-btn-primary")}
       >
         {cta}
       </button>
@@ -426,15 +430,15 @@ function HistoryItem({
     : "";
 
   return (
-    <li className="flex items-center gap-3 py-2 text-sm">
+    <li className="flex flex-wrap items-center gap-x-3 gap-y-0.5 py-2 text-sm @md:flex-nowrap">
       <span className="w-16 shrink-0 text-xs text-[var(--ink-muted)]">
         {duelModeLabel(match.mode)}
       </span>
-      <span className={`flex-1 truncate font-medium ${resultColor}`}>
+      <span className={`order-first w-full truncate font-medium @md:order-none @md:w-auto @md:flex-1 ${resultColor}`}>
         {resultLabel}
                 <span className="ml-1 text-[var(--ink-muted)]">vs {botMatch ? "AI-bot" : opponentName}</span>
       </span>
-      <span className="shrink-0 tabular-nums text-[var(--ink-soft)]">
+      <span className="ml-auto shrink-0 tabular-nums text-[var(--ink-soft)] @md:ml-0">
         {myCorrect ?? "–"}–{oppCorrect ?? "–"}
       </span>
       <span

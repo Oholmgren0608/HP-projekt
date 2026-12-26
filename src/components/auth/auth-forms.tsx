@@ -167,18 +167,12 @@ export function AuthForms({ compact = false }: { compact?: boolean }) {
     setSubmitting(false);
   }
 
-  const inputClass = cn(
-    "w-full rounded-lg border border-[var(--line-strong)] bg-card text-[var(--ink)] outline-none ring-[var(--brand)] placeholder:text-[var(--ink-muted)] focus:ring-2",
-    compact ? "px-3 py-1.5 text-sm" : "px-3 py-2 text-sm",
-  );
+  const inputClass = cn("fjall-input", compact && "min-h-10 px-3 py-1.5 text-sm");
   const labelClass = cn(
     "block font-medium text-[var(--ink)]",
     compact ? "text-xs" : "text-sm",
   );
-  const submitClass = cn(
-    "inline-flex w-full items-center justify-center rounded-md bg-[var(--brand)] text-sm font-medium text-primary-foreground transition-colors hover:bg-[var(--brand-deep)] disabled:cursor-not-allowed disabled:opacity-50",
-    compact ? "min-h-9 px-3 py-2" : "min-h-11 px-4 py-2.5",
-  );
+  const submitClass = cn("fjall-btn fjall-btn-primary w-full", compact && "fjall-btn-sm");
 
   if (success) {
     const isReset = mode === "reset";
@@ -186,8 +180,7 @@ export function AuthForms({ compact = false }: { compact?: boolean }) {
       <div
         className={cn(
           "space-y-3 text-left",
-          !compact &&
-            "rounded-[10px] border border-[var(--line)] bg-card p-6",
+          !compact && "kort p-6",
         )}
         aria-live="polite"
       >
@@ -219,7 +212,7 @@ export function AuthForms({ compact = false }: { compact?: boolean }) {
           className={
             isReset
               ? "text-sm font-medium text-[var(--brand)] transition hover:underline"
-              : "inline-flex min-h-11 w-full items-center justify-center rounded-md bg-[var(--brand)] px-4 text-sm font-medium text-primary-foreground transition-colors hover:bg-[var(--brand-deep)]"
+              : submitClass
           }
         >
           {isReset ? "Tillbaka till inloggning" : "Logga in"}
@@ -232,8 +225,7 @@ export function AuthForms({ compact = false }: { compact?: boolean }) {
     <div
       className={cn(
         "space-y-3 text-left",
-        !compact &&
-          "rounded-[10px] border border-[var(--line)] bg-card p-6",
+        !compact && "kort p-6",
       )}
     >
       {mode === "signin" ? (

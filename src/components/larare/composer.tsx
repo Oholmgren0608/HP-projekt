@@ -32,7 +32,7 @@ export function Composer({
         e.preventDefault();
         if (canSend) onSend();
       }}
-      className="rounded-[10px] border border-[var(--line-strong)] bg-card p-2 focus-within:border-[var(--brand)]"
+      className="kort border-[var(--line-strong)] p-2 focus-within:border-[var(--brand)]"
     >
       <div className="flex items-end gap-2">
         <label htmlFor={id} className="sr-only">
@@ -57,7 +57,7 @@ export function Composer({
           type="submit"
           disabled={!canSend}
           aria-label={sendLabel}
-          className="inline-flex size-11 shrink-0 items-center justify-center rounded-md bg-[var(--brand)] text-primary-foreground transition-colors hover:bg-[var(--brand-deep)] disabled:opacity-50"
+          className="fjall-btn fjall-btn-primary fjall-btn-icon fjall-btn-sm size-11"
         >
           <ArrowUp className="size-5" aria-hidden />
         </button>

@@ -37,7 +37,7 @@ export function PlanProposal({
   onOpenPlan: () => void;
 }) {
   return (
-    <section aria-label="Förslag på studieplan" data-open-question={answer ? undefined : ""} className="rounded-[10px] border border-[var(--line)] bg-card p-4 sm:p-5">
+    <section aria-label="Förslag på studieplan" data-open-question={answer ? undefined : ""} className="kort p-4 sm:p-5">
       <p className="text-[13px] font-medium text-[var(--ink-muted)]">Förslag på studieplan</p>
       <p className="mt-1 font-semibold text-[var(--ink)]">{plan.mal}</p>
       <p className="mt-1 text-sm text-[var(--ink-muted)]">
@@ -65,7 +65,7 @@ export function PlanProposal({
         <button
           type="button"
           onClick={onOpenPlan}
-          className="mt-4 inline-flex min-h-11 items-center rounded-md bg-[var(--brand)] px-5 text-sm font-medium text-primary-foreground hover:bg-[var(--brand-deep)]"
+          className="fjall-btn fjall-btn-sm mt-4"
         >
           Öppna min plan
         </button>
@@ -85,7 +85,7 @@ export function PlanDock({ replaces, onAnswer }: { replaces: boolean; onAnswer: 
     if (written) onAnswer({ index: 1, text: written, sakerhet: null });
   };
   return (
-    <section aria-label="Godkänn planen" className="rounded-[10px] border border-[var(--line-strong)] bg-card p-2 focus-within:border-[var(--brand)]">
+    <section aria-label="Godkänn planen" className="kort border-[var(--line-strong)] p-2 focus-within:border-[var(--brand)]">
       <label htmlFor={id} className="block px-2 pt-1 text-[13px] font-medium text-[var(--ink-muted)]">
         Vill du ändra något?
       </label>
@@ -110,7 +110,7 @@ export function PlanDock({ replaces, onAnswer }: { replaces: boolean; onAnswer: 
           type="button"
           onClick={change}
           disabled={!written}
-          className="min-h-11 rounded-md border border-[var(--line-strong)] px-4 text-sm font-medium text-[var(--ink)] hover:bg-[var(--mist)] disabled:opacity-50"
+          className="fjall-btn fjall-btn-sm"
         >
           Be om ändring
         </button>
@@ -118,7 +118,7 @@ export function PlanDock({ replaces, onAnswer }: { replaces: boolean; onAnswer: 
           type="button"
           onClick={() => onAnswer({ index: 0, text: "", sakerhet: null })}
           disabled={written.length > 0}
-          className="min-h-11 rounded-md bg-[var(--brand)] px-5 text-sm font-medium text-primary-foreground hover:bg-[var(--brand-deep)] disabled:opacity-50"
+          className="fjall-btn fjall-btn-primary fjall-btn-sm"
         >
           Spara planen
         </button>

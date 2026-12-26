@@ -74,7 +74,7 @@ export function LessonsPanel({
             value={search}
             onChange={(e) => setSearch(e.target.value)}
             placeholder="Sök"
-            className="h-10 w-full rounded-md border border-[var(--line-strong)] bg-card pl-9 pr-3 text-sm text-[var(--ink)] outline-none focus:ring-2 focus:ring-[var(--ring)]"
+            className="fjall-input min-h-10 py-1 pl-9 pr-3 text-sm"
           />
         </div>
         <div role="group" aria-label="Visa" className="grid grid-cols-3 rounded-md border border-[var(--line-strong)] p-0.5">

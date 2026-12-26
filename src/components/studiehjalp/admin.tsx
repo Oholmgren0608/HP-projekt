@@ -183,13 +183,13 @@ function Applications({ canOpenDocuments }: { canOpenDocuments: boolean }) {
       ) : rows.length === 0 ? (
         <Notice>Inga ansökningar med den statusen.</Notice>
       ) : (
-        <ul className="divide-y divide-[var(--line)] rounded-xl border border-[var(--line)] bg-card">
+        <ul className="kort divide-y divide-[var(--line)] overflow-hidden">
           {rows.map((r) => (
             <li key={r.id}>
               <button
                 type="button"
                 onClick={() => setSelected(r.id)}
-                className="flex w-full flex-wrap items-center justify-between gap-2 px-4 py-3 text-left transition-colors hover:bg-[var(--mist)]"
+                className="flex w-full flex-wrap items-center justify-between gap-2 px-4 py-3 text-left transition-colors hover:bg-[var(--mist)] focus-visible:-outline-offset-2"
               >
                 <span>
                   <span className="block text-sm font-medium text-[var(--ink)]">
@@ -576,7 +576,7 @@ function Roles() {
       {staff === null ? (
         <Spinner />
       ) : (
-        <ul className="divide-y divide-[var(--line)] rounded-xl border border-[var(--line)] bg-card">
+        <ul className="kort divide-y divide-[var(--line)] overflow-hidden">
           {staff.map((s) => (
             <li key={s.user_id} className="px-4 py-3">
               <p className="text-sm font-medium text-[var(--ink)]">
@@ -645,7 +645,7 @@ function Flags({ onChanged }: { onChanged: () => Promise<void> }) {
       {flags === null ? (
         <Spinner />
       ) : (
-        <ul className="divide-y divide-[var(--line)] rounded-xl border border-[var(--line)] bg-card">
+        <ul className="kort divide-y divide-[var(--line)] overflow-hidden">
           {flags.map((f) => (
             <li key={f.key} className="flex flex-wrap items-center justify-between gap-3 px-4 py-3">
               <span className="min-w-0">
@@ -705,7 +705,7 @@ function Log() {
   if (entries.length === 0) return <Notice>Loggen är tom.</Notice>;
 
   return (
-    <ul className="divide-y divide-[var(--line)] rounded-xl border border-[var(--line)] bg-card">
+    <ul className="kort divide-y divide-[var(--line)] overflow-hidden">
       {entries.map((e) => (
         <li key={e.id} className="px-4 py-2.5 text-sm">
           <p className="text-[var(--ink)]">

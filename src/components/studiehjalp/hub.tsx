@@ -34,7 +34,7 @@ function HubCard({
   );
   if (!href) {
     return (
-      <div className="rounded-xl border border-dashed border-[var(--line-strong)] bg-card p-5" aria-disabled>
+      <div className="kort border-dashed border-[var(--line-strong)] p-5" aria-disabled>
         {body}
       </div>
     );
@@ -42,7 +42,7 @@ function HubCard({
   return (
     <Link
       href={href}
-      className="block rounded-xl border border-[var(--line)] bg-card p-5 transition-colors hover:border-[var(--line-strong)] hover:bg-[var(--mist)]"
+      className="kort block p-5 transition-colors hover:border-[var(--line-strong)] hover:bg-[var(--mist)]"
     >
       {body}
     </Link>

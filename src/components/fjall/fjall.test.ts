@@ -24,6 +24,19 @@ describe("temat Fjäll", () => {
     expect(names.filter((name) => !light.has(name))).toEqual([]);
   });
 
+  it("sitter på <body>, så att alla sidor och firandet får det", () => {
+    expect(read("../../app/layout.tsx")).toMatch(/<body className="fjall /);
+  });
+
+  it("knappar, fält och kort ligger i components-lagret, så att Tailwinds klasser kan justera dem", () => {
+    const layers = [...css.matchAll(/@layer components \{([\s\S]*?)\n\}/g)].map((m) => m[1]).join("");
+    const outside = css.replace(/@layer components \{[\s\S]*?\n\}/g, "").replace(/@media[^{]*\{[\s\S]*?\n\}/g, "");
+    for (const name of ["kort", "fjall-btn", "fjall-input"]) {
+      expect(layers).toMatch(new RegExp(`\\.${name} \\{`));
+      expect(outside).not.toContain(`.${name}`);
+    }
+  });
+
   it("det mörka läget byter bara färger som finns i det ljusa", () => {
     expect(dark.size).toBeGreaterThan(30);
     expect([...dark].filter((name) => !light.has(name))).toEqual([]);

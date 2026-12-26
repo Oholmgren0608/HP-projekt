@@ -37,7 +37,7 @@ function List({ items }: { items: ReactNode[] }) {
 /** Tabell som kort på mobil och rader på större skärmar. */
 function Rows({ rows }: { rows: { title: string; fields: [string, ReactNode][] }[] }) {
   return (
-    <div className="divide-y divide-[var(--line)] rounded-[10px] border border-[var(--line)] bg-card">
+    <div className="kort divide-y divide-[var(--line)]">
       {rows.map((row) => (
         <div key={row.title} className="space-y-1.5 p-4">
           <p className="text-sm font-semibold text-[var(--ink)]">{row.title}</p>
@@ -65,7 +65,7 @@ export default function IntegritetspolicyPage() {
   return (
     <article className="mx-auto max-w-[760px] space-y-8">
       <header className="space-y-2">
-        <h1 className="font-[family-name:var(--font-display)] font-semibold text-3xl tracking-tight text-[var(--ink)] sm:text-4xl">
+        <h1 className="text-3xl font-semibold text-[var(--ink)] sm:text-4xl">
           Integritetspolicy
         </h1>
         <p className="text-sm text-[var(--ink-muted)]">Senast uppdaterad {UPDATED}</p>

@@ -176,9 +176,9 @@ export function MatchmakingScreen({ mode, onMatched, onCancel }: Props) {
   }
 
   return (
-    <div className="rounded-[10px] border border-[var(--line)] bg-card p-6">
+    <div className="kort p-6">
       <p className="text-[13px] text-[var(--ink-muted)]">{duelModeLabel(mode)}</p>
-      <h2 className="mt-2 font-[family-name:var(--font-display)] font-semibold text-2xl text-[var(--ink)]">
+      <h2 className="mt-2 text-3xl font-semibold text-[var(--ink)] sm:text-4xl">
         {timedOut ? "Ingen motståndare hittades ännu" : "Söker motståndare…"}
       </h2>
 
@@ -212,11 +212,7 @@ export function MatchmakingScreen({ mode, onMatched, onCancel }: Props) {
           type="button"
           disabled={startingBot}
           onClick={() => void handleStartBot()}
-          className={`rounded-md px-5 py-2.5 text-sm font-medium transition disabled:opacity-50 ${
-            timedOut
-              ? "bg-[var(--brand)] text-primary-foreground hover:bg-[var(--brand-deep)]"
-              : "border border-[var(--line-strong)] font-medium text-[var(--ink-muted)] hover:border-[var(--ink-soft)] hover:text-[var(--ink)]"
-          }`}
+          className={timedOut ? "fjall-btn fjall-btn-primary" : "fjall-btn"}
         >
           {startingBot ? "Startar…" : "Möt en bot istället"}
         </button>
@@ -224,7 +220,7 @@ export function MatchmakingScreen({ mode, onMatched, onCancel }: Props) {
           <button
             type="button"
             onClick={handleKeepSearching}
-            className="rounded-lg border border-[var(--line-strong)] px-5 py-2.5 text-sm font-medium text-[var(--ink)] transition hover:border-[var(--ink-soft)]"
+            className="fjall-btn"
           >
             Fortsätt söka
           </button>
@@ -232,7 +228,7 @@ export function MatchmakingScreen({ mode, onMatched, onCancel }: Props) {
         <button
           type="button"
           onClick={handleCancel}
-          className="rounded-lg border border-[var(--line-strong)] px-5 py-2.5 text-sm font-medium text-[var(--ink-muted)] transition hover:border-[var(--destructive)]/40 hover:text-[var(--destructive)]"
+          className="fjall-btn"
         >
           Avbryt
         </button>

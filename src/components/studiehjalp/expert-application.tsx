@@ -228,7 +228,7 @@ function TrackCard({
           <li key={r}>{r}</li>
         ))}
       </ul>
-      <button type="button" className={`${buttonClass.primary} mt-4`} onClick={onStart} disabled={busy}>
+      <button type="button" className={`${buttonClass.secondary} mt-4`} onClick={onStart} disabled={busy}>
         {busy ? <Loader2 size={16} className="animate-spin" aria-hidden /> : null}
         Starta ansökan
       </button>

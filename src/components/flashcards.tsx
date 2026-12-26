@@ -84,7 +84,7 @@ export function Flashcards() {
   // och frågebanken är klara, annars mismatchar SSR- och klient-HTML.
   if (!hydrated) {
     return (
-      <div className="rounded-[10px] border border-[var(--line)] bg-card p-5 sm:p-6">
+      <div className="kort p-5 sm:p-6">
         <p className="text-sm text-[var(--ink-muted)]">Laddar flashcards…</p>
       </div>
     );
@@ -141,10 +141,10 @@ export function Flashcards() {
             key={f.id}
             type="button"
             onClick={() => setFilter(f.id)}
-            className={`rounded-md border px-3 py-1.5 text-sm transition ${
+            className={`rounded-lg border px-3 py-1.5 text-sm transition ${
               filter === f.id
                 ? "border-[var(--brand)] bg-[var(--accent-soft)] text-[var(--ink)]"
-                : "border-[var(--line-strong)] text-[var(--ink-muted)] hover:border-[var(--ink-soft)]"
+                : "border-[var(--line-strong)] bg-card text-[var(--ink-muted)] hover:border-[var(--ink-soft)]"
             }`}
           >
             {f.label}
@@ -171,14 +171,14 @@ export function Flashcards() {
           <button
             type="button"
             onClick={() => setFlipped((v) => !v)}
-            className="group relative w-full rounded-[10px] border border-[var(--line-strong)] bg-card px-6 py-16 text-center transition hover:border-[var(--ink-soft)]"
+            className="kort w-full px-6 py-16 text-center transition-colors hover:border-[var(--ink-soft)]"
             aria-label={flipped ? "Visa frågesida" : "Visa svar"}
           >
             <p className="text-xs font-medium text-[var(--ink-muted)]">
               {flipped ? "Betydelse" : "Ord"} · {card.source}
             </p>
             <p
-              className={`mt-4 font-[family-name:var(--font-display)] leading-tight text-[var(--ink)] ${
+              className={`mt-4 font-[family-name:var(--font-display)] font-semibold leading-tight text-[var(--ink)] ${
                 flipped ? "text-2xl sm:text-3xl" : "text-3xl sm:text-4xl"
               }`}
             >
@@ -194,7 +194,7 @@ export function Flashcards() {
               <button
                 type="button"
                 onClick={() => setFlipped(true)}
-                className="inline-flex min-h-11 items-center rounded-md bg-[var(--brand)] px-5 text-sm font-medium text-primary-foreground transition-colors hover:bg-[var(--brand-deep)]"
+                className="fjall-btn fjall-btn-primary"
               >
                 Visa svar
               </button>
@@ -203,14 +203,14 @@ export function Flashcards() {
                 <button
                   type="button"
                   onClick={() => rate("wrong")}
-                  className="inline-flex min-h-11 items-center rounded-lg border border-[var(--destructive)]/40 bg-[var(--coral-soft)] px-5 text-sm font-medium text-[var(--destructive)] transition hover:brightness-95"
+                  className="fjall-btn fjall-btn-danger bg-[var(--coral-soft)]"
                 >
                   Fel — visa igen
                 </button>
                 <button
                   type="button"
                   onClick={() => rate("correct")}
-                  className="inline-flex min-h-11 items-center rounded-md bg-[var(--brand)] px-5 text-sm font-medium text-primary-foreground transition-colors hover:bg-[var(--brand-deep)]"
+                  className="fjall-btn fjall-btn-primary"
                 >
                   Rätt — nästa
                 </button>

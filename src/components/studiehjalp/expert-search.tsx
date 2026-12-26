@@ -112,20 +112,20 @@ function SearchContent() {
         }
       />
 
-      <div className="space-y-4 rounded-xl border border-[var(--line)] bg-card p-4 sm:p-5">
+      <div className="kort space-y-4 p-4 sm:p-5">
         <label className="relative block">
           <span className="sr-only">Sök på namn eller presentation</span>
           <Search
             size={16}
             aria-hidden
-            className="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-[var(--ink-muted)]"
+            className="pointer-events-none absolute left-4 top-1/2 -translate-y-1/2 text-[var(--ink-muted)]"
           />
           <input
             type="search"
             value={queryInput}
             onChange={(e) => setQueryInput(e.target.value)}
             placeholder="Sök på namn eller presentation…"
-            className={`${inputClass} pl-9`}
+            className={`${inputClass} pl-10`}
           />
         </label>
 
@@ -247,7 +247,7 @@ function SearchContent() {
           <p className="text-sm text-[var(--ink-muted)]">
             {total === 1 ? "1 expert" : `${total} experter`}
           </p>
-          <ul className="grid gap-3 md:grid-cols-2">
+          <ul className="grid grid-cols-1 gap-3 lg:grid-cols-2">
             {rows.map((row) => (
               <li key={row.public_id}>
                 <ExpertCard row={row} />
@@ -269,7 +269,7 @@ function ExpertCard({ row }: { row: ExpertSearchRow }) {
   return (
     <Link
       href={`/studiehjalp/experter/${row.public_id}`}
-      className="block h-full rounded-xl border border-[var(--line)] bg-card p-5 transition-colors hover:border-[var(--line-strong)] hover:bg-[var(--mist)]"
+      className="kort block h-full p-5 transition-colors hover:border-[var(--line-strong)] hover:bg-[var(--mist)]"
     >
       <div className="flex items-start justify-between gap-3">
         <div className="flex min-w-0 items-start gap-3">
