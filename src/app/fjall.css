@@ -1,14 +1,13 @@
 /* ------------------------------------------------------------------ */
-/*  Fjäll: det nya utseendet. Än så länge bara Översikten och menyn.    */
-/*  Klassen .fjall byter temats variabler för allt inuti, så gemensamma */
-/*  komponenter följer med. Övriga sidor har kvar Lugn (globals.css).   */
+/*  Fjäll: appens utseende. Klassen .fjall sitter på <body> och byter   */
+/*  temats variabler (globals.css) för alla sidor.                      */
 /* ------------------------------------------------------------------ */
 :root {
   --kort-radie: 10px;
   --kort-linje: 1px;
 }
 
-/* Kort som delas av båda utseendena. */
+/* I components-lagret, så att Tailwinds klasser kan justera ett enskilt kort. */
 @layer components {
   .kort {
     border: var(--kort-linje) solid var(--line);
@@ -182,6 +181,8 @@
    behöver stå här också för att följa bytet ovan. */
 .fjall,
 .dark .fjall {
+  --lagoon: var(--brand);
+  --lagoon-ink: var(--brand);
   --background: var(--paper);
   --foreground: var(--ink);
   --card-foreground: var(--ink);
@@ -204,42 +205,101 @@
   font-family: var(--font-display);
 }
 
-/* ---- Knappar ----------------------------------------------------------- */
-.fjall-btn {
-  display: inline-flex;
-  min-height: 48px;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
-  padding: 10px 20px;
-  border: 2px solid var(--line-strong);
-  border-radius: 14px;
-  background: var(--card);
-  box-shadow: 0 3px 0 var(--line-strong);
-  color: var(--ink);
-  font-size: 1rem;
-  font-weight: 700;
-  transition:
-    transform 0.12s ease-out,
-    box-shadow 0.12s ease-out,
-    background-color 0.16s;
-}
-.fjall-btn:hover {
-  background: var(--mist);
-}
-.fjall-btn:active {
-  transform: translateY(3px);
-  box-shadow: none;
-}
-.fjall-btn-primary {
-  border-color: var(--brand);
-  background: var(--brand);
-  box-shadow: 0 4px 0 color-mix(in oklab, var(--brand) 70%, #000);
-  color: var(--primary-foreground);
-}
-.fjall-btn-primary:hover {
-  border-color: var(--brand-deep);
-  background: var(--brand-deep);
+/* ---- Knappar och fält --------------------------------------------------- */
+/* I components-lagret, så att t.ex. w-full, hidden och px-3 fungerar på en knapp. */
+@layer components {
+  .fjall-btn {
+    --btn-edge: var(--line-strong);
+    --btn-depth: 3px;
+    display: inline-flex;
+    min-height: 48px;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 10px 20px;
+    border: 2px solid var(--line-strong);
+    border-radius: 14px;
+    background: var(--card);
+    box-shadow: 0 var(--btn-depth) 0 var(--btn-edge);
+    color: var(--ink);
+    font-size: 1rem;
+    font-weight: 700;
+    line-height: 1.25;
+    text-align: center;
+    cursor: pointer;
+    transition:
+      transform 0.12s ease-out,
+      box-shadow 0.12s ease-out,
+      background-color 0.16s;
+  }
+  .fjall-btn:hover {
+    background: var(--mist);
+  }
+  .fjall-btn-primary {
+    --btn-edge: color-mix(in oklab, var(--brand) 70%, #000);
+    --btn-depth: 4px;
+    border-color: var(--brand);
+    background: var(--brand);
+    color: var(--primary-foreground);
+  }
+  .fjall-btn-primary:hover {
+    border-color: var(--brand-deep);
+    background: var(--brand-deep);
+  }
+  /* Ta bort, avvisa och anmäl. */
+  .fjall-btn-danger {
+    --btn-edge: color-mix(in oklab, var(--coral-ink) 45%, var(--card));
+    border-color: var(--btn-edge);
+    color: var(--coral-ink);
+  }
+  .fjall-btn-danger:hover {
+    background: var(--coral-soft);
+  }
+  .fjall-btn-sm {
+    --btn-depth: 2px;
+    min-height: 40px;
+    gap: 6px;
+    padding: 6px 14px;
+    border-radius: 12px;
+    font-size: 0.875rem;
+  }
+  .fjall-btn-icon {
+    width: 48px;
+    flex-shrink: 0;
+    padding: 0;
+  }
+  .fjall-btn-icon.fjall-btn-sm {
+    width: 40px;
+  }
+  .fjall-btn:active {
+    transform: translateY(var(--btn-depth));
+    box-shadow: none;
+  }
+  .fjall-btn:is(:disabled, [aria-disabled="true"]) {
+    opacity: 0.5;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: 0 var(--btn-depth) 0 var(--btn-edge);
+  }
+
+  .fjall-input {
+    width: 100%;
+    min-height: 48px;
+    padding: 10px 14px;
+    border: 2px solid var(--line-strong);
+    border-radius: 14px;
+    background: var(--card);
+    color: var(--ink);
+    font-size: 1rem;
+  }
+  .fjall-input::placeholder {
+    color: var(--ink-muted);
+  }
+  .fjall-input:focus {
+    border-color: var(--brand);
+    outline: 2px solid color-mix(in oklab, var(--brand) 35%, transparent);
+    outline-offset: 0;
+  }
 }
 
 /* ---- Hjältebilden ------------------------------------------------------ */
