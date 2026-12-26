@@ -373,6 +373,9 @@ export function AppShell({ children }: { children: ReactNode }) {
   const navItems = useNavItems();
   // Översikten är den första sidan i det nya utseendet (fjall.css). Menyn har det överallt.
   const home = pathname === "/";
+  // Sherpan fyller hela ytan som en chatt: ingen sidfot, och samtalet rullar för sig.
+  const { user } = useAuth();
+  const chat = pathname === "/larare" && Boolean(user);
 
   const soundLabel = !mounted ? "Ljud" : sound ? "Stäng av ljud" : "Sätt på ljud";
   const themeLabel = !mounted ? "Tema" : resolvedTheme === "dark" ? "Ljust läge" : "Mörkt läge";
@@ -381,7 +384,7 @@ export function AppShell({ children }: { children: ReactNode }) {
 
   return (
     <div className={cn("flex min-h-full flex-1 flex-col md:pl-60", home && "fjall bg-[var(--paper)]")}>
-      {home ? null : <MountainBackdrop />}
+      {home || chat ? null : <MountainBackdrop />}
 
       {/* Sidomeny (dator) */}
       <aside aria-label="Sidomeny" className="fjall fixed inset-y-0 left-0 z-40 hidden w-60 flex-col border-r-2 border-[var(--line)] bg-[var(--sidebar)] md:flex">
@@ -433,8 +436,11 @@ export function AppShell({ children }: { children: ReactNode }) {
       <main
         key={pathname}
         className={cn(
-          "animate-fade-in min-h-[calc(100dvh-3.5rem)] w-full min-w-0 flex-1 md:min-h-dvh",
-          !home && "mx-auto max-w-[1080px] px-4 pb-10 pt-6 sm:px-8 sm:pt-10 md:pb-16",
+          "animate-fade-in w-full min-w-0",
+          chat
+            ? "h-[calc(100dvh-3.5rem-2px-env(safe-area-inset-top))] pb-[calc(3.5rem+2px+env(safe-area-inset-bottom))] md:h-dvh md:pb-0"
+            : "min-h-[calc(100dvh-3.5rem)] flex-1 md:min-h-dvh",
+          !home && !chat && "mx-auto max-w-[1080px] px-4 pb-10 pt-6 sm:px-8 sm:pt-10 md:pb-16",
         )}
       >
         {children}
@@ -446,7 +452,7 @@ export function AppShell({ children }: { children: ReactNode }) {
           <Valley />
         </div>
       ) : null}
-      <footer className={cn("w-full", home && "bg-[var(--valley)]")}>
+      <footer className={cn("w-full", chat && "hidden", home && "bg-[var(--valley)]")}>
         <div className="mx-auto w-full max-w-[1080px] px-4 pb-28 pt-6 sm:px-8 md:pb-10">
           <div className="flex flex-col gap-3 border-t border-[var(--line)] pt-5 sm:flex-row sm:items-center sm:justify-between">
             <p className="text-sm text-[var(--ink-muted)]">HP Topp byggs vidare med dina förslag</p>

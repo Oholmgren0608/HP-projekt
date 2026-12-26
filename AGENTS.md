@@ -101,6 +101,9 @@ If a task seems to need one of these, stop and ask.
   the model only sends values, `src/lib/larare/drawings.ts` checks them (measures must match the coordinates, otherwise the model
   gets the reason back) and `drawing-card.tsx` draws them. Never render SVG, HTML or code from the model; formulas go through the
   parser in `expression.ts`, never `eval`.
+  Its page is a full-height chat laid out like LearnHarness (Oscar, 2026-12-25; our own code and HP Topp's colours, nothing copied):
+  lesson list on the left, plan on the right, and the open question answered in the chat box (`question-dock.tsx`). `AppShell` drops the
+  footer and backdrop there when logged in, and opened lessons stay mounted so a running answer survives switching.
   `/alla-mot-alla` is the multiplayer game (migration 0038, `ama_*` RPCs; the server owns timing and scoring),
   `/review` is where questions are spot-checked and published (and moved between practice and the game pool), `/studiehjalp` is the staff-only pilot, and
   `api/cron/studiehjalp-purge` is its cleanup job (a Cron Trigger in `cloudflare.config.ts`). `api/profilbild` uploads profile pictures

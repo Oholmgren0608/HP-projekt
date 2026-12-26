@@ -1,68 +1,47 @@
-"use client";
-
-import { useState } from "react";
 import { QuestionFigure } from "@/components/question-figure";
 import { QuestionSource } from "@/components/question-source";
 import { QuizOptions } from "@/components/quiz/quiz-options";
-import type { ChoiceQuestion } from "@/lib/practice";
 import type { CardAnswer } from "@/lib/larare/lessons";
-import { AnswerControls, ConfidenceNote } from "./answer-controls";
+import type { ChoiceQuestion } from "@/lib/practice";
+import { AnswerNote } from "./answer-note";
 
-/** En riktig övningsfråga ur banken (verktyget ovningsfraga). */
+/**
+ * En övningsfråga ur banken (verktyget ovningsfraga). Texten och figuren står i
+ * samtalet; tills frågan är besvarad ligger alternativen i chattrutan.
+ */
 export function PracticeCard({
   question,
   anledning,
   answer,
-  onAnswer,
-  disabled,
 }: {
   question: ChoiceQuestion;
   anledning: string;
   answer: CardAnswer | undefined;
-  onAnswer: (answer: CardAnswer) => void;
-  disabled?: boolean;
 }) {
-  const [selected, setSelected] = useState<number | null>(null);
-  const answered = answer !== undefined;
-
   return (
-    <section className="rounded-[10px] border border-[var(--line)] bg-card p-4 sm:p-5">
-      <p className="text-[13px] font-medium text-[var(--ink-muted)]">
-        Övningsfråga · {question.kind.toUpperCase()}
-      </p>
+    <section data-open-question={answer ? undefined : ""} className="rounded-[10px] border border-[var(--line)] bg-card p-4 sm:p-5">
+      <p className="text-[13px] font-medium text-[var(--ink-muted)]">Övningsfråga · {question.kind.toUpperCase()}</p>
       {anledning ? <p className="mt-1 text-sm text-[var(--ink-muted)]">{anledning}</p> : null}
       {question.passage ? (
-        <div className="mt-3 max-h-72 overflow-y-auto whitespace-pre-line rounded-lg bg-[var(--mist)] px-3 py-2.5 text-sm text-[var(--ink)]">
-          {question.passage}
-        </div>
+        <div className="mt-3 whitespace-pre-line text-[var(--ink)]">{question.passage}</div>
       ) : null}
       <QuestionFigure question={question} />
-      <p className="mt-3 whitespace-pre-line font-medium text-[var(--ink)]">{question.prompt}</p>
+      {answer ? <p className="mt-3 whitespace-pre-line font-medium text-[var(--ink)]">{question.prompt}</p> : null}
       <QuestionSource id={question.id} />
-
-      <div className="mt-4">
-        <QuizOptions
-          questionId={question.id}
-          options={question.options}
-          selected={answered ? answer.index : selected}
-          onSelect={answered ? undefined : setSelected}
-          disabled={disabled || answered}
-          correctIndex={answered ? question.correctIndex : undefined}
-        />
-      </div>
-
-      {answered ? (
-        <ConfidenceNote sakerhet={answer.sakerhet} />
-      ) : (
-        <AnswerControls
-          disabled={disabled}
-          canSubmit={selected !== null}
-          onSubmit={(sakerhet) =>
-            onAnswer({ index: selected, text: selected !== null ? question.options[selected] : "", sakerhet })
-          }
-          onDontKnow={() => onAnswer({ index: null, text: "", sakerhet: null })}
-        />
-      )}
+      {answer ? (
+        <>
+          <div className="mt-4">
+            <QuizOptions
+              questionId={question.id}
+              options={question.options}
+              selected={answer.index}
+              disabled
+              correctIndex={question.correctIndex}
+            />
+          </div>
+          <AnswerNote answer={answer} />
+        </>
+      ) : null}
     </section>
   );
 }

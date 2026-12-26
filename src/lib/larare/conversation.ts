@@ -155,7 +155,7 @@ export function latestPlan(messages: LarareMessage[]): LektionsplanInput | null 
 }
 
 /** Elevens svar på en egen fråga, som text till läraren. */
-export function answerText(input: StallFragaInput, answer: { text: string; index: number | null; sakerhet: number | null }): string {
+export function answerText(input: StallFragaInput, answer: { text: string; index: number | null; sakerhet: number | null; tanke?: string }): string {
   const parts: string[] = [];
   if (answer.sakerhet === null) {
     parts.push("Eleven valde \"vet inte\".");
@@ -166,5 +166,6 @@ export function answerText(input: StallFragaInput, answer: { text: string; index
       parts.push(answer.index === input.ratt_index ? "Svaret var rätt." : `Svaret var fel. Rätt svar: ${input.alternativ[input.ratt_index]}`);
     }
   }
+  if (answer.tanke) parts.push(`Så tänkte eleven: ${answer.tanke}`);
   return parts.join("\n");
 }
