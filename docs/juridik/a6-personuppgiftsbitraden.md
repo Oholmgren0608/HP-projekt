@@ -58,7 +58,7 @@ tidigare gäller inte längre.
 - Profilbilder skickas (förminskade, utan metadata och utan namn eller e-post) till Anthropics API för en
   automatisk kontroll med Claude Opus 5.5 innan de syns (`docs/profilbild/plan.md`).
 - AI-läraren (`/larare`) skickar elevens meddelanden, svar och ett underlag (HP-resultat, andel rätt per delprov,
-  kunskapskartan) till Claude Haiku 5.5. Namn och e-post skickas inte, men eleven kan själv skriva personuppgifter i
+  kunskapskartan, studieplanen) till Claude Haiku 5.5. Namn och e-post skickas inte, men eleven kan själv skriva personuppgifter i
   chatten.
 
 **Gör så här:**

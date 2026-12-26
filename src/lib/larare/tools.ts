@@ -8,11 +8,11 @@ import { LARARE_DELPROV } from "./types";
  * resultatet i nästa anrop. Bildverktygen ligger i drawing-tools.ts. `strict` gör att indata alltid följer schemat.
  */
 
-export const TOOL_NAMES = ["stall_fraga", "ovningsfraga", "lektionsplan", "spara_kunskap", ...DRAWING_TOOL_NAMES] as const;
+export const TOOL_NAMES = ["stall_fraga", "ovningsfraga", "lektionsplan", "spara_kunskap", "studieplan", ...DRAWING_TOOL_NAMES] as const;
 export type ToolName = (typeof TOOL_NAMES)[number];
 
 /** Verktyg där läraren väntar på elevens svar innan samtalet går vidare. */
-export const INTERACTIVE_TOOLS: readonly ToolName[] = ["stall_fraga", "ovningsfraga"];
+export const INTERACTIVE_TOOLS: readonly ToolName[] = ["stall_fraga", "ovningsfraga", "studieplan"];
 
 export const LARARE_TOOLS = [
   {
@@ -92,6 +92,49 @@ export const LARARE_TOOLS = [
         },
         status: { type: "string", enum: ["sitter", "osaker", "missuppfattning"] },
         belagg: { type: "string", description: "Kort: vad eleven gjorde som visar detta." },
+      },
+    },
+  },
+  {
+    name: "studieplan",
+    description:
+      "Föreslå elevens studieplan. Eleven ser förslaget och godkänner det eller ber om en ändring; planen sparas först när eleven har godkänt. Skicka alltid hela planen, även när bara en del ändras.",
+    strict: true,
+    input_schema: {
+      type: "object",
+      additionalProperties: false,
+      required: ["mal", "provdatum", "tillganglighet", "pass", "senare"],
+      properties: {
+        mal: { type: "string", description: "Elevens mål i en mening." },
+        provdatum: { type: ["string", "null"], description: "YYYY-MM-DD, eller null om eleven inte har bestämt." },
+        tillganglighet: { type: "string", description: "Dagar och tid som eleven kan, t.ex. \"mån, ons och lör, 45 min\"." },
+        pass: {
+          type: "array",
+          description: "Passen de närmaste två veckorna, i datumordning.",
+          items: {
+            type: "object",
+            additionalProperties: false,
+            required: ["datum", "delprov", "typ", "titel", "minuter", "varfor"],
+            properties: {
+              datum: { type: "string", description: "YYYY-MM-DD, en av dagarna i underlaget." },
+              delprov: { type: "string", enum: [...LARARE_DELPROV] },
+              typ: { type: "string", enum: ["lektion", "ovning"] },
+              titel: { type: "string", description: "Vad passet handlar om, högst åtta ord." },
+              minuter: { type: "integer" },
+              varfor: { type: "string", description: "En mening till eleven om varför, utifrån hens resultat eller svar." },
+            },
+          },
+        },
+        senare: {
+          type: "array",
+          description: "Tiden från planens slut till provet i grova drag. Tom lista om provet är inom två veckor.",
+          items: {
+            type: "object",
+            additionalProperties: false,
+            required: ["period", "fokus"],
+            properties: { period: { type: "string" }, fokus: { type: "string" } },
+          },
+        },
       },
     },
   },

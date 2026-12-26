@@ -98,7 +98,7 @@ function userTextChars(m: LarareMessage): number {
 export function validateLarareRequest(body: unknown): ValidationResult {
   if (!isObject(body)) return { ok: false, error: "Ogiltigt anrop." };
   const { mode, context, messages } = body;
-  if (mode !== "lektion" && mode !== "ovning") return { ok: false, error: "Okänt läge." };
+  if (mode !== "lektion" && mode !== "ovning" && mode !== "planering") return { ok: false, error: "Okänt läge." };
   if (typeof context !== "string" || context.length > MAX_CONTEXT_CHARS) {
     return { ok: false, error: "Underlaget är för stort." };
   }

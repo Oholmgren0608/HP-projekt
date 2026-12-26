@@ -70,7 +70,7 @@ describe("lektionslistan", () => {
     const waiting = lesson({ messages: [{ role: "assistant", content: [ask("1")] }] });
     const noop = () => {};
     const html = renderToStaticMarkup(
-      createElement(LessonsPanel, { lessons: [waiting], activeId: "a", now: 0, onNew: noop, onOpen: noop, onDelete: noop }),
+      createElement(LessonsPanel, { lessons: [waiting], activeId: "a", now: 0, onNew: noop, planOpen: false, onPlan: noop, onOpen: noop, onDelete: noop }),
     );
     expect(html).toContain("Väntar på ditt svar");
     expect(html).toContain('aria-current="true"');
