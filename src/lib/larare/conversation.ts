@@ -87,7 +87,7 @@ export function toolCallsOf(content: ContentBlock[]): (ToolCall | InvalidToolCal
 }
 
 /** Svaren eleven gett på läraren senaste anrop (id → tool_result-text). */
-export type PendingResults = Record<string, { content: string; isError?: boolean }>;
+export type PendingResults = Record<string, { content: string; isError?: boolean; figur?: string }>;
 
 /** Alla verktygsanrop i senaste svaret har ett resultat. */
 export function allAnswered(calls: { id: string }[], results: PendingResults): boolean {
@@ -103,6 +103,7 @@ export function toolResultMessage(calls: { id: string }[], results: PendingResul
       tool_use_id: c.id,
       content: results[c.id]?.content ?? "Inget svar.",
       ...(results[c.id]?.isError ? { is_error: true } : {}),
+      ...(results[c.id]?.figur ? { figur: results[c.id].figur } : {}),
     })),
   };
 }

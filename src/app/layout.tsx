@@ -8,6 +8,7 @@ import { PreferencesProvider } from "@/lib/preferences";
 import { GamificationProvider } from "@/lib/gamification/provider";
 import { CelebrationLayer } from "@/components/gamification/celebration-layer";
 import "./globals.css";
+import "./fjall.css";
 
 // IBM Plex Sans ligger i repot (OFL, se fonts/OFL.txt) så att bygget inte
 // behöver nå Google Fonts.
@@ -22,6 +23,18 @@ const sans = localFont({
     { path: "./fonts/IBMPlexSans-500.ttf", weight: "500", style: "normal" },
     { path: "./fonts/IBMPlexSans-600.ttf", weight: "600", style: "normal" },
   ],
+});
+
+// Fjäll (fjall.css): rubriker och text på Översikten och i menyn. Också i repot (OFL).
+const fjallDisplay = localFont({
+  variable: "--font-fjall-display",
+  src: "./fonts/Fredoka-latin.woff2",
+  weight: "300 700",
+});
+const fjallBody = localFont({
+  variable: "--font-fjall-body",
+  src: "./fonts/Nunito-latin.woff2",
+  weight: "200 1000",
 });
 
 export const metadata: Metadata = {
@@ -53,7 +66,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     <html
       lang="sv"
       suppressHydrationWarning
-      className={`${sans.variable} h-full antialiased`}
+      className={`${sans.variable} ${fjallDisplay.variable} ${fjallBody.variable} h-full antialiased`}
     >
       <head>
         {/* Sätt tema-klassen innan första målningen — undviker ljust flimmer

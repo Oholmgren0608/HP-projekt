@@ -129,6 +129,9 @@ components:
 
 # Design System: HP Topp
 
+> The start page (`/`) and the menus use the newer look **Fjäll** since 2026-12-22 (`src/app/fjall.css`, AGENTS.md §7). This
+> document describes **Lugn**, which all other pages still use.
+
 ## Overview
 
 **Creative North Star: "Lugn kompass"**

@@ -1,5 +1,7 @@
 import "server-only";
 import Anthropic from "@anthropic-ai/sdk";
+import { attachFigures } from "./figures";
+import { loadFigure } from "@/lib/larare/load-figure";
 import { systemPrompt } from "./prompts";
 import { LARARE_TOOLS } from "./tools";
 import type { ContentBlock, LarareEvent, LarareRequest } from "./types";
@@ -18,6 +20,7 @@ export function isLarareConfigured(): boolean {
 export async function* streamLarare(request: LarareRequest, kvar: number): AsyncGenerator<LarareEvent> {
   const client = new Anthropic({ timeout: 120_000, maxRetries: 2 });
   try {
+    const messages = await attachFigures(request.messages, loadFigure);
     const stream = client.messages.stream({
       model: LARARE_MODEL,
       max_tokens: 8000,
@@ -32,7 +35,7 @@ export async function* streamLarare(request: LarareRequest, kvar: number): Async
         },
       ],
       tools: LARARE_TOOLS as unknown as Anthropic.Tool[],
-      messages: request.messages as unknown as Anthropic.MessageParam[],
+      messages: messages as unknown as Anthropic.MessageParam[],
     });
 
     for await (const event of stream) {
@@ -42,7 +45,7 @@ export async function* streamLarare(request: LarareRequest, kvar: number): Async
     }
     const final = await stream.finalMessage();
     if (final.stop_reason === "refusal") {
-      yield { type: "error", message: "Läraren kunde inte svara på det. Försök formulera dig på ett annat sätt." };
+      yield { type: "error", message: "Sherpan kunde inte svara på det. Försök formulera dig på ett annat sätt." };
       return;
     }
     yield {
@@ -53,10 +56,10 @@ export async function* streamLarare(request: LarareRequest, kvar: number): Async
     };
   } catch (e) {
     if (e instanceof Anthropic.RateLimitError) {
-      yield { type: "error", message: "Läraren har många elever just nu. Vänta en stund och försök igen." };
+      yield { type: "error", message: "Sherpan har många elever just nu. Vänta en stund och försök igen." };
     } else if (e instanceof Anthropic.APIError) {
       console.error("[larare] API-fel", e.status, e.message);
-      yield { type: "error", message: "Läraren svarar inte just nu. Försök igen om en stund." };
+      yield { type: "error", message: "Sherpan svarar inte just nu. Försök igen om en stund." };
     } else {
       console.error("[larare] oväntat fel", e);
       yield { type: "error", message: "Något gick fel. Försök igen." };

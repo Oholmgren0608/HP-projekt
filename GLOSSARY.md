@@ -1,6 +1,6 @@
 # HP Topp
 
-Ett studieverktyg för den som läser inför Högskoleprovet (HP): användaren matar in sin nivå, ser vilka delprov som är prioriterade och övar, på egen hand eller med AI-läraren.
+Ett studieverktyg för den som läser inför Högskoleprovet (HP): användaren matar in sin nivå, ser vilka delprov som är prioriterade och övar, på egen hand eller med Sherpan.
 
 ## Language
 
@@ -28,12 +28,12 @@ _Avoid_: Gammalt HP, tentamen
 Formuläret där användaren själv matar in sina HP-resultat (normpoäng per block, råpoäng per delprov) som underlag för prioriteringarna per delprov.
 _Avoid_: Poängformulär
 
-**AI-läraren**:
-En lärare byggd på Claude Haiku 5.5 på `/larare`. I en lektion kartlägger den först vad eleven kan, gör sedan en plan och undervisar ett steg i taget med en gissa-först-fråga före och en kontrollfråga efter varje steg. I en övning ger den uppgifter ur frågebanken med ledtrådar i steg. Kräver konto och har ett dagligt tak. (Veckoplanen och nivåtestet togs bort 2026-12-19.)
-_Avoid_: Chattbot, AI-assistent
+**Sherpan**:
+Appens AI-lärare (hette "AI-läraren" till 2026-12-25; koden och adressen säger fortfarande `larare`), en lärare byggd på Claude Haiku 5.5 på `/larare`. I en lektion kartlägger den först vad eleven kan, gör sedan en plan och undervisar ett steg i taget med en gissa-först-fråga före och en kontrollfråga efter varje steg. I en övning ger den uppgifter ur frågebanken med ledtrådar i steg, och den ser frågornas figurer. Kräver konto och har ett dagligt tak. (Veckoplanen och nivåtestet togs bort 2026-12-19.)
+_Avoid_: Chattbot, AI-assistent, "en sherpa" om en person
 
 **Kunskapskarta**:
-Det AI-läraren har sett om elevens förståelse, ett sant påstående per rad med status (sitter, osäker eller missuppfattning). Läraren läser den i början av varje lektion. Synkas med kontot.
+Det Sherpan har sett om elevens förståelse, ett sant påstående per rad med status (sitter, osäker eller missuppfattning). Sherpan läser den i början av varje lektion. Synkas med kontot.
 _Avoid_: Kunskapsgraf
 
 ## Resultat och nivå
@@ -47,7 +47,7 @@ Provets normerade poäng för ett block, i appen kvantitativ eller verbal norm. 
 _Avoid_: Normerad poäng, HP-poäng
 
 **Nivå**:
-Användarens utgångsläge som prioriteringarna och AI-läraren utgår från: normpoäng per block och råpoäng per delprov, inmatade i resultatformuläret. Har inget med spelnivå att göra.
+Användarens utgångsläge som prioriteringarna och Sherpan utgår från: normpoäng per block och råpoäng per delprov, inmatade i resultatformuläret. Har inget med spelnivå att göra.
 _Avoid_: Level, färdighetsnivå
 
 ## Övning

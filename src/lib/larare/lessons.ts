@@ -21,7 +21,7 @@ export type Lesson = {
   /** Vilken bankfråga varje ovningsfraga visade. */
   picked: Record<string, string>;
   /** Resultat som väntar på att skickas tillsammans med elevens svar. */
-  pending: Record<string, { content: string; isError?: boolean }>;
+  pending: Record<string, { content: string; isError?: boolean; figur?: string }>;
   createdAt: string;
   updatedAt: string;
 };

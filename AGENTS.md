@@ -60,7 +60,7 @@ If a task seems to need one of these, stop and ask.
 - Lint: `npm run lint`
 - Cloudflare Workers (vinext): `npm run dev:vinext` (port 43124), `npm run build:vinext`, and `npm run start:vinext` to run
   the built Worker locally. `npm run typecheck:cloudflare` type-checks `src/worker.ts` and
-  `src/lib/avatar/reencode.workers.ts`, which `tsconfig.json` excludes because they need the generated Workers types.
+  `src/lib/avatar/reencode.workers.ts` and `src/lib/larare/load-figure.workers.ts`, which `tsconfig.json` excludes because they need the generated Workers types.
   `vite.config.ts` swaps `@/lib/avatar/reencode` (sharp) for the Workers variant (Cloudflare Images); sharp cannot run on
   Workers. Scheduled jobs are Cron Triggers in `cloudflare.config.ts`, run by the `scheduled()` handler in `src/worker.ts`. vinext
   overwrites `.next/types/routes.d.ts` with its own version, which breaks `npx tsc --noEmit`; `build:vinext` runs
@@ -91,8 +91,10 @@ If a task seems to need one of these, stop and ask.
 
 ## 5. Project map
 - `src/app/` — routes and pages, with Swedish route names (`/larare`, `/ova`, `/prov`, `/resultat`, `/duell`, `/forum`, `/profil`, …).
-  `/larare` is the AI-lärare (`src/components/larare/`, `src/lib/larare/`; `api/larare` calls Claude Haiku 5.5 with
-  `ANTHROPIC_API_KEY` and counts a daily cap per user, `LARARE_DAGLIGT_TAK`, default 60, migration 0044). Its behaviour is modelled
+  `/larare` is the AI-lärare, called **Sherpan** in the UI (Oscar, 2026-12-25; code, route and storage keys keep `larare`; always say
+  somewhere on the page that it is an AI-lärare, and never caricature a person). It sees question figures: the client sends only the path and the server attaches the image
+  (`src/lib/larare/figures.ts`; never accept images from the client). Files: `src/components/larare/`, `src/lib/larare/`; `api/larare` calls Claude Haiku 5.5 with
+  `ANTHROPIC_API_KEY` and counts a daily cap per user, `LARARE_DAGLIGT_TAK`, default 60, migration 0044. Its behaviour is modelled
   on Learn Harness (probe → plan → teach, predict and check questions with confidence, practice with a hint ladder, a knowledge
   map), but the code and Swedish prompts are our own: Learn Harness is AGPL, so never copy its code or prompts.
   `/alla-mot-alla` is the multiplayer game (migration 0038, `ama_*` RPCs; the server owns timing and scoring),
@@ -150,7 +152,21 @@ If a task seems to need one of these, stop and ask.
   only holds ORD (`CLOSED_POOL_KINDS`). UHR answers are public (practice bank and UHR's own facit), which Oscar accepted;
   the server still picks, times and grades them.
 
-## 7. Design system "Lugn"
+## 7. Design systems: "Fjäll" (new) and "Lugn"
+The app is moving from Lugn to **Fjäll**, a drawn mountain look with day and night, based on a clickable prototype
+(2026-12-22). So far only the start page (`/`) and the menus (sidebar, mobile top bar, tab bar) use it; every other page keeps
+Lugn until it is moved.
+- The class `.fjall` in `src/app/fjall.css` swaps the theme variables for everything inside it, so shared components follow.
+  Cards used in both looks have the class `kort`. Every new tone gets a light and a dark value there.
+- Drawings are in `src/components/fjall/`: `goat.tsx` (the companion, Oscar, 2026-12-25: a clearly cartoonish mountain goat in
+  profile that lifts its head and a foreleg on a right answer and lowers its head on a wrong one; its horns and beard keep it
+  grown-up), `landscape.tsx` and
+  `summit-trail.tsx` (the trail on the start page).
+- Fonts: Fredoka for headings and Nunito for text, both in `src/app/fonts/`. Gold marks progress along the trail.
+- Unlike Lugn it has a hero gradient, raised buttons, 22px cards and drawn colour fields. Green and red still mean **only**
+  right and wrong answers, there is one solid blue button per view, and motion stops under `prefers-reduced-motion`.
+
+The rest of this section describes Lugn.
 Full reference: `DESIGN.md` (tokens, components, rules) with its sidecar `.impeccable/design.json`; product context in `PRODUCT.md`.
 - Flat surfaces, no heavy shadows or gradients. One exception (Oscar, 2026-11-09; climber on K2 since 2026-11-20): the muted background
   scene (a mountaineer in profile front-pointing up an ice step with two ice axes, a K2-like mountain behind it drawn as flat sunlit and
@@ -161,7 +177,7 @@ Full reference: `DESIGN.md` (tokens, components, rules) with its sidecar `.impec
   (`bg-primary`, `text-primary`; `ring` and `chart-1` also point to `--brand`); components also use `[var(--brand)]` directly.
   The shadcn `accent` token is only the pale tint `--accent-soft`, not the accent colour.
 - Green and red are used **only** for right and wrong answers — never for buttons, badges or decoration. One exception (Oscar, 2026-11-06): the per-delprov priority badges ("Kritiskt" red, "Styrka" green).
-- Font: IBM Plex Sans.
+- Font: IBM Plex Sans (Lugn).
 - Logo: a mountaineer in profile with helmet, backpack, crampons and two ice axes, climbing the ridge of a K2-like mountain with
   snow on the summit, on a Skymningsblå square (Oscar, 2026-11-20; it replaced the hiker from 2026-11-10 and the cable car from
   2026-11-08). In the app it is

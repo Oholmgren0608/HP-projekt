@@ -16,7 +16,7 @@ import {
 } from "@/lib/larare/conversation";
 import { recordKnowledge } from "@/lib/larare/knowledge";
 import type { CardAnswer, Lesson } from "@/lib/larare/lessons";
-import { pickPracticeQuestion, practiceResultText, recordPracticeAnswer } from "@/lib/larare/practice-pick";
+import { pickPracticeQuestion, practiceResult, recordPracticeAnswer } from "@/lib/larare/practice-pick";
 import { MAX_USER_TEXT_CHARS } from "@/lib/larare/request";
 import type { ContentBlock, LarareMessage } from "@/lib/larare/types";
 import { Markdown } from "./markdown";
@@ -138,19 +138,19 @@ export function LessonView({
     const call = calls.find((c) => c.id === callId);
     if (!call || isInvalid(call) || busy) return;
 
-    let content: string;
+    let result: PendingResults[string];
     if (call.name === "stall_fraga") {
-      content = answerText(call.input, answer);
+      result = { content: answerText(call.input, answer) };
     } else if (call.name === "ovningsfraga") {
       const question = findQuestionById(current.picked[callId] ?? "");
       if (!question) return;
       recordPracticeAnswer(question, answer.index);
-      content = practiceResultText(question, answer);
+      result = practiceResult(question, answer);
     } else {
       return;
     }
 
-    const pending = { ...current.pending, [callId]: { content } };
+    const pending = { ...current.pending, [callId]: result };
     const next: Lesson = { ...current, answers: { ...current.answers, [callId]: answer }, pending, updatedAt: now() };
     if (allAnswered(calls, pending)) {
       const sent: Lesson = { ...next, messages: [...next.messages, toolResultMessage(calls, pending)], pending: {} };
@@ -208,7 +208,7 @@ export function LessonView({
         ))}
         {busy ? (
           <div className="text-[var(--ink)]" aria-live="polite">
-            {streaming ? <Markdown text={streaming} /> : <p className="text-sm text-[var(--ink-muted)]">Läraren tänker …</p>}
+            {streaming ? <Markdown text={streaming} /> : <p className="text-sm text-[var(--ink-muted)]">Sherpan tänker …</p>}
           </div>
         ) : null}
         <div ref={bottomRef} />
@@ -237,7 +237,7 @@ export function LessonView({
         className="sticky bottom-20 flex items-end gap-2 rounded-[10px] border border-[var(--line)] bg-card p-2 lg:bottom-4"
       >
         <label htmlFor="larare-input" className="sr-only">
-          Skriv till läraren
+          Skriv till Sherpan
         </label>
         <textarea
           id="larare-input"
@@ -252,7 +252,7 @@ export function LessonView({
           rows={1}
           maxLength={MAX_USER_TEXT_CHARS}
           disabled={busy || waitingForCard}
-          placeholder={waitingForCard ? "Svara på frågan ovan först" : "Skriv till läraren"}
+          placeholder={waitingForCard ? "Svara på frågan ovan först" : "Skriv till Sherpan"}
           className="max-h-40 min-h-11 flex-1 resize-none bg-transparent px-2 py-2.5 text-[var(--ink)] outline-none"
         />
         <button
@@ -328,7 +328,7 @@ function MessageView({
         if (call.name === "spara_kunskap") {
           return (
             <p key={call.id} className="text-xs text-[var(--ink-muted)]">
-              Läraren noterade: {call.input.pastaende}
+              Sherpan noterade: {call.input.pastaende}
             </p>
           );
         }

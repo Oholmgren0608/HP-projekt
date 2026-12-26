@@ -13,9 +13,9 @@ export function DailyQuests({ className }: { className?: string }) {
   const { items, allDone } = state.quests;
 
   return (
-    <div className={cn("rounded-[10px] border border-[var(--line)] bg-[var(--card)] p-5 shadow-soft", className)}>
+    <div className={cn("kort p-5 shadow-soft", className)}>
       <div className="flex items-center justify-between">
-        <h2 className="font-[family-name:var(--font-display)] text-lg font-semibold text-[var(--ink)]">
+        <h2 className="font-[family-name:var(--font-display)] text-xl font-semibold text-[var(--ink)]">
           Dagens uppdrag
         </h2>
         {allDone && (
@@ -43,11 +43,14 @@ export function DailyQuests({ className }: { className?: string }) {
                 <div className="mt-1.5 flex items-center gap-2">
                   <div className="h-1.5 flex-1 overflow-hidden rounded-full bg-[var(--mist)]">
                     <div
-                      className="h-full rounded-full bg-[var(--brand)] transition-[width] duration-300 ease-out motion-reduce:transition-none"
+                      className={cn(
+                        "h-full rounded-full transition-[width] duration-300 ease-out motion-reduce:transition-none",
+                        q.done ? "bg-[var(--gold,var(--brand))]" : "bg-[var(--brand)]",
+                      )}
                       style={{ width: `${pct}%` }}
                     />
                   </div>
-                  <span className="w-12 shrink-0 text-right text-[11px] font-semibold text-[var(--ink-muted)] tabular-nums">
+                  <span className="w-12 shrink-0 text-right text-xs font-semibold text-[var(--ink-muted)] tabular-nums">
                     {q.progress}/{q.target}
                   </span>
                 </div>

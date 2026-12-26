@@ -4,6 +4,7 @@ import { recordMasteryAnswers } from "@/lib/question-mastery";
 import { rememberShownQuestions } from "@/lib/practice";
 import { sectionToKinds } from "@/lib/section-kinds";
 import { uhrSource } from "@/lib/uhr";
+import { isFigurePath } from "./figures";
 import type { LarareDelprov } from "./types";
 
 /**
@@ -37,7 +38,7 @@ export function practiceResultText(
     `Fråga (${question.kind.toUpperCase()}, id ${question.id}${uhrSource(question.id) ? `, källa ${uhrSource(question.id)}` : ""}):`,
     question.passage ? `Text: ${question.passage.slice(0, 3000)}` : null,
     question.prompt,
-    question.figureUrl ? "(Frågan har en figur som eleven ser men inte du.)" : null,
+    question.figureUrl ? "(Frågan har en figur. Den följer med som bild.)" : null,
     ...question.options.map((o, i) => `${letters[i]}. ${o}`),
     "",
     answer.index === null
@@ -47,4 +48,15 @@ export function practiceResultText(
     `Bankens förklaring: ${question.explain}`,
   ];
   return lines.filter((l): l is string => l !== null).join("\n");
+}
+
+/** Hela svaret till läraren: texten och, om frågan har en, figuren. */
+export function practiceResult(
+  question: ChoiceQuestion,
+  answer: { index: number | null; sakerhet: number | null },
+): { content: string; figur?: string } {
+  return {
+    content: practiceResultText(question, answer),
+    ...(isFigurePath(question.figureUrl) ? { figur: question.figureUrl } : {}),
+  };
 }

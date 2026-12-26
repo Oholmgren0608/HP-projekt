@@ -13,6 +13,11 @@ export default defineConfig({
         find: /^@\/lib\/avatar\/reencode$/,
         replacement: fileURLToPath(new URL("./src/lib/avatar/reencode.workers.ts", import.meta.url)),
       },
+      {
+        // Workern har inget filsystem, så Sherpan hämtar figurerna via ASSETS.
+        find: /^@\/lib\/larare\/load-figure$/,
+        replacement: fileURLToPath(new URL("./src/lib/larare/load-figure.workers.ts", import.meta.url)),
+      },
     ],
   },
   plugins: [

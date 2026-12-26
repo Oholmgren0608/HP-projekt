@@ -51,8 +51,7 @@ export function Disclosure({
         onOpenChange?.(event.currentTarget.open);
       }}
       className={cn(
-        "group scroll-mt-24 overflow-hidden rounded-[10px] border",
-        "border-[var(--line)] bg-card",
+        "kort group scroll-mt-24 overflow-hidden",
         className,
       )}
     >
