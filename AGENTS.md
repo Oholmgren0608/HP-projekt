@@ -97,6 +97,10 @@ If a task seems to need one of these, stop and ask.
   `ANTHROPIC_API_KEY` and counts a daily cap per user, `LARARE_DAGLIGT_TAK`, default 60, migration 0044. Its behaviour is modelled
   on Learn Harness (probe → plan → teach, predict and check questions with confidence, practice with a hint ladder, a knowledge
   map), but the code and Swedish prompts are our own: Learn Harness is AGPL, so never copy its code or prompts.
+  Sherpan explains with pictures through the `rita_*` tools (geometry, graph, number line, parts, chart/table; Oscar, 2026-12-25):
+  the model only sends values, `src/lib/larare/drawings.ts` checks them (measures must match the coordinates, otherwise the model
+  gets the reason back) and `drawing-card.tsx` draws them. Never render SVG, HTML or code from the model; formulas go through the
+  parser in `expression.ts`, never `eval`.
   `/alla-mot-alla` is the multiplayer game (migration 0038, `ama_*` RPCs; the server owns timing and scoring),
   `/review` is where questions are spot-checked and published (and moved between practice and the game pool), `/studiehjalp` is the staff-only pilot, and
   `api/cron/studiehjalp-purge` is its cleanup job (a Cron Trigger in `cloudflare.config.ts`). `api/profilbild` uploads profile pictures

@@ -28,6 +28,10 @@ _Avoid_: Gammalt HP, tentamen
 Formuläret där användaren själv matar in sina HP-resultat (normpoäng per block, råpoäng per delprov) som underlag för prioriteringarna per delprov.
 _Avoid_: Poängformulär
 
+**Bildförklaring**:
+En bild som Sherpan visar i en lektion: geometrisk figur, koordinatsystem, tallinje, delar (bråk, procent, förhållanden) eller tabell och diagram. Sherpan skickar värden, appen kontrollerar att de går ihop och ritar bilden.
+_Undvik_: AI-genererad bild, illustration
+
 **Sherpan**:
 Appens AI-lärare (hette "AI-läraren" till 2026-12-25; koden och adressen säger fortfarande `larare`), en lärare byggd på Claude Haiku 5.5 på `/larare`. I en lektion kartlägger den först vad eleven kan, gör sedan en plan och undervisar ett steg i taget med en gissa-först-fråga före och en kontrollfråga efter varje steg. I en övning ger den uppgifter ur frågebanken med ledtrådar i steg, och den ser frågornas figurer. Kräver konto och har ett dagligt tak. (Veckoplanen och nivåtestet togs bort 2026-12-19.)
 _Avoid_: Chattbot, AI-assistent, "en sherpa" om en person

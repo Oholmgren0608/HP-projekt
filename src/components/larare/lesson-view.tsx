@@ -7,8 +7,10 @@ import { askLarare, LarareApiError } from "@/lib/larare/api";
 import {
   allAnswered,
   answerText,
+  isDrawing,
   isInteractive,
   isInvalid,
+  textMessage,
   textOf,
   toolCallsOf,
   toolResultMessage,
@@ -19,6 +21,7 @@ import type { CardAnswer, Lesson } from "@/lib/larare/lessons";
 import { pickPracticeQuestion, practiceResult, recordPracticeAnswer } from "@/lib/larare/practice-pick";
 import { MAX_USER_TEXT_CHARS } from "@/lib/larare/request";
 import type { ContentBlock, LarareMessage } from "@/lib/larare/types";
+import { DrawingCard } from "./drawing-card";
 import { Markdown } from "./markdown";
 import { PlanCard } from "./plan-card";
 import { PracticeCard } from "./practice-card";
@@ -99,6 +102,8 @@ export function LessonView({
       } else if (call.name === "lektionsplan") {
         next.plan = call.input;
         pending[call.id] = { content: "Planen visas för eleven." };
+      } else if (isDrawing(call)) {
+        pending[call.id] = { content: "Bilden visas för eleven." };
       } else if (call.name === "spara_kunskap") {
         recordKnowledge(call.input);
         pending[call.id] = { content: "Sparat i kunskapskartan." };
@@ -167,8 +172,8 @@ export function LessonView({
   function sendText() {
     const text = draft.trim();
     if (!text || busy || waitingForCard) return;
-    const message: LarareMessage = { role: "user", content: text.slice(0, MAX_USER_TEXT_CHARS) };
-    const next: Lesson = { ...lesson, messages: [...lesson.messages, message], updatedAt: now() };
+    const message = textMessage(text.slice(0, MAX_USER_TEXT_CHARS), lastCalls(lesson), lesson.pending);
+    const next: Lesson = { ...lesson, messages: [...lesson.messages, message], pending: {}, updatedAt: now() };
     setDraft("");
     onChange(next);
     void run(next);
@@ -325,6 +330,7 @@ function MessageView({
             />
           );
         }
+        if (isDrawing(call)) return <DrawingCard key={call.id} name={call.name} input={block.input} />;
         if (call.name === "spara_kunskap") {
           return (
             <p key={call.id} className="text-xs text-[var(--ink-muted)]">
