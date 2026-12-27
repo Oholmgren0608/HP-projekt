@@ -42,7 +42,7 @@ import { getSupabase, isSupabaseConfigured } from "@/lib/supabase/client";
 import { mergeValues, NEEDS_BASE, TOMBSTONE, type Base } from "./merge";
 
 /** Synkposterna. Ersätter `hp-lift-sync-meta-v1` (lokala skrivtider). */
-const RECORDS_KEY = "hp-lift-sync-v2";
+export const RECORDS_KEY = "hp-lift-sync-v2";
 const LEGACY_META_KEY = "hp-lift-sync-meta-v1";
 /** Kontot som den lokala kopian hör till. Finns kvar om sessionen går ut. */
 const OWNER_KEY = "hp-lift-sync-owner-v1";
@@ -576,6 +576,11 @@ export function clearLocalData(): void {
     if (key && key.startsWith(ARCHIVE_PREFIX)) archives.push(key);
   }
   for (const key of archives) safeRemoveItem(key);
+}
+
+/** Kontot som datan på enheten hör till, eller null för en gäst. */
+export function accountOnDevice(): string | null {
+  return safeGetItem(OWNER_KEY);
 }
 
 /** Rensar den delade lokala cachen (alla synkade nycklar och synkposterna). */

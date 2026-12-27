@@ -1,5 +1,15 @@
 import type { ReactNode } from "react";
 import type { DtkFigureData, FigurePart, RegionShape, SeriesData } from "@/lib/content/dtk-figures";
+import {
+  fmt,
+  lineLabelBelow,
+  MAP_SHAPES,
+  pieSlices,
+  roundedBar,
+  roundedColumn,
+  stepDecimals,
+  ticks,
+} from "@/lib/content/figure-geometry";
 import { DtkTableScroll } from "@/components/dtk-table-scroll";
 
 /**
@@ -29,22 +39,6 @@ const CLASS_COLORS = [
   "var(--viz-seq-4)",
   "var(--viz-seq-5)",
 ];
-
-/** Svensk talformatering: decimalkomma, mellanslag som tusentalsavgränsare, riktigt minustecken. */
-function fmt(value: number, decimals = 0) {
-  const [whole, fraction] = Math.abs(value).toFixed(decimals).split(".");
-  const grouped = whole.replace(/\B(?=(\d{3})+(?!\d))/g, " ");
-  return `${value < 0 ? "−" : ""}${grouped}${fraction ? `,${fraction}` : ""}`;
-}
-
-/** Decimaler på axeln: 0 för hela steg, 1 för 0,5 och så vidare. */
-const stepDecimals = (step: number) => (String(step).split(".")[1] ?? "").length;
-
-function ticks(min: number, max: number, step: number) {
-  const out: number[] = [];
-  for (let v = min; v <= max + 1e-9; v += step) out.push(Number(v.toPrecision(10)));
-  return out;
-}
 
 export function DtkFigure({ figure, compact = false }: { figure: DtkFigureData; compact?: boolean }) {
   return (
@@ -330,28 +324,7 @@ function VerticalChart({
                 strokeLinejoin="round"
               />
               {s.values.map((v, i) => {
-                // Med flera linjer hamnar etiketten på den sida där det är
-                // längst till nästa linje (eller till kanten), så att
-                // närliggande värden inte skriver över varandra. Med en linje
-                // hamnar den ovanför toppar och under dalar, så att den inte
-                // ligger på linjen. Nära x-axeln skulle den krocka med
-                // kategorinamnen.
-                const floor = H - pad.bottom;
-                let below: boolean;
-                if (series.length > 1) {
-                  const others = series
-                    .map((o, oi) => ({ v: o.values[i], oi }))
-                    .filter((o) => o.oi !== si);
-                  const isAbove = (o: { v: number; oi: number }) => o.v > v || (o.v === v && o.oi < si);
-                  const up = Math.min(y(v), ...others.filter(isAbove).map((o) => y(v) - y(o.v)));
-                  const down = Math.min(floor - y(v), ...others.filter((o) => !isAbove(o)).map((o) => y(o.v) - y(v)));
-                  below = down > up;
-                } else {
-                  const prev = s.values[i - 1] ?? v;
-                  const next = s.values[i + 1] ?? v;
-                  below = v < (prev + next) / 2;
-                }
-                if (y(v) + 16 > floor - 2) below = false;
+                const below = lineLabelBelow({ series, si, i, y, floor: H - pad.bottom });
                 return (
                   <g key={i}>
                     <circle cx={center(i)} cy={y(v)} r={4} fill={SERIES_COLORS[si]} stroke="var(--card)" strokeWidth={2}>
@@ -372,12 +345,6 @@ function VerticalChart({
           ))}
     </svg>
   );
-}
-
-/** Lodrät stapel med rundade hörn bara i den fria änden. */
-function roundedColumn(x: number, base: number, w: number, top: number) {
-  const r = Math.min(3, Math.abs(base - top), w / 2);
-  return `M${x},${base} V${top + r} Q${x},${top} ${x + r},${top} H${x + w - r} Q${x + w},${top} ${x + w},${top + r} V${base} Z`;
 }
 
 /** Liggande stapeldiagram: en rad per kategori, en stapel per serie. */
@@ -441,11 +408,10 @@ function HorizontalBars({
               const v = s.values[i];
               const top = rowTop + si * (barH + gap);
               const end = x(v);
-              const r = Math.min(3, end - pad.left);
               return (
                 <g key={s.name}>
                   <path
-                    d={`M${pad.left},${top} H${end - r} Q${end},${top} ${end},${top + r} V${top + barH - r} Q${end},${top + barH} ${end - r},${top + barH} H${pad.left} Z`}
+                    d={roundedBar(pad.left, end, top, barH)}
                     fill={SERIES_COLORS[si]}
                   >
                     <title>{`${c}${series.length > 1 ? `, ${s.name}` : ""}: ${fmt(v, decimals)}`}</title>
@@ -469,28 +435,9 @@ function Pie({ slices, unit, decimals, width }: { slices: { name: string; value:
   const cx = width / 2;
   const cy = H / 2;
   const r = width === W ? 86 : 66;
-  const total = slices.reduce((sum, s) => sum + s.value, 0);
-  // Varje sektor börjar där summan av de föregående slutar (klockan 12, medurs).
-  const starts = slices.map((_, i) =>
-    slices.slice(0, i).reduce((sum, s) => sum + (s.value / total) * Math.PI * 2, 0),
-  );
-  const point = (angle: number, radius: number) => [
-    cx + radius * Math.sin(angle),
-    cy - radius * Math.cos(angle),
-  ];
-
   return (
     <svg viewBox={`0 0 ${width} ${H}`} role="img" aria-label={`Cirkeldiagram, ${unit}`} className="h-auto w-full max-w-md">
-      {slices.map((slice, i) => {
-        const start = starts[i];
-        const angle = (slice.value / total) * Math.PI * 2;
-        const end = start + angle;
-        const mid = start + angle / 2;
-        const [x1, y1] = point(start, r);
-        const [x2, y2] = point(end, r);
-        const [lx, ly] = point(mid, r + 14);
-        const right = Math.sin(mid) >= 0;
-        const d = `M${cx},${cy} L${x1},${y1} A${r},${r} 0 ${angle > Math.PI ? 1 : 0} 1 ${x2},${y2} Z`;
+      {pieSlices(slices, cx, cy, r).map(({ slice, d, lx, ly, right }, i) => {
         return (
           <g key={slice.name}>
             <path d={d} fill={SERIES_COLORS[i % SERIES_COLORS.length]} stroke="var(--card)" strokeWidth={2}>
@@ -512,19 +459,6 @@ function Pie({ slices, unit, decimals, width }: { slices: { name: string; value:
     </svg>
   );
 }
-
-/**
- * Kartans sex kommuner. Formerna delar hörn så att gränserna går ihop till
- * ett län; kartan är schematisk, inte skalenlig – arealen står i varje kommun.
- */
-const MAP_SHAPES: Record<RegionShape, { points: string; label: [number, number] }> = {
-  nv: { points: "30,40 95,16 170,22 185,85 190,145 100,138 20,160 36,100", label: [102, 88] },
-  n: { points: "170,22 250,42 322,34 305,95 310,165 250,172 190,145 185,85", label: [248, 100] },
-  no: { points: "322,34 400,12 482,26 508,90 498,150 400,146 310,165 305,95", label: [408, 88] },
-  sv: { points: "20,160 100,138 190,145 196,215 176,288 110,296 42,280 12,222", label: [104, 214] },
-  s: { points: "190,145 250,172 310,165 318,220 334,276 255,268 176,288 196,215", label: [256, 222] },
-  so: { points: "310,165 400,146 498,150 486,215 490,284 410,296 334,276 318,220", label: [410, 218] },
-};
 
 function ChoroplethMap({
   regions,

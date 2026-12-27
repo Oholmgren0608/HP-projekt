@@ -1,0 +1,23 @@
+/** Ikonerna en och en: paketets samlade index skulle ta med alla 1 500 i appen. */
+export { default as ArrowUp } from "lucide-react-native/icons/arrow-up";
+export { default as BookOpen } from "lucide-react-native/icons/book-open";
+export { default as CalendarDays } from "lucide-react-native/icons/calendar-days";
+export { default as Check } from "lucide-react-native/icons/check";
+export { default as ChevronDown } from "lucide-react-native/icons/chevron-down";
+export { default as ChevronRight } from "lucide-react-native/icons/chevron-right";
+export { default as ChevronUp } from "lucide-react-native/icons/chevron-up";
+export { default as House } from "lucide-react-native/icons/house";
+export { default as LayoutGrid } from "lucide-react-native/icons/layout-grid";
+export { default as Maximize2 } from "lucide-react-native/icons/maximize-2";
+export { default as MountainSnow } from "lucide-react-native/icons/mountain-snow";
+export { default as PanelLeft } from "lucide-react-native/icons/panel-left";
+export { default as Plus } from "lucide-react-native/icons/plus";
+export { default as Repeat } from "lucide-react-native/icons/repeat";
+export { default as Route } from "lucide-react-native/icons/route";
+export { default as Search } from "lucide-react-native/icons/search";
+export { default as Target } from "lucide-react-native/icons/target";
+export { default as Timer } from "lucide-react-native/icons/timer";
+export { default as Trash2 } from "lucide-react-native/icons/trash-2";
+export { default as UserRound } from "lucide-react-native/icons/user-round";
+export { default as X } from "lucide-react-native/icons/x";
+export type { LucideIcon } from "lucide-react-native";

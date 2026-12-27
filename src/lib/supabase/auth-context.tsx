@@ -16,6 +16,7 @@ function currentUrl(): string {
   if (typeof window === "undefined") return "";
   return window.location.origin + window.location.pathname + window.location.search;
 }
+import { siteOrigin } from "@/lib/platform";
 import { onAuthChanged } from "@/lib/sync/storage-sync";
 
 // Återställningslänken loggar in användaren (PASSWORD_RECOVERY). Flaggan ligger
@@ -181,7 +182,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
       const { data, error } = await supabase.auth.signUp({
         email,
         password,
-        options: { emailRedirectTo: window.location.origin },
+        options: { emailRedirectTo: siteOrigin() },
       });
       return {
         error: error?.message ?? null,
@@ -192,7 +193,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
       const supabase = getSupabase();
       if (!supabase) return { error: "Supabase är inte konfigurerat" };
       const { error } = await supabase.auth.resetPasswordForEmail(email, {
-        redirectTo: window.location.origin,
+        redirectTo: siteOrigin(),
       });
       return { error: error?.message ?? null };
     },
@@ -217,7 +218,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
       const { error } = await supabase.auth.resend({
         type: "signup",
         email,
-        options: { emailRedirectTo: window.location.origin },
+        options: { emailRedirectTo: siteOrigin() },
       });
       return { error: error?.message ?? null };
     },

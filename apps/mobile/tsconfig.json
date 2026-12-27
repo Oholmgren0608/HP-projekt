@@ -1,0 +1,48 @@
+{
+  "extends": "expo/tsconfig.base",
+  "compilerOptions": {
+    "strict": true,
+    "noEmit": true,
+    "resolveJsonModule": true,
+    "types": [
+      "node"
+    ],
+    "paths": {
+      "~/*": [
+        "./src/*"
+      ],
+      "@/lib/platform": [
+        "./src/shims/platform.ts"
+      ],
+      "@/lib/content/bank-cache": [
+        "./src/shims/bank-cache.ts"
+      ],
+      "@/lib/content/bank-source": [
+        "./src/shims/bank-source.ts"
+      ],
+      "@/lib/supabase/config": [
+        "./src/shims/supabase-config.ts"
+      ],
+      "@/*": [
+        "../../src/*"
+      ],
+      "react": [
+        "./node_modules/@types/react"
+      ],
+      "react/*": [
+        "./node_modules/@types/react/*"
+      ],
+      "@supabase/supabase-js": [
+        "./node_modules/@supabase/supabase-js"
+      ]
+    }
+  },
+  "include": [
+    "**/*.ts",
+    "**/*.tsx"
+  ],
+  "exclude": [
+    "node_modules",
+    "dist"
+  ]
+}

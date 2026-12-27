@@ -3,6 +3,7 @@ import { fetchAllPages } from "@/lib/supabase/paginate";
 import type { ChoiceQuestion, ReflectPrompt } from "@/lib/practice-types";
 import { isAllowedUhrQuestion, isUhrQuestionId } from "@/lib/uhr";
 import { readCacheValue, writeCacheValue } from "@/lib/content/bank-cache";
+import { BUNDLED_AT, INCLUDE_UHR, loadBundledBank, LOCAL_BANK_FIRST } from "@/lib/content/bank-source";
 
 /**
  * Runtime-"source of truth" för övningsfrågorna.
@@ -59,11 +60,10 @@ const EMPTY_BANK: QuestionBank = { questions: [], reflect: [] };
 /** Den bundlade banken, validerad med samma regler som cachen. */
 function loadFallback(): Promise<QuestionBank> {
   if (fallback) return Promise.resolve(fallback);
-  fallbackPromise ??= import("@/lib/content/fallback-bank.json").then((mod) => {
-    const data = mod.default;
+  fallbackPromise ??= loadBundledBank().then((data) => {
     fallback = {
-      questions: (data.questions as unknown[]).filter(isChoiceQuestion),
-      reflect: (data.reflect as unknown[]).filter(isReflectPrompt),
+      questions: data.questions.filter(isChoiceQuestion),
+      reflect: data.reflect.filter(isReflectPrompt),
     };
     return fallback;
   }).catch((err) => {
@@ -174,7 +174,7 @@ function isChoiceQuestion(q: unknown): q is ChoiceQuestion {
  * igenom dem (0040); det här är ett andra skydd om en sådan rad ändå dyker upp.
  */
 function isBlockedUhr(id: string, kind: string): boolean {
-  return isUhrQuestionId(id) && !isAllowedUhrQuestion({ id, kind });
+  return isUhrQuestionId(id) && (!INCLUDE_UHR || !isAllowedUhrQuestion({ id, kind }));
 }
 
 function isReflectPrompt(r: unknown): r is ReflectPrompt {
@@ -203,6 +203,7 @@ async function readCache(): Promise<QuestionBank | null> {
     if (!Array.isArray(parsed.questions) || !Array.isArray(parsed.reflect)) {
       return null;
     }
+    if ((parsed.fetchedAt ?? 0) < BUNDLED_AT) return null;
     const questions = (parsed.questions as unknown[])
       .filter(isChoiceQuestion)
       .map((q) => q as ChoiceQuestion);
@@ -351,6 +352,17 @@ export function isBankFromDatabase(): boolean {
   return bankSource === "database";
 }
 
+/** Hämtar den publicerade banken till nästa start. Banken som används byts aldrig mitt i. */
+async function refreshCache(): Promise<void> {
+  if (!isSupabaseConfigured()) return;
+  try {
+    const next = await fetchBankFromDatabase(new AbortController().signal);
+    if (next) writeCache(next);
+  } catch (err) {
+    console.warn("[questions] Kunde inte uppdatera frågorna i bakgrunden:", err);
+  }
+}
+
 /**
  * Laddar frågebanken en gång per sidladdning (modul-singleton). Resolverar
  * alltid — fallback-banken garanterar att appen fungerar även utan nätverk
@@ -361,6 +373,18 @@ export function loadQuestions(): Promise<QuestionBank> {
   if (loadPromise) return loadPromise;
 
   loadPromise = (async () => {
+    if (LOCAL_BANK_FIRST) {
+      const cached = await readCache();
+      const local = cached ?? (await loadFallback());
+      if (local.reflect.length === 0) await loadFallback();
+      if (local.questions.length > 0) {
+        bank = local;
+        bankSource = cached ? "cache" : "fallback";
+        void refreshCache();
+        return local;
+      }
+    }
+
     if (isSupabaseConfigured()) {
       try {
         const next = await withDeadline(fetchBankFromDatabase, BANK_DEADLINE_MS);

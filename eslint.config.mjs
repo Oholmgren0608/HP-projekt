@@ -38,6 +38,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // iOS-appen har egna kontroller (apps/mobile/eslint.config.mjs).
+    "apps/**",
     // Bygg- och typutdata från vinext och Cloudflare.
     ".cloudflare/**",
     ".vinext/**",

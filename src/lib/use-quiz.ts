@@ -18,6 +18,8 @@ export type UseQuizOptions = {
    * utan att hooken behöver känna till dem.
    */
   onFinish?: (locked: Record<string, number>) => void;
+  /** Ett sparat läge att fortsätta från (appens provpass). */
+  initial?: { index: number; answers: Record<string, number>; selected: number | null };
 };
 
 /**
@@ -25,11 +27,11 @@ export type UseQuizOptions = {
  * alternativ och quiz-fas. Ingen loggning, inga timers, ingen storage.
  * Baserad på free-practice-session (den enklaste varianten).
  */
-export function useQuiz({ questions, onFinish }: UseQuizOptions) {
-  const [index, setIndex] = useState(0);
-  const [answers, setAnswers] = useState<Record<string, number>>({});
+export function useQuiz({ questions, onFinish, initial }: UseQuizOptions) {
+  const [index, setIndex] = useState(initial?.index ?? 0);
+  const [answers, setAnswers] = useState<Record<string, number>>(initial?.answers ?? {});
   const [finalAnswers, setFinalAnswers] = useState<Record<string, number> | null>(null);
-  const [selected, setSelected] = useState<number | null>(null);
+  const [selected, setSelected] = useState<number | null>(initial?.selected ?? null);
   const [phase, setPhase] = useState<QuizPhase>("quiz");
 
   const total = questions.length;

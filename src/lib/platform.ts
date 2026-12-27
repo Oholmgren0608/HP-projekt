@@ -13,6 +13,19 @@ export function reloadApp(): void {
   window.location.reload();
 }
 
+/** Webbplatsens adress, för länkar i mejl. */
+export function siteOrigin(): string {
+  return window.location.origin;
+}
+
+/** Adressen till en API-väg. */
+export function apiUrl(path: string): string {
+  return path;
+}
+
+/** Fetch som kan läsa ett svar medan det strömmas. */
+export const streamingFetch: typeof fetch = (input, init) => fetch(input, init);
+
 /** Anropas när nätet kommer tillbaka. */
 export function onOnline(fn: () => void): Unsubscribe {
   if (typeof window === "undefined") return nothing;
