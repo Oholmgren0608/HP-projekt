@@ -24,12 +24,12 @@ function firstMessage(mode: LarareMode, delprov: LarareDelprov | null, topic: st
   if (mode === "planering") return `Gör en studieplan åt mig.${topic ? ` ${topic}` : ""}`;
   if (mode === "ovning") {
     return delprov
-      ? `Jag vill öva på ${delprov}.${topic ? ` ${topic}` : ""}`
+      ? `Jag vill öva på ${SUBTEST_BY_ID[delprov].short}.${topic ? ` ${topic}` : ""}`
       : `Jag vill öva. Välj delprov utifrån var jag är svagast.${topic ? ` ${topic}` : ""}`;
   }
-  if (topic) return delprov ? `${delprov}: ${topic}` : topic;
+  if (topic) return delprov ? `${SUBTEST_BY_ID[delprov].short}: ${topic}` : topic;
   return delprov
-    ? `Jag vill bli bättre på ${delprov}. Ta reda på vad jag behöver.`
+    ? `Jag vill bli bättre på ${SUBTEST_BY_ID[delprov].short}. Ta reda på vad jag behöver.`
     : "Jag vet inte riktigt vad jag behöver. Hjälp mig hitta något att jobba med.";
 }
 
