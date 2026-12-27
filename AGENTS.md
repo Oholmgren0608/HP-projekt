@@ -173,8 +173,8 @@ If a task seems to need one of these, stop and ask.
   rough 0,0–2,0 (not UHR's official normering table) and `prognosisFromExercises()` builds the forecast (a delprov counts from 10 answers);
   rounding and limits are in `clampNorm()` in `src/lib/hp-scores.ts`. Don't change this logic without being asked.
 - "Börja om mätningen" (Marcus, 2026-12-27): a student who has studied elsewhere can restart the forecast and Sherpan's picture, for
-  everything or only kvant or verbal. **Nothing is deleted**, so it can be undone: `restart.ts` stores from when results count, and which
-  mastered questions and error cards are reset (they have no date). Read results through `loadCountedHistory`, `loadCountedKnowledge`,
+  everything or only kvant or verbal. **Nothing is deleted**, so it can be undone: `restart.ts` stores, per block, from when history,
+  knowledge and error cards count, and which mastered questions are reset (they have no date). Read results through `loadCountedHistory`, `loadCountedKnowledge`,
   `loadCountedSrs` and `loadMasteredQuestionIds`; the uncounted loaders are only for writing. Entered HP scores, XP, streaks and seen
   questions are not affected. The start page asks after 30 days without practice.
 - Practice answers are public by design (offline/guest). Anything competitive or paid must never depend on secrets that exist in the public bank, bundle or localStorage.

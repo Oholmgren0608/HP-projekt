@@ -2,7 +2,7 @@ import { useState } from "react";
 import { ScrollView, View } from "react-native";
 import { formatDateLong, todayKey } from "@/lib/exam-date";
 import { loadCountedHistory, PROGNOSIS_MIN_KIND_QUESTIONS } from "@/lib/progress-history";
-import type { RestartScope } from "@/lib/restart";
+import { canUndo, type RestartScope } from "@/lib/restart";
 import { currentBreak, declineRestart, restartResults, undoRestartResults } from "@/lib/restart-results";
 import { loadRestart } from "@/lib/restart-store";
 import { Repeat } from "./icons";
@@ -84,7 +84,8 @@ function RestartSheet({ open, onClose }: { open: boolean; onClose: () => void })
 export function RestartCard() {
   const [open, setOpen] = useState(false);
   const [, setChanged] = useState(0);
-  const { kvant, verbal, forra } = loadRestart();
+  const restart = loadRestart();
+  const [kvant, verbal] = [restart.kvant.fran, restart.verbal.fran];
   const practised = loadCountedHistory().some((e) => e.type === "quiz");
   if (!practised && !kvant && !verbal && !open) return null;
   return (
@@ -94,7 +95,7 @@ export function RestartCard() {
       {kvant ? <Txt variant="small">Kvant räknas från {day(kvant)}.</Txt> : null}
       {verbal ? <Txt variant="small">Verbalt räknas från {day(verbal)}.</Txt> : null}
       {practised ? <Button label="Börja om mätningen" icon={Repeat} onPress={() => setOpen(true)} /> : null}
-      {forra ? (
+      {canUndo(restart) ? (
         <Button
           label="Ångra omstarten"
           onPress={() => {

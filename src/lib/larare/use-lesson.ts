@@ -148,9 +148,8 @@ export function useLesson({
       text = answerText(call.input, answer);
     } else {
       const question = findQuestionById(current.picked[call.id] ?? "");
-      if (!question) return;
-      recordPracticeAnswer(question, answer.index, true);
-      text = lateAnswerText(question, answer);
+      if (question) recordPracticeAnswer(question, answer.index, true);
+      text = question ? lateAnswerText(question, answer) : "Frågan gick inte längre att visa. Fortsätt med en annan fråga.";
     }
     say({ ...current, answers: { ...current.answers, [call.id]: answer } }, cardAnswerText(call.id, text));
   }

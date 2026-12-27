@@ -178,7 +178,7 @@ function mergeMastery(base: Base, local: string, remote: string): string {
   return JSON.stringify(out);
 }
 
-/** Felkort: union per fråga. Kortet med flest misstag och repetitioner vinner. */
+/** Felkort: union per fråga. Den senaste missen vinner, sedan flest misstag och repetitioner. */
 function mergeSrs(_base: Base, local: string, remote: string): string {
   const l = objectOr(parse(local));
   const r = objectOr(parse(remote));
@@ -200,6 +200,7 @@ function mergeSrs(_base: Base, local: string, remote: string): string {
       continue;
     }
     const order =
+      String(a.missad ?? "").localeCompare(String(c.missad ?? "")) ||
       (num(a.lapses) ?? 0) - (num(c.lapses) ?? 0) ||
       (num(a.reps) ?? 0) - (num(c.reps) ?? 0) ||
       String(a.due ?? "").localeCompare(String(c.due ?? "")) ||

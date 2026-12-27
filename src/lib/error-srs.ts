@@ -2,8 +2,8 @@ import { isBankFromDatabase } from "@/lib/content/questions-provider";
 import { todayKey } from "@/lib/exam-date";
 import { findQuestionById, type ChoiceQuestion } from "@/lib/practice";
 import { isCorrect } from "@/lib/quiz";
-import { withoutIds } from "@/lib/restart";
-import { countAgain, loadRestart } from "@/lib/restart-store";
+import { countsCard } from "@/lib/restart";
+import { loadRestart } from "@/lib/restart-store";
 import { storageSet } from "@/lib/sync/storage-sync";
 import { emitEvent, loadJson } from "@/lib/storage";
 import { isAllowedUhrQuestion, isUhrQuestionId } from "@/lib/uhr";
@@ -24,6 +24,8 @@ export type SrsCard = {
   ease: number;
   reps: number;
   lapses: number;
+  /** ISO-tid för den senaste missen. Saknas på kort från före 2026-12-27. */
+  missad?: string;
   passage?: string;
   options?: string[];
 };
@@ -128,7 +130,8 @@ function isShowable(card: SrsCard): boolean {
 
 /** Felkorten utan dem som eleven tog bort när mätningen började om. */
 export function loadCountedSrs(): Record<string, SrsCard> {
-  return withoutIds(loadSrs(), loadRestart().kort);
+  const restart = loadRestart();
+  return Object.fromEntries(Object.entries(loadSrs()).filter(([, card]) => countsCard(card, restart)));
 }
 
 export function dueCards(map = loadCountedSrs()): SrsCard[] {
@@ -141,12 +144,11 @@ export function dueCards(map = loadCountedSrs()): SrsCard[] {
 export function recordMissedQuestions(questions: ChoiceQuestion[], answers: Record<string, number>) {
   const map = loadSrs();
   const today = todayKey();
-  const restarted = new Set(loadRestart().kort);
-  const missed: string[] = [];
+  const restart = loadRestart();
   for (const q of questions) {
     if (isCorrect(q, answers)) continue;
-    missed.push(q.id);
-    const existing = restarted.has(q.id) ? undefined : map[q.id];
+    const old = map[q.id];
+    const existing = old && countsCard(old, restart) ? old : undefined;
     map[q.id] = {
       id: q.id,
       front: q.prompt,
@@ -160,9 +162,9 @@ export function recordMissedQuestions(questions: ChoiceQuestion[], answers: Reco
       ease: existing?.ease ?? 2.3,
       reps: 0,
       lapses: (existing?.lapses ?? 0) + 1,
+      missad: new Date().toISOString(),
     };
   }
-  if (restarted.size > 0) countAgain("kort", missed);
   saveSrs(map);
 }
 
@@ -178,6 +180,7 @@ export function reviewSrsCard(id: string, remembered: boolean) {
       interval: 1,
       reps: 0,
       lapses: card.lapses + 1,
+      missad: new Date().toISOString(),
       ease: Math.max(1.3, card.ease - 0.2),
     };
   } else {

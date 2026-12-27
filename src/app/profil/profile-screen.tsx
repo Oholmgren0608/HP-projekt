@@ -18,7 +18,7 @@ import {
 import { isBlockedUhrCard } from "@/lib/error-srs";
 import { todayKey } from "@/lib/exam-date";
 import { parseHistory } from "@/lib/progress-history";
-import { countedHistory, parseRestart, RESTART_KEY, withoutIds } from "@/lib/restart";
+import { countedHistory, countsCard, parseRestart, RESTART_KEY, restartedQuestions, withoutIds } from "@/lib/restart";
 import { formatNorm } from "@/lib/hp-scores";
 import { REQUEST_CHANNELS } from "@/lib/feedback/feature-request";
 import { deleteAccount } from "./actions";
@@ -118,9 +118,9 @@ async function loadTrainingStats(userId: string): Promise<TrainingStats> {
   const srs = parseJson<Record<string, unknown>>(values["hp-lift-srs-v1"]);
   if (srs && typeof srs === "object" && !Array.isArray(srs)) {
     const today = todayKey();
-    for (const [id, card] of Object.entries(withoutIds(srs, restart.kort))) {
-      const c = card as { due?: string; kind?: unknown };
-      if (c && typeof c === "object" && !isBlockedUhrCard(id, c)) {
+    for (const [id, card] of Object.entries(srs)) {
+      const c = card as { due?: string; kind?: unknown; missad?: string };
+      if (c && typeof c === "object" && !isBlockedUhrCard(id, c) && countsCard({ kind: String(c.kind), missad: c.missad }, restart)) {
         srsCount += 1;
         if (typeof c.due === "string" && toDayKey(c.due) <= today) srsDue += 1;
       }
@@ -128,7 +128,7 @@ async function loadTrainingStats(userId: string): Promise<TrainingStats> {
   }
 
   const masteredCount = countMastered(
-    withoutIds(parseMasteryStreaks(parseJson<unknown>(values[MASTERY_STORAGE_KEY])), restart.fragor),
+    withoutIds(parseMasteryStreaks(parseJson<unknown>(values[MASTERY_STORAGE_KEY])), restartedQuestions(restart)),
   );
 
   const flashcards = parseJson<Record<string, unknown>>(

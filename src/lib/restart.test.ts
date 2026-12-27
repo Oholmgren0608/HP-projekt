@@ -4,8 +4,10 @@ import { cumulativeKindStats, prognosisFromExercises, type HistoryEvent, type Qu
 import {
   applyRestart,
   breakToAskAbout,
+  canUndo,
   countedHistory,
   countedKnowledge,
+  countsCard,
   mergeRestart,
   NO_RESTART,
   parseRestart,
@@ -15,7 +17,9 @@ import {
 const BEFORE = "2026-09-01T10:00:00.000Z";
 const RESTART = "2026-12-01T10:00:00.000Z";
 const AFTER = "2026-12-02T10:00:00.000Z";
-const none = { fragor: [], kort: [] };
+const LATER = "2026-12-03T10:00:00.000Z";
+const none = { mastered: { kvant: [], verbal: [] }, hideCards: false };
+const hide = (kvant: string[], verbal: string[] = []) => ({ mastered: { kvant, verbal }, hideCards: true });
 
 const quiz = (at: string, perKind: QuizHistoryEvent["perKind"], extra: Partial<QuizHistoryEvent> = {}): QuizHistoryEvent => {
   const rows = Object.values(perKind ?? {});
@@ -72,34 +76,61 @@ describe("countedKnowledge", () => {
 });
 
 describe("ångra och synk", () => {
-  const first = applyRestart(NO_RESTART, "kvant", { fragor: ["q1", "q2"], kort: ["k1"] }, RESTART);
+  const first = applyRestart(NO_RESTART, "kvant", hide(["q1", "q2"]), RESTART);
 
   it("ångringen ger tillbaka läget före omstarten", () => {
-    expect(undoRestart(first, AFTER)).toMatchObject({ kvant: null, verbal: null, fragor: [], kort: [], forra: null });
+    expect(canUndo(first)).toBe(true);
+    const undone = undoRestart(first, AFTER);
+    expect(undone.kvant).toMatchObject({ fran: null, kortFran: null, fragor: [], forra: null });
+    expect(canUndo(undone)).toBe(false);
   });
 
   it("en andra omstart kan ångras utan att den första försvinner", () => {
-    const second = applyRestart(first, "verbal", { fragor: ["q3"], kort: [] }, AFTER);
-    expect(second).toMatchObject({ kvant: RESTART, verbal: AFTER, fragor: ["q1", "q2", "q3"] });
+    const second = applyRestart(first, "allt", hide(["q3"], ["v1"]), AFTER);
+    expect(second.kvant).toMatchObject({ fran: AFTER, fragor: ["q1", "q2", "q3"] });
     // q1 har besvarats efter den andra omstarten och ska inte nollställas igen.
-    const undone = undoRestart({ ...second, fragor: ["q2", "q3"] }, "2026-12-03T10:00:00.000Z");
-    expect(undone).toMatchObject({ kvant: RESTART, verbal: null, fragor: ["q2"], kort: ["k1"] });
+    const undone = undoRestart({ ...second, kvant: { ...second.kvant, fragor: ["q2", "q3"] } }, LATER);
+    expect(undone.kvant).toMatchObject({ fran: RESTART, kortFran: RESTART, fragor: ["q2"] });
+    expect(undone.verbal).toMatchObject({ fran: null, fragor: [] });
   });
 
-  it("den senaste omstarten vinner på båda enheterna", () => {
+  it("ångrar den senaste omstarten, inte den förra i det andra blocket", () => {
+    const undone = undoRestart(applyRestart(first, "verbal", hide([], ["v1"]), AFTER), LATER);
+    expect(undone.verbal.fran).toBeNull();
+    expect(undone.kvant).toEqual(first.kvant);
+  });
+
+  it("var sitt block på två enheter: båda omstarterna gäller", () => {
+    const other = applyRestart(NO_RESTART, "verbal", hide([], ["v1"]), AFTER);
+    const merged = mergeRestart(first, other);
+    expect(merged).toEqual(mergeRestart(other, first));
+    expect([merged.kvant.fran, merged.verbal.fran]).toEqual([RESTART, AFTER]);
+  });
+
+  it("den senaste omstarten eller ångringen vinner på båda enheterna", () => {
     const undone = undoRestart(first, AFTER);
     expect(mergeRestart(first, undone)).toEqual(mergeRestart(undone, first));
-    expect(mergeRestart(first, undone).kvant).toBeNull();
+    expect(mergeRestart(first, undone).kvant.fran).toBeNull();
     expect(mergeRestart(NO_RESTART, first)).toEqual(first);
   });
 
   it("samma omstart: en fråga som besvarats på en enhet räknas igen på båda", () => {
-    const merged = mergeRestart({ ...first, fragor: ["q1"] }, { ...first, fragor: ["q2", "q1"], avbojd: "2026-12-01" });
-    expect(merged).toMatchObject({ fragor: ["q1"], kort: ["k1"], avbojd: "2026-12-01" });
+    const answered = { ...first, kvant: { ...first.kvant, fragor: ["q1"] } };
+    expect(mergeRestart(answered, { ...first, avbojd: "2026-12-01" })).toEqual({ ...answered, avbojd: "2026-12-01" });
+  });
+
+  it("felkort från före omstarten göms, även de som saknar tid", () => {
+    expect(countsCard({ kind: "xyz", missad: BEFORE }, first)).toBe(false);
+    expect(countsCard({ kind: "xyz" }, first)).toBe(false);
+    expect(countsCard({ kind: "xyz", missad: AFTER }, first)).toBe(true);
+    expect(countsCard({ kind: "ord" }, first)).toBe(true);
+    expect(countsCard({ kind: "xyz" }, applyRestart(NO_RESTART, "allt", none, RESTART))).toBe(true);
   });
 
   it("trasig data blir ingen omstart", () => {
-    expect(parseRestart({ kvant: "i går", fragor: [1, "q"], forra: 3, id: 7 })).toEqual({ ...NO_RESTART, fragor: ["q"] });
+    expect(parseRestart({ kvant: { fran: "i går", fragor: [1, "q"], forra: 3, id: 7 }, verbal: "x" })).toEqual({
+      ...NO_RESTART, kvant: { ...NO_RESTART.kvant, fragor: ["q"] },
+    });
     expect(parseRestart(null)).toEqual(NO_RESTART);
   });
 });

@@ -64,6 +64,19 @@ discarded instead. Two devices in use at the same time overwrite each other.
 Progress made offline while logged in isn't uploaded when the connection comes
 back, only at the next sync (in the test, the next app start).
 
+## "Börja om mätningen" and mastered questions
+
+**Status:** open, small. Found in review 2026-12-27.
+
+Mastered questions are stored as a streak per id, without a time (`src/lib/question-mastery.ts`). Two effects:
+
+- A question mastered on a device that was offline when the student restarted on another device stays mastered after the sync.
+- If a student answers a reset question and then undoes the restart, that question keeps the streak from after the restart instead of
+  the old one.
+
+**Impact:** the question is shown a little later or a little earlier in practice than it should be. The forecast, Sherpan and the error
+cards are not affected. A fix needs a time per streak, which changes the stored format.
+
 ## Expired sessions, full storage and reloads during a test
 
 **Status:** fixed 2026-12-27. Tests: T12–T17 in `src/lib/sync/storage-sync.test.ts`.

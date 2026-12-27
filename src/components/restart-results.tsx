@@ -7,7 +7,7 @@ import { formatDateLong, todayKey } from "@/lib/exam-date";
 import { loadPlan } from "@/lib/larare/plan-store";
 import { onEvent, onOtherTabWrite } from "@/lib/platform";
 import { HISTORY_EVENT, loadCountedHistory, PROGNOSIS_MIN_KIND_QUESTIONS } from "@/lib/progress-history";
-import { RESTART_KEY, type Restart, type RestartScope } from "@/lib/restart";
+import { canUndo, RESTART_KEY, type Restart, type RestartScope } from "@/lib/restart";
 import { currentBreak, declineRestart, restartResults, undoRestartResults } from "@/lib/restart-results";
 import { loadRestart, RESTART_EVENT } from "@/lib/restart-store";
 import { useHydrated } from "@/lib/use-hydrated";
@@ -22,7 +22,8 @@ const SCOPES: { id: RestartScope; label: string }[] = [
 const day = (iso: string) => formatDateLong(todayKey(new Date(iso)));
 
 /** "Allt räknas från 27 december 2026", eller null när ingen omstart gäller. */
-export function restartLine({ kvant, verbal }: Pick<Restart, "kvant" | "verbal">): string | null {
+export function restartLine(restart: Restart): string | null {
+  const [kvant, verbal] = [restart.kvant.fran, restart.verbal.fran];
   if (kvant && kvant === verbal) return `Resultaten räknas från ${day(kvant)}.`;
   const parts = [kvant ? `kvant från ${day(kvant)}` : null, verbal ? `verbalt från ${day(verbal)}` : null].filter(Boolean);
   return parts.length > 0 ? `Resultaten räknas så här: ${parts.join(" och ")}.` : null;
@@ -179,7 +180,7 @@ export function RestartCard() {
         </p>
       </div>
       <div className="flex flex-wrap gap-3">
-        {restart.forra ? (
+        {canUndo(restart) ? (
           <button type="button" onClick={undoRestartResults} className="fjall-btn fjall-btn-sm">
             Ångra omstarten
           </button>

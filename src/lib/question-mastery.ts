@@ -1,6 +1,6 @@
 import { isCorrect } from "@/lib/quiz";
 import type { ChoiceQuestion } from "@/lib/practice-types";
-import { withoutIds } from "@/lib/restart";
+import { restartedQuestions, withoutIds } from "@/lib/restart";
 import { countAgain, loadRestart } from "@/lib/restart-store";
 import { storageSet } from "@/lib/sync/storage-sync";
 import { loadJson } from "@/lib/storage";
@@ -40,7 +40,7 @@ export function loadMasteryStreaks(): Record<string, number> {
 }
 
 export function loadMasteredQuestionIds(): Set<string> {
-  const streaks = withoutIds(loadMasteryStreaks(), loadRestart().fragor);
+  const streaks = withoutIds(loadMasteryStreaks(), restartedQuestions(loadRestart()));
   return new Set(Object.keys(streaks).filter((id) => streaks[id] >= MASTERY_STREAK));
 }
 
@@ -51,7 +51,7 @@ export function recordMasteryAnswers(
 ) {
   if (typeof window === "undefined") return;
   const streaks = loadMasteryStreaks();
-  const restarted = new Set(loadRestart().fragor);
+  const restarted = restartedQuestions(loadRestart());
   let changed = false;
   for (const q of questions) {
     if (answers[q.id] === undefined) continue;
@@ -67,5 +67,5 @@ export function recordMasteryAnswers(
     }
   }
   if (changed) storageSet(MASTERY_STORAGE_KEY, JSON.stringify(streaks));
-  if (restarted.size > 0) countAgain("fragor", questions.filter((q) => answers[q.id] !== undefined).map((q) => q.id));
+  if (restarted.size > 0) countAgain(questions.filter((q) => answers[q.id] !== undefined).map((q) => q.id));
 }

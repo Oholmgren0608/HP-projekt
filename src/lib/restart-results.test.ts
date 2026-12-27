@@ -11,6 +11,7 @@ vi.mock("@/lib/supabase/client", () => ({
 const UID = "11111111-2222-4333-8444-555555555555";
 const HISTORY = "hp-lift-history-v1";
 const SRS = "hp-lift-srs-v1";
+const PLAN = "hp-lift-larare-plan-v1";
 const XP = "hp-lift-gamification-v1";
 const DAY = 86_400_000;
 
@@ -104,6 +105,8 @@ describe("Börja om mätningen", () => {
     const wrong = { [q.id]: (q.correctIndex + 1) % q.options.length };
     app.srs.recordMissedQuestions([q], wrong);
     app.srs.recordMissedQuestions([q], wrong);
+    world.advance(1000);
+    world.activate(a);
     await app.results.restartResults("allt", true);
     expect(app.srs.dueCards()).toEqual([]);
     app.srs.recordMissedQuestions([q], wrong);
@@ -146,5 +149,63 @@ describe("Börja om mätningen", () => {
     await world.settle(b);
     const againA = await start(a);
     expect(countedAnswers(againA)).toBe(20);
+  });
+
+  it("ett felkort från en telefon utan nät göms, men en ny miss överlever synken", async () => {
+    const a = world.device("A");
+    const first = await start(a);
+    await world.login(a, UID);
+    const [q] = first.practice.buildQuiz("ord", "m", 1);
+    const wrong = { [q.id]: (q.correctIndex + 1) % q.options.length };
+    first.srs.recordMissedQuestions([q], wrong);
+    first.srs.recordMissedQuestions([q], wrong);
+    await world.settle(a);
+    const b = world.device("B");
+    await start(b);
+    await world.login(b, UID);
+    world.server.offline = true;
+    const { wrongIds } = world.practice(b, "kva", 6, "b1");
+    await world.settle(b);
+    world.server.offline = false;
+
+    world.advance(DAY);
+    const appA = await start(a);
+    await appA.results.restartResults("allt", true);
+    world.advance(1000);
+    world.activate(a);
+    appA.srs.recordMissedQuestions([q], wrong);
+    await world.settle(a);
+
+    // B:s gamla kort på samma fråga har fler misstag men får inte vinna.
+    world.advance(DAY);
+    const appB = await start(b);
+    expect(wrongIds.length).toBeGreaterThan(0);
+    expect(appB.srs.dueCards()).toMatchObject([{ id: q.id, lapses: 1 }]);
+  });
+
+  it("en gammal plan på en enhet vinner inte över en nyare för att mätningen börjar om", async () => {
+    const plan = (id: string, updatedAt: string) => ({
+      id, updatedAt, granskad: "2026-11-02", mal: id, tillganglighet: "", provdatum: null, senare: [], underlag: { poang: null, ovning: {} },
+      pass: [{ id: `${id}-0`, datum: "2026-12-01", delprov: "XYZ", typ: "lektion", titel: "t", minuter: 30, varfor: "", klar: null, andrad: updatedAt }],
+    });
+    const a = world.device("A");
+    const app = await start(a);
+    a.storage.setItem(PLAN, JSON.stringify(plan("p1", "2026-11-02T08:00:00.000Z")));
+    world.advance(DAY);
+    world.activate(a);
+    await app.results.restartResults("allt", false);
+    const { mergePlans, parsePlan } = await import("@/lib/larare/plan");
+    const old = parsePlan(JSON.parse(a.storage.getItem(PLAN)!));
+    expect(mergePlans(old, parsePlan(plan("p2", "2026-11-02T09:00:00.000Z")))?.id).toBe("p2");
+  });
+
+  it("en bemästrad UHR-fråga börjar om med kvant även när appens bank saknar den", async () => {
+    const a = world.device("A");
+    const app = await start(a);
+    a.storage.setItem("hp-lift-mastery-v2", JSON.stringify({ "hp-2099-01-01-p1-q1": 3 }));
+    await app.results.restartResults("verbal", false);
+    expect(app.mastery.loadMasteredQuestionIds().size).toBe(1);
+    await app.results.restartResults("kvant", false);
+    expect(app.mastery.loadMasteredQuestionIds().size).toBe(0);
   });
 });
