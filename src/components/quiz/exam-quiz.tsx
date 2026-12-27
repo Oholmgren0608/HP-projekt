@@ -11,6 +11,9 @@ import { cn } from "@/lib/utils";
 
 type Quiz = ReturnType<typeof useQuiz>;
 
+/** Smalare på mobil, så att alla tre valen ryms på en rad. */
+const NAV_BUTTON = "fjall-btn max-sm:px-2.5 max-sm:text-sm";
+
 /**
  * Provskärmen för tidtagna prov: fri navigering som på provdagen (hoppa över,
  * gå tillbaka, hoppa till valfri fråga via översikten) och inlämning som
@@ -76,7 +79,7 @@ export function ExamQuiz({
   return (
     <section
       ref={topRef}
-      className="scroll-mt-4 rounded-[10px] border border-[var(--line)] bg-card p-5 sm:p-6"
+      className="kort scroll-mt-4 p-5 sm:p-6"
       aria-label={label}
     >
       <div className="flex flex-wrap items-start justify-between gap-3 border-b border-[var(--line)] pb-4">
@@ -131,7 +134,7 @@ export function ExamQuiz({
                     aria-current={here ? "step" : undefined}
                     aria-label={`Fråga ${i + 1}, ${done ? "besvarad" : "obesvarad"}`}
                     className={cn(
-                      "flex size-8 items-center justify-center rounded-md border text-xs font-medium tabular-nums transition-colors",
+                      "flex size-8 items-center justify-center rounded-lg border text-xs font-medium tabular-nums transition-colors",
                       here
                         ? "border-[var(--brand)] bg-[var(--accent-soft)] text-[var(--brand)]"
                         : done
@@ -174,7 +177,7 @@ export function ExamQuiz({
       {confirming ? (
         <div
           role="alert"
-          className="mt-5 rounded-lg border border-[var(--line-strong)] bg-[var(--paper)] px-4 py-3"
+          className="mt-5 rounded-lg bg-[var(--mist)] px-4 py-3"
         >
           <p className="text-sm font-medium text-[var(--ink)]">
             {unanswered === 1
@@ -186,7 +189,7 @@ export function ExamQuiz({
             <button
               type="button"
               onClick={handIn}
-              className="inline-flex min-h-10 items-center rounded-md bg-[var(--brand)] px-4 text-sm font-medium text-primary-foreground transition-colors hover:bg-[var(--brand-deep)]"
+              className="fjall-btn fjall-btn-primary fjall-btn-sm"
             >
               Lämna in ändå
             </button>
@@ -197,7 +200,7 @@ export function ExamQuiz({
                 const first = questions.findIndex((q, i) => !isAnswered(q, i));
                 if (first >= 0) goTo(first);
               }}
-              className="inline-flex min-h-10 items-center rounded-md border border-[var(--line-strong)] bg-card px-4 text-sm font-medium text-[var(--ink)] transition-colors hover:bg-[var(--mist)]"
+              className="fjall-btn fjall-btn-sm"
             >
               Gå till första obesvarade
             </button>
@@ -205,12 +208,12 @@ export function ExamQuiz({
         </div>
       ) : null}
 
-      <div className="mt-5 flex flex-wrap items-center gap-3">
+      <div className="mt-5 flex flex-wrap items-center gap-2 sm:gap-3">
         <button
           type="button"
           onClick={() => goTo(quiz.index - 1)}
           disabled={quiz.index === 0}
-          className="inline-flex min-h-11 items-center rounded-md border border-[var(--line-strong)] bg-card px-4 text-sm font-medium text-[var(--ink)] transition-colors hover:bg-[var(--mist)] disabled:opacity-40 disabled:hover:bg-card"
+          className={NAV_BUTTON}
         >
           Föregående
         </button>
@@ -218,7 +221,7 @@ export function ExamQuiz({
           <button
             type="button"
             onClick={handIn}
-            className="inline-flex min-h-11 items-center rounded-md bg-[var(--brand)] px-5 text-sm font-medium text-primary-foreground transition-colors hover:bg-[var(--brand-deep)]"
+            className={cn(NAV_BUTTON, !confirming && "fjall-btn-primary")}
           >
             Lämna in
           </button>
@@ -226,7 +229,7 @@ export function ExamQuiz({
           <button
             type="button"
             onClick={() => goTo(quiz.index + 1)}
-            className="inline-flex min-h-11 items-center rounded-md bg-[var(--brand)] px-5 text-sm font-medium text-primary-foreground transition-colors hover:bg-[var(--brand-deep)]"
+            className={cn(NAV_BUTTON, !confirming && "fjall-btn-primary")}
           >
             {quiz.selected === null ? "Hoppa över" : "Nästa"}
           </button>

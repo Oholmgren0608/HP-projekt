@@ -21,7 +21,7 @@ export function LarareApp() {
     return (
       <div className="space-y-8 sm:space-y-10">
         <div className="h-8 w-48 animate-pulse rounded-lg bg-[var(--mist)]" />
-        <div className="h-40 animate-pulse rounded-[10px] bg-card" />
+        <div className="kort h-40 animate-pulse" />
       </div>
     );
   }
@@ -29,7 +29,7 @@ export function LarareApp() {
   if (!user) {
     return (
       <div className="mx-auto max-w-xl space-y-6 text-center">
-        <h1 className="font-[family-name:var(--font-display)] font-semibold text-2xl text-[var(--ink)]">Sherpan</h1>
+        <h1 className="text-3xl font-semibold text-[var(--ink)] sm:text-4xl">Sherpan</h1>
         <p className="text-[var(--ink-muted)]">
           Din AI-lärare, som tar reda på vad du redan kan och sedan går igenom ett moment i taget, med frågor
           längs vägen. Logga in för att använda Sherpan.

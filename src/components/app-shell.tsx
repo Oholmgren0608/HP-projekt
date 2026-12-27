@@ -3,7 +3,6 @@
 import { Avatar } from "@/components/avatar";
 import { LogoMark } from "@/components/logo-mark";
 import { Valley } from "@/components/fjall/landscape";
-import { MountainBackdrop } from "@/components/mountain-backdrop";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState, type ReactNode, type RefObject } from "react";
@@ -372,7 +371,7 @@ export function AppShell({ children }: { children: ReactNode }) {
   const { resolvedTheme, toggleTheme, sound, setSound } = usePreferences();
   const mounted = useHydrated();
   const navItems = useNavItems();
-  // Översikten är den första sidan i det nya utseendet (fjall.css). Menyn har det överallt.
+  // Översikten går kant till kant: hjältebilden och leden sätter sina egna marginaler.
   const home = pathname === "/";
   // Sherpan fyller hela ytan som en chatt: ingen sidfot, och samtalet rullar för sig.
   const { user } = useAuth();
@@ -384,11 +383,9 @@ export function AppShell({ children }: { children: ReactNode }) {
   const ThemeIcon = mounted && resolvedTheme === "dark" ? Sun : Moon;
 
   return (
-    <div className={cn("flex min-h-full flex-1 flex-col md:pl-60", home && "fjall bg-[var(--paper)]")}>
-      {home || chat ? null : <MountainBackdrop />}
-
+    <div className="flex min-h-full flex-1 flex-col md:pl-60">
       {/* Sidomeny (dator) */}
-      <aside aria-label="Sidomeny" className="fjall fixed inset-y-0 left-0 z-40 hidden w-60 flex-col border-r-2 border-[var(--line)] bg-[var(--sidebar)] md:flex">
+      <aside aria-label="Sidomeny" className="fixed inset-y-0 left-0 z-40 hidden w-60 flex-col border-r-2 border-[var(--line)] bg-[var(--sidebar)] md:flex">
         <div className="flex h-14 shrink-0 items-center px-5">
           <Wordmark />
         </div>
@@ -410,7 +407,7 @@ export function AppShell({ children }: { children: ReactNode }) {
 
       {/* Toppfält (mobil) */}
       <header
-        className="fjall sticky top-0 z-40 border-b-2 border-[var(--line)] bg-[var(--sidebar)] md:hidden"
+        className="sticky top-0 z-40 border-b-2 border-[var(--line)] bg-[var(--sidebar)] md:hidden"
         style={{ paddingTop: "env(safe-area-inset-top)" }}
       >
         <div className="flex h-14 items-center justify-between gap-3 px-4">
@@ -440,21 +437,23 @@ export function AppShell({ children }: { children: ReactNode }) {
           "animate-fade-in w-full min-w-0",
           chat
             ? "h-[calc(100dvh-3.5rem-2px-env(safe-area-inset-top))] pb-[calc(3.5rem+2px+env(safe-area-inset-bottom))] md:h-dvh md:pb-0"
-            : "min-h-[calc(100dvh-3.5rem)] flex-1 md:min-h-dvh",
-          !home && !chat && "mx-auto max-w-[1080px] px-4 pb-10 pt-6 sm:px-8 sm:pt-10 md:pb-16",
+            : "min-h-[calc(100dvh-7rem-4px-env(safe-area-inset-top)-env(safe-area-inset-bottom))] flex-1 md:min-h-dvh",
+          !home && !chat && "mx-auto max-w-[1080px] px-4 pb-44 pt-6 sm:px-8 sm:pt-10",
         )}
       >
         <SessionExpiredNotice />
         {children}
       </main>
 
-      {/* Sidfot: samma två kanaler som i profilen (Hjälp & feedback). */}
-      {home ? (
-        <div className="relative z-[1] -mt-36">
+      {/* Snökullarna ligger i sidans nederkant, så de syns utan att rulla på korta sidor.
+          På Översikten går leden ner bakom dem; annars ligger de bakom innehållet. */}
+      {chat ? null : (
+        <div className={cn("pointer-events-none relative -mt-36", home ? "z-[1]" : "-z-10")}>
           <Valley />
         </div>
-      ) : null}
-      <footer className={cn("w-full", chat && "hidden", home && "bg-[var(--valley)]")}>
+      )}
+      {/* Sidfot: samma två kanaler som i profilen (Hjälp & feedback). */}
+      <footer className={cn("w-full bg-[var(--valley)]", chat && "hidden")}>
         <div className="mx-auto w-full max-w-[1080px] px-4 pb-28 pt-6 sm:px-8 md:pb-10">
           <div className="flex flex-col gap-3 border-t border-[var(--line)] pt-5 sm:flex-row sm:items-center sm:justify-between">
             <p className="text-sm text-[var(--ink-muted)]">HP Topp byggs vidare med dina förslag</p>
@@ -478,7 +477,7 @@ export function AppShell({ children }: { children: ReactNode }) {
 
       {/* Bottenmeny (mobil) */}
       <nav
-        className="fjall fixed inset-x-0 bottom-0 z-40 border-t-2 border-[var(--line)] bg-[var(--sidebar)] md:hidden"
+        className="fixed inset-x-0 bottom-0 z-40 border-t-2 border-[var(--line)] bg-[var(--sidebar)] md:hidden"
         style={{ paddingBottom: "env(safe-area-inset-bottom)" }}
         aria-label="Huvudmeny"
       >

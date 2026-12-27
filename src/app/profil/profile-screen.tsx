@@ -243,12 +243,12 @@ function UsernameEditor() {
           autoComplete="off"
           spellCheck={false}
           aria-label="Användarnamn"
-          className="w-full max-w-56 rounded-lg border border-[var(--line-strong)] bg-card px-3 py-2 text-sm text-[var(--ink)] outline-none ring-[var(--brand)] placeholder:text-[var(--ink-muted)] focus:ring-2"
+          className="fjall-input max-w-56"
         />
         <button
           type="submit"
           disabled={submitting}
-          className="inline-flex min-h-9 items-center justify-center rounded-md bg-[var(--brand)] px-4 text-sm font-medium text-primary-foreground transition-colors hover:bg-[var(--brand-deep)] disabled:cursor-not-allowed disabled:opacity-50"
+          className="fjall-btn fjall-btn-primary"
         >
           {submitting ? "Sparar…" : "Spara"}
         </button>
@@ -337,7 +337,7 @@ export function ProfileScreen() {
   if (!user) {
     return (
       <div className="mx-auto max-w-xl space-y-6 text-center">
-        <h1 className="font-[family-name:var(--font-display)] font-semibold text-3xl text-[var(--ink)]">
+        <h1 className="text-3xl font-semibold text-[var(--ink)] sm:text-4xl">
           Din profil
         </h1>
         <p className="text-[var(--ink-muted)]">
@@ -396,13 +396,13 @@ export function ProfileScreen() {
   return (
     <div className="space-y-8 sm:space-y-10">
       <div>
-        <h1 className="mt-2 font-[family-name:var(--font-display)] font-semibold text-3xl tracking-tight text-[var(--ink)] sm:text-4xl">
+        <h1 className="text-3xl font-semibold text-[var(--ink)] sm:text-4xl">
           Din profil
         </h1>
       </div>
 
       {/* 1. Kontouppgifter */}
-      <section className="rounded-[10px] border border-[var(--line)] bg-card p-5 sm:p-6">
+      <section className="kort p-5 sm:p-6">
         <div className="flex flex-col gap-5 sm:flex-row sm:items-start">
           <ProfilePictureEditor userId={user.id} name={username ?? user.email ?? "?"} />
           <div className="min-w-0 space-y-2">
@@ -418,7 +418,7 @@ export function ProfileScreen() {
       </section>
 
       {/* 2. Träningsstatistik */}
-      <section className="rounded-[10px] border border-[var(--line)] bg-card p-5 sm:p-6">
+      <section className="kort p-5 sm:p-6">
         <h2 className="font-[family-name:var(--font-display)] font-semibold text-xl text-[var(--ink)]">
           Träningsstatistik
         </h2>
@@ -446,11 +446,11 @@ export function ProfileScreen() {
       </section>
 
       {/* 3. Duel-statistik */}
-      <section className="rounded-[10px] border border-[var(--line)] bg-card p-5 sm:p-6">
+      <section className="kort p-5 sm:p-6">
         <h2 className="font-[family-name:var(--font-display)] font-semibold text-xl text-[var(--ink)]">
           Duell-statistik
         </h2>
-        <div className="mt-4 grid gap-5 sm:gap-6 sm:grid-cols-4">
+        <div className="mt-4 grid gap-5 sm:gap-6 sm:grid-cols-2 lg:grid-cols-4">
           <StatCard label="Ranking (ELO)" value={String(profile?.elo ?? 1200)} />
           <StatCard label="Vinster" value={String(profile?.wins ?? 0)} />
           <StatCard label="Förluster" value={String(profile?.losses ?? 0)} />
@@ -485,7 +485,7 @@ export function ProfileScreen() {
       </section>
 
       {/* 4. Kontoåtgärder */}
-      <section className="rounded-[10px] border border-[var(--line)] bg-card p-5 sm:p-6">
+      <section className="kort p-5 sm:p-6">
         <h2 className="font-[family-name:var(--font-display)] font-semibold text-xl text-[var(--ink)]">
           Kontoåtgärder
         </h2>
@@ -493,7 +493,7 @@ export function ProfileScreen() {
           <button
             type="button"
             onClick={() => void signOut()}
-            className="inline-flex min-h-11 items-center justify-center rounded-lg border border-[var(--line-strong)] px-5 text-sm font-medium text-[var(--ink)] transition hover:border-[var(--ink-soft)]"
+            className="fjall-btn"
           >
             Logga ut
           </button>
@@ -501,7 +501,7 @@ export function ProfileScreen() {
             type="button"
             disabled={deleting}
             onClick={() => void handleDeleteAccount()}
-            className="inline-flex min-h-11 items-center justify-center rounded-lg border border-[var(--destructive)]/40 px-5 text-sm font-medium text-[var(--destructive)] transition hover:bg-[var(--coral-soft)] disabled:cursor-not-allowed disabled:opacity-50"
+            className="fjall-btn fjall-btn-danger"
           >
             {deleting ? "Raderar…" : "Ta bort konto"}
           </button>
@@ -539,7 +539,7 @@ function LocalDataCard({ signedIn }: { signedIn: boolean }) {
   }
 
   return (
-    <section className="rounded-[10px] border border-[var(--line)] bg-card p-5 text-left sm:p-6">
+    <section className="kort p-5 text-left sm:p-6">
       <h2 className="font-[family-name:var(--font-display)] font-semibold text-xl text-[var(--ink)]">
         Lokal data på den här enheten
       </h2>
@@ -558,7 +558,7 @@ function LocalDataCard({ signedIn }: { signedIn: boolean }) {
         <button
           type="button"
           onClick={handleClear}
-          className="mt-4 inline-flex min-h-11 items-center justify-center rounded-lg border border-[var(--destructive)]/40 px-5 text-sm font-medium text-[var(--destructive)] transition hover:bg-[var(--coral-soft)]"
+          className="fjall-btn fjall-btn-danger mt-4"
         >
           Rensa lokal data
         </button>
@@ -578,7 +578,7 @@ function HelpAndFeedbackCard() {
   ];
 
   return (
-    <section className="rounded-[10px] border border-[var(--line)] bg-card p-5 text-left sm:p-6">
+    <section className="kort p-5 text-left sm:p-6">
       <h2 className="font-[family-name:var(--font-display)] font-semibold text-xl text-[var(--ink)]">
         Hjälp & feedback
       </h2>
@@ -587,7 +587,7 @@ function HelpAndFeedbackCard() {
           <Link
             key={href}
             href={href}
-            className="rounded-xl border border-[var(--line-strong)] bg-[var(--paper)] p-4 transition hover:border-[var(--brand)] hover:bg-card"
+            className="rounded-lg border border-[var(--line-strong)] p-4 transition hover:border-[var(--brand)]"
           >
             <p className="text-sm font-semibold text-[var(--ink)]">
               {channel.label}
@@ -602,7 +602,7 @@ function HelpAndFeedbackCard() {
 
 function StatCard({ label, value }: { label: string; value: string }) {
   return (
-    <div className="rounded-[10px] border border-[var(--line)] bg-card p-5">
+    <div className="rounded-lg border border-[var(--line)] p-4">
       <p className="text-sm text-[var(--ink-muted)]">{label}</p>
       <p className="mt-1 font-[family-name:var(--font-display)] font-semibold text-2xl tabular-nums text-[var(--ink)]">
         {value}

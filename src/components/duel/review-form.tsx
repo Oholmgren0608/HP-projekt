@@ -75,13 +75,13 @@ export function ReviewForm({
 
   if (phase === "loading") {
     return (
-      <div className="mt-6 h-28 animate-pulse rounded-xl bg-[var(--mist)]" />
+      <div className="mt-6 h-28 animate-pulse rounded-lg bg-[var(--mist)]" />
     );
   }
 
   if (phase === "done") {
     return (
-      <div className="mt-6 rounded-xl border border-[var(--line)] bg-[var(--paper)] p-5 text-center">
+      <div className="mt-6 rounded-lg border border-[var(--line)] bg-[var(--mist)] p-5 text-center">
         <p className="text-sm font-medium text-[var(--ink)]">
           Tack för din feedback!
         </p>
@@ -93,7 +93,7 @@ export function ReviewForm({
   }
 
   return (
-    <div className="mt-6 rounded-xl border border-[var(--line)] bg-[var(--paper)] p-5 text-left sm:p-6">
+    <div className="mt-6 rounded-lg border border-[var(--line)] bg-[var(--mist)] p-5 text-left sm:p-6">
       {isBot ? (
         <>
           <p className="text-sm font-medium text-[var(--ink)]">
@@ -136,7 +136,7 @@ export function ReviewForm({
                 aria-label={`${n} stjärnor`}
                 onClick={() => setRating(n)}
                 className={`text-3xl leading-none transition ${
-                  n <= rating ? "text-[var(--brand)]" : "text-[var(--line)]"
+                  n <= rating ? "text-[var(--brand)]" : "text-[var(--line-strong)]"
                 }`}
               >
                 ★
@@ -185,7 +185,7 @@ export function ReviewForm({
             ? "Övrig feedback (valfritt)…"
             : "Kommentar om matchen (valfritt)…"
         }
-        className="mt-4 w-full rounded-lg border border-[var(--line-strong)] bg-card px-3 py-2 text-sm text-[var(--ink)] outline-none ring-[var(--brand)] placeholder:text-[var(--ink-muted)] focus:ring-2"
+        className="fjall-input mt-4"
       />
 
       {error ? (
@@ -196,7 +196,7 @@ export function ReviewForm({
         type="button"
         disabled={!canSubmit || submitting}
         onClick={() => void handleSubmit()}
-        className="mt-3 inline-flex min-h-11 items-center rounded-md bg-[var(--brand)] px-5 text-sm font-medium text-primary-foreground transition-colors hover:bg-[var(--brand-deep)] disabled:cursor-not-allowed disabled:opacity-40"
+        className="fjall-btn mt-3"
       >
         {submitting ? "Skickar…" : "Skicka recension"}
       </button>

@@ -29,13 +29,13 @@ export function SessionExpiredNotice() {
   return (
     <div
       role="status"
-      className="mb-5 flex flex-wrap items-center justify-between gap-3 rounded-[10px] border border-[var(--line)] bg-card px-4 py-3 text-sm text-[var(--ink)]"
+      className="kort mb-5 flex flex-wrap items-center justify-between gap-3 px-4 py-3 text-sm text-[var(--ink)]"
     >
       <p>Du har loggats ut. Logga in igen för att se din övning.</p>
       <button
         type="button"
         onClick={dismiss}
-        className="min-h-11 rounded-md px-3 font-medium text-[var(--ink-muted)] hover:text-[var(--ink)]"
+        className="fjall-btn fjall-btn-sm"
       >
         Stäng
       </button>

@@ -70,7 +70,7 @@ export function PracticeSubtestSelector({ subtest }: Props) {
 
   if (!info) {
     return (
-      <div className="rounded-[10px] border border-[var(--line)] bg-card p-6">
+      <div className="kort p-6">
         <p className="text-[var(--ink-muted)]">Delprovet hittades inte.</p>
       </div>
     );
@@ -92,14 +92,14 @@ export function PracticeSubtestSelector({ subtest }: Props) {
     <div className="space-y-8 sm:space-y-10">
       {/* Header */}
       <div>
-        <h1 className="mt-2 font-[family-name:var(--font-display)] font-semibold text-3xl tracking-tight text-[var(--ink)] sm:text-4xl">
+        <h1 className="text-3xl font-semibold text-[var(--ink)] sm:text-4xl">
           {info.title}
         </h1>
         <p className="mt-3 max-w-2xl text-[var(--ink-muted)]">{info.description}</p>
       </div>
 
       {/* Question Count Selector */}
-      <div className="rounded-[10px] border border-[var(--line)] bg-card p-6 sm:p-8">
+      <div className="kort p-6 sm:p-8">
         <div className="space-y-6">
           <div role="group" aria-labelledby="question-count-heading">
             <span
@@ -135,7 +135,7 @@ export function PracticeSubtestSelector({ subtest }: Props) {
             )}
           </div>
 
-          <div className="rounded-lg border border-[var(--line)] bg-[var(--paper)] p-5">
+          <div className="rounded-lg bg-[var(--mist)] p-5">
             <p className="text-sm text-[var(--ink-soft)]">
               <span className="font-medium text-[var(--ink)]">Tip:</span> Börja med färre
               frågor om du är ny på delprovet. Du kan öva hur många gånger du vill och ditt
@@ -143,7 +143,7 @@ export function PracticeSubtestSelector({ subtest }: Props) {
             </p>
           </div>
 
-          <div className="rounded-xl border border-[var(--line)] bg-[var(--paper)] p-4">
+          <div className="rounded-lg border border-[var(--line)] bg-[var(--paper)] p-4">
             <div className="flex flex-wrap items-center justify-between gap-3">
               <p className="text-sm font-medium text-[var(--ink)]">Tid</p>
               <label className="flex cursor-pointer items-center gap-2.5">
@@ -164,7 +164,7 @@ export function PracticeSubtestSelector({ subtest }: Props) {
                 />
                 <span
                   aria-hidden
-                  className="relative h-6 w-11 rounded-full bg-[var(--mist)] transition after:absolute after:left-0.5 after:top-0.5 after:size-5 after:rounded-full after:bg-card after:shadow-soft after:transition peer-checked:bg-[var(--brand)] peer-checked:after:translate-x-5 peer-focus-visible:ring-2 peer-focus-visible:ring-[var(--brand)]"
+                  className="relative h-6 w-11 rounded-full bg-[var(--line-strong)] transition after:absolute after:left-0.5 after:top-0.5 after:size-5 after:rounded-full after:bg-card after:shadow-soft after:transition peer-checked:bg-[var(--brand)] peer-checked:after:translate-x-5 peer-focus-visible:ring-2 peer-focus-visible:ring-[var(--brand)]"
                 />
               </label>
             </div>
@@ -218,7 +218,7 @@ export function PracticeSubtestSelector({ subtest }: Props) {
             type="button"
             onClick={() => setSessionActive(true)}
             disabled={!ready}
-            className="inline-flex min-h-12 items-center rounded-md bg-[var(--brand)] px-6 font-medium text-primary-foreground transition-colors hover:bg-[var(--brand-deep)] disabled:cursor-not-allowed disabled:opacity-60"
+            className="fjall-btn fjall-btn-primary"
           >
             Starta övning
           </button>
@@ -226,7 +226,7 @@ export function PracticeSubtestSelector({ subtest }: Props) {
       </div>
 
       {/* Info */}
-      <div className="rounded-[10px] border border-[var(--line)] bg-card p-6">
+      <div className="kort p-6">
         <h2 className="font-[family-name:var(--font-display)] font-semibold text-lg text-[var(--ink)]">
           Om {info.label}
         </h2>

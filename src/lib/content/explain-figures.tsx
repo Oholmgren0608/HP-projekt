@@ -192,7 +192,7 @@ function Legend({ items }: { items: { name: string; color: string }[] }) {
   );
 }
 
-const YEAR_COLORS = ["var(--lagoon-ink)", "var(--brand)", "var(--energy-ink)"];
+const YEAR_COLORS = ["var(--ink-soft)", "var(--brand)", "var(--energy-ink)"];
 
 function CyclingChart({ marks, note }: { marks: Mark[]; note: string }) {
   return (

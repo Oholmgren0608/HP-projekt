@@ -37,12 +37,10 @@ const badge = (kind: string) => kindBadge(kind as Parameters<typeof kindBadge>[0
 const letter = (i: number | null | undefined) =>
   i === null || i === undefined || i < 0 ? "–" : String.fromCharCode(65 + i);
 
-const H1 = "font-[family-name:var(--font-display)] font-semibold text-2xl text-[var(--ink)] sm:text-3xl";
-const CARD = "rounded-[10px] border border-[var(--line)] bg-card p-5 sm:p-6";
-const PRIMARY =
-  "inline-flex min-h-11 items-center justify-center rounded-md bg-[var(--brand)] px-5 text-sm font-medium text-primary-foreground transition-colors hover:bg-[var(--brand-deep)] disabled:cursor-not-allowed disabled:opacity-50";
-const SECONDARY =
-  "inline-flex min-h-11 items-center justify-center rounded-md border border-[var(--line-strong)] bg-card px-5 text-sm font-medium text-[var(--ink)] transition-colors hover:bg-[var(--mist)] disabled:opacity-50";
+const H1 = "text-3xl font-semibold text-[var(--ink)] sm:text-4xl";
+const CARD = "kort p-5 sm:p-6";
+const PRIMARY = "fjall-btn fjall-btn-primary";
+const SECONDARY = "fjall-btn";
 
 /**
  * Ett spel i Alla mot alla. Servern äger takten och poängen (migration 0038):
@@ -197,7 +195,7 @@ export function AmaGame({ gameId }: { gameId: string }) {
     return wrap(
       <div className="space-y-8 sm:space-y-10">
         <div className="h-8 w-48 animate-pulse rounded-lg bg-[var(--mist)]" />
-        <div className="h-64 animate-pulse rounded-[10px] bg-card" />
+        <div className="kort h-64 animate-pulse" />
       </div>
     );
   }
@@ -454,7 +452,7 @@ function PrivateLobby({
   return (
     <div className="space-y-6 sm:space-y-8">
       <div>
-        <h1 className={cn(H1, "sm:text-4xl")}>Rummet väntar</h1>
+        <h1 className={H1}>Rummet väntar</h1>
         <p className="mt-2 text-[var(--ink-muted)]">
           {kindsText(g.kinds)} · 10 frågor{g.extended ? " · Längre tid" : ""}
         </p>
@@ -473,7 +471,7 @@ function PrivateLobby({
                 window.setTimeout(() => setCopied(false), 2000);
               });
             }}
-            className={cn(SECONDARY, "mt-4 gap-2")}
+            className={cn(SECONDARY, "mt-4")}
           >
             {copied ? <Check className="size-4" aria-hidden /> : <Copy className="size-4" aria-hidden />}
             {copied ? "Länken är kopierad" : "Kopiera inbjudningslänk"}
@@ -531,7 +529,7 @@ function RandomLobby({
   return (
     <div className="space-y-6 sm:space-y-8">
       <div>
-        <h1 className={cn(H1, "sm:text-4xl")}>Söker spelare</h1>
+        <h1 className={H1}>Söker spelare</h1>
         <p className="mt-2 text-[var(--ink-muted)]" role="status">
           {active.length} av 8 spelare.{" "}
           {startsIn !== null
@@ -558,7 +556,7 @@ function Scoreboard({ players, title }: { players: AmaPlayer[]; title: string })
   const row = (p: AmaPlayer) => (
     <li
       key={p.player_id}
-      className={cn("flex min-h-10 items-center gap-3 px-3 py-2 text-sm", p.is_me && "bg-[var(--accent-soft)]")}
+      className={cn("flex min-h-10 items-center gap-3 px-5 py-2 text-sm", p.is_me && "bg-[var(--accent-soft)]")}
     >
       <span className="w-8 shrink-0 tabular-nums text-[var(--ink-muted)]">{placement(p.rank)}</span>
       <Avatar src={avatars[p.player_id] ?? null} name={p.is_bot ? "Bot" : p.name} size="xs" />
@@ -571,8 +569,8 @@ function Scoreboard({ players, title }: { players: AmaPlayer[]; title: string })
     </li>
   );
   return (
-    <section className="rounded-[10px] border border-[var(--line)] bg-card">
-      <h2 className="border-b border-[var(--line)] px-3 py-2.5 text-sm font-medium text-[var(--ink-muted)]">{title}</h2>
+    <section className="kort overflow-hidden">
+      <h2 className="border-b border-[var(--line)] px-5 py-3 text-sm font-medium text-[var(--ink-muted)]">{title}</h2>
       <ol className="divide-y divide-[var(--line)]">{rows.map(row)}</ol>
       {meOutside ? <ol className="border-t border-[var(--line-strong)]">{row(meOutside)}</ol> : null}
     </section>
@@ -588,7 +586,7 @@ function Finished({ state, busy, onAgain }: { state: AmaState; busy: boolean; on
     <div className="space-y-6 sm:space-y-8">
       <div className={cn(CARD, "text-center")}>
         <p className="text-sm text-[var(--ink-muted)]">Spelet är slut</p>
-        <h1 className={cn(H1, "mt-2 sm:text-4xl")}>
+        <h1 className={cn(H1, "mt-2")}>
           {me ? `Du kom ${placement(me.rank)} av ${total}` : "Resultat"}
         </h1>
         {me ? (

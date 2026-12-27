@@ -105,7 +105,7 @@ export function ProfilePictureEditor({ userId, name }: { userId: string; name: s
         />
         <label
           htmlFor="profilbild"
-          className={`inline-flex min-h-10 cursor-pointer items-center rounded-md border border-[var(--line-strong)] bg-card px-3 text-sm font-medium text-[var(--ink)] transition-colors hover:bg-[var(--mist)] focus-within:outline focus-within:outline-2 focus-within:outline-[var(--ring)] ${busy ? "pointer-events-none opacity-50" : ""}`}
+          className={`fjall-btn fjall-btn-sm focus-within:outline focus-within:outline-2 focus-within:outline-[var(--ring)] ${busy ? "pointer-events-none opacity-50" : ""}`}
         >
           {mine ? "Byt bild" : "Ladda upp bild"}
         </label>

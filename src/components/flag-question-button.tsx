@@ -91,7 +91,7 @@ export function FlagQuestionButton({ questionId }: { questionId: string }) {
         aria-expanded={phase !== "idle"}
         aria-controls={panelId}
         onClick={() => (phase === "idle" ? setPhase("open") : close())}
-        className="inline-flex min-h-9 items-center gap-1.5 rounded-lg border border-[var(--line-strong)] px-3 py-1.5 text-xs font-medium text-[var(--ink-muted)] transition hover:bg-[var(--accent-soft)] hover:text-[var(--ink)] sm:text-sm"
+        className="fjall-btn fjall-btn-sm"
       >
         <Flag size={14} aria-hidden />
         Rapportera fel
@@ -103,7 +103,7 @@ export function FlagQuestionButton({ questionId }: { questionId: string }) {
           onKeyDown={(e) => {
             if (e.key === "Escape") close();
           }}
-          className="basis-full space-y-2 rounded-lg border border-[var(--line)] bg-[var(--paper)] p-3"
+          className="basis-full space-y-2 rounded-lg bg-[var(--mist)] p-3"
         >
           {user ? (
             <>
@@ -116,7 +116,7 @@ export function FlagQuestionButton({ questionId }: { questionId: string }) {
                 onChange={(e) => setReason(e.target.value)}
                 rows={2}
                 maxLength={FLAG_REASON_MAX}
-                className="w-full resize-y rounded-lg border border-[var(--line-strong)] bg-card px-3 py-2 text-sm text-[var(--ink)] outline-none ring-[var(--brand)] placeholder:text-[var(--ink-muted)] focus:ring-2"
+                className="fjall-input resize-y"
                 placeholder="T.ex. fel facit, två rätta svar, otydlig fråga eller fel i förklaringen."
               />
               {message ? (
@@ -128,7 +128,7 @@ export function FlagQuestionButton({ questionId }: { questionId: string }) {
                 <button
                   type="button"
                   onClick={close}
-                  className="rounded-lg border border-[var(--line-strong)] px-3 py-1.5 text-xs font-medium text-[var(--ink-muted)]"
+                  className="fjall-btn fjall-btn-sm"
                 >
                   Avbryt
                 </button>
@@ -138,7 +138,7 @@ export function FlagQuestionButton({ questionId }: { questionId: string }) {
                     phase === "sending" || length < FLAG_REASON_MIN || length > FLAG_REASON_MAX
                   }
                   onClick={() => void submit()}
-                  className="rounded-lg bg-[var(--destructive)] px-3 py-1.5 text-xs font-medium text-primary-foreground disabled:opacity-50"
+                  className="fjall-btn fjall-btn-danger fjall-btn-sm"
                 >
                   {phase === "sending" ? "Skickar…" : "Skicka rapport"}
                 </button>

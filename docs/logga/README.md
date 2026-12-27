@@ -8,8 +8,6 @@
 En bergsklättrare i profil med hjälm, ryggsäck, stegjärn och en isyxa i varje hand, på väg uppför eggen på
 ett berg format efter K2, i en Skymningsblå ruta. Klättraren går åt samma håll som poängen ska: uppåt.
 Bestämd av Oscar 2026-11-20 (ersatte vandraren från 2026-11-10 och kabinbanan från 2026-11-08).
-Samma klättrare, i samma pose och på en lika brant egg (62 grader), finns i sidans bakgrund
-(`src/components/mountain-backdrop.tsx`); testet `mountain-backdrop.test.ts` larmar om lutningarna glider isär.
 
 ## Filer
 
@@ -29,8 +27,8 @@ Det tar färgerna från temat, så det följer ljust och mörkt läge. Webbläsa
 
 - **Färger:** ljust läge Skymningsblå `#2b4c7e` med vitt, mörkt läge `#8da9d6` med `#10161f`. Berget är
   samma färg som klättraren: skuggsidan 22 % täckning, solsidan (till vänster om mittryggen) ungefär 35 %, snön på
-  toppen och axeln 85 % och den avlägsna kedjan nere till vänster 14 %. Inga andra färger, inga övertoningar och inga skuggor
-  (Lugn). Grönt och rött används aldrig i loggan.
+  toppen och axeln 85 % och den avlägsna kedjan nere till vänster 14 %. Inga andra färger, inga övertoningar och inga skuggor.
+  Grönt och rött används aldrig i loggan.
 - **Text:** "HP Topp" i IBM Plex Sans SemiBold (600). Appen hette HP Lift fram till 2026-11-21. I SVG-filerna är
   texten konturer, så de ser likadana ut utan typsnittet. Proportioner som i appen: märke 28 px, text 16 px, 10 px
   mellanrum.

@@ -37,7 +37,7 @@ export function StartView({
   return (
     <div className="flex min-h-0 flex-1 flex-col px-4 pb-4 sm:px-6">
       <div className="mx-auto flex min-h-0 w-full max-w-[46rem] flex-1 flex-col justify-center overflow-y-auto py-6 text-center">
-        <h1 className="font-[family-name:var(--font-display)] text-3xl font-semibold tracking-tight text-[var(--ink)] sm:text-4xl">
+        <h1 className="text-3xl font-semibold text-[var(--ink)] sm:text-4xl">
           {TEXTS[mode].title}
         </h1>
         <p className="mx-auto mt-3 max-w-md text-[var(--ink-soft)]">

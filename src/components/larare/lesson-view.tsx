@@ -81,7 +81,7 @@ export function LessonView({
       <div className="flex min-w-0 flex-1 flex-col">
         <header className="flex min-h-14 shrink-0 items-center gap-2 border-b border-[var(--line)] px-2 lg:px-6">
           {listButton}
-          <h1 className="min-w-0 flex-1 truncate font-[family-name:var(--font-display)] text-lg font-semibold tracking-tight text-[var(--ink)] sm:text-xl">
+          <h1 className="min-w-0 flex-1 truncate text-lg font-semibold text-[var(--ink)] sm:text-xl">
             {lesson.title}
           </h1>
           <span className="hidden text-[13px] text-[var(--ink-muted)] sm:inline">{{ lektion: "Lektion", ovning: "Övning", planering: "Planering" }[lesson.mode]}</span>
@@ -115,7 +115,7 @@ export function LessonView({
               </div>
             ) : null}
             {error || (lastIsUser && !busy) ? (
-              <div role="alert" className="rounded-lg border border-[var(--line-strong)] bg-card px-4 py-3 text-sm text-[var(--ink)]">
+              <div role="alert" className="kort px-4 py-3 text-sm text-[var(--ink)]">
                 <p>{error ?? "Sherpan hann inte svara."}</p>
                 {lastIsUser && !busy ? (
                   <button
@@ -203,7 +203,7 @@ function PendingQuestion({
   const question = call.name === "ovningsfraga" ? findQuestionById(lesson.picked[call.id] ?? "") : null;
   if (!question) {
     return (
-      <div className="flex min-h-14 flex-wrap items-center justify-between gap-2 rounded-[10px] border border-[var(--line-strong)] bg-card px-4 py-1.5 text-sm text-[var(--ink-soft)]">
+      <div className="kort flex min-h-14 flex-wrap items-center justify-between gap-2 border-[var(--line-strong)] px-4 py-1.5 text-sm text-[var(--ink-soft)]">
         <p>{bankReady ? "Frågan finns inte längre i frågebanken." : "Laddar frågan …"}</p>
         {bankReady ? (
           <button

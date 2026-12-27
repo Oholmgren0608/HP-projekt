@@ -73,8 +73,8 @@ export function PrivateLobby({ code, matchId, onMatched, onCancel }: Props) {
   }
 
   return (
-    <div className="rounded-[10px] border border-[var(--line)] bg-card p-6">
-      <h2 className="mt-2 font-[family-name:var(--font-display)] font-semibold text-2xl text-[var(--ink)]">
+    <div className="kort p-6">
+      <h2 className="text-3xl font-semibold text-[var(--ink)] sm:text-4xl">
         Väntar på motståndare…
       </h2>
 
@@ -93,12 +93,12 @@ export function PrivateLobby({ code, matchId, onMatched, onCancel }: Props) {
               readOnly
               value={inviteUrl}
               onFocus={(e) => e.currentTarget.select()}
-              className="w-full rounded-lg border border-[var(--line-strong)] bg-[var(--paper)] px-3 py-2 text-sm text-[var(--ink-soft)] outline-none"
+              className="fjall-input min-w-0"
             />
             <button
               type="button"
               onClick={() => void copy()}
-              className="shrink-0 rounded-md bg-[var(--brand)] px-4 py-2 text-sm font-medium text-primary-foreground transition-colors hover:bg-[var(--brand-deep)]"
+              className="fjall-btn fjall-btn-primary shrink-0"
             >
               {copied ? "Kopierad!" : "Kopiera"}
             </button>
@@ -117,7 +117,7 @@ export function PrivateLobby({ code, matchId, onMatched, onCancel }: Props) {
         <button
           type="button"
           onClick={handleCancel}
-          className="rounded-lg border border-[var(--line-strong)] px-5 py-2.5 text-sm font-medium text-[var(--ink-muted)] transition hover:border-[var(--ink-soft)] hover:text-[var(--ink)]"
+          className="fjall-btn"
         >
           Avbryt
         </button>

@@ -19,7 +19,7 @@ export function PracticeCard({
   answer: CardAnswer | undefined;
 }) {
   return (
-    <section data-open-question={answer ? undefined : ""} className="rounded-[10px] border border-[var(--line)] bg-card p-4 sm:p-5">
+    <section data-open-question={answer ? undefined : ""} className="kort p-4 sm:p-5">
       <p className="text-[13px] font-medium text-[var(--ink-muted)]">Övningsfråga · {question.kind.toUpperCase()}</p>
       {anledning ? <p className="mt-1 text-sm text-[var(--ink-muted)]">{anledning}</p> : null}
       {question.passage ? (

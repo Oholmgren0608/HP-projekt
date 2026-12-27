@@ -53,7 +53,7 @@ export function ExamDateField({
         aria-label="Annat provdatum"
         aria-invalid={invalid}
         onChange={(e) => onChange(e.target.value)}
-        className={`w-full rounded-lg border border-[var(--line-strong)] bg-card px-3 py-2 text-[var(--ink)] outline-none ring-[var(--brand)] focus:ring-2 dark:[color-scheme:dark] ${
+        className={`fjall-input dark:[color-scheme:dark] ${
           invalid ? "border-[var(--destructive)]" : ""
         }`}
       />

@@ -192,7 +192,7 @@ export function ForumThreadScreen({ questionId }: { questionId: string }) {
 
   if (loading) {
     return (
-      <div className="flex items-center gap-2 rounded-[10px] border border-[var(--line)] bg-card p-6 text-sm text-[var(--ink-muted)]">
+      <div className="kort flex items-center gap-2 p-6 text-sm text-[var(--ink-muted)]">
         <Loader2 size={16} className="animate-spin" aria-hidden />
         Hämtar diskussionen…
       </div>
@@ -210,7 +210,7 @@ export function ForumThreadScreen({ questionId }: { questionId: string }) {
       </Link>
 
       {/* Frågan */}
-      <section className="rounded-[10px] border border-[var(--line)] bg-card p-5 sm:p-6">
+      <section className="kort p-5 sm:p-6">
         <div className="flex flex-wrap items-center gap-2 text-xs font-medium">
           <span className="rounded-md bg-[var(--accent-soft)] px-2 py-0.5 text-[var(--accent-foreground)]">
             {info.short}
@@ -220,7 +220,7 @@ export function ForumThreadScreen({ questionId }: { questionId: string }) {
           <span className="text-[var(--ink-muted)]">{questionId}</span>
         </div>
 
-        <h1 className="mt-2 font-[family-name:var(--font-display)] font-semibold text-2xl tracking-tight text-[var(--ink)] sm:text-3xl">
+        <h1 className="mt-2 text-2xl font-semibold text-[var(--ink)] sm:text-3xl">
           {titel}
         </h1>
 
@@ -242,7 +242,7 @@ export function ForumThreadScreen({ questionId }: { questionId: string }) {
                 correctIndex={question.correctIndex}
               />
             </div>
-            <div className="mt-4 rounded-lg border border-[var(--line)] bg-[var(--paper)] p-4">
+            <div className="mt-4 rounded-lg border border-[var(--line)] bg-[var(--mist)] p-4">
               <p className="text-xs font-medium text-[var(--ink-muted)]">
                 Förklaring
               </p>
@@ -295,7 +295,7 @@ export function ForumThreadScreen({ questionId }: { questionId: string }) {
         </header>
 
         {posts.length === 0 ? (
-          <p className="rounded-[10px] border border-[var(--line)] bg-card p-5 text-sm text-[var(--ink-muted)]">
+          <p className="kort p-5 text-sm text-[var(--ink-muted)]">
             Ingen har skrivit här än. Beskriv vad du tycker är svårt med uppgiften – någon annan
             undrar oftast samma sak.
           </p>
@@ -330,7 +330,7 @@ export function ForumThreadScreen({ questionId }: { questionId: string }) {
 
         {/* Skriv ett inlägg */}
         {user ? (
-          <div className="rounded-[10px] border border-[var(--line)] bg-card p-4 sm:p-5">
+          <div className="kort p-4 sm:p-5">
             <label htmlFor="forum-body" className="text-sm font-medium text-[var(--ink)]">
               {thread ? "Skriv ett inlägg" : "Ställ din fråga"}
             </label>
@@ -345,7 +345,7 @@ export function ForumThreadScreen({ questionId }: { questionId: string }) {
                   ? "Dela med dig av en förklaring eller ställ en följdfråga…"
                   : "Vad är det du inte förstår? Beskriv hur du tänker så blir det lättare att hjälpa dig."
               }
-              className="mt-2 w-full resize-y rounded-lg border border-[var(--line-strong)] bg-card px-3 py-2 text-sm text-[var(--ink)] outline-none ring-[var(--brand)] placeholder:text-[var(--ink-muted)] focus:ring-2"
+              className="fjall-input mt-2 resize-y"
             />
             <div className="mt-3 flex flex-wrap items-center justify-between gap-3">
               <span className="text-xs text-[var(--ink-muted)]">{body.trim().length}/4000</span>
@@ -353,7 +353,7 @@ export function ForumThreadScreen({ questionId }: { questionId: string }) {
                 type="button"
                 disabled={busy || body.trim().length === 0}
                 onClick={() => void handlePost(null)}
-                className="inline-flex min-h-10 items-center rounded-md bg-[var(--brand)] px-5 text-sm font-medium text-primary-foreground transition-colors hover:bg-[var(--brand-deep)] disabled:opacity-50"
+                className={cn("fjall-btn", !replyTo && "fjall-btn-primary")}
               >
                 {busy ? "Skickar…" : thread ? "Publicera" : "Starta diskussionen"}
               </button>
@@ -361,7 +361,7 @@ export function ForumThreadScreen({ questionId }: { questionId: string }) {
             {error ? <p className="mt-2 text-sm text-[var(--destructive)]">{error}</p> : null}
           </div>
         ) : (
-          <div className="rounded-[10px] border border-[var(--line)] bg-card p-5">
+          <div className="kort p-5">
             <LoginPanel
               compact
               note="Logga in eller skapa konto med e-post för att ställa frågor, svara och rösta på hjälpsamma förklaringar."
@@ -422,12 +422,10 @@ function PostItem({
     <li>
       <article
         className={cn(
-          "rounded-[10px] border p-4 sm:p-5",
+          "kort p-4 sm:p-5",
           node.is_best
-            ? "border-[var(--brand)]/40 bg-[var(--accent-soft)]/40"
-            : node.is_deleted
-              ? "border-[var(--line)] bg-[var(--paper)]"
-              : "border-[var(--line)] bg-card",
+            ? "border-[var(--brand)]/40 bg-[color-mix(in_oklab,var(--accent-soft)_40%,var(--card))]"
+            : node.is_deleted && "bg-[var(--paper)]",
         )}
       >
         <header className="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-[var(--ink-muted)]">
@@ -553,7 +551,7 @@ function PostItem({
         ) : null}
 
         {anmäler ? (
-          <div className="mt-3 space-y-2 rounded-lg border border-[var(--line)] bg-[var(--paper)] p-3">
+          <div className="mt-3 space-y-2 rounded-lg border border-[var(--line)] bg-[var(--mist)] p-3">
             <label htmlFor={`report-${node.id}`} className="text-xs font-medium text-[var(--ink)]">
               Varför anmäler du inlägget?
             </label>
@@ -563,14 +561,14 @@ function PostItem({
               onChange={(e) => setReportReason(e.target.value)}
               rows={2}
               maxLength={500}
-              className="w-full resize-y rounded-lg border border-[var(--line-strong)] bg-card px-3 py-2 text-sm text-[var(--ink)] outline-none ring-[var(--brand)] placeholder:text-[var(--ink-muted)] focus:ring-2"
+              className="fjall-input resize-y"
               placeholder="T.ex. stötande språk, spam eller helt felaktig förklaring."
             />
             <div className="flex justify-end gap-2">
               <button
                 type="button"
                 onClick={() => setReportingId(null)}
-                className="rounded-lg border border-[var(--line-strong)] px-3 py-1.5 text-xs font-medium text-[var(--ink-muted)]"
+                className="fjall-btn fjall-btn-sm"
               >
                 Avbryt
               </button>
@@ -578,7 +576,7 @@ function PostItem({
                 type="button"
                 disabled={busy}
                 onClick={() => void onReport(node)}
-                className="rounded-lg bg-[var(--destructive)] px-3 py-1.5 text-xs font-medium text-primary-foreground disabled:opacity-50"
+                className="fjall-btn fjall-btn-sm fjall-btn-danger"
               >
                 Skicka anmälan
               </button>
@@ -594,14 +592,14 @@ function PostItem({
               rows={3}
               maxLength={4000}
               autoFocus
-              className="w-full resize-y rounded-lg border border-[var(--line-strong)] bg-card px-3 py-2 text-sm text-[var(--ink)] outline-none ring-[var(--brand)] placeholder:text-[var(--ink-muted)] focus:ring-2"
+              className="fjall-input resize-y"
               placeholder={`Svara ${node.author_name}…`}
             />
             <div className="flex justify-end gap-2">
               <button
                 type="button"
                 onClick={() => setReplyTo(null)}
-                className="rounded-lg border border-[var(--line-strong)] px-3 py-1.5 text-xs font-medium text-[var(--ink-muted)]"
+                className="fjall-btn fjall-btn-sm"
               >
                 Avbryt
               </button>
@@ -609,7 +607,7 @@ function PostItem({
                 type="button"
                 disabled={busy || body.trim().length === 0}
                 onClick={() => void onReply(node.id)}
-                className="rounded-lg bg-[var(--brand)] px-4 py-1.5 text-xs font-medium text-primary-foreground disabled:opacity-50"
+                className="fjall-btn fjall-btn-sm fjall-btn-primary"
               >
                 Svara
               </button>

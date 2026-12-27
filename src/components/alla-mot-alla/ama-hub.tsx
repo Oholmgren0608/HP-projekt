@@ -44,7 +44,7 @@ export function AmaHub({ initialCode }: { initialCode: string }) {
     return (
       <div className="space-y-8 sm:space-y-10">
         <div className="h-8 w-48 animate-pulse rounded-lg bg-[var(--mist)]" />
-        <div className="h-40 animate-pulse rounded-[10px] bg-card" />
+        <div className="kort h-40 animate-pulse" />
       </div>
     );
   }
@@ -52,7 +52,7 @@ export function AmaHub({ initialCode }: { initialCode: string }) {
   if (!user) {
     return (
       <div className="mx-auto max-w-xl space-y-6 text-center">
-        <h1 className="font-[family-name:var(--font-display)] font-semibold text-2xl text-[var(--ink)]">
+        <h1 className="text-3xl font-semibold text-[var(--ink)] sm:text-4xl">
           Alla mot alla
         </h1>
         <p className="text-[var(--ink-muted)]">
@@ -67,7 +67,7 @@ export function AmaHub({ initialCode }: { initialCode: string }) {
   return (
     <div className="space-y-8 sm:space-y-10">
       <div>
-        <h1 className="mt-2 font-[family-name:var(--font-display)] font-semibold text-3xl tracking-tight text-[var(--ink)] sm:text-4xl">
+        <h1 className="text-3xl font-semibold text-[var(--ink)] sm:text-4xl">
           Alla mot alla
         </h1>
         <p className="mt-2 max-w-2xl text-[var(--ink-muted)]">
@@ -82,8 +82,8 @@ export function AmaHub({ initialCode }: { initialCode: string }) {
         </p>
       ) : null}
 
-      <div className="grid gap-5 sm:gap-6 md:grid-cols-3">
-        <section className="flex flex-col rounded-[10px] border border-[var(--line)] bg-card p-5 sm:p-6">
+      <div className="grid gap-5 sm:gap-6 lg:grid-cols-3">
+        <section className="kort flex flex-col p-5 sm:p-6">
           <h2 className="font-[family-name:var(--font-display)] font-semibold text-xl text-[var(--ink)]">Sök match</h2>
           <p className="mt-1 flex-1 text-sm text-[var(--ink-muted)]">
             Spela mot 3–7 andra. Hittas inga spelare inom en minut fyller botar de tomma platserna.
@@ -92,13 +92,13 @@ export function AmaHub({ initialCode }: { initialCode: string }) {
             type="button"
             disabled={busy}
             onClick={() => void run(findMatch, "Kunde inte söka match.")}
-            className="mt-4 inline-flex min-h-11 items-center justify-center rounded-md bg-[var(--brand)] px-5 text-sm font-medium text-primary-foreground transition-colors hover:bg-[var(--brand-deep)] disabled:opacity-50"
+            className="fjall-btn fjall-btn-primary mt-4"
           >
             Sök match
           </button>
         </section>
 
-        <section className="flex flex-col rounded-[10px] border border-[var(--line)] bg-card p-5 sm:p-6">
+        <section className="kort flex flex-col p-5 sm:p-6">
           <h2 className="font-[family-name:var(--font-display)] font-semibold text-xl text-[var(--ink)]">Skapa rum</h2>
           <p className="mt-1 text-sm text-[var(--ink-muted)]">För 2–30 spelare. Du väljer delprov och startar.</p>
           <KindPicker value={kinds} onChange={setKinds} className="mt-4" />
@@ -115,17 +115,17 @@ export function AmaHub({ initialCode }: { initialCode: string }) {
             type="button"
             disabled={busy || kinds.length === 0}
             onClick={() => void run(async () => (await createRoom(kinds, extended)).game_id, "Kunde inte skapa rummet.")}
-            className="mt-4 inline-flex min-h-11 items-center justify-center rounded-md border border-[var(--line-strong)] bg-card px-5 text-sm font-medium text-[var(--ink)] transition-colors hover:bg-[var(--mist)] disabled:opacity-50"
+            className="fjall-btn mt-4"
           >
             Skapa rum
           </button>
         </section>
 
-        <section className="flex flex-col rounded-[10px] border border-[var(--line)] bg-card p-5 sm:p-6">
+        <section className="kort flex flex-col p-5 sm:p-6">
           <h2 className="font-[family-name:var(--font-display)] font-semibold text-xl text-[var(--ink)]">Gå med i ett rum</h2>
           <p className="mt-1 flex-1 text-sm text-[var(--ink-muted)]">Skriv koden du fått av den som skapade rummet.</p>
           <form
-            className="mt-4 flex gap-2"
+            className="mt-4 flex flex-wrap gap-2"
             onSubmit={(e) => {
               e.preventDefault();
               if (code.trim().length >= 4) void run(() => joinRoom(code), "Kunde inte gå med i rummet.");
@@ -139,12 +139,12 @@ export function AmaHub({ initialCode }: { initialCode: string }) {
               placeholder="ABC123"
               maxLength={6}
               autoComplete="off"
-              className="min-w-0 flex-1 rounded-lg border border-[var(--line-strong)] bg-card px-3 py-2 text-sm uppercase tracking-normal text-[var(--ink)] placeholder:text-[var(--ink-muted)] focus:border-[var(--brand)] focus:outline-none"
+              className="fjall-input w-auto min-w-32 flex-1 uppercase"
             />
             <button
               type="submit"
               disabled={busy || code.trim().length < 4}
-              className="inline-flex min-h-11 items-center rounded-md border border-[var(--line-strong)] bg-card px-4 text-sm font-medium text-[var(--ink)] transition-colors hover:bg-[var(--mist)] disabled:opacity-50"
+              className="fjall-btn shrink-0 grow basis-20"
             >
               Gå med
             </button>

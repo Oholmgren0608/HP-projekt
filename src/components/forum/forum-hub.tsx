@@ -110,7 +110,7 @@ export function ForumHub() {
   return (
     <div className="space-y-7">
       <header className="space-y-3">
-        <h1 className="font-[family-name:var(--font-display)] font-semibold text-3xl tracking-tight text-[var(--ink)] sm:text-4xl">
+        <h1 className="text-3xl font-semibold text-[var(--ink)] sm:text-4xl">
           Förstå varför svaret är rätt
         </h1>
         <p className="max-w-2xl text-[var(--ink-muted)]">
@@ -128,14 +128,14 @@ export function ForumHub() {
               <Search
                 size={16}
                 aria-hidden
-                className="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-[var(--ink-muted)]"
+                className="pointer-events-none absolute left-4 top-1/2 -translate-y-1/2 text-[var(--ink-muted)]"
               />
               <input
                 type="search"
                 value={search}
                 onChange={(e) => setSearch(e.target.value)}
                 placeholder="Sök på fråga, ord eller förklaring…"
-                className="w-full rounded-lg border border-[var(--line-strong)] bg-card py-2 pl-9 pr-3 text-sm text-[var(--ink)] outline-none ring-[var(--brand)] placeholder:text-[var(--ink-muted)] focus:ring-2"
+                className="fjall-input pl-10"
               />
             </label>
 
@@ -211,12 +211,12 @@ export function ForumHub() {
 
           {/* Diskussioner */}
           {loading ? (
-            <div className="flex items-center gap-2 rounded-[10px] border border-[var(--line)] bg-card p-6 text-sm text-[var(--ink-muted)]">
+            <div className="kort flex items-center gap-2 p-6 text-sm text-[var(--ink-muted)]">
               <Loader2 size={16} className="animate-spin" aria-hidden />
               Hämtar diskussioner…
             </div>
           ) : threads.length === 0 ? (
-            <div className="space-y-2 rounded-[10px] border border-[var(--line)] bg-card p-6">
+            <div className="kort space-y-2 p-6">
               <p className="font-medium text-[var(--ink)]">Inga diskussioner här än</p>
               <p className="text-sm text-[var(--ink-muted)]">
                 {query
@@ -236,7 +236,7 @@ export function ForumHub() {
         {/* Sidopanelen: rykte, anmälningar och så funkar det */}
         <aside aria-label="Forumets sidopanel" className="space-y-4">
           {user && myReputation ? (
-            <section className="rounded-[10px] border border-[var(--line)] bg-card p-5">
+            <section className="kort p-5">
               <h2 className="text-sm font-medium text-[var(--ink)]">Ditt rykte</h2>
               <p className="mt-2 flex items-baseline gap-2">
                 <span className="font-[family-name:var(--font-display)] font-semibold text-3xl text-[var(--ink)]">
@@ -252,7 +252,7 @@ export function ForumHub() {
           ) : null}
 
           {reports.length > 0 ? (
-            <section className="rounded-[10px] border border-[var(--energy-ink)]/40 bg-card p-5">
+            <section className="kort border-[var(--energy-ink)]/40 p-5">
               <h2 className="flex items-center gap-2 text-sm font-medium text-[var(--ink)]">
                 <ShieldCheck size={16} className="text-[var(--energy-ink)]" aria-hidden />
                 Anmälningar ({reports.length})
@@ -268,7 +268,7 @@ export function ForumHub() {
                     <div className="flex flex-wrap items-center gap-2">
                       <Link
                         href={`/forum/fraga/${encodeURIComponent(report.question_id)}`}
-                        className="text-xs font-medium text-[var(--brand)] underline-offset-2 hover:underline"
+                        className="basis-full text-xs font-medium text-[var(--brand)] underline-offset-2 hover:underline"
                       >
                         Öppna tråden
                       </Link>
@@ -279,7 +279,7 @@ export function ForumHub() {
                             setReports((rows) => rows.filter((r) => r.report_id !== report.report_id)),
                           );
                         }}
-                        className="rounded-lg border border-[var(--line-strong)] px-2.5 py-1 text-xs font-medium text-[var(--ink-muted)] transition hover:bg-[var(--accent-soft)] hover:text-[var(--ink)]"
+                        className="fjall-btn fjall-btn-sm"
                       >
                         Hanterad
                       </button>
@@ -290,7 +290,7 @@ export function ForumHub() {
                             setReports((rows) => rows.filter((r) => r.report_id !== report.report_id)),
                           );
                         }}
-                        className="rounded-lg border border-[var(--line-strong)] px-2.5 py-1 text-xs font-medium text-[var(--ink-muted)] transition hover:bg-[var(--accent-soft)] hover:text-[var(--ink)]"
+                        className="fjall-btn fjall-btn-sm"
                       >
                         Avvisa
                       </button>
@@ -301,7 +301,7 @@ export function ForumHub() {
             </section>
           ) : null}
 
-          <section className="rounded-[10px] border border-[var(--line)] bg-card p-5">
+          <section className="kort p-5">
             <h2 className="flex items-center gap-2 text-sm font-medium text-[var(--ink)]">
               <BadgeCheck size={16} className="text-[var(--brand)]" aria-hidden />
               Hjälpsamma medlemmar
@@ -333,7 +333,7 @@ export function ForumHub() {
             )}
           </section>
 
-          <section className="rounded-[10px] border border-[var(--line)] bg-[var(--paper)] p-5 text-sm text-[var(--ink-soft)]">
+          <section className="kort p-5 text-sm text-[var(--ink-soft)]">
             <h2 className="text-sm font-medium text-[var(--ink)]">Så funkar forumet</h2>
             <ul className="mt-2 space-y-1.5">
               <li>• Varje fråga har sin egen tråd – hittas via ”Behöver du hjälp?”.</li>
@@ -355,7 +355,7 @@ function ThreadCard({ thread }: { thread: ForumThreadSummary }) {
     <li>
       <Link
         href={`/forum/fraga/${encodeURIComponent(thread.question_id)}`}
-        className="block rounded-[10px] border border-[var(--line)] bg-card p-4 transition hover:border-[var(--brand)] hover:bg-card sm:p-5"
+        className="kort block p-4 transition hover:border-[var(--brand)] sm:p-5"
       >
         <div className="flex flex-wrap items-center gap-2 text-xs font-medium">
           <span className="rounded-md bg-[var(--accent-soft)] px-2 py-0.5 text-[var(--accent-foreground)]">

@@ -23,10 +23,7 @@ export function GoogleButton({ className }: { className?: string }) {
     <button
       type="button"
       onClick={() => void signInWithGoogle()}
-      className={cn(
-        "inline-flex min-h-10 w-full items-center justify-center gap-2 rounded-lg border border-[var(--line-strong)] bg-[var(--paper)] px-3 text-sm font-medium text-[var(--ink)] transition hover:bg-[var(--accent-soft)]",
-        className,
-      )}
+      className={cn("fjall-btn w-full", className)}
     >
       <GoogleG />
       Fortsätt med Google
@@ -55,7 +52,7 @@ export function LoginPanel({
         eller
         <span className="h-px flex-1 bg-[var(--line)]" />
       </div>
-      <GoogleButton />
+      <GoogleButton className={compact ? "fjall-btn-sm" : undefined} />
       <p className="text-center text-xs text-[var(--ink-muted)]">
         Så hanterar vi dina uppgifter:{" "}
         <Link href="/integritetspolicy" className="font-medium text-[var(--brand)] hover:underline">

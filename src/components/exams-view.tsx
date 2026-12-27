@@ -20,10 +20,10 @@ export function ExamsView() {
     <div className="space-y-8 sm:space-y-10">
       {active === null ? (
         <div>
-          <h1 className="text-[28px] leading-[34px] text-[var(--ink)] sm:text-4xl sm:leading-tight">
+          <h1 className="text-3xl font-semibold text-[var(--ink)] sm:text-4xl">
             Prov
           </h1>
-          <p className="mt-2 max-w-2xl text-[var(--ink-muted)]">
+          <p className="mt-3 max-w-2xl text-[var(--ink-muted)]">
             Träna i provets tempo med frågor från gamla högskoleprov och appens egna, eller läs gamla provhäften från UHR.
           </p>
         </div>

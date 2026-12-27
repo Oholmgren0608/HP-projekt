@@ -7,18 +7,15 @@ import { formatDate, formatHp, type CheckType } from "@/lib/studiehjalp/types";
 /** Gemensamma byggstenar för Studiehjälps sidor, i samma stil som resten av appen. */
 
 export const buttonClass = {
-  primary:
-    "inline-flex min-h-11 items-center justify-center gap-2 rounded-md bg-[var(--brand)] px-4 text-sm font-medium text-primary-foreground transition-colors hover:bg-[var(--brand-deep)] disabled:cursor-not-allowed disabled:opacity-60",
-  secondary:
-    "inline-flex min-h-11 items-center justify-center gap-2 rounded-lg border border-[var(--line-strong)] bg-card px-4 text-sm font-medium text-[var(--ink)] transition hover:bg-[var(--mist)] disabled:cursor-not-allowed disabled:opacity-60",
+  primary: "fjall-btn fjall-btn-primary",
+  secondary: "fjall-btn",
   ghost:
     "inline-flex min-h-9 items-center justify-center gap-1.5 rounded-md px-2.5 text-sm font-medium text-[var(--brand)] transition hover:bg-[var(--accent-soft)] disabled:cursor-not-allowed disabled:opacity-60",
   danger:
     "inline-flex min-h-9 items-center justify-center gap-1.5 rounded-md px-2.5 text-sm font-medium text-[var(--coral-ink)] transition hover:bg-[var(--coral-soft)] disabled:cursor-not-allowed disabled:opacity-60",
 };
 
-export const inputClass =
-  "w-full rounded-lg border border-[var(--line-strong)] bg-card px-3 py-2 text-sm text-[var(--ink)] outline-none ring-[var(--brand)] placeholder:text-[var(--ink-muted)] focus:ring-2";
+export const inputClass = "fjall-input";
 
 export function PageHeader({
   title,
@@ -40,7 +37,7 @@ export function PageHeader({
           {back.label}
         </Link>
       ) : null}
-      <h1 className="font-[family-name:var(--font-display)] text-3xl font-semibold tracking-tight text-[var(--ink)] sm:text-4xl">
+      <h1 className="text-3xl font-semibold text-[var(--ink)] sm:text-4xl">
         {title}
       </h1>
       {intro ? <div className="max-w-2xl text-[var(--ink-muted)]">{intro}</div> : null}
@@ -50,7 +47,7 @@ export function PageHeader({
 
 export function Panel({ children, className }: { children: ReactNode; className?: string }) {
   return (
-    <section className={cn("rounded-xl border border-[var(--line)] bg-card p-5 sm:p-6", className)}>
+    <section className={cn("kort p-5 sm:p-6", className)}>
       {children}
     </section>
   );

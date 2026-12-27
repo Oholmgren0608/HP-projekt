@@ -382,22 +382,22 @@ export function DuelMatchView({ matchId }: { matchId: string }) {
     return (
       <div className="space-y-8 sm:space-y-10">
         <div className="h-8 w-48 animate-pulse rounded-lg bg-[var(--mist)]" />
-        <div className="h-64 animate-pulse rounded-[10px] bg-card" />
+        <div className="kort h-64 animate-pulse" />
       </div>
     );
   }
 
   if (phase === "error") {
     return (
-      <div className="mx-auto max-w-lg rounded-[10px] border border-[var(--line)] bg-card p-8 text-center">
-        <h1 className="font-[family-name:var(--font-display)] font-semibold text-2xl text-[var(--ink)]">
+      <div className="kort mx-auto max-w-lg p-8 text-center">
+        <h1 className="text-3xl font-semibold text-[var(--ink)] sm:text-4xl">
           Något gick fel
         </h1>
         <p className="mt-2 text-[var(--ink-muted)]">{error}</p>
         <button
           type="button"
           onClick={() => router.push("/duell")}
-          className="mt-6 inline-flex min-h-11 items-center rounded-md bg-[var(--brand)] px-5 text-sm font-medium text-primary-foreground transition-colors hover:bg-[var(--brand-deep)]"
+          className="fjall-btn fjall-btn-primary mt-6"
         >
           Tillbaka till Duell
         </button>
@@ -425,7 +425,7 @@ export function DuelMatchView({ matchId }: { matchId: string }) {
       />
 
       {phase === "playing" && current && q ? (
-        <div className="rounded-[10px] border border-[var(--line)] bg-card p-5 sm:p-6">
+        <div className="kort p-5 sm:p-6">
           <div className="flex items-center justify-between gap-3">
             <h1 className="text-sm font-normal tracking-normal text-[var(--ink-muted)]">
               Fråga {current.index + 1} av {total}
@@ -487,7 +487,7 @@ export function DuelMatchView({ matchId }: { matchId: string }) {
             <button
               type="button"
               onClick={() => void handleForfeit()}
-              className="inline-flex min-h-11 items-center rounded-md border border-[var(--line-strong)] px-4 text-sm text-[var(--ink-muted)] transition hover:border-[var(--ink-soft)] hover:text-[var(--ink)]"
+              className="fjall-btn"
             >
               Ge upp
             </button>
@@ -495,7 +495,7 @@ export function DuelMatchView({ matchId }: { matchId: string }) {
               type="button"
               disabled={selected === null || feedback !== null}
               onClick={() => submitRef.current(selected)}
-              className="inline-flex min-h-11 items-center rounded-md bg-[var(--brand)] px-6 text-sm font-medium text-primary-foreground transition-colors hover:bg-[var(--brand-deep)] disabled:cursor-not-allowed disabled:opacity-40"
+              className="fjall-btn fjall-btn-primary"
             >
               Svara
             </button>
@@ -504,8 +504,8 @@ export function DuelMatchView({ matchId }: { matchId: string }) {
       ) : null}
 
       {phase === "waiting" ? (
-        <div className="rounded-[10px] border border-[var(--line)] bg-card p-6 text-center">
-          <h1 className="mt-2 font-[family-name:var(--font-display)] font-semibold text-2xl text-[var(--ink)]">
+        <div className="kort p-6 text-center">
+          <h1 className="text-3xl font-semibold text-[var(--ink)] sm:text-4xl">
             Väntar på motståndaren…
           </h1>
           <p className="mt-2 text-[var(--ink-muted)]">
@@ -519,7 +519,7 @@ export function DuelMatchView({ matchId }: { matchId: string }) {
             <button
               type="button"
               onClick={() => void handleClaim()}
-              className="mt-6 inline-flex min-h-11 items-center rounded-md bg-[var(--brand)] px-5 text-sm font-medium text-primary-foreground transition-colors hover:bg-[var(--brand-deep)]"
+              className="fjall-btn fjall-btn-primary mt-6"
             >
               Gör anspråk på vinst (motståndaren verkar ha lämnat)
             </button>
@@ -613,7 +613,7 @@ function AnswerOptions({
 function DuelReviewList({ items, oppName }: { items: DuelReviewItem[]; oppName: string }) {
   const letter = (i: number | null) => (i === null || i < 0 ? "–" : String.fromCharCode(65 + i));
   return (
-    <section className="rounded-[10px] border border-[var(--line)] bg-card p-5 sm:p-6">
+    <section className="kort p-5 sm:p-6">
       <h2 className="font-[family-name:var(--font-display)] font-semibold text-xl text-[var(--ink)]">Genomgång</h2>
       <ol className="mt-4 divide-y divide-[var(--line)]">
         {items.map((item) => (
@@ -678,7 +678,7 @@ function MatchHeader({
   const opponentAhead = known && myCorrect < oppCorrect;
 
   return (
-    <div className="rounded-[10px] border border-[var(--line)] bg-card p-5 sm:p-6">
+    <div className="kort p-5 sm:p-6">
       <div className="flex items-center justify-between">
         <p className="text-xs font-medium text-[var(--brand)]">
           {duelModeLabel(mode)}
@@ -725,22 +725,22 @@ function PlayerCard({
 }) {
   return (
     <div
-      className={`rounded-xl border p-3 ${
+      className={`min-w-0 rounded-lg border p-3 ${
         highlight
           ? "border-[var(--brand)]/40 bg-[var(--accent-soft)]"
-          : "border-[var(--line)] bg-[var(--paper)]"
+          : "border-[var(--line)] bg-[var(--mist)]"
       }`}
     >
       <p className="flex items-center gap-2 truncate text-sm font-medium text-[var(--ink)]">
         <Avatar userId={isBot ? null : userId} name={isBot ? "AI" : name} size="xs" reportable={!isYou && !isBot} />
         <span className="truncate">{name}</span>
         {isYou ? (
-          <span className="rounded bg-[var(--mist)] px-1.5 py-0.5 text-[10px] font-medium text-[var(--ink-muted)]">
+          <span className="rounded bg-card px-1.5 py-0.5 text-[10px] font-medium text-[var(--ink-muted)]">
             du
           </span>
         ) : null}
         {isBot ? (
-          <span className="rounded bg-[var(--mist)] px-1.5 py-0.5 text-[10px] font-medium text-[var(--ink-muted)]">
+          <span className="rounded bg-card px-1.5 py-0.5 text-[10px] font-medium text-[var(--ink-muted)]">
             bot
           </span>
         ) : null}
@@ -804,20 +804,20 @@ function ResultView({
         : "text-[var(--destructive)]";
 
   return (
-    <div className="rounded-[10px] border border-[var(--line)] bg-card p-6 text-center">
-      <h2 className={`mt-2 font-[family-name:var(--font-display)] text-3xl ${tone}`}>
+    <div className="kort p-6 text-center">
+      <h2 className={`text-3xl font-semibold sm:text-4xl ${tone}`}>
         {title}
       </h2>
 
       <div className="mt-5 flex items-center justify-center gap-4">
-        <div className="flex-1 rounded-xl border border-[var(--line)] bg-[var(--paper)] p-3">
+        <div className="min-w-0 flex-1 rounded-lg border border-[var(--line)] bg-[var(--mist)] p-3">
           <p className="truncate text-xs text-[var(--ink-muted)]">Du</p>
           <p className="font-[family-name:var(--font-display)] font-semibold text-2xl tabular-nums text-[var(--ink)]">
             {myScore ?? "–"}
           </p>
         </div>
         <span className="text-lg font-medium text-[var(--ink-muted)]">–</span>
-        <div className="flex-1 rounded-xl border border-[var(--line)] bg-[var(--paper)] p-3">
+        <div className="min-w-0 flex-1 rounded-lg border border-[var(--line)] bg-[var(--mist)] p-3">
           <p className="truncate text-xs text-[var(--ink-muted)]">{oppName}</p>
           <p className="font-[family-name:var(--font-display)] font-semibold text-2xl tabular-nums text-[var(--ink)]">
             {oppScore ?? "–"}
@@ -840,14 +840,14 @@ function ResultView({
         <button
           type="button"
           onClick={onAgain}
-          className="inline-flex min-h-11 items-center rounded-md bg-[var(--brand)] px-6 text-sm font-medium text-primary-foreground transition-colors hover:bg-[var(--brand-deep)]"
+          className="fjall-btn fjall-btn-primary"
         >
           Ny match
         </button>
         <button
           type="button"
           onClick={onBack}
-          className="inline-flex min-h-11 items-center rounded-lg border border-[var(--line-strong)] px-6 text-sm font-medium text-[var(--ink)] transition hover:border-[var(--ink-soft)]"
+          className="fjall-btn"
         >
           Tillbaka till Duell
         </button>

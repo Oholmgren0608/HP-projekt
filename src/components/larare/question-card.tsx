@@ -13,7 +13,7 @@ export const SYFTE_LABEL: Record<StallFragaInput["syfte"], string> = {
 /** Sherpans egen fråga (verktyget stall_fraga) när den är besvarad. */
 export function QuestionCard({ id, input, answer }: { id: string; input: StallFragaInput; answer: CardAnswer }) {
   return (
-    <section className="rounded-[10px] border border-[var(--line)] bg-card p-4 sm:p-5">
+    <section className="kort p-4 sm:p-5">
       <p className="text-[13px] font-medium text-[var(--ink-muted)]">{SYFTE_LABEL[input.syfte]}</p>
       <div className="mt-2 font-medium">
         <Markdown text={input.fraga} />

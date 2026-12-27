@@ -59,7 +59,7 @@ export const DrawingCard = memo(function DrawingCard({
     );
   }
   return (
-    <figure className="rounded-[10px] border border-[var(--line)] bg-card p-4 sm:p-5">
+    <figure className="kort p-4 sm:p-5">
       <div className="mx-auto max-w-md">
         {drawing.typ === "figur" ? <Geometry drawing={drawing} /> : null}
         {drawing.typ === "graf" ? <Graph drawing={drawing} /> : null}

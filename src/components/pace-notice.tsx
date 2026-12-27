@@ -27,7 +27,7 @@ export function PaceNotice({
   const tipsHref = section ? `/tips?section=${section}` : "/tips";
 
   return (
-    <div className="rounded-xl border border-[var(--energy-ink)]/30 bg-[var(--energy-soft)] px-4 py-3">
+    <div className="rounded-lg border border-[var(--energy-ink)]/30 bg-[var(--energy-soft)] px-4 py-3">
       <p className="text-sm font-medium tabular-nums text-[var(--energy-ink)]">{paceLine}</p>
       <Link
         href={tipsHref}

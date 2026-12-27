@@ -315,7 +315,7 @@ export function ReviewScreen() {
   if (phase === "notconfigured") {
     return (
       <div className="mx-auto max-w-xl py-16 text-center">
-        <h1 className="font-[family-name:var(--font-display)] font-semibold text-3xl text-[var(--ink)]">
+        <h1 className="text-3xl font-semibold text-[var(--ink)] sm:text-4xl">
           Granska utkast
         </h1>
         <p className="mt-4 text-[var(--ink-muted)]">
@@ -330,7 +330,7 @@ export function ReviewScreen() {
   if (phase === "signin") {
     return (
       <div className="mx-auto max-w-xl py-16 text-center">
-        <h1 className="font-[family-name:var(--font-display)] font-semibold text-3xl text-[var(--ink)]">
+        <h1 className="text-3xl font-semibold text-[var(--ink)] sm:text-4xl">
           Granska utkast
         </h1>
         <p className="mt-4 text-[var(--ink-muted)]">
@@ -346,7 +346,7 @@ export function ReviewScreen() {
   if (phase === "forbidden") {
     return (
       <div className="mx-auto max-w-xl py-16 text-center">
-        <h1 className="font-[family-name:var(--font-display)] font-semibold text-3xl text-[var(--ink)]">
+        <h1 className="text-3xl font-semibold text-[var(--ink)] sm:text-4xl">
           Ingen behörighet
         </h1>
         <p className="mt-4 text-[var(--ink-muted)]">
@@ -366,14 +366,14 @@ export function ReviewScreen() {
   if (phase === "error") {
     return (
       <div className="mx-auto max-w-xl py-16 text-center">
-        <h1 className="font-[family-name:var(--font-display)] font-semibold text-3xl text-[var(--ink)]">
+        <h1 className="text-3xl font-semibold text-[var(--ink)] sm:text-4xl">
           Granska utkast
         </h1>
         <p className="mt-4 text-[var(--ink-muted)]">Kunde inte läsa utkast just nu. Försök igen.</p>
         <button
           type="button"
           onClick={() => void refresh()}
-          className="mt-6 rounded-md bg-[var(--brand)] px-5 py-2.5 text-sm font-medium text-primary-foreground transition-colors hover:bg-[var(--brand-deep)]"
+          className="fjall-btn fjall-btn-primary mt-6"
         >
           Försök igen
         </button>
@@ -389,7 +389,7 @@ export function ReviewScreen() {
     <div className="space-y-8 sm:space-y-10">
       <div className="flex flex-wrap items-end justify-between gap-3">
         <div>
-          <h1 className="mt-2 font-[family-name:var(--font-display)] font-semibold text-3xl tracking-tight text-[var(--ink)] sm:text-4xl">
+          <h1 className="text-3xl font-semibold text-[var(--ink)] sm:text-4xl">
             Granska frågor
           </h1>
           <p className="mt-2 text-[var(--ink-muted)]">
@@ -420,7 +420,7 @@ export function ReviewScreen() {
         <button
           type="button"
           onClick={() => void refresh()}
-          className="rounded-lg border border-[var(--line-strong)] bg-[var(--paper)] px-4 py-2 text-sm font-medium text-[var(--ink)] transition hover:bg-[var(--accent-soft)]"
+          className="fjall-btn"
         >
           Uppdatera
         </button>
@@ -435,7 +435,7 @@ export function ReviewScreen() {
             aria-pressed={view === opt.id}
             className={`rounded-lg border px-3 py-1.5 text-sm font-medium transition ${
               view === opt.id
-                ? "border-[var(--brand)] bg-[var(--brand)] text-primary-foreground"
+                ? "border-[var(--brand)] bg-[var(--accent-soft)] text-[var(--brand)]"
                 : "border-[var(--line-strong)] bg-card text-[var(--ink)] hover:bg-[var(--accent-soft)]"
             }`}
           >
@@ -483,7 +483,7 @@ export function ReviewScreen() {
       ) : null}
 
       {visibleGroups.length === 0 ? (
-        <div className="rounded-[10px] border border-[var(--line)] bg-card p-10 text-center text-[var(--ink-muted)]">
+        <div className="kort p-10 text-center text-[var(--ink-muted)]">
           Inga frågor att visa i den här vyn.
         </div>
       ) : (
@@ -574,12 +574,12 @@ function ExamGroup({
   }
 
   return (
-    <section className="overflow-hidden rounded-[10px] border border-[var(--line)] bg-card">
+    <section className="kort overflow-hidden">
       <div className="flex flex-wrap items-center gap-3 px-4 py-3 sm:px-5">
         <button
           type="button"
           onClick={onToggle}
-          className="flex min-w-0 flex-1 items-center gap-2 text-left"
+          className="flex min-w-0 flex-1 basis-48 items-center gap-2 text-left"
           aria-expanded={expanded}
         >
           <span className="text-sm text-[var(--ink-muted)]">{expanded ? "▾" : "▸"}</span>
@@ -621,7 +621,7 @@ function ExamGroup({
       {expanded ? (
         <div className="border-t border-[var(--line)] px-4 py-4 sm:px-5">
           {!isPractice ? (
-            <p className="mb-4 rounded-lg border border-[var(--line)] bg-[var(--paper)] px-3 py-2 text-sm text-[var(--ink-muted)]">
+            <p className="mb-4 rounded-lg border border-[var(--line)] bg-[var(--mist)] px-3 py-2 text-sm text-[var(--ink-muted)]">
               Frågor ur UHR:s prov. De kvantitativa (XYZ, KVA, NOG, DTK) får publiceras när de har en
               förklaring – UHR har gett tillstånd. Läs ett stickprov mot provet först. De verbala är
               fortfarande förlagor och kan inte publiceras.
@@ -642,7 +642,7 @@ function ExamGroup({
                     type="button"
                     onClick={() => void bulk("published")}
                     disabled={bulkIds.length === 0}
-                    className="rounded-lg bg-[var(--lagoon-ink)] px-3 py-1.5 text-xs font-medium text-primary-foreground transition hover:opacity-90 disabled:opacity-50"
+                    className="fjall-btn fjall-btn-sm"
                   >
                     Publicera {bulkIds.length} ense
                   </button>
@@ -650,7 +650,7 @@ function ExamGroup({
                 <button
                   type="button"
                   onClick={() => void bulk("rejected")}
-                  className="rounded-lg border border-[var(--destructive)]/40 bg-card px-3 py-1.5 text-xs font-medium text-[var(--destructive)] transition hover:bg-[var(--coral-soft)]"
+                  className="fjall-btn fjall-btn-sm fjall-btn-danger"
                 >
                   Avvisa alla
                 </button>
@@ -676,7 +676,7 @@ function ExamGroup({
                     <button
                       type="button"
                       onClick={() => setShown((prev) => ({ ...prev, [sg.key]: limit + PAGE }))}
-                      className="mt-3 rounded-lg border border-[var(--line-strong)] bg-card px-3 py-1.5 text-xs font-medium text-[var(--ink)] transition hover:bg-[var(--accent-soft)]"
+                      className="fjall-btn fjall-btn-sm mt-3"
                     >
                       Visa {Math.min(PAGE, rest)} till ({rest} kvar)
                     </button>
@@ -753,7 +753,7 @@ function QuestionCard({
   }
 
   return (
-    <div className="rounded-xl border border-[var(--line)] bg-card px-4 py-3">
+    <div className="rounded-lg border border-[var(--line)] bg-card px-4 py-3">
       <div className="flex flex-wrap items-center gap-2 text-xs font-medium text-[var(--ink-muted)]">
         <span>{kindLabel(q.kind)}</span>
         {q.passNumber != null ? <span>Pass {q.passNumber}</span> : null}
@@ -799,7 +799,7 @@ function QuestionCard({
           {q.verificationNote}
         </p>
       ) : q.verificationNote && isProvfraga(q) && q.verificationNote.includes("Att kontrollera:") ? (
-        <p className="mt-2 rounded-lg border border-[var(--line)] bg-[var(--paper)] px-3 py-2 text-sm text-[var(--ink)]">
+        <p className="mt-2 rounded-lg border border-[var(--line)] bg-[var(--mist)] px-3 py-2 text-sm text-[var(--ink)]">
           {q.verificationNote}
         </p>
       ) : null}
@@ -823,7 +823,7 @@ function QuestionCard({
             <button
               type="button"
               onClick={() => void closeReports()}
-              className="mt-2 rounded-lg border border-[var(--line-strong)] bg-card px-3 py-1.5 text-xs font-medium text-[var(--ink)] transition hover:bg-[var(--accent-soft)]"
+              className="fjall-btn fjall-btn-sm mt-2"
             >
               Markera rapporterna som hanterade
             </button>
@@ -894,7 +894,7 @@ function QuestionCard({
         <button
           type="button"
           onClick={() => setEditing(true)}
-          className="rounded-lg border border-[var(--line-strong)] bg-card px-3 py-1.5 text-xs font-medium text-[var(--ink)] transition hover:bg-[var(--accent-soft)]"
+          className="fjall-btn fjall-btn-sm"
         >
           Redigera
         </button>
@@ -902,7 +902,7 @@ function QuestionCard({
           <button
             type="button"
             onClick={() => void changePool(q.pool === "spel" ? "ovning" : "spel")}
-            className="rounded-lg border border-[var(--line-strong)] bg-card px-3 py-1.5 text-xs font-medium text-[var(--ink)] transition hover:bg-[var(--accent-soft)]"
+            className="fjall-btn fjall-btn-sm"
           >
             {q.pool === "spel" ? "Flytta till övningen" : "Flytta till spelpoolen"}
           </button>
@@ -911,7 +911,7 @@ function QuestionCard({
           <button
             type="button"
             onClick={() => void changeStatus("published")}
-            className="rounded-lg bg-[var(--lagoon-ink)] px-3 py-1.5 text-xs font-medium text-primary-foreground transition hover:opacity-90"
+            className="fjall-btn fjall-btn-sm"
           >
             Godkänn
           </button>
@@ -920,7 +920,7 @@ function QuestionCard({
           <button
             type="button"
             onClick={() => void changeStatus("rejected")}
-            className="rounded-lg bg-[var(--destructive)] px-3 py-1.5 text-xs font-medium text-primary-foreground transition hover:brightness-110"
+            className="fjall-btn fjall-btn-sm fjall-btn-danger"
           >
             Markera som fel
           </button>
@@ -928,7 +928,7 @@ function QuestionCard({
           <button
             type="button"
             onClick={() => void changeStatus("rejected")}
-            className="rounded-lg border border-[var(--destructive)]/40 bg-card px-3 py-1.5 text-xs font-medium text-[var(--destructive)] transition hover:bg-[var(--coral-soft)]"
+            className="fjall-btn fjall-btn-sm fjall-btn-danger"
           >
             Avvisa
           </button>
@@ -937,7 +937,7 @@ function QuestionCard({
           <button
             type="button"
             onClick={() => void changeStatus("draft")}
-            className="rounded-lg border border-[var(--line-strong)] bg-card px-3 py-1.5 text-xs font-medium text-[var(--ink-muted)] transition hover:bg-[var(--accent-soft)]"
+            className="fjall-btn fjall-btn-sm"
           >
             Ångra
           </button>
@@ -1045,7 +1045,7 @@ function EditForm({
   }
 
   return (
-    <div className="rounded-xl border border-[var(--brand)]/40 bg-card px-4 py-3 shadow-sm">
+    <div className="rounded-lg border border-[var(--brand)]/40 bg-card px-4 py-3">
       <div className="mb-3 flex items-center justify-between">
         <span className="text-xs font-medium text-[var(--brand)]">
           Redigerar · {kindLabel(q.kind)}
@@ -1062,7 +1062,7 @@ function EditForm({
           value={form.prompt}
           onChange={(e) => setForm({ ...form, prompt: e.target.value })}
           rows={3}
-          className="mt-1 w-full rounded-lg border border-[var(--line-strong)] bg-card px-3 py-2 text-sm text-[var(--ink)] focus:border-[var(--lagoon-ink)] focus:outline-none"
+          className="fjall-input mt-1"
         />
       </label>
 
@@ -1074,7 +1074,7 @@ function EditForm({
           value={form.passage}
           onChange={(e) => setForm({ ...form, passage: e.target.value })}
           rows={4}
-          className="mt-1 w-full rounded-lg border border-[var(--line-strong)] bg-card px-3 py-2 text-sm text-[var(--ink)] focus:border-[var(--lagoon-ink)] focus:outline-none"
+          className="fjall-input mt-1"
         />
       </label>
 
@@ -1097,7 +1097,7 @@ function EditForm({
               <input
                 value={opt}
                 onChange={(e) => setOption(i, e.target.value)}
-                className="min-w-0 flex-1 rounded-lg border border-[var(--line-strong)] bg-card px-3 py-1.5 text-sm text-[var(--ink)] focus:border-[var(--lagoon-ink)] focus:outline-none"
+                className="fjall-input min-w-0 flex-1"
                 placeholder={`Alternativ ${String.fromCharCode(65 + i)}`}
               />
               <button
@@ -1115,7 +1115,7 @@ function EditForm({
         <button
           type="button"
           onClick={addOption}
-          className="mt-2 rounded-lg border border-dashed border-[var(--line-strong)] px-3 py-1.5 text-xs font-medium text-[var(--ink-muted)] transition hover:bg-[var(--accent-soft)]"
+          className="fjall-btn fjall-btn-sm mt-2"
         >
           + Lägg till alternativ
         </button>
@@ -1128,7 +1128,7 @@ function EditForm({
         <select
           value={form.correctIndex}
           onChange={(e) => setForm({ ...form, correctIndex: Number(e.target.value) })}
-          className="mt-1 w-full rounded-lg border border-[var(--line-strong)] bg-card px-3 py-2 text-sm text-[var(--ink)] focus:border-[var(--lagoon-ink)] focus:outline-none"
+          className="fjall-input mt-1"
         >
           {form.options.map((opt, i) => (
             <option key={i} value={i}>
@@ -1146,7 +1146,7 @@ function EditForm({
           value={form.body}
           onChange={(e) => setForm({ ...form, body: e.target.value })}
           rows={4}
-          className="mt-1 w-full rounded-lg border border-[var(--line-strong)] bg-card px-3 py-2 text-sm text-[var(--ink)] focus:border-[var(--lagoon-ink)] focus:outline-none"
+          className="fjall-input mt-1"
         />
       </label>
 
@@ -1159,7 +1159,7 @@ function EditForm({
           type="button"
           onClick={() => void handleSave()}
           disabled={saving}
-          className="rounded-md bg-[var(--brand)] px-4 py-2 text-sm font-medium text-primary-foreground transition-colors hover:bg-[var(--brand-deep)] disabled:opacity-50"
+          className="fjall-btn fjall-btn-primary fjall-btn-sm"
         >
           {saving ? "Sparar…" : "Spara"}
         </button>
@@ -1167,7 +1167,7 @@ function EditForm({
           type="button"
           onClick={onCancel}
           disabled={saving}
-          className="rounded-lg border border-[var(--line-strong)] bg-card px-4 py-2 text-sm font-medium text-[var(--ink)] transition hover:bg-[var(--accent-soft)] disabled:opacity-50"
+          className="fjall-btn fjall-btn-sm"
         >
           Avbryt
         </button>

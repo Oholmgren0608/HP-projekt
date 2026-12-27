@@ -198,7 +198,7 @@ export function ScoreForm() {
               clearMissing("quantNorm");
               setDraft((d) => ({ ...d, quantNorm: e.target.value }));
             }}
-            className={`w-full rounded-lg border border-[var(--line-strong)] bg-card px-3 py-2 text-[var(--ink)] outline-none ring-[var(--brand)] focus:ring-2 ${missing.has("quantNorm") ? invalidClass : ""}`}
+            className={`fjall-input ${missing.has("quantNorm") ? invalidClass : ""}`}
           />
         </label>
         <label className="block space-y-2">
@@ -214,7 +214,7 @@ export function ScoreForm() {
               clearMissing("verbalNorm");
               setDraft((d) => ({ ...d, verbalNorm: e.target.value }));
             }}
-            className={`w-full rounded-lg border border-[var(--line-strong)] bg-card px-3 py-2 text-[var(--ink)] outline-none ring-[var(--brand)] focus:ring-2 ${missing.has("verbalNorm") ? invalidClass : ""}`}
+            className={`fjall-input ${missing.has("verbalNorm") ? invalidClass : ""}`}
           />
         </label>
         <label className="block space-y-2">
@@ -229,7 +229,7 @@ export function ScoreForm() {
               clearMissing("hoursPerWeek");
               setDraft((d) => ({ ...d, hoursPerWeek: e.target.value }));
             }}
-            className={`w-full rounded-lg border border-[var(--line-strong)] bg-card px-3 py-2 text-[var(--ink)] outline-none ring-[var(--brand)] focus:ring-2 ${missing.has("hoursPerWeek") ? invalidClass : ""}`}
+            className={`fjall-input ${missing.has("hoursPerWeek") ? invalidClass : ""}`}
           />
         </label>
         <ExamDateField
@@ -271,7 +271,7 @@ export function ScoreForm() {
                   value={draft.delprov[m.id]}
                   aria-invalid={missing.has(m.id)}
                   onChange={(e) => setDelprov(m.id, e.target.value)}
-                  className={`w-16 rounded-md border border-[var(--line-strong)] bg-card px-2 py-1.5 text-center text-[var(--ink)] outline-none ring-[var(--brand)] focus:ring-2 ${missing.has(m.id) ? invalidClass : ""}`}
+                  className={`fjall-input min-h-10 w-16 px-2 py-1 text-center ${missing.has(m.id) ? invalidClass : ""}`}
                 />
                 / {m.total}
               </span>
@@ -283,7 +283,7 @@ export function ScoreForm() {
       <div className="flex flex-wrap items-center gap-3">
         <button
           type="submit"
-          className="inline-flex min-h-11 items-center rounded-md bg-[var(--brand)] px-5 text-sm font-medium text-primary-foreground transition-colors hover:bg-[var(--brand-deep)]"
+          className="fjall-btn fjall-btn-primary"
         >
           Spara resultat
         </button>
@@ -291,7 +291,7 @@ export function ScoreForm() {
           <button
             type="button"
             onClick={handleClear}
-            className="inline-flex min-h-11 items-center rounded-lg border border-[var(--destructive)] px-4 text-sm font-medium text-[var(--destructive)] hover:bg-[var(--destructive)]/10"
+            className="fjall-btn fjall-btn-danger"
           >
             Bekräfta: radera sparade resultat
           </button>
@@ -304,7 +304,7 @@ export function ScoreForm() {
                 "Radera dina sparade resultat? Prioriteringarna försvinner då — klicka en gång till för att bekräfta.",
               );
             }}
-            className="inline-flex min-h-11 items-center rounded-lg border border-[var(--line-strong)] px-4 text-sm text-[var(--ink-muted)] hover:border-[var(--ink-soft)]"
+            className="fjall-btn"
           >
             Rensa sparade resultat
           </button>

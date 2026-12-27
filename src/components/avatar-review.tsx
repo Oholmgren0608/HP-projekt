@@ -53,12 +53,12 @@ export function AvatarReview() {
   }
 
   if (loading || (user && allowed === null)) {
-    return <div className="h-40 animate-pulse rounded-[10px] bg-card" />;
+    return <div className="kort h-40 animate-pulse" />;
   }
   if (!user) {
     return (
       <div className="mx-auto max-w-xl space-y-6 text-center">
-        <h1 className="font-[family-name:var(--font-display)] font-semibold text-2xl text-[var(--ink)]">Granska profilbilder</h1>
+        <h1 className="text-3xl font-semibold text-[var(--ink)] sm:text-4xl">Granska profilbilder</h1>
         <LoginPanel />
       </div>
     );
@@ -66,7 +66,7 @@ export function AvatarReview() {
   if (!allowed) {
     return (
       <div className="mx-auto max-w-xl text-center">
-        <h1 className="font-[family-name:var(--font-display)] font-semibold text-2xl text-[var(--ink)]">Sidan finns inte</h1>
+        <h1 className="text-3xl font-semibold text-[var(--ink)] sm:text-4xl">Sidan finns inte</h1>
         <p className="mt-2 text-[var(--ink-muted)]">Den här sidan är bara för teamet.</p>
       </div>
     );
@@ -75,7 +75,7 @@ export function AvatarReview() {
   return (
     <div className="space-y-8 sm:space-y-10">
       <div>
-        <h1 className="mt-2 font-[family-name:var(--font-display)] font-semibold text-3xl tracking-tight text-[var(--ink)] sm:text-4xl">
+        <h1 className="text-3xl font-semibold text-[var(--ink)] sm:text-4xl">
           Granska profilbilder
         </h1>
         <p className="mt-2 max-w-2xl text-[var(--ink-muted)]">
@@ -89,11 +89,11 @@ export function AvatarReview() {
         </p>
       ) : null}
       {queue.length === 0 ? (
-        <p className="rounded-[10px] border border-[var(--line)] bg-card p-6 text-[var(--ink-muted)]">Inget att granska just nu.</p>
+        <p className="kort p-6 text-[var(--ink-muted)]">Inget att granska just nu.</p>
       ) : (
         <ul className="grid gap-4 sm:grid-cols-2">
           {queue.map((item) => (
-            <li key={item.user_id} className="flex gap-4 rounded-[10px] border border-[var(--line)] bg-card p-5">
+            <li key={item.user_id} className="kort flex gap-4 p-5">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img src={avatarUrl(item.path)} alt={`Profilbild för ${item.display_name}`} width={256} height={256} className="size-24 shrink-0 rounded-full border border-[var(--line)] object-cover" />
               <div className="min-w-0 flex-1">
@@ -113,7 +113,7 @@ export function AvatarReview() {
                     type="button"
                     disabled={busy === item.user_id}
                     onClick={() => void decide(item.user_id, "approve")}
-                    className="inline-flex min-h-10 items-center rounded-md bg-[var(--brand)] px-4 text-sm font-medium text-primary-foreground transition-colors hover:bg-[var(--brand-deep)] disabled:opacity-50"
+                    className="fjall-btn fjall-btn-sm"
                   >
                     Godkänn
                   </button>
@@ -121,7 +121,7 @@ export function AvatarReview() {
                     type="button"
                     disabled={busy === item.user_id}
                     onClick={() => void decide(item.user_id, "reject")}
-                    className="inline-flex min-h-10 items-center rounded-md border border-[var(--line-strong)] px-4 text-sm font-medium text-[var(--ink)] transition-colors hover:bg-[var(--mist)] disabled:opacity-50"
+                    className="fjall-btn fjall-btn-sm fjall-btn-danger"
                   >
                     Ta bort bilden
                   </button>
