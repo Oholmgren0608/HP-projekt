@@ -98,6 +98,9 @@ describe("ångra och synk", () => {
     const undone = undoRestart(applyRestart(first, "verbal", hide([], ["v1"]), AFTER), LATER);
     expect(undone.verbal.fran).toBeNull();
     expect(undone.kvant).toEqual(first.kvant);
+    // Den förra går att ångra sedan.
+    expect(canUndo(undone)).toBe(true);
+    expect(undoRestart(undone, LATER).kvant.fran).toBeNull();
   });
 
   it("var sitt block på två enheter: båda omstarterna gäller", () => {

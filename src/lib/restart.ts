@@ -93,8 +93,9 @@ export function applyRestart(
 
 /** Blocken som den senaste omstarten gällde och som går att ångra. */
 function undoable(restart: Restart): Block[] {
-  const last = [restart.kvant.id, restart.verbal.id].sort().pop();
-  return BLOCKS.filter((b) => restart[b].id === last && restart[b].forra);
+  const open = BLOCKS.filter((b) => restart[b].forra);
+  const last = open.map((b) => restart[b].id).sort().pop();
+  return open.filter((b) => restart[b].id === last);
 }
 
 export const canUndo = (restart: Restart): boolean => undoable(restart).length > 0;
