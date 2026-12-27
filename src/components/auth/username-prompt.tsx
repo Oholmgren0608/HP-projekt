@@ -42,7 +42,7 @@ export function UsernamePrompt() {
         role="dialog"
         aria-modal="true"
         aria-label="Välj ett användarnamn"
-        className="relative w-full max-w-sm rounded-[10px] border border-[var(--line)] bg-card p-6"
+        className="kort relative w-full max-w-sm p-6"
       >
         <h2 className="font-[family-name:var(--font-display)] font-semibold text-xl text-[var(--ink)]">
           Välj ett användarnamn
@@ -62,7 +62,7 @@ export function UsernamePrompt() {
             autoComplete="off"
             spellCheck={false}
             aria-label="Användarnamn"
-            className="w-full rounded-lg border border-[var(--line-strong)] bg-card px-3 py-2 text-sm text-[var(--ink)] outline-none ring-[var(--brand)] placeholder:text-[var(--ink-muted)] focus:ring-2"
+            className="fjall-input"
           />
           {error ? (
             <p className="text-xs text-[var(--destructive)]" aria-live="polite">
@@ -72,7 +72,7 @@ export function UsernamePrompt() {
           <button
             type="submit"
             disabled={submitting}
-            className="inline-flex min-h-11 w-full items-center justify-center gap-2 rounded-md bg-[var(--brand)] px-4 text-sm font-medium text-primary-foreground transition-colors hover:bg-[var(--brand-deep)] disabled:cursor-not-allowed disabled:opacity-50"
+            className="fjall-btn fjall-btn-primary w-full"
           >
             {submitting ? (
               <>

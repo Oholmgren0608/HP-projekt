@@ -36,18 +36,18 @@ function NoticeBody({ verdict }: { verdict: StudyTimeVerdict }) {
       : status === "tight"
         ? {
             border: "border-[var(--brand)]/30",
-            bg: "bg-[var(--accent-soft)]/60",
+            bg: "bg-[var(--accent-soft)]",
             title: "text-[var(--ink)]",
           }
         : {
             border: "border-[var(--lagoon-ink)]/40",
-            bg: "bg-[var(--accent-soft)]/60",
+            bg: "bg-[var(--accent-soft)]",
             title: "text-[var(--ink)]",
           };
 
   return (
     <section
-      className={`rounded-[10px] border ${tone.border} ${tone.bg} px-4 py-4 sm:px-5`}
+      className={`kort ${tone.border} ${tone.bg} px-4 py-4 sm:px-5`}
       aria-live="polite"
     >
       <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-3">
@@ -60,7 +60,7 @@ function NoticeBody({ verdict }: { verdict: StudyTimeVerdict }) {
           </p>
         </div>
 
-        <div className="shrink-0 rounded-xl border border-[var(--line)] bg-card px-4 py-3 text-center">
+        <div className="shrink-0 rounded-lg bg-card px-4 py-3 text-center">
           <p className="text-xs text-[var(--ink-muted)]">
             Rekommenderad tid
           </p>
@@ -83,7 +83,7 @@ function NoticeBody({ verdict }: { verdict: StudyTimeVerdict }) {
             <Link
               key={b.id}
               href={`/tips?section=${b.id}`}
-              className="rounded-md bg-card px-3 py-1 text-xs font-medium text-[var(--ink)] ring-1 ring-[var(--line)] hover:ring-[var(--ink-soft)]"
+              className="rounded-lg bg-card px-3 py-1 text-xs font-medium text-[var(--ink)] ring-1 ring-[var(--line)] hover:ring-[var(--ink-soft)]"
             >
               {sectionShort(b.id)} {b.percent} %
             </Link>

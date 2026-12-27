@@ -104,7 +104,7 @@ If a task seems to need one of these, stop and ask.
   parser in `expression.ts`, never `eval`.
   Its page is a full-height chat laid out like LearnHarness (Oscar, 2026-12-25; our own code and HP Topp's colours, nothing copied):
   lesson list on the left, plan on the right, and the open question answered in the chat box (`question-dock.tsx`). `AppShell` drops the
-  footer and backdrop there when logged in, and opened lessons stay mounted so a running answer survives switching.
+  footer and hills there when logged in, and opened lessons stay mounted so a running answer survives switching.
   The mode Planera makes a studieplan (tool `studieplan`): two weeks of passes from the student's results, saved only when the student
   approves it. The rules (missed passes move forward, when to suggest a review, sync merge) are pure functions in `plan.ts`; storage is in
   `plan-store.ts` (key `hp-lift-larare-plan-v1`, synced). Sherpan never changes a saved plan without the student's yes.
@@ -133,7 +133,7 @@ If a task seems to need one of these, stop and ask.
 - `docs/` — `studiehjalp/` (v2.0 spec and phase docs), `juridik/` (privacy policy, DPIA), `agents/` (issue tracker, labels, domain docs),
   `logga/` (logo files and rules), `KNOWN_ISSUES.md` (open problems); `GLOSSARY.md` is at the root
 - `future-changes/` — deferred follow-up work (mostly duels); `anteckningar/` — project notes; `.agents/agents/` — agent definitions;
-  `.superdesign/` — the Lugn design system and drafts
+  `.superdesign/` — drafts of the earlier look Lugn (history)
 - Question bank: lives in the database (8 subtests: ORD, LÄS, MEK, ELF, XYZ, KVA, NOG, DTK). Since 2026-11-12 about 3,360 published
   practice questions, of which 1,948 are quantitative UHR questions (52 passes, 2012–2024; 132 more wait for review on /review,
   `docs/uhr-fragor/plan.md`), plus the closed game pool: 40 ORD questions (the 120 own XYZ/KVA/NOG pool questions moved back
@@ -163,39 +163,29 @@ If a task seems to need one of these, stop and ask.
   only holds ORD (`CLOSED_POOL_KINDS`). UHR answers are public (practice bank and UHR's own facit), which Oscar accepted;
   the server still picks, times and grades them.
 
-## 7. Design systems: "Fjäll" (new) and "Lugn"
-The app is moving from Lugn to **Fjäll**, a drawn mountain look with day and night, based on a clickable prototype
-(2026-12-22). So far only the start page (`/`) and the menus (sidebar, mobile top bar, tab bar) use it; every other page keeps
-Lugn until it is moved.
-- The class `.fjall` in `src/app/fjall.css` swaps the theme variables for everything inside it, so shared components follow.
-  Cards used in both looks have the class `kort`. Every new tone gets a light and a dark value there.
+## 7. Design system: "Fjäll"
+Every page uses **Fjäll**, a drawn mountain look with day and night (2026-12-26; it began on the start page 2026-12-22 and replaced the
+flat look Lugn). Full reference: `DESIGN.md`; product context in `PRODUCT.md`. The start page (`/`) is the reference look.
+- The class `.fjall` in `src/app/fjall.css` sits on `<body>` and sets the theme variables; every new tone gets a light and a dark value
+  there. `globals.css` holds Tailwind's theme and the base values it overrides.
+- Use the shared classes, never a hand-written copy: `.kort` for cards (22px), `.fjall-btn` with `-primary`, `-danger`, `-sm` and
+  `-icon` for buttons, `.fjall-input` for fields. Boxes inside a card are `rounded-lg`; never a card in a card.
+- One accent colour: blue `--brand` (`#2566d8` light, `#8db6ff` dark), Tailwind token `primary`. The shadcn `accent` token is only the
+  pale tint `--accent-soft`. There is at most one solid blue button per view.
+- Green and red are used **only** for right and wrong answers. Exceptions: the per-delprov priority badges ("Kritiskt" red, "Styrka"
+  green; Oscar, 2026-11-06), and the red outline of buttons that delete, reject or report. Gold marks progress along the trail.
+- Fonts: Fredoka for headings (h1–h3 get it by themselves) and Nunito for text, both in `src/app/fonts/`.
 - Drawings are in `src/components/fjall/`: `goat.tsx` (the companion, Oscar, 2026-12-25: a clearly cartoonish mountain goat in
   profile that lifts its head and a foreleg on a right answer and lowers its head on a wrong one; its horns and beard keep it
-  grown-up), `landscape.tsx` and
-  `summit-trail.tsx` (the trail on the start page).
-- Fonts: Fredoka for headings and Nunito for text, both in `src/app/fonts/`. Gold marks progress along the trail.
-- Unlike Lugn it has a hero gradient, raised buttons, 22px cards and drawn colour fields. Green and red still mean **only**
-  right and wrong answers, there is one solid blue button per view, and motion stops under `prefers-reduced-motion`.
-
-The rest of this section describes Lugn.
-Full reference: `DESIGN.md` (tokens, components, rules) with its sidecar `.impeccable/design.json`; product context in `PRODUCT.md`.
-- Flat surfaces, no heavy shadows or gradients. One exception (Oscar, 2026-11-09; climber on K2 since 2026-11-20): the muted background
-  scene (a mountaineer in profile front-pointing up an ice step with two ice axes, a K2-like mountain behind it drawn as flat sunlit and
-  shadowed planes, clouds) fixed at the bottom behind the content, `MountainBackdrop` in `src/components/mountain-backdrop.tsx`; its
-  tones are set per mode in `.mountain-scene` in `globals.css`.
-  Because of it, cards use opaque `bg-card`, never a translucent `bg-card/70`.
-- One accent colour: blue `--brand` (`#2b4c7e` light, `#8da9d6` dark) in `src/app/globals.css`. Tailwind token: `primary`
-  (`bg-primary`, `text-primary`; `ring` and `chart-1` also point to `--brand`); components also use `[var(--brand)]` directly.
-  The shadcn `accent` token is only the pale tint `--accent-soft`, not the accent colour.
-- Green and red are used **only** for right and wrong answers — never for buttons, badges or decoration. One exception (Oscar, 2026-11-06): the per-delprov priority badges ("Kritiskt" red, "Styrka" green).
-- Font: IBM Plex Sans (Lugn).
+  grown-up), `landscape.tsx` and `summit-trail.tsx` (the trail on the start page). The big landscape and the goat stay on the start
+  page. The other pages have the snowy hills (`Valley`) at the bottom, behind the content (2026-12-26; they replaced the climber on
+  K2). Cards use opaque `bg-card` so text never sits on them. Sherpan's chat has no hills.
+- Motion stops under `prefers-reduced-motion`.
 - Logo: a mountaineer in profile with helmet, backpack, crampons and two ice axes, climbing the ridge of a K2-like mountain with
-  snow on the summit, on a Skymningsblå square (Oscar, 2026-11-20; it replaced the hiker from 2026-11-10 and the cable car from
-  2026-11-08). In the app it is
-  `LogoMark` (`src/components/logo-mark.tsx`); favicon and app icons are `src/app/icon.svg`, `favicon.ico` and `apple-icon.png`.
+  snow on the summit, on a blue square (Oscar, 2026-11-20). In the app it is `LogoMark` (`src/components/logo-mark.tsx`) and follows
+  the theme; favicon and app icons (`src/app/icon.svg`, `favicon.ico`, `apple-icon.png`) keep Skymningsblå `#2b4c7e`.
   Files and rules in `docs/logga/`.
-- Sidebar on desktop, tab bar on mobile.
-- Every screen must work in both light and dark mode.
+- Sidebar on desktop, tab bar on mobile. Every screen must work in both light and dark mode.
 
 ## 8. How to work
 1. For anything bigger than a small fix: read the relevant files and **propose a plan first. Don't write code until I approve.**

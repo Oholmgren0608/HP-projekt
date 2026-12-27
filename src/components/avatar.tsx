@@ -135,7 +135,7 @@ function AvatarDialog({
       onClose={onClose}
       onClick={(e) => e.target === ref.current && ref.current?.close()}
       aria-label={`${name}s profilbild`}
-      className="m-auto w-[min(92vw,22rem)] rounded-xl border border-[var(--line)] bg-card p-5 text-[var(--ink)] shadow-pop backdrop:bg-black/40 dark:backdrop:bg-black/60"
+      className="kort m-auto w-[min(92vw,22rem)] p-5 text-[var(--ink)] shadow-pop backdrop:bg-black/40 dark:backdrop:bg-black/60"
     >
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img src={url} alt={`${name}s profilbild`} width={256} height={256} className="mx-auto size-40 rounded-full border border-[var(--line)] object-cover" />
@@ -159,7 +159,7 @@ function AvatarDialog({
           <button
             type="button"
             onClick={() => setReporting(true)}
-            className="inline-flex min-h-10 items-center gap-2 rounded-md border border-[var(--line-strong)] px-3 text-sm text-[var(--ink-muted)] transition-colors hover:bg-[var(--mist)] hover:text-[var(--ink)]"
+            className="fjall-btn fjall-btn-sm"
           >
             <Flag className="size-4" strokeWidth={1.5} aria-hidden />
             Rapportera bilden
@@ -170,7 +170,7 @@ function AvatarDialog({
             type="button"
             disabled={busy}
             onClick={() => void send()}
-            className="inline-flex min-h-10 items-center rounded-md bg-[var(--brand)] px-4 text-sm font-medium text-primary-foreground transition-colors hover:bg-[var(--brand-deep)] disabled:opacity-50"
+            className="fjall-btn fjall-btn-primary fjall-btn-sm"
           >
             Skicka rapport
           </button>
@@ -178,7 +178,7 @@ function AvatarDialog({
         <button
           type="button"
           onClick={() => ref.current?.close()}
-          className="inline-flex min-h-10 items-center rounded-md border border-[var(--line-strong)] px-4 text-sm text-[var(--ink)] transition-colors hover:bg-[var(--mist)]"
+          className="fjall-btn fjall-btn-sm"
         >
           Stäng
         </button>

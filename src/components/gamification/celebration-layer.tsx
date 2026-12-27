@@ -162,7 +162,7 @@ export function CelebrationLayer() {
               animate={{ opacity: 1 }}
               exit={{ opacity: 0 }}
               transition={fade}
-              className="relative w-full max-w-sm rounded-[10px] border border-[var(--line)] bg-[var(--card)] p-8 text-center shadow-pop"
+              className="kort relative w-full max-w-sm p-8 text-center shadow-pop"
             >
               <p className="text-[13px] font-medium text-[var(--ink-muted)]">
                 Nivå upp!
@@ -175,7 +175,7 @@ export function CelebrationLayer() {
                 ref={continueRef}
                 type="button"
                 onClick={closeLevelUp}
-                className="mt-6 inline-flex w-full items-center justify-center rounded-md bg-[var(--brand)] px-4 py-2.5 text-base font-medium text-primary-foreground transition-colors hover:bg-[var(--brand-deep)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--brand)] focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50"
+                className="fjall-btn fjall-btn-primary mt-6 w-full"
               >
                 Fortsätt plugga
               </button>
@@ -202,7 +202,7 @@ export function CelebrationLayer() {
               onAnimationComplete={() => {
                 window.setTimeout(() => dismissToast(t.id), 4000);
               }}
-              className="pointer-events-auto flex w-full max-w-sm items-center gap-3 rounded-[10px] border border-[var(--line-strong)] bg-[var(--card)] p-3.5 text-left shadow-pop"
+              className="kort pointer-events-auto flex w-full max-w-sm items-center gap-3 border-[var(--line-strong)] p-3.5 text-left shadow-pop"
             >
               <span className="flex size-10 shrink-0 items-center justify-center rounded-xl bg-[var(--accent-soft)] text-xl">
                 <Check className="size-5 text-[var(--brand)]" />

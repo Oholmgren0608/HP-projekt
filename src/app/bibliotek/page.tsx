@@ -11,9 +11,9 @@ export const metadata: Metadata = {
 
 export default function ReadingLibraryPage() {
   return (
-    <div className="space-y-10">
+    <div className="space-y-8 sm:space-y-10">
       <div>
-        <h1 className="mt-2 font-[family-name:var(--font-display)] font-semibold text-3xl tracking-tight text-[var(--ink)] sm:text-4xl">
+        <h1 className="text-3xl font-semibold text-[var(--ink)] sm:text-4xl">
           Läsbibliotek
         </h1>
         <p className="mt-3 max-w-2xl text-[var(--ink-muted)]">
@@ -21,11 +21,7 @@ export default function ReadingLibraryPage() {
         </p>
       </div>
 
-      <section>
-        <div className="rounded-[10px] border border-[var(--line)] bg-card p-5 sm:p-6">
-          <ReadingLibrary />
-        </div>
-      </section>
+      <ReadingLibrary />
 
       <Disclosure title="Läsmetoden" subtitle={`${READING_METHOD.length} råd`}>
         <ul className="space-y-2.5">

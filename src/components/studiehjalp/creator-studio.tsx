@@ -215,7 +215,7 @@ function ProfileEditor({
             ) : (
               <button
                 type="button"
-                className={buttonClass.primary}
+                className={buttonClass.secondary}
                 onClick={() => void handlePublish(true)}
                 disabled={busy !== null || !approved}
                 title={approved ? undefined : "Kan publiceras när ansökan är godkänd"}

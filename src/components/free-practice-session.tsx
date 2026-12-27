@@ -141,7 +141,7 @@ export function FreePracticeSession({
   }
 
   return (
-    <div className="rounded-xl border border-[var(--line)] bg-card p-5 sm:p-6">
+    <div className="kort p-5 sm:p-6">
       <div className="flex flex-wrap items-start justify-between gap-3 border-b border-[var(--line)] pb-4">
         <div>
           <p className="text-xs font-medium text-[var(--brand)]">
@@ -155,7 +155,7 @@ export function FreePracticeSession({
         <button
           type="button"
           onClick={onClose}
-          className="rounded-md border border-[var(--line-strong)] px-3 py-1.5 text-sm text-[var(--ink-muted)] transition hover:border-[var(--ink-soft)] hover:text-[var(--ink)]"
+          className="fjall-btn fjall-btn-sm"
         >
           Stäng
         </button>
@@ -255,7 +255,7 @@ export function FreePracticeSession({
               type="button"
               disabled={committed === undefined && selected === null}
               onClick={committed !== undefined ? submitAnswer : handleSubmit}
-              className="inline-flex min-h-11 items-center rounded-md bg-[var(--brand)] px-5 text-sm font-medium text-primary-foreground transition-colors hover:bg-[var(--brand-deep)] disabled:opacity-50"
+              className="fjall-btn fjall-btn-primary"
             >
               {primaryLabel}
             </button>
@@ -263,7 +263,7 @@ export function FreePracticeSession({
               type="button"
               onClick={goPrevious}
               disabled={index === 0}
-              className="rounded-md border border-[var(--line-strong)] px-4 py-2.5 text-sm text-[var(--ink-muted)] disabled:opacity-40"
+              className="fjall-btn"
             >
               Föregående
             </button>
@@ -273,7 +273,7 @@ export function FreePracticeSession({
 
       {phase === "review" ? (
         <div className="mt-5 space-y-5">
-          <div className="rounded-lg border border-[var(--line)] bg-[var(--paper)] p-5">
+          <div className="rounded-lg bg-[var(--mist)] p-5">
             <p className="text-sm text-[var(--ink-muted)]">Resultat</p>
             <p className="font-[family-name:var(--font-display)] font-semibold text-4xl text-[var(--ink)]">
               {score.correct}/{score.total}
@@ -297,14 +297,14 @@ export function FreePracticeSession({
             <button
               type="button"
               onClick={handleRestart}
-              className="inline-flex min-h-11 items-center rounded-md bg-[var(--brand)] px-5 text-sm font-medium text-primary-foreground transition-colors hover:bg-[var(--brand-deep)]"
+              className="fjall-btn fjall-btn-primary"
             >
               Ny övning
             </button>
             <button
               type="button"
               onClick={onClose}
-              className="inline-flex min-h-11 items-center rounded-lg border border-[var(--line-strong)] px-5 text-sm font-medium text-[var(--ink)] transition hover:border-[var(--ink-soft)]"
+              className="fjall-btn"
             >
               Till övningsval
             </button>

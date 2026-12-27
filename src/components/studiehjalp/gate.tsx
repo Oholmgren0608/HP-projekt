@@ -51,7 +51,7 @@ export function StudiehjalpGate({
 
   if (requireLogin && !user) {
     return (
-      <Panel className="max-w-md">
+      <Panel className="max-w-md border-0 bg-transparent p-0 sm:p-0">
         <LoginPanel note={loginNote ?? "Logga in för att fortsätta."} />
       </Panel>
     );

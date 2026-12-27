@@ -17,7 +17,7 @@ export function ResultsView() {
     return (
       <div className="space-y-8 sm:space-y-10">
         <div className="h-8 w-48 animate-pulse rounded-lg bg-[var(--mist)]" />
-        <div className="h-56 animate-pulse rounded-[10px] bg-card" />
+        <div className="kort h-56 animate-pulse" />
       </div>
     );
   }
@@ -25,7 +25,7 @@ export function ResultsView() {
   return (
     <div className="space-y-10">
       <div>
-        <h1 className="mt-2 font-[family-name:var(--font-display)] font-semibold text-3xl tracking-tight text-[var(--ink)] sm:text-4xl">
+        <h1 className="text-3xl font-semibold text-[var(--ink)] sm:text-4xl">
           {plan ? "Poäng och prognos" : "Mata in dina HP-resultat"}
         </h1>
         <p className="mt-3 max-w-2xl text-[var(--ink-muted)]">
@@ -35,7 +35,7 @@ export function ResultsView() {
 
       <StudyTimeNotice />
 
-      <section className="rounded-[10px] border border-[var(--line)] bg-card p-5 sm:p-6">
+      <section className="kort p-5 sm:p-6">
         {/* Utan sparade resultat säger sidrubriken redan "Mata in dina HP-resultat". */}
         <h2 className="font-[family-name:var(--font-display)] font-semibold text-2xl text-[var(--ink)]">
           {plan ? "Mata in dina HP-resultat" : "Dina poäng per delprov"}
@@ -82,7 +82,7 @@ function PlanBreakdown({ plan }: { plan: ScoreProfile }) {
                   return (
                     <li
                       key={s.id}
-                      className="rounded-[10px] border border-[var(--line)] bg-card px-4 py-3"
+                      className="rounded-lg border border-[var(--line)] bg-card px-4 py-3"
                     >
                       <div className="flex items-baseline justify-between gap-3">
                         <div>
@@ -113,7 +113,7 @@ function PlanBreakdown({ plan }: { plan: ScoreProfile }) {
       subtitle="Så fördelas veckans tid mellan delproven."
     >
       {timeSplit.length === 0 ? (
-        <p className="rounded-xl border border-[var(--line)] bg-card px-4 py-3 text-sm text-[var(--ink-muted)]">
+        <p className="rounded-lg border border-[var(--line)] bg-card px-4 py-3 text-sm text-[var(--ink-muted)]">
           Alla delprov ligger på samma nivå — ingen enskild del behöver extra
           tid. Fördela tiden jämnt över delarna.
         </p>
@@ -122,7 +122,7 @@ function PlanBreakdown({ plan }: { plan: ScoreProfile }) {
           {timeSplit.map((t) => (
             <li
               key={t.label}
-              className="rounded-[10px] border border-[var(--line)] bg-card px-3 py-4 text-center"
+              className="rounded-lg border border-[var(--line)] bg-card px-3 py-4 text-center"
             >
               <div className="font-[family-name:var(--font-display)] font-semibold text-2xl text-[var(--ink)]">
                 {t.pct}%

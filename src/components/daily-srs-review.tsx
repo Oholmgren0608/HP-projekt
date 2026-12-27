@@ -207,18 +207,18 @@ export function DailySrsReview() {
               <p className="mt-1 whitespace-pre-wrap">{card.explain}</p>
               <ExplainFigure questionId={card.id} />
             </div>
-            <div className="flex flex-wrap gap-2">
+            <div className="flex flex-wrap gap-3">
               <button
                 type="button"
                 onClick={() => grade(false)}
-                className="rounded-md border border-[var(--line-strong)] px-4 py-2 text-sm font-medium text-[var(--ink)] hover:border-[var(--ink-soft)]"
+                className="fjall-btn"
               >
                 Glömt — igen i morgon
               </button>
               <button
                 type="button"
                 onClick={() => grade(true)}
-                className="inline-flex min-h-11 items-center rounded-md bg-[var(--brand)] px-4 text-sm font-medium text-primary-foreground hover:bg-[var(--brand-deep)]"
+                className="fjall-btn fjall-btn-primary"
               >
                 Kommer ihåg
               </button>
@@ -228,7 +228,7 @@ export function DailySrsReview() {
           <button
             type="button"
             onClick={() => setRevealed(true)}
-            className="mt-5 inline-flex min-h-11 items-center rounded-md bg-[var(--brand)] px-5 text-sm font-medium text-primary-foreground hover:bg-[var(--brand-deep)]"
+            className="fjall-btn fjall-btn-primary mt-5"
           >
             Visa svar
           </button>

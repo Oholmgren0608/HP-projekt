@@ -50,7 +50,7 @@ export function QuestionDock({
   }
 
   return (
-    <section aria-label={label} className="flex max-h-[62dvh] flex-col rounded-[10px] border border-[var(--line-strong)] bg-card">
+    <section aria-label={label} className="kort flex max-h-[62dvh] flex-col border-[var(--line-strong)]">
       <button
         type="button"
         aria-expanded={open}
@@ -132,7 +132,7 @@ export function QuestionDock({
             type="button"
             onClick={submit}
             disabled={!canSubmit}
-            className="inline-flex min-h-11 shrink-0 items-center rounded-md bg-[var(--brand)] px-5 text-sm font-medium text-primary-foreground transition-colors hover:bg-[var(--brand-deep)] disabled:opacity-50"
+            className="fjall-btn fjall-btn-primary fjall-btn-sm shrink-0"
           >
             Svara
           </button>

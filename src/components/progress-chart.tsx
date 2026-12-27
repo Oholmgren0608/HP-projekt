@@ -62,12 +62,19 @@ export function ProgressChart({
             cx={x}
             cy={ys[i]}
             r={4}
-            fill={points[i].label === "inmatad" ? "var(--ink)" : "var(--lagoon-ink)"}
+            fill={points[i].label === "inmatad" ? "var(--ink)" : "var(--brand)"}
           />
         ))}
       </svg>
-      <p className="text-xs text-[var(--ink-muted)]">
-        Svart = inmatad norm · grön = uppskattning från övning
+      <p className="flex flex-wrap gap-x-4 text-xs text-[var(--ink-muted)]">
+        <span className="inline-flex items-center gap-1.5">
+          <span aria-hidden className="size-2 rounded-full bg-[var(--ink)]" />
+          Inmatad norm
+        </span>
+        <span className="inline-flex items-center gap-1.5">
+          <span aria-hidden className="size-2 rounded-full bg-[var(--brand)]" />
+          Uppskattning från övning
+        </span>
       </p>
     </div>
   );

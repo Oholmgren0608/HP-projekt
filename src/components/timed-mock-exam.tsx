@@ -114,7 +114,7 @@ export function TimedMockExam({
 
   if (phase === "intro") {
     return (
-      <section className="flex h-full flex-col rounded-[10px] border border-[var(--line)] bg-card p-5 sm:p-6">
+      <section className="kort flex h-full flex-col p-5 sm:p-6">
         <h2 className="text-lg font-semibold text-[var(--ink)]">Snabbprov</h2>
         <p className="mt-1 text-sm leading-relaxed text-[var(--ink-muted)]">
           Blandade frågor från alla åtta delprov, för när du inte har tid för ett helt pass. Rätt och
@@ -128,7 +128,7 @@ export function TimedMockExam({
             type="button"
             onClick={start}
             disabled={!questionsReady}
-            className="mt-3 inline-flex min-h-11 items-center rounded-md border border-[var(--line-strong)] bg-card px-5 text-sm font-medium text-[var(--ink)] transition-colors hover:bg-[var(--mist)] disabled:cursor-not-allowed disabled:opacity-50"
+            className="fjall-btn mt-3"
           >
             {questionsReady ? "Starta snabbprov" : "Laddar frågor…"}
           </button>
@@ -159,7 +159,7 @@ export function TimedMockExam({
   }
 
   return (
-    <div className="rounded-[10px] border border-[var(--line)] bg-card p-5 sm:p-6">
+    <div className="kort p-5 sm:p-6">
       <p className="text-[13px] text-[var(--ink-muted)]">Snabbprov: genomgång</p>
       <p className="font-[family-name:var(--font-display)] font-semibold text-4xl text-[var(--ink)]">
         {score.correct}/{score.total}
@@ -194,14 +194,14 @@ export function TimedMockExam({
         <button
           type="button"
           onClick={start}
-          className="inline-flex min-h-11 items-center rounded-md bg-[var(--brand)] px-5 text-sm font-medium text-primary-foreground transition-colors hover:bg-[var(--brand-deep)]"
+          className="fjall-btn fjall-btn-primary"
         >
           Nytt snabbprov
         </button>
         <button
           type="button"
           onClick={() => setPhase("intro")}
-          className="inline-flex min-h-11 items-center rounded-md border border-[var(--line-strong)] bg-card px-5 text-sm font-medium text-[var(--ink)] transition-colors hover:bg-[var(--mist)]"
+          className="fjall-btn"
         >
           Tillbaka till Prov
         </button>

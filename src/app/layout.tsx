@@ -25,7 +25,7 @@ const sans = localFont({
   ],
 });
 
-// Fjäll (fjall.css): rubriker och text på Översikten och i menyn. Också i repot (OFL).
+// Fjäll (fjall.css): rubriker och text. Också i repot (OFL).
 const fjallDisplay = localFont({
   variable: "--font-fjall-display",
   src: "./fonts/Fredoka-latin.woff2",
@@ -56,8 +56,8 @@ export const viewport: Viewport = {
   initialScale: 1,
   viewportFit: "cover",
   themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#f7f7f5" },
-    { media: "(prefers-color-scheme: dark)", color: "#121212" },
+    { media: "(prefers-color-scheme: light)", color: "#ffffff" },
+    { media: "(prefers-color-scheme: dark)", color: "#1d253b" },
   ],
 };
 
@@ -122,7 +122,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           }}
         />
       </head>
-      <body className="flex min-h-full flex-col font-sans">
+      <body className="fjall flex min-h-full flex-col">
         <PreferencesProvider>
           <AuthProvider>
             <StudiehjalpAccessProvider>

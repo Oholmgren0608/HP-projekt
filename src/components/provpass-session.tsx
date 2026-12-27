@@ -145,21 +145,21 @@ export function ProvpassSession({
 
   if (phase === "intro") {
     return (
-      <section className="flex h-full flex-col rounded-[10px] border border-[var(--line)] bg-card p-5 sm:p-6">
+      <section className="kort flex h-full flex-col p-5 sm:p-6">
         <h2 className="text-lg font-semibold text-[var(--ink)]">Helt provpass</h2>
         <p className="mt-1 text-sm leading-relaxed text-[var(--ink-muted)]">
           Ett pass som på provdagen. Du får hoppa över frågor och gå tillbaka, och ser rätt och fel
           först när du lämnat in.
         </p>
 
-        <div className="mt-4 inline-flex w-fit rounded-md border border-[var(--line-strong)] p-0.5" role="group" aria-label="Pass">
+        <div className="mt-4 inline-flex w-fit rounded-lg border border-[var(--line-strong)] p-0.5" role="group" aria-label="Pass">
           {BLOCKS.map((block) => (
             <button
               key={block}
               type="button"
               aria-pressed={settings.block === block}
               onClick={() => updateSettings({ ...settings, block })}
-              className={`rounded-[5px] px-3 py-1.5 text-sm font-medium transition-colors ${
+              className={`rounded-[7px] px-3 py-1.5 text-sm font-medium transition-colors ${
                 settings.block === block
                   ? "bg-[var(--accent-soft)] text-[var(--brand)]"
                   : "text-[var(--ink-muted)] hover:text-[var(--ink)]"
@@ -198,7 +198,7 @@ export function ProvpassSession({
             type="button"
             onClick={start}
             disabled={!questionsReady || plannedCount === 0}
-            className="mt-3 inline-flex min-h-11 items-center rounded-md bg-[var(--brand)] px-5 text-sm font-medium text-primary-foreground transition-colors hover:bg-[var(--brand-deep)] disabled:cursor-not-allowed disabled:opacity-50"
+            className="fjall-btn fjall-btn-primary mt-3"
           >
             {questionsReady ? "Starta provpass" : "Laddar frågor…"}
           </button>
@@ -210,7 +210,7 @@ export function ProvpassSession({
   if (phase === "quiz") {
     if (!questionsReady || questions.length === 0) {
       return (
-        <section className="flex items-center justify-center gap-2 rounded-[10px] border border-[var(--line)] bg-card py-10 text-sm text-[var(--ink-muted)]">
+        <section className="kort flex items-center justify-center gap-2 py-10 text-sm text-[var(--ink-muted)]">
           <span className="size-4 animate-spin rounded-full border-2 border-[var(--line)] border-t-[var(--brand)]" />
           Laddar frågor…
         </section>
@@ -257,7 +257,7 @@ export function ProvpassSession({
   const blockPart = settings.block === "verbal" ? "verbal del" : "kvantitativ del";
 
   return (
-    <section className="rounded-[10px] border border-[var(--line)] bg-card p-5 sm:p-6">
+    <section className="kort p-5 sm:p-6">
       <p className="text-[13px] text-[var(--ink-muted)]">
         Helt provpass, {BLOCK_LABELS[settings.block].toLowerCase()}: resultat
       </p>
@@ -309,14 +309,14 @@ export function ProvpassSession({
         <button
           type="button"
           onClick={start}
-          className="inline-flex min-h-11 items-center rounded-md bg-[var(--brand)] px-5 text-sm font-medium text-primary-foreground transition-colors hover:bg-[var(--brand-deep)]"
+          className="fjall-btn fjall-btn-primary"
         >
           Nytt provpass
         </button>
         <button
           type="button"
           onClick={() => setPhase("intro")}
-          className="inline-flex min-h-11 items-center rounded-md border border-[var(--line-strong)] bg-card px-5 text-sm font-medium text-[var(--ink)] transition-colors hover:bg-[var(--mist)]"
+          className="fjall-btn"
         >
           Tillbaka till Prov
         </button>
