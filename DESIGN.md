@@ -210,6 +210,9 @@ h1–h3 get Fredoka by themselves; don't set a font on them. Sentence case, no u
 - **Maths:** `MathText` draws `(15 + x)/2` and `√(5/9)` as a fraction and a root. The stored text stays as it is, also for screen readers.
 - **Figure:** `FigureZoom` enlarges UHR's figures on the page.
 - **Trail:** `/ova` shows the delprov as two trails with four stops each. A delprov in focus says "Fokus".
+- **Forum:** one card with search, filters and the discussions as rows. The box to the left counts the answers and is gold while a question
+  waits for its first one. In a discussion the question comes first, then the best answer with a blue line; replies are indented in the
+  same card. "Svara" is blue and the other actions are quiet text buttons.
 - **Result:** `ResultScene` ends a session at the summit with the goat. It cheers from half right and otherwise stands calmly; it never
   hangs its head over a result.
 - **Menu and dialog:** the only things with a soft shadow (`shadow-pop`).

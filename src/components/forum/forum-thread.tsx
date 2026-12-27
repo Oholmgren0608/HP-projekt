@@ -6,12 +6,12 @@ import { useCallback, useEffect, useMemo, useState } from "react";
 import {
   ArrowBigDown,
   ArrowBigUp,
+  ArrowDown,
   ArrowLeft,
   BadgeCheck,
   CornerDownRight,
   Flag,
   Loader2,
-  MessageSquare,
   ShieldCheck,
   Trash2,
 } from "lucide-react";
@@ -36,36 +36,11 @@ import {
   type ForumPost,
   type ForumThreadMeta,
 } from "@/lib/forum";
+import { buildTree, type PostNode } from "@/lib/forum-tree";
 import { formatRelativeTime } from "@/lib/format";
 import { cn } from "@/lib/utils";
 
 const MAX_INDENT = 3;
-
-type PostNode = ForumPost & { children: PostNode[] };
-
-/** Bygger en trädstruktur av platta inlägg (föräldralösa hamnar på toppnivå). */
-function buildTree(posts: ForumPost[]): PostNode[] {
-  const nodes: Record<string, PostNode> = {};
-  for (const post of posts) nodes[post.id] = { ...post, children: [] };
-  const roots: PostNode[] = [];
-  for (const node of Object.values(nodes)) {
-    const parent = node.parent_id ? nodes[node.parent_id] : undefined;
-    if (parent) parent.children.push(node);
-    else roots.push(node);
-  }
-  // Bästa svar först, därefter röststarka svar, sedan kronologiskt.
-  const sortera = (list: PostNode[]) => {
-    list.sort((a, b) => {
-      if (a.is_best !== b.is_best) return a.is_best ? -1 : 1;
-      const score = (p: PostNode) => p.up_votes - p.down_votes;
-      if (score(a) !== score(b)) return score(b) - score(a);
-      return a.created_at.localeCompare(b.created_at);
-    });
-    for (const node of list) sortera(node.children);
-  };
-  sortera(roots);
-  return roots;
-}
 
 /** Hämtar frågan, tråden och alla inlägg i ett svep (rör inget state). */
 async function readThread(questionId: string): Promise<{
@@ -201,29 +176,29 @@ export function ForumThreadScreen({ questionId }: { questionId: string }) {
   }
 
   return (
-    <div className="space-y-6">
+    <div className="space-y-5">
       <Link
         href="/forum"
-        className="inline-flex items-center gap-1.5 text-sm font-medium text-[var(--ink-muted)] transition hover:text-[var(--ink)]"
+        className="inline-flex min-h-11 items-center gap-1.5 text-[15px] font-bold text-[var(--ink-soft)] transition-colors hover:text-[var(--brand)]"
       >
-        <ArrowLeft size={15} aria-hidden />
+        <ArrowLeft size={18} aria-hidden />
         Alla diskussioner
       </Link>
 
       {/* Frågan */}
       <section className="kort p-5 sm:p-6">
-        <div className="flex flex-wrap items-center gap-2 text-xs font-medium">
-          <span className="rounded-md bg-[var(--accent-soft)] px-2 py-0.5 text-[var(--accent-foreground)]">
-            {info.short}
-          </span>
-          <span className="text-[var(--ink-muted)]">{info.blockLabel}</span>
-          <span className="text-[var(--ink-muted)]">·</span>
-          <span className="text-[var(--ink-muted)]">{questionId}</span>
+        <div className="flex flex-wrap items-start justify-between gap-x-4 gap-y-3">
+          <div>
+            <h1 className="text-2xl font-semibold text-[var(--ink)] sm:text-3xl">{titel}</h1>
+            <p className="mt-1 text-sm text-[var(--ink-muted)]">
+              {info.blockLabel} · {questionId}
+            </p>
+          </div>
+          <a href="#diskussion" className="fjall-btn fjall-btn-sm">
+            <ArrowDown size={16} aria-hidden />
+            Till diskussionen
+          </a>
         </div>
-
-        <h1 className="mt-2 text-2xl font-semibold text-[var(--ink)] sm:text-3xl">
-          {titel}
-        </h1>
 
         {question ? (
           <>
@@ -240,10 +215,10 @@ export function ForumThreadScreen({ questionId }: { questionId: string }) {
                 </div>
               </QuestionView>
             </div>
-            <p className="mt-3 text-sm">
+            <p className="mt-4 text-[15px]">
               <Link
                 href={`/ova/${question.kind}`}
-                className="font-medium text-[var(--brand)] underline-offset-2 hover:underline"
+                className="font-bold text-[var(--brand)] underline-offset-2 hover:underline"
               >
                 Öva mer på {kindBadge(question.kind)} →
               </Link>
@@ -258,41 +233,31 @@ export function ForumThreadScreen({ questionId }: { questionId: string }) {
       </section>
 
       {/* Diskussionen */}
-      <section className="space-y-4">
-        <header className="flex flex-wrap items-center justify-between gap-3">
-          <h2 className="flex items-center gap-2 text-lg font-medium text-[var(--ink)]">
-            <MessageSquare size={18} aria-hidden />
+      <section id="diskussion" aria-labelledby="diskussion-rubrik" className="scroll-mt-20 space-y-4 pt-3">
+        <header className="flex flex-wrap items-center gap-x-3 gap-y-2">
+          <h2 id="diskussion-rubrik" className="text-2xl font-semibold text-[var(--ink)]">
             Diskussion
-            <span className="text-sm font-normal text-[var(--ink-muted)]">
-              {antalInlägg} inlägg
-            </span>
           </h2>
-          <div className="flex items-center gap-2 text-xs font-medium">
-            {thread?.best_post_id ? (
-              <span className="rounded-md bg-[var(--accent-soft)] px-2.5 py-1 text-[var(--brand)]">
-                Löst
-              </span>
-            ) : antalInlägg <= 1 ? (
-              <span className="rounded-md bg-[var(--mist)] px-2.5 py-1 text-[var(--ink-soft)]">
-                Obesvarad
-              </span>
-            ) : null}
-            {ärModerator ? (
-              <span className="inline-flex items-center gap-1 rounded-md border border-[var(--line-strong)] px-2.5 py-1 text-[var(--ink-muted)]">
-                <ShieldCheck size={13} aria-hidden />
-                Moderator
-              </span>
-            ) : null}
-          </div>
+          <span className="text-[15px] text-[var(--ink-muted)]">{antalInlägg} inlägg</span>
+          {thread?.best_post_id ? (
+            <span className="rounded-lg bg-[var(--accent-soft)] px-2.5 py-1 text-sm font-bold text-[var(--brand)]">Löst</span>
+          ) : antalInlägg === 1 ? (
+            <span className="rounded-lg bg-[var(--gold)] px-2.5 py-1 text-sm font-bold text-[var(--on-gold)]">Väntar på svar</span>
+          ) : null}
+          {ärModerator ? (
+            <span className="inline-flex items-center gap-1 text-sm text-[var(--ink-muted)]">
+              <ShieldCheck size={16} aria-hidden />
+              Moderator
+            </span>
+          ) : null}
         </header>
 
         {posts.length === 0 ? (
-          <p className="kort p-5 text-sm text-[var(--ink-muted)]">
-            Ingen har skrivit här än. Beskriv vad du tycker är svårt med uppgiften – någon annan
-            undrar oftast samma sak.
+          <p className="kort p-5 text-[var(--ink-soft)] sm:p-6">
+            Ingen har skrivit här än. Beskriv vad du tycker är svårt med uppgiften. Någon annan undrar oftast samma sak.
           </p>
         ) : (
-          <ul className="space-y-3">
+          <ul className="space-y-4">
             {tree.map((node) => (
               <PostItem
                 key={node.id}
@@ -322,8 +287,8 @@ export function ForumThreadScreen({ questionId }: { questionId: string }) {
 
         {/* Skriv ett inlägg */}
         {user ? (
-          <div className="kort p-4 sm:p-5">
-            <label htmlFor="forum-body" className="text-sm font-medium text-[var(--ink)]">
+          <div className="kort p-5 sm:p-6">
+            <label htmlFor="forum-body" className="font-[family-name:var(--font-display)] text-xl font-semibold text-[var(--ink)]">
               {thread ? "Skriv ett inlägg" : "Ställ din fråga"}
             </label>
             <textarea
@@ -340,7 +305,7 @@ export function ForumThreadScreen({ questionId }: { questionId: string }) {
               className="fjall-input mt-2 resize-y"
             />
             <div className="mt-3 flex flex-wrap items-center justify-between gap-3">
-              <span className="text-xs text-[var(--ink-muted)]">{body.trim().length}/4000</span>
+              <span className="text-sm tabular-nums text-[var(--ink-muted)]">{body.trim().length}/4000</span>
               <button
                 type="button"
                 disabled={busy || body.trim().length === 0}
@@ -353,11 +318,11 @@ export function ForumThreadScreen({ questionId }: { questionId: string }) {
             {error ? <p className="mt-2 text-sm text-[var(--destructive)]">{error}</p> : null}
           </div>
         ) : (
-          <div className="kort p-5">
-            <LoginPanel
-              compact
-              note="Logga in eller skapa konto med e-post för att ställa frågor, svara och rösta på hjälpsamma förklaringar."
-            />
+          <div className="kort p-5 sm:p-6">
+            <h3 className="text-xl font-semibold text-[var(--ink)]">{thread ? "Svara i diskussionen" : "Ställ den första frågan"}</h3>
+            <div className="mt-2 max-w-sm">
+              <LoginPanel compact note="Logga in eller skapa konto för att skriva och rösta." />
+            </div>
           </div>
         )}
       </section>
@@ -410,63 +375,58 @@ function PostItem({
   const svarar = replyTo === node.id;
   const anmäler = reportingId === node.id;
 
+  const quiet =
+    "inline-flex min-h-10 items-center gap-1.5 rounded-lg px-2.5 text-sm font-bold text-[var(--ink-muted)] transition-colors hover:bg-[var(--mist)] hover:text-[var(--ink)]";
+  const vote = "flex size-10 items-center justify-center rounded-lg transition-colors enabled:hover:bg-[var(--mist)] disabled:opacity-40";
+
   return (
-    <li>
-      <article
-        className={cn(
-          "kort p-4 sm:p-5",
-          node.is_best
-            ? "border-[var(--brand)]/40 bg-[color-mix(in_oklab,var(--accent-soft)_40%,var(--card))]"
-            : node.is_deleted && "bg-[var(--paper)]",
-        )}
-      >
-        <header className="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-[var(--ink-muted)]">
-          {node.is_deleted ? null : (
-            <Avatar userId={node.author_id} name={node.author_name} size="xs" reportable />
-          )}
-          <span className="font-medium text-[var(--ink)]">{node.author_name}</span>
-          {node.is_op ? (
-            <span className="rounded-md bg-[var(--accent-soft)] px-2 py-0.5 font-medium text-[var(--accent-foreground)]">
-              Frågeställare
-            </span>
-          ) : null}
-          {node.is_best ? (
-            <span className="inline-flex items-center gap-1 rounded-md bg-[var(--accent-soft)] px-2 py-0.5 font-medium text-[var(--brand)]">
-              <BadgeCheck size={12} aria-hidden />
-              Bästa svar
-            </span>
-          ) : null}
-          <span>{formatRelativeTime(node.created_at)}</span>
-          {node.is_deleted ? <span>· borttaget</span> : null}
+    <li className={cn(depth === 0 && "kort p-5 sm:p-6", depth === 0 && node.is_best && "border-[var(--brand)]")}>
+      <article className={cn(depth > 0 && node.is_best && "rounded-lg border-2 border-[var(--brand)] p-4")}>
+        {node.is_best ? (
+          <p className="mb-3 inline-flex items-center gap-1.5 rounded-lg bg-[var(--accent-soft)] px-2.5 py-1 text-sm font-bold text-[var(--brand)]">
+            <BadgeCheck size={18} aria-hidden />
+            Bästa svar
+          </p>
+        ) : null}
+        <header className="flex items-center gap-3">
+          {node.is_deleted ? null : <Avatar userId={node.author_id} name={node.author_name} size="md" reportable />}
+          <div className="min-w-0 leading-tight">
+            <p className="flex flex-wrap items-center gap-x-2 font-bold text-[var(--ink)]">
+              {node.author_name}
+              {node.is_op ? <span className="text-sm font-semibold text-[var(--brand)]">Frågeställare</span> : null}
+            </p>
+            <p className="mt-0.5 text-sm text-[var(--ink-muted)]">
+              {formatRelativeTime(node.created_at)}
+              {node.is_deleted ? " · borttaget" : null}
+            </p>
+          </div>
         </header>
 
         <p
           className={cn(
-            "mt-2 whitespace-pre-wrap text-sm leading-relaxed",
-            node.is_deleted ? "italic text-[var(--ink-muted)]" : "text-[var(--ink-soft)]",
+            "mt-3 max-w-[68ch] whitespace-pre-wrap break-words text-[17px] leading-7",
+            node.is_deleted ? "italic text-[var(--ink-muted)]" : "text-[var(--ink)]",
           )}
         >
           {node.body}
         </p>
 
         {!node.is_deleted ? (
-          <div className="mt-3 flex flex-wrap items-center gap-1.5">
-            <div className="flex items-center gap-0.5 rounded-md border border-[var(--line-strong)] px-1">
+          <div className="-ml-2 mt-2 flex flex-wrap items-center gap-x-1">
+            <div className="mr-1 flex items-center">
               <button
                 type="button"
                 disabled={!user || node.is_mine}
                 onClick={() => void onVote(node, 1)}
                 aria-label="Rösta upp"
                 aria-pressed={node.my_vote === 1}
-                className={cn(
-                  "flex size-8 items-center justify-center rounded-full transition disabled:opacity-40",
-                  node.my_vote === 1 ? "text-[var(--brand)]" : "text-[var(--ink-muted)] hover:text-[var(--ink)]",
-                )}
+                className={cn(vote, node.my_vote === 1 ? "bg-[var(--accent-soft)] text-[var(--brand)]" : "text-[var(--ink-soft)]")}
               >
-                <ArrowBigUp size={17} aria-hidden />
+                <ArrowBigUp size={22} aria-hidden />
               </button>
-              <span className="min-w-5 text-center text-sm font-medium tabular-nums text-[var(--ink)]">
+              <span className="min-w-7 text-center font-bold tabular-nums text-[var(--ink)]">
                 {score}
+                <span className="sr-only"> i röster</span>
               </span>
               <button
                 type="button"
@@ -474,68 +434,52 @@ function PostItem({
                 onClick={() => void onVote(node, -1)}
                 aria-label="Rösta ned"
                 aria-pressed={node.my_vote === -1}
-                className={cn(
-                  "flex size-8 items-center justify-center rounded-full transition disabled:opacity-40",
-                  node.my_vote === -1
-                    ? "text-[var(--ink)]"
-                    : "text-[var(--ink-muted)] hover:text-[var(--ink)]",
-                )}
+                className={cn(vote, node.my_vote === -1 ? "bg-[var(--mist)] text-[var(--ink)]" : "text-[var(--ink-soft)]")}
               >
-                <ArrowBigDown size={17} aria-hidden />
+                <ArrowBigDown size={22} aria-hidden />
               </button>
             </div>
 
             {user && depth < MAX_INDENT + 1 ? (
               <button
                 type="button"
+                aria-expanded={svarar}
                 onClick={() => {
                   setReplyTo(svarar ? null : node.id);
                   setBody("");
                 }}
-                className="inline-flex min-h-8 items-center gap-1.5 rounded-lg border border-[var(--line-strong)] px-2.5 text-xs font-medium text-[var(--ink-muted)] transition hover:bg-[var(--accent-soft)] hover:text-[var(--ink)]"
+                className={cn(quiet, "text-[var(--brand)] hover:text-[var(--brand)]")}
               >
-                <CornerDownRight size={13} aria-hidden />
+                <CornerDownRight size={16} aria-hidden />
                 Svara
               </button>
             ) : null}
 
             {kanMarkera && !node.is_mine ? (
-              <button
-                type="button"
-                onClick={() => void onBest(node)}
-                className={cn(
-                  "inline-flex min-h-8 items-center gap-1.5 rounded-lg border px-2.5 text-xs font-medium transition",
-                  node.is_best
-                    ? "border-[var(--brand)] bg-[var(--accent-soft)] text-[var(--ink)]"
-                    : "border-[var(--line-strong)] text-[var(--ink-muted)] hover:bg-[var(--accent-soft)] hover:text-[var(--ink)]",
-                )}
-              >
-                <BadgeCheck size={13} aria-hidden />
-                {node.is_best ? "Bästa svar" : "Markera bästa svar"}
+              <button type="button" onClick={() => void onBest(node)} className={quiet}>
+                <BadgeCheck size={16} aria-hidden />
+                {node.is_best ? "Ångra bästa svar" : "Markera bästa svar"}
               </button>
             ) : null}
 
             {user ? (
               <button
                 type="button"
+                aria-expanded={anmäler}
                 onClick={() => {
                   setReportingId(anmäler ? null : node.id);
                   setReportReason("");
                 }}
-                className="inline-flex min-h-8 items-center gap-1.5 rounded-lg border border-[var(--line-strong)] px-2.5 text-xs font-medium text-[var(--ink-muted)] transition hover:bg-[var(--accent-soft)] hover:text-[var(--ink)]"
+                className={quiet}
               >
-                <Flag size={13} aria-hidden />
+                <Flag size={16} aria-hidden />
                 Anmäl
               </button>
             ) : null}
 
             {node.is_mine || ärModerator ? (
-              <button
-                type="button"
-                onClick={() => void onDelete(node)}
-                className="inline-flex min-h-8 items-center gap-1.5 rounded-lg border border-[var(--line-strong)] px-2.5 text-xs font-medium text-[var(--destructive)] transition hover:bg-[var(--coral-soft)]"
-              >
-                <Trash2 size={13} aria-hidden />
+              <button type="button" onClick={() => void onDelete(node)} className={cn(quiet, "hover:text-[var(--destructive)]")}>
+                <Trash2 size={16} aria-hidden />
                 Ta bort
               </button>
             ) : null}
@@ -544,7 +488,7 @@ function PostItem({
 
         {anmäler ? (
           <div className="mt-3 space-y-2 rounded-lg border border-[var(--line)] bg-[var(--mist)] p-3">
-            <label htmlFor={`report-${node.id}`} className="text-xs font-medium text-[var(--ink)]">
+            <label htmlFor={`report-${node.id}`} className="text-sm font-bold text-[var(--ink)]">
               Varför anmäler du inlägget?
             </label>
             <textarea
@@ -609,12 +553,7 @@ function PostItem({
       </article>
 
       {node.children.length > 0 ? (
-        <ul
-          className={cn(
-            "mt-3 space-y-3 border-l border-[var(--line)] pl-3 sm:pl-4",
-            depth >= MAX_INDENT ? "" : "ml-4 sm:ml-6",
-          )}
-        >
+        <ul className={cn("mt-5 space-y-5", depth < MAX_INDENT && "border-l-2 border-[var(--line)] pl-4 sm:ml-4 sm:pl-6")}>
           {node.children.map((child) => (
             <PostItem
               key={child.id}

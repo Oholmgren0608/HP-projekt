@@ -57,9 +57,8 @@ Confirmed differentiators against hpguiden, HP-appen and similar:
 ## Brand Commitments
 
 - Name: **HP Topp** (Oscar, 2026-11-21; it replaced HP Lift, a name another app already uses). UI language Swedish.
-- Logo (Oscar, 2026-11-20, replacing the hiker from 2026-11-10 and the cable car from 2026-11-08): a mountaineer in
-  profile with two ice axes climbing the ridge of a K2-like mountain, white on a Skymningsblå square, next to
-  "HP Topp" in IBM Plex Sans SemiBold. Files and rules in `docs/logga/`.
+- Logo (Marcus, 2026-12-27, replacing the mountaineer from 2026-11-20): the head of the mountain goat, the app's companion, on a blue
+  square next to "HP Topp". Files and rules in `docs/logga/`.
 - Voice: calm and matter-of-fact ("lugn och saklig", confirmed 2026-11-06). Direct, no guilt or hype, e.g. "Veckan har
   krympt så att dagarna inte blir för tunga".
 - Look: "Fjäll" on every page (2026-12-26, `DESIGN.md`, AGENTS.md §7): a drawn mountain with day and night on the start page, the

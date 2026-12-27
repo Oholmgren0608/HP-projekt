@@ -5,9 +5,8 @@
   <img src="hp-topp-logga.svg" alt="HP Topp" height="64">
 </picture>
 
-En bergsklättrare i profil med hjälm, ryggsäck, stegjärn och en isyxa i varje hand, på väg uppför eggen på
-ett berg format efter K2, i en Skymningsblå ruta. Klättraren går åt samma håll som poängen ska: uppåt.
-Bestämd av Oscar 2026-11-20 (ersatte vandraren från 2026-11-10 och kabinbanan från 2026-11-08).
+Huvudet på fjällgeten, appens följeslagare, i profil på en blå ruta. Bestämd av Marcus 2026-12-27 (ersatte
+bergsklättraren på K2 från 2026-11-20).
 
 ## Filer
 
@@ -15,9 +14,9 @@ Bestämd av Oscar 2026-11-20 (ersatte vandraren från 2026-11-10 och kabinbanan 
 | --- | --- |
 | `hp-topp-logga.svg` | Ordbilden (märke + "HP Topp") på ljus bakgrund |
 | `hp-topp-logga-mork.svg` | Ordbilden på mörk bakgrund |
-| `hp-topp-symbol.svg`, `hp-topp-symbol-mork.svg` | Bara märket, från 20 px och uppåt |
-| `hp-topp-symbol-liten.svg` | Förenklat märke under 20 px (större klättrare, berget i en ton utan snö). Samma som `src/app/icon.svg` |
-| `hp-topp-app-ikon.svg`, `hp-topp-app-ikon-1024.png` | App-ikon utan rundade hörn (iOS och appbutiker rundar själva), t.ex. för Capacitor-appen |
+| `hp-topp-symbol.svg`, `hp-topp-symbol-mork.svg` | Bara märket, från 24 px och uppåt |
+| `hp-topp-symbol-liten.svg` | Större och ljusare get, så att den syns vid 16 px. Samma som `src/app/icon.svg` |
+| `hp-topp-app-ikon.svg`, `hp-topp-app-ikon-1024.png` | App-ikon utan rundade hörn (iOS och appbutiker rundar själva). iPhone-appens egen ikon är inte utbytt än |
 
 I appen ritas märket av `LogoMark` (`src/components/logo-mark.tsx`) i sidomenyn och i mobilens toppfält.
 Det tar färgerna från temat, så det följer ljust och mörkt läge. Webbläsarfliken och hemskärmen använder
@@ -25,23 +24,14 @@ Det tar färgerna från temat, så det följer ljust och mörkt läge. Webbläsa
 
 ## Regler
 
-- **Färger:** ljust läge Skymningsblå `#2b4c7e` med vitt, mörkt läge `#8da9d6` med `#10161f`. Berget är
-  samma färg som klättraren: skuggsidan 22 % täckning, solsidan (till vänster om mittryggen) ungefär 35 %, snön på
-  toppen och axeln 85 % och den avlägsna kedjan nere till vänster 14 %. Inga andra färger, inga övertoningar och inga skuggor.
-  Grönt och rött används aldrig i loggan.
-- **Text:** "HP Topp" i IBM Plex Sans SemiBold (600). Appen hette HP Lift fram till 2026-11-21. I SVG-filerna är
-  texten konturer, så de ser likadana ut utan typsnittet. Proportioner som i appen: märke 28 px, text 16 px, 10 px
-  mellanrum.
-- **Storlek:** huvudmärket från 20 px. Mindre än så används det förenklade märket.
+- **Färger:** rutan är `--brand` (`#2566d8` ljust, `#8db6ff` mörkt) och geten har samma färger som i appen (`--goat-*` i `fjall.css`).
+- **Text:** "HP Topp" i ordbilderna är konturer, så de ser likadana ut utan typsnittet. Appen hette HP Lift fram till 2026-11-21.
+- **Storlek:** huvudmärket från 24 px. Mindre än så används det lilla märket.
 - **Frizon:** minst en fjärdedel av märkets höjd fritt runt loggan.
-- **Ändra inte:** sträck, rotera, färga om eller lägg loggan på en rörig bild. Klättraren klättrar alltid åt höger, uppför.
+- **Ändra inte:** sträck, rotera, spegla, färga om eller lägg loggan på en rörig bild. Geten tittar alltid åt vänster.
 
 ## Ändra loggan
 
-Geometrin finns på två ställen som ska vara lika: `LogoMark` och SVG-filerna här. Testet
-`src/components/logo-mark.test.ts` larmar om de glider isär. PNG- och ICO-filerna är renderade från
-SVG-filerna med `sharp`. Rendera om dem om märket ändras.
-
-Textkonturerna i ordbilden är ritade från `src/app/fonts/IBMPlexSans-600.ttf` med samma proportioner: märket är
-64 enheter högt, texten 36,57 (16 × 64/28) och börjar 22,86 enheter (10 × 64/28) till höger om märket, och
-versalhöjden är centrerad på märkets mitt.
+Geten ritas i `src/components/fjall/goat.tsx` (`GoatBust`) och placeras i rutan i `logo-mark.tsx`. Kör sedan `npm run logga`
+(`scripts/logga.ts`), som skriver alla filer ovan och ikonerna i `src/app/`. Testet `src/components/logo-mark.test.ts` larmar om
+filerna är gamla. Textkonturerna i ordbilden behålls som de är.

@@ -244,6 +244,21 @@ export function Goat({ pose = "ready", className }: { pose?: GoatPose; className
   );
 }
 
+/** Huvud och hals utan egen ruta, till loggans märke. Ritas i GoatPortraits koordinater. */
+export function GoatBust() {
+  const bust = (
+    <g transform={SHORTER}>
+      <NeckAndHead pose="ready" />
+    </g>
+  );
+  return (
+    <>
+      <Outline>{bust}</Outline>
+      {bust}
+    </>
+  );
+}
+
 /** Bara huvud och hals, till markören på leden. */
 export function GoatPortrait({ className }: { className?: string }) {
   return (

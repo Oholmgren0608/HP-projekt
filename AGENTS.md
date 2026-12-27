@@ -88,6 +88,7 @@ If a task seems to need one of these, stop and ask.
     the IPv4 pooler instead of the IPv6-only direct connection. Neither variable is in `.env.local.example`.
   - On a fresh clone, a one-time link: `npm run db -- link --project-ref <ref>`. The ref is in the comment at the top of
     `scripts/db.ts`, and `link` also needs `SUPABASE_ACCESS_TOKEN` in `.env.local`.
+- Logo files: `npm run logga` (see section 7).
 - Question bank: `npm run fragebank:validate` → `fragebank:kontroll` → `fragebank:upload` (as drafts) → `fragebank:export`
   (rewrites the offline copy); `fragebank:aldre` and `fragebank:balansera` handle the older questions. Code in `scripts/fragebank/`, steps in `README.md`.
 - UHR's quantitative questions: `scripts/uhr/prepare.ts` (pages + facit) → an AI transcribes, solves without the key and explains
@@ -197,10 +198,10 @@ flat look Lugn). Full reference: `DESIGN.md`; product context in `PRODUCT.md`. T
   finished session ends at the summit with the goat (`result-scene.tsx`; Marcus, 2026-12-27). Never scenery next to a question, a test or
   a long text. All pages have the snowy hills (`Valley`) at the bottom, behind the content (2026-12-26; they replaced the climber on K2). Cards use opaque `bg-card` so text never sits on them. Sherpan's chat has no hills.
 - Motion stops under `prefers-reduced-motion`.
-- Logo: a mountaineer in profile with helmet, backpack, crampons and two ice axes, climbing the ridge of a K2-like mountain with
-  snow on the summit, on a blue square (Oscar, 2026-11-20). In the app it is `LogoMark` (`src/components/logo-mark.tsx`) and follows
-  the theme; favicon and app icons (`src/app/icon.svg`, `favicon.ico`, `apple-icon.png`) keep Skymningsblå `#2b4c7e`.
-  Files and rules in `docs/logga/`.
+- Logo: the mountain goat's head on a blue square (Marcus, 2026-12-27; it replaced the mountaineer on K2 from 2026-11-20). In the app it
+  is `LogoMark` (`src/components/logo-mark.tsx`) and follows the theme. All logo files and icons (`docs/logga/`, `src/app/icon.svg`,
+  `favicon.ico`, `apple-icon.png`) are written from the same drawing by `npm run logga`; run it after changing the goat or its colours,
+  a test fails otherwise. The iPhone app's icon is still the mountaineer.
 - Sidebar on desktop, tab bar on mobile. Every screen must work in both light and dark mode.
 
 ## 8. How to work

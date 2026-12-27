@@ -12,6 +12,7 @@
     "lint": "eslint",
     "test": "vitest run",
     "test:watch": "vitest",
+    "logga": "npx tsx scripts/logga.ts",
     "db": "npx tsx scripts/db.ts",
     "db:push": "npx tsx scripts/db.ts db push",
     "db:dry": "npx tsx scripts/db.ts db push --dry-run",
