@@ -29,15 +29,21 @@ const VARIANTS = {
 
 export type Tone = "ink" | "inkSoft" | "inkMuted" | "brand" | "successInk" | "coralInk" | "energyInk" | "primaryForeground";
 
+/** Nunito drar ihop "°/" så att 360°/60 ser ut som procent. Ett hårfint mellanrum håller isär dem. */
 export function Txt({
   variant = "body",
   tone = "ink",
   style,
+  children,
   ...props
 }: TextProps & { variant?: keyof typeof VARIANTS; tone?: Tone }) {
   const { c } = useTheme();
   const heading = variant === "title" || variant === "heading";
-  return <Text role={heading ? "heading" : undefined} {...props} style={[VARIANTS[variant], { color: c[tone] }, style]} />;
+  return (
+    <Text role={heading ? "heading" : undefined} {...props} style={[VARIANTS[variant], { color: c[tone] }, style]}>
+      {typeof children === "string" ? children.replaceAll("°/", "°\u200a/") : children}
+    </Text>
+  );
 }
 
 /** Innehållets största bredd på iPad. */

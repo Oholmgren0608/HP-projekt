@@ -3,7 +3,7 @@ import Svg, { Circle, Defs, G, LinearGradient, Path, Rect, Stop } from "react-na
 import { useTheme } from "~/theme/theme";
 import { Txt } from "./ui";
 
-const STARS = Array.from({ length: 22 }, (_, i) => ({ cx: 205 + ((i * 97) % 190), cy: 8 + ((i * 41) % 90), r: 0.8 + (i % 3) * 0.5 }));
+const STARS = Array.from({ length: 22 }, (_, i) => ({ cx: 205 + ((i * 73) % 190), cy: 8 + ((i * 59) % 90), r: 0.8 + (i % 3) * 0.5 }));
 
 /** Fjället överst på Översikten, i Fjälls färger. Dekorativt utom rubriken. */
 export function Landscape() {

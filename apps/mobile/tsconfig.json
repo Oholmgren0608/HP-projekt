@@ -34,6 +34,9 @@
       ],
       "@supabase/supabase-js": [
         "./node_modules/@supabase/supabase-js"
+      ],
+      "vitest": [
+        "./node_modules/vitest"
       ]
     }
   },
