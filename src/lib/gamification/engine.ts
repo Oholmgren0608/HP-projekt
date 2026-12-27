@@ -21,7 +21,8 @@ import {
   type QuestDefinition,
 } from "./config";
 import { todayKey } from "@/lib/exam-date";
-import { storageGet, storageSet } from "@/lib/sync/storage-sync";
+import { onOtherTabWrite, onVisible } from "@/lib/platform";
+import { onValueReplaced, storageGet, storageSet } from "@/lib/sync/storage-sync";
 
 export const GAMIFICATION_KEY = "hp-lift-gamification-v1";
 
@@ -399,12 +400,16 @@ export function getGamificationState(): GamificationState {
 /** Stabil snapshot för SSR (useSyncExternalStore). */
 export const serverSnapshot: GamificationState = defaultState();
 
-/** Annan flik skrev till nyckeln — läs om och meddela prenumeranterna. */
-function onStorageEvent(event: StorageEvent) {
-  if (event.key && event.key !== GAMIFICATION_KEY) return;
+/** Lagringen har ändrats utanför motorn: läs om och meddela prenumeranterna. */
+export function reloadGamification(): void {
   state = rolloverIfNeeded(loadState());
   for (const fn of listeners) fn();
 }
+
+// Annars skriver nästa händelse över det som synken just hämtade från molnet.
+onValueReplaced((key) => {
+  if (key === GAMIFICATION_KEY) reloadGamification();
+});
 
 /** Byter till dagens uppdrag om dygnet har skiftat medan appen låg öppen. */
 export function refreshToday(): void {
@@ -414,21 +419,23 @@ export function refreshToday(): void {
   for (const fn of listeners) fn();
 }
 
-function onVisibilityChange() {
-  if (document.visibilityState === "visible") refreshToday();
-}
+let stopWatching: (() => void)[] = [];
 
 export function subscribeGamification(fn: Listener): () => void {
   listeners.add(fn);
-  if (typeof window !== "undefined" && listeners.size === 1) {
-    window.addEventListener("storage", onStorageEvent);
-    document.addEventListener("visibilitychange", onVisibilityChange);
+  if (listeners.size === 1) {
+    stopWatching = [
+      onOtherTabWrite((key) => {
+        if (!key || key === GAMIFICATION_KEY) reloadGamification();
+      }),
+      onVisible(refreshToday),
+    ];
   }
   return () => {
     listeners.delete(fn);
-    if (typeof window !== "undefined" && listeners.size === 0) {
-      window.removeEventListener("storage", onStorageEvent);
-      document.removeEventListener("visibilitychange", onVisibilityChange);
+    if (listeners.size === 0) {
+      for (const stop of stopWatching) stop();
+      stopWatching = [];
     }
   };
 }

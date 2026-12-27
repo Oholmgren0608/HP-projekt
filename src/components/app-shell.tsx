@@ -34,6 +34,7 @@ import { useStudiehjalpAccess } from "@/lib/studiehjalp/access";
 import { isSupabaseConfigured } from "@/lib/supabase/client";
 import { LoginPanel } from "@/components/auth/login-panel";
 import { PasswordRecoveryPrompt } from "@/components/auth/password-recovery-prompt";
+import { SessionExpiredNotice } from "@/components/auth/session-expired-notice";
 import { UsernamePrompt } from "@/components/auth/username-prompt";
 import { usePreferences } from "@/lib/preferences";
 import { useHydrated } from "@/lib/use-hydrated";
@@ -443,6 +444,7 @@ export function AppShell({ children }: { children: ReactNode }) {
           !home && !chat && "mx-auto max-w-[1080px] px-4 pb-10 pt-6 sm:px-8 sm:pt-10 md:pb-16",
         )}
       >
+        <SessionExpiredNotice />
         {children}
       </main>
 

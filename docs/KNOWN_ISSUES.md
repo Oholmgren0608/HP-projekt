@@ -64,6 +64,21 @@ discarded instead. Two devices in use at the same time overwrite each other.
 Progress made offline while logged in isn't uploaded when the connection comes
 back, only at the next sync (in the test, the next app start).
 
+## Expired sessions, full storage and reloads during a test
+
+**Status:** fixed 2026-12-27. Tests: T12–T17 in `src/lib/sync/storage-sync.test.ts`.
+
+Four problems in `src/lib/sync/storage-sync.ts`, found while planning the iOS app:
+
+- When the session had expired at app start, the previous user's data stayed visible in guest mode.
+  It is now archived per account, and `SessionExpiredNotice` asks the user to log in again. If only the
+  network is missing, the session is still in storage and the data stays visible.
+- Practice done offline with a session that couldn't be renewed was marked as guest data and was not
+  uploaded after the next login, until the cloud copy changed. It now counts as the account's own.
+- On logout, unsynced data was cleared even when the archive copy didn't fit in `localStorage`.
+- A sync after login could reload the page during a test or a practice session. The reload, and a
+  logout, now wait until the session is closed (`useHoldReload`).
+
 ## Question bank download has no timeout
 
 **Status:** fixed in d370212. Tests: T7a and T7b in

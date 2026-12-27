@@ -23,6 +23,7 @@ import { formatCountdown } from "@/lib/countdown";
 import { paceVerdict } from "@/lib/practice-pace";
 import { useQuizCountdown } from "@/lib/use-quiz-countdown";
 import { useQuiz } from "@/lib/use-quiz";
+import { useHoldReload } from "@/lib/sync/use-hold-reload";
 import { recordEvent } from "@/lib/gamification/engine";
 import { estimateNormFromPercent } from "@/lib/progress-history";
 import { formatNorm } from "@/lib/hp-scores";
@@ -64,6 +65,7 @@ export function ProvpassSession({
     setPhaseState(next);
     onPhaseChange?.(next);
   }
+  useHoldReload(phase !== "intro");
   const [seed, setSeed] = useState("");
   const [deadline, setDeadline] = useState<number | null>(null);
   const [startedAt, setStartedAt] = useState<number | null>(null);

@@ -13,6 +13,7 @@ import { ExplainFigure } from "@/lib/content/explain-figures";
 import { useQuizCountdown } from "@/lib/use-quiz-countdown";
 import { recordQuizOutcome } from "@/lib/quiz-outcome";
 import { useQuiz } from "@/lib/use-quiz";
+import { useHoldReload } from "@/lib/sync/use-hold-reload";
 import { QuizOptions } from "@/components/quiz/quiz-options";
 import { QuizProgress } from "@/components/quiz/quiz-progress";
 import { QuestionFigure } from "@/components/question-figure";
@@ -36,6 +37,7 @@ export function FreePracticeSession({
   reveal = "after",
   onClose,
 }: Props) {
+  useHoldReload(true);
   const [sessionStartTime] = useState(() => Date.now());
   const [now, setNow] = useState(() => Date.now());
   // Tidsgränsen räknas från det att övningen startar.

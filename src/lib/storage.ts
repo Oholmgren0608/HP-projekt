@@ -1,5 +1,7 @@
 import { storageGet, storageSet } from "@/lib/sync/storage-sync";
 
+export { emitEvent } from "@/lib/platform";
+
 /**
  * Läser en JSON-serialiserad nyckel från storage och tolkar den.
  * Returnerar `fallback` om vi kör på servern, nyckeln saknas eller
@@ -19,9 +21,4 @@ export function loadJson<T>(key: string, fallback: T): T {
 export function saveJson(key: string, value: unknown): void {
   if (typeof window === "undefined") return;
   storageSet(key, JSON.stringify(value));
-}
-
-/** Skickar en enkel DOM-händelse (no-op på servern). */
-export function emitEvent(name: string): void {
-  if (typeof window !== "undefined") window.dispatchEvent(new Event(name));
 }

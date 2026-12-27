@@ -17,6 +17,7 @@ import { estimateNormFromPercent } from "@/lib/progress-history";
 import { tallyAnswered } from "@/lib/quiz";
 import { recordQuizOutcome } from "@/lib/quiz-outcome";
 import { useQuiz } from "@/lib/use-quiz";
+import { useHoldReload } from "@/lib/sync/use-hold-reload";
 import { ExamQuiz } from "@/components/quiz/exam-quiz";
 import type { ExamPhase } from "@/components/provpass-session";
 
@@ -33,6 +34,7 @@ export function TimedMockExam({
     setPhaseState(next);
     onPhaseChange?.(next);
   }
+  useHoldReload(phase !== "intro");
   const [seed, setSeed] = useState("");
   const [deadline, setDeadline] = useState<number | null>(null);
   const [now, setNow] = useState(() => Date.now());
