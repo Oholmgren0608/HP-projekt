@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useEffect, useRef, type ReactNode } from "react";
 import { BarChart3, BookOpen, FileText, RotateCcw, Sparkles, type LucideIcon } from "lucide-react";
 import { Goat, GoatPortrait } from "@/components/fjall/goat";
-import { Scene, type SceneSky } from "@/components/fjall/landscape";
+import { Scene, SummitPeak, type SceneSky } from "@/components/fjall/landscape";
 import { progressAt, trailPath, trailPoints, type Point } from "@/components/fjall/trail-geometry";
 
 /** Ett föremål framför fjället i ledens kort. */
@@ -249,20 +249,7 @@ export function SummitTrail() {
 
       <div data-summit className="fjall-summit" aria-hidden="true">
         <svg viewBox="0 0 620 200">
-          <path
-            d="M0 200 Q90 150 150 158 L232 74 Q250 52 270 60 L298 30 Q310 16 322 30 L356 70 Q374 62 392 86 L468 160 Q540 150 620 200Z"
-            fill="var(--peak-1)"
-          />
-          <path
-            d="M310 22 Q318 24 322 30 L356 70 Q374 62 392 86 L468 160 Q540 150 620 200 H360 Q392 150 346 104 Q318 70 310 22Z"
-            fill="var(--peak-2)"
-          />
-          <path
-            d="M270 60 L298 30 Q310 16 322 30 L356 70 Q342 84 330 74 L316 96 Q304 72 290 88 L268 100 Q262 78 250 74 Q258 58 270 60Z"
-            fill="var(--snow)"
-          />
-          <path d="M310 24 V-54" stroke="var(--pole)" strokeWidth={5} strokeLinecap="round" />
-          <path d="M313 -53 q18 -9 36 1 q-6 11 1 22 q-18 -8 -37 1Z" fill="var(--flag)" />
+          <SummitPeak />
         </svg>
       </div>
 

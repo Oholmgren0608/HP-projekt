@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useRef, useState } from "react";
+import { ResultScene } from "@/components/fjall/result-scene";
 import { recordEvent } from "@/lib/gamification/engine";
 import { formatClock } from "@/lib/practice-timer";
 import { useQuestions } from "@/lib/content/use-questions";
@@ -162,14 +163,8 @@ export function TimedMockExam({
 
   return (
     <div className="kort p-5 sm:p-6">
-      <p className="text-[13px] text-[var(--ink-muted)]">Snabbprov: genomgång</p>
-      <p className="font-[family-name:var(--font-display)] font-semibold text-4xl text-[var(--ink)]">
-        {score.correct}/{score.total}
-        <span className="ml-2 text-xl text-[var(--ink-muted)]">
-          ({score.total ? Math.round((score.correct / score.total) * 100) : 0} %)
-        </span>
-      </p>
-      <p className="mt-1 text-sm text-[var(--ink-muted)]">
+      <ResultScene label="Snabbprov: resultat" correct={score.correct} total={score.total} />
+      <p className="mt-4 text-sm text-[var(--ink-muted)]">
         Uppskattad normerad poäng {estimated.toFixed(1).replace(".", ",")}, inte UHR:s officiella tabell.
         Resultatet är sparat i historiken. Missade frågor blir felkort.
       </p>

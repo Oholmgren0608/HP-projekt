@@ -118,6 +118,8 @@ If a task seems to need one of these, stop and ask.
   (re-encoded with `sharp`, checked by Claude Opus 5.5 in `src/lib/avatar/moderation.ts`, needs `ANTHROPIC_API_KEY` on the server)
   and `/admin/profilbilder` is the staff review queue (admin/moderator roles, migration 0039, `docs/profilbild/plan.md`).
 - `src/components/` — shared UI. `ui/` holds the shadcn primitives; `app-shell.tsx` is the sidebar (desktop) and tab bar (mobile).
+  A question is always drawn with `question-view.tsx`, its options with `quiz/quiz-options.tsx`, the marking with `answer-feedback.tsx` and
+  a finished session with `question-review.tsx`; `math-text.tsx` draws fractions and roots (Marcus, 2026-12-27). Don't write a new variant.
   Feature folders: `auth/`, `duel/`, `alla-mot-alla/`, `forum/`, `gamification/`, `quiz/`, `studiehjalp/`, `feedback/`.
 - `src/lib/` — Supabase clients, scoring, plan logic:
   - `supabase/` — `client.ts` (browser client and the typed `Database`), `server.ts` (server-only, service-role key), `auth-context.tsx`
@@ -140,8 +142,9 @@ If a task seems to need one of these, stop and ask.
   `uhr/` (transcription pipeline for UHR's quantitative questions), `forklaringar/` (splits explanations into parts for the app)
 - `content/ovningsfragor/` — new practice questions per delprov (JSON) before upload; `content/aldre-fragor/` — second check of the older questions;
   `content/uhr/` — transcribed UHR passes (`<examId>-p<N>.json`) and UHR's facit (`facit.json`); their figures are in `public/uhr/`;
-  `content/forklaringar/` — our own questions' explanations with part markers, used by the app (`src/lib/explanation.ts`). The words must
-  equal the question's `explain`; if a question changes, its split stops matching and the app shows the plain text
+  `content/forklaringar/` — our own questions' explanations with part markers, used by the app and the website (`src/lib/explanation.ts`,
+  on the web through `content/explanation-splits.ts`). The words must
+  equal the question's `explain`; if a question changes, its split stops matching and the plain text is shown
 - `docs/` — `studiehjalp/` (v2.0 spec and phase docs), `juridik/` (privacy policy, DPIA), `agents/` (issue tracker, labels, domain docs),
   `logga/` (logo files and rules), `KNOWN_ISSUES.md` (open problems); `GLOSSARY.md` is at the root
 - `future-changes/` — deferred follow-up work (mostly duels); `anteckningar/` — project notes; `.agents/agents/` — agent definitions;
@@ -189,9 +192,10 @@ flat look Lugn). Full reference: `DESIGN.md`; product context in `PRODUCT.md`. T
 - Fonts: Fredoka for headings (h1–h3 get it by themselves) and Nunito for text, both in `src/app/fonts/`.
 - Drawings are in `src/components/fjall/`: `goat.tsx` (the companion, Oscar, 2026-12-25: a clearly cartoonish mountain goat in
   profile that lifts its head and a foreleg on a right answer and lowers its head on a wrong one; its horns and beard keep it
-  grown-up), `landscape.tsx` and `summit-trail.tsx` (the trail on the start page). The big landscape and the goat stay on the start
-  page. The other pages have the snowy hills (`Valley`) at the bottom, behind the content (2026-12-26; they replaced the climber on
-  K2). Cards use opaque `bg-card` so text never sits on them. Sherpan's chat has no hills.
+  grown-up), `landscape.tsx` and `summit-trail.tsx` (the trail on the start page). The big landscape stays on the start page.
+  The other pages where a visit starts have the sky behind their title (`page-top.tsx`), `/ova` shows the delprov as two trails, and a
+  finished session ends at the summit with the goat (`result-scene.tsx`; Marcus, 2026-12-27). Never scenery next to a question, a test or
+  a long text. All pages have the snowy hills (`Valley`) at the bottom, behind the content (2026-12-26; they replaced the climber on K2). Cards use opaque `bg-card` so text never sits on them. Sherpan's chat has no hills.
 - Motion stops under `prefers-reduced-motion`.
 - Logo: a mountaineer in profile with helmet, backpack, crampons and two ice axes, climbing the ridge of a K2-like mountain with
   snow on the summit, on a blue square (Oscar, 2026-11-20). In the app it is `LogoMark` (`src/components/logo-mark.tsx`) and follows

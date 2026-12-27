@@ -20,6 +20,7 @@ import {
   submitDuelAnswer,
   type DuelQuestion,
 } from "@/lib/duel/questions";
+import { poolReview } from "@/lib/pool-review";
 import { getMyProfile, getPublicProfile } from "@/lib/duel/profile";
 import { claimStallWin, finishBot, forfeit, markFinished } from "@/lib/duel/matchmaking";
 import {
@@ -31,10 +32,9 @@ import {
   type DuelResult,
 } from "./duel-utils";
 import { ReviewForm } from "./review-form";
-import { QuestionFigure } from "@/components/question-figure";
-import { ExplainFigure } from "@/lib/content/explain-figures";
-import { QuestionSource } from "@/components/question-source";
-import { QuestionPassage } from "@/components/question-passage";
+import { QuestionReviewList } from "@/components/question-review";
+import { QuestionView } from "@/components/question-view";
+import { QuizOptions } from "@/components/quiz/quiz-options";
 
 type Phase = "loading" | "error" | "playing" | "waiting" | "finished";
 
@@ -454,22 +454,17 @@ export function DuelMatchView({ matchId }: { matchId: string }) {
             />
           </div>
 
-          <QuestionPassage
-            passage={q.passage}
-            className="mt-4"
-            textClassName="rounded-lg border border-[var(--line)] bg-[var(--paper)] p-5 text-[15px] leading-relaxed text-[var(--ink-soft)]"
-          />
-          <QuestionFigure question={q} position={current.index + 1} />
-
-          <p className="mt-4 text-lg font-medium text-[var(--ink)]">{q.prompt}</p>
-          <QuestionSource id={q.id} />
-
-          <AnswerOptions
-            question={q}
-            selected={selected}
-            feedback={feedback}
-            onSelect={(i) => !feedback && setSelected(i)}
-          />
+          <div className="mt-5">
+            <QuestionView key={q.id} question={q} position={current.index + 1}>
+              <QuizOptions
+                questionId={q.id}
+                options={q.options}
+                selected={feedback ? feedback.chosen : selected}
+                onSelect={(i) => !feedback && setSelected(i)}
+                correctIndex={feedback?.correct_index}
+              />
+            </QuestionView>
+          </div>
 
           {feedback ? (
             <p className="mt-4 text-sm font-medium" role="status">
@@ -553,96 +548,22 @@ export function DuelMatchView({ matchId }: { matchId: string }) {
   );
 }
 
-function AnswerOptions({
-  question,
-  selected,
-  feedback,
-  onSelect,
-}: {
-  question: DuelQuestion;
-  selected: number | null;
-  feedback: DuelAnswerResult | null;
-  onSelect: (i: number) => void;
-}) {
-  return (
-    <div className="mt-4 space-y-2.5 sm:space-y-3" role="radiogroup" aria-label="Svarsalternativ">
-      {question.options.map((opt, i) => {
-        const active = selected === i;
-        const isRight = feedback !== null && feedback.correct_index === i;
-        const isWrongChoice = feedback !== null && feedback.chosen === i && !feedback.correct;
-        return (
-          <button
-            key={`${question.id}-${i}`}
-            type="button"
-            role="radio"
-            aria-checked={active}
-            disabled={feedback !== null}
-            onClick={() => onSelect(i)}
-            className={`flex w-full items-start gap-3 rounded-lg border px-3 py-3 text-left transition sm:px-4 ${
-              isRight
-                ? "border-[var(--success-ink)]/40 bg-card"
-                : isWrongChoice
-                  ? "border-[var(--destructive)]/30 bg-card"
-                  : active
-                    ? "border-[var(--brand)] bg-[var(--accent-soft)]"
-                    : "border-[var(--line-strong)] bg-[var(--paper)] hover:border-[var(--ink-soft)]"
-            }`}
-          >
-            <span
-              className={`mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full border text-xs font-medium ${
-                isRight
-                  ? "border-[var(--success-ink)] bg-[var(--success-ink)] text-primary-foreground"
-                  : isWrongChoice
-                    ? "border-[var(--destructive)] bg-[var(--destructive)] text-primary-foreground"
-                    : active
-                      ? "border-[var(--brand)] bg-[var(--brand)] text-primary-foreground"
-                      : "border-[var(--line)] bg-card text-[var(--ink-muted)]"
-              }`}
-            >
-              {String.fromCharCode(65 + i)}
-            </span>
-            <span className="text-[var(--ink)]">{opt}</span>
-          </button>
-        );
-      })}
-    </div>
-  );
-}
-
 /** Genomgång efter matchen: rätt svar, båda spelarnas val och förklaringen. */
 function DuelReviewList({ items, oppName }: { items: DuelReviewItem[]; oppName: string }) {
-  const letter = (i: number | null) => (i === null || i < 0 ? "–" : String.fromCharCode(65 + i));
+  const { questions, answers } = poolReview(items);
   return (
     <section className="kort p-5 sm:p-6">
-      <h2 className="font-[family-name:var(--font-display)] font-semibold text-xl text-[var(--ink)]">Genomgång</h2>
-      <ol className="mt-4 divide-y divide-[var(--line)]">
-        {items.map((item) => (
-          <li key={item.index} className="py-4 first:pt-0 last:pb-0">
-            <p className="text-xs text-[var(--ink-muted)]">
-              Fråga {item.index + 1} · {kindBadge(item.question.kind as Parameters<typeof kindBadge>[0])}
-            </p>
-            <QuestionPassage passage={item.question.passage} className="mt-2" textClassName="rounded-lg border border-[var(--line)] bg-[var(--paper)] p-4 text-sm leading-relaxed text-[var(--ink-soft)]" />
-            <QuestionFigure question={{ figureUrl: item.question.figure_url }} position={item.index + 1} />
-            <p className="mt-1 font-medium text-[var(--ink)]">{item.question.prompt}</p>
-            <QuestionSource id={item.question.id} className="mt-1" />
-            <p className="mt-2 text-sm text-[var(--ink-soft)]">
-              Rätt svar:{" "}
-              <span className="font-medium text-[var(--success-ink)]">
-                {letter(item.correct_index)} {item.question.options[item.correct_index]}
-              </span>
-              {" · "}Du: <span className="font-medium tabular-nums">{letter(item.my_chosen)}</span>
-              {item.opp_chosen !== null ? (
-                <>
-                  {" · "}
-                  {oppName}: <span className="font-medium tabular-nums">{letter(item.opp_chosen)}</span>
-                </>
-              ) : null}
-            </p>
-            <p className="mt-2 text-sm leading-relaxed text-[var(--ink-muted)]">{item.explain}</p>
-            <ExplainFigure questionId={item.question.id} />
-          </li>
-        ))}
-      </ol>
+      <h2 className="mb-4 text-xl font-semibold text-[var(--ink)]">Genomgång</h2>
+      <QuestionReviewList
+        questions={questions}
+        answers={answers}
+        actions={false}
+        note={(i) => {
+          const chosen = items[i].opp_chosen;
+          if (chosen === null) return null;
+          return `${oppName}: ${chosen < 0 ? "inget svar" : String.fromCharCode(65 + chosen)}`;
+        }}
+      />
     </section>
   );
 }

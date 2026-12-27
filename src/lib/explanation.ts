@@ -85,15 +85,31 @@ const HEADS: [RegExp, string][] = [
   [/^\(2\)/, "Påstående (2)"],
 ];
 
-/** NOG prövar (1), (2) och båda var för sig. Andra delprov får ett enda avsnitt utan rubrik. */
-export function solutionSections(kind: string, solution: ExplanationPart[]): SolutionSection[] {
+/** Rader som sammanfattar i stället för att pröva ett påstående. */
+const SUMMARY =
+  /^(Kontroll|Tillräcklig information|Varje påstående|Vart och ett|Bara \(\d\)|Svaret|Alltså räcker|Det räcker|Påstående \(\d\) räcker)(?![\p{L}])/u;
+
+/** Vad rätt svar i NOG säger om (1), (2) och båda tillsammans. null = svaret avgör det inte. */
+const NOG_ENOUGH: Record<string, (boolean | null)[]> = {
+  "Påstående (1)": [true, false, false, true, false],
+  "Påstående (2)": [false, true, false, true, false],
+  Tillsammans: [null, null, true, null, false],
+};
+
+/**
+ * NOG prövar (1), (2) och båda var för sig. Andra delprov får ett enda avsnitt utan rubrik.
+ * Med `correctIndex` avgör facit om ett påstående räcker, inte formuleringen i texten.
+ */
+export function solutionSections(kind: string, solution: ExplanationPart[], correctIndex?: number): SolutionSection[] {
   const sections: SolutionSection[] = [{ title: null, enough: null, parts: [] }];
   for (const part of solution) {
     let current = sections[sections.length - 1];
     let shown = part;
     if (kind === "nog") {
-      const title = HEADS.find(([head]) => head.test(part.text))?.[1];
-      const leaves = part.role === "conclusion" || /^(Kontroll|Tillräcklig information)\b/.test(part.text);
+      const head = HEADS.find(([pattern]) => pattern.test(part.text))?.[1];
+      // "Tillsammans planterar A och B …" före (1) är uppgiftens förutsättning, inte prövningen av båda.
+      const title = head === "Tillsammans" && !sections.some((s) => s.title === "Påstående (2)") ? undefined : head;
+      const leaves = part.role === "conclusion" || SUMMARY.test(part.text);
       const restated = title === current.title || /^\(\d\) räcker/.test(part.text);
       if (title && !leaves && !restated) {
         sections.push({ title, enough: null, parts: [] });
@@ -107,7 +123,29 @@ export function solutionSections(kind: string, solution: ExplanationPart[]): Sol
     }
     if (shown.text) current.parts.push(shown);
   }
+  if (correctIndex !== undefined) {
+    for (const s of sections) if (s.title) s.enough = NOG_ENOUGH[s.title][correctIndex] ?? null;
+  }
   return sections.filter((s) => s.parts.length > 0);
+}
+
+/** Ett stycke blir lätt att läsa vid ungefär två meningar. */
+const PARAGRAPH = 170;
+
+/**
+ * Delar en lång text i stycken vid meningsslut. Orden och ordningen är desamma;
+ * det är bara mellanslaget mellan två meningar som blir ett nytt stycke.
+ */
+export function paragraphs(text: string): string[] {
+  const sentences = text.split(/(?<=[\p{L}\p{N})²³°%”][.!?]”?) (?=[\p{Lu}(√”])/u);
+  const out: string[] = [];
+  for (const sentence of sentences) {
+    const last = out[out.length - 1];
+    const full = last === undefined || last.length >= PARAGRAPH || last.length + sentence.length > PARAGRAPH * 1.8;
+    if (full || /^Kontroll\b/.test(sentence)) out.push(sentence);
+    else out[out.length - 1] = `${last} ${sentence}`;
+  }
+  return out;
 }
 
 /** Ungefär så många tecken av en uträkning får plats på en rad på en liten iPhone. */

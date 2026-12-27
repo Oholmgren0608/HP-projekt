@@ -302,6 +302,48 @@
   }
 }
 
+/* ---- Bråk och rötter (MathText) ----------------------------------------- */
+@layer components {
+  .matte-brak {
+    display: inline-flex;
+    flex-direction: column;
+    margin: 0 0.15em;
+    font-size: 0.86em;
+    line-height: 1.25;
+    text-align: center;
+    vertical-align: middle;
+    white-space: nowrap;
+  }
+  .matte-brak > span {
+    padding: 0.05em 0.25em;
+  }
+  .matte-brak > span:first-child {
+    border-bottom: 1.5px solid currentColor;
+  }
+  .matte-rot {
+    display: inline-flex;
+    align-items: stretch;
+    margin: 0 0.05em;
+    vertical-align: middle;
+    white-space: nowrap;
+  }
+  .matte-rot > svg {
+    width: 0.62em;
+    flex-shrink: 0;
+    overflow: visible;
+  }
+  .matte-rot > svg path {
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.5;
+    stroke-linejoin: round;
+  }
+  .matte-rot > span {
+    padding: 0.05em 0.15em 0;
+    border-top: 1.5px solid currentColor;
+  }
+}
+
 /* ---- Hjältebilden ------------------------------------------------------ */
 .fjall-hero {
   container: fjall-hero / inline-size;
@@ -367,6 +409,117 @@
     transform: none;
   }
 }
+
+/* ---- Himlen bakom startsidornas rubrik (PageTop) ------------------------ */
+.fjall-sky {
+  position: absolute;
+  z-index: -1;
+  top: -24px;
+  left: 50%;
+  width: 100vw;
+  height: 330px;
+  background: linear-gradient(var(--sky-1), var(--sky-2) 45%, var(--paper));
+  pointer-events: none;
+  transform: translateX(-50%);
+}
+.fjall-sky > svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  mask-image: linear-gradient(#000 60%, transparent 96%);
+  /* På smala skärmar ligger rubriken ovanpå berget, så det är blekare där. */
+  opacity: 0.4;
+}
+/* Snön är ljus, och på natten är rubriken det också. */
+.dark .fjall-sky > svg {
+  opacity: 0.2;
+}
+.fjall-sky-orb {
+  display: none;
+}
+@media (min-width: 640px) {
+  .fjall-sky {
+    top: -40px;
+  }
+}
+@media (min-width: 768px) {
+  .fjall-sky {
+    width: calc(100vw - 15rem);
+  }
+}
+/* Från den här bredden får berget plats bredvid rubriken. */
+@media (min-width: 1180px) {
+  .fjall-sky > svg,
+  .dark .fjall-sky > svg {
+    opacity: 1;
+  }
+  .fjall-sky-orb {
+    display: inline;
+  }
+}
+
+/* ---- Resultatet efter ett pass (ResultScene) ---------------------------- */
+.fjall-result {
+  container: fjall-result / inline-size;
+  position: relative;
+  overflow: hidden;
+  border-radius: 14px;
+  background: linear-gradient(var(--sky-1), var(--sky-2));
+}
+.fjall-result > svg:first-child {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  /* Smalt: berget står under texten i stället för bredvid. */
+  height: 165px;
+}
+.fjall-result-text {
+  position: relative;
+  padding: 18px 20px 160px;
+}
+.fjall-result-goat {
+  position: absolute;
+  right: 12px;
+  bottom: 4px;
+  width: auto;
+  height: 128px;
+}
+@container fjall-result (min-width: 600px) {
+  .fjall-result > svg:first-child {
+    height: 100%;
+  }
+  .fjall-result-text {
+    max-width: 52%;
+    min-height: 230px;
+    padding: 32px 28px;
+  }
+  .fjall-result-goat {
+    right: 3%;
+    height: 172px;
+  }
+}
+
+/* ---- Delprovens leder på /ova ------------------------------------------- */
+.fjall-path {
+  position: absolute;
+  z-index: 0;
+  top: 50%;
+  left: 0;
+  width: 72px;
+  height: 100%;
+  overflow: visible;
+  pointer-events: none;
+}
+.fjall-path path {
+  fill: none;
+  stroke: var(--gold);
+  stroke-width: 6;
+  stroke-linecap: round;
+  stroke-dasharray: 0.1 13;
+  vector-effect: non-scaling-stroke;
+}
+
 .fjall-night {
   display: none;
 }

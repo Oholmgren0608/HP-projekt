@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { answersOnLeave } from "@/lib/practice-flow";
 import type { ChoiceQuestion } from "@/lib/practice-types";
 
 /** Quiz-fas som hooken äger. Yttre skärmtillstånd (intro/result) bor i komponenten. */
@@ -20,6 +21,8 @@ export type UseQuizOptions = {
   onFinish?: (locked: Record<string, number>) => void;
   /** Ett sparat läge att fortsätta från (appens provpass). */
   initial?: { index: number; answers: Record<string, number>; selected: number | null };
+  /** Spara ett valt men inte inlämnat svar när man lämnar frågan. Av vid direkt rättning. */
+  keepUnsubmitted?: boolean;
 };
 
 /**
@@ -27,7 +30,7 @@ export type UseQuizOptions = {
  * alternativ och quiz-fas. Ingen loggning, inga timers, ingen storage.
  * Baserad på free-practice-session (den enklaste varianten).
  */
-export function useQuiz({ questions, onFinish, initial }: UseQuizOptions) {
+export function useQuiz({ questions, onFinish, initial, keepUnsubmitted = true }: UseQuizOptions) {
   const [index, setIndex] = useState(initial?.index ?? 0);
   const [answers, setAnswers] = useState<Record<string, number>>(initial?.answers ?? {});
   const [finalAnswers, setFinalAnswers] = useState<Record<string, number> | null>(null);
@@ -80,8 +83,7 @@ export function useQuiz({ questions, onFinish, initial }: UseQuizOptions) {
 
   function goPrevious() {
     if (index <= 0 || !current) return;
-    const nextAnswers =
-      selected !== null ? { ...answers, [current.id]: selected } : answers;
+    const nextAnswers = answersOnLeave(answers, current.id, selected, keepUnsubmitted);
     if (nextAnswers !== answers) setAnswers(nextAnswers);
     const prevIndex = index - 1;
     setIndex(prevIndex);
@@ -95,8 +97,7 @@ export function useQuiz({ questions, onFinish, initial }: UseQuizOptions) {
    */
   function goTo(target: number) {
     if (target < 0 || target >= total || target === index) return;
-    const nextAnswers =
-      selected !== null && current ? { ...answers, [current.id]: selected } : answers;
+    const nextAnswers = current ? answersOnLeave(answers, current.id, selected, keepUnsubmitted) : answers;
     if (nextAnswers !== answers) setAnswers(nextAnswers);
     setIndex(target);
     setSelected(nextAnswers[questions[target]?.id] ?? null);

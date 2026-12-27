@@ -1,5 +1,6 @@
 "use client";
 
+import { PageTop } from "@/components/fjall/page-top";
 import { PanelLeft } from "lucide-react";
 import { LoginPanel } from "@/components/auth/login-panel";
 import { useScores } from "@/components/scores-context";
@@ -29,11 +30,10 @@ export function LarareApp() {
   if (!user) {
     return (
       <div className="mx-auto max-w-xl space-y-6 text-center">
-        <h1 className="text-3xl font-semibold text-[var(--ink)] sm:text-4xl">Sherpan</h1>
-        <p className="text-[var(--ink-muted)]">
+        <PageTop center title="Sherpan">
           Din AI-lärare, som tar reda på vad du redan kan och sedan går igenom ett moment i taget, med frågor
           längs vägen. Logga in för att använda Sherpan.
-        </p>
+        </PageTop>
         <LoginPanel />
       </div>
     );

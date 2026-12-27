@@ -1,5 +1,6 @@
 "use client";
 
+import { PageTop } from "@/components/fjall/page-top";
 import { useEffect, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import { useAuth } from "@/lib/supabase/auth-context";
@@ -144,13 +145,10 @@ export function DuelHub({ initialCode }: { initialCode: string }) {
   if (!user) {
     return (
       <div className="mx-auto max-w-xl space-y-6 text-center">
-        <h1 className="text-3xl font-semibold text-[var(--ink)] sm:text-4xl">
-          Duellera i realtid
-        </h1>
-        <p className="text-[var(--ink-muted)]">
+        <PageTop center title="Duellera i realtid">
           Logga in för att tävla mot andra, klättra i ranking och spara din
           matchhistorik.
-        </p>
+        </PageTop>
         <LoginPanel />
       </div>
     );
@@ -181,17 +179,12 @@ export function DuelHub({ initialCode }: { initialCode: string }) {
 
   return (
     <div className="space-y-8 sm:space-y-10">
-      <div>
-        <h1 className="text-3xl font-semibold text-[var(--ink)] sm:text-4xl">
-          Frågedueller
-        </h1>
-        <p className="mt-2 max-w-xl text-[var(--ink-muted)]">
+      <PageTop title="Frågedueller">
           Möt spelare på din nivå i direkta dueller — samma frågor, svara rätt och
           snabbt. {displayNameFromUser(user)}, du har{" "}
           <span className="font-medium text-[var(--ink)]">{profile?.elo ?? 1200}</span>{" "}
           i ranking.
-        </p>
-      </div>
+        </PageTop>
 
       {error ? (
         <div className="rounded-lg border border-[var(--destructive)]/30 bg-[var(--coral-soft)] px-4 py-3 text-sm text-[var(--destructive)]">

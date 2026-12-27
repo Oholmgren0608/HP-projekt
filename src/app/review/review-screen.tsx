@@ -134,7 +134,11 @@ function Figure({ q }: { q: ReviewQuestion }) {
   if (!q.figureUrl) return null;
   // UHR-figurerna (public/uhr/) är publika och visas som i appen.
   if (q.figureUrl.startsWith("/uhr/")) {
-    return <QuestionFigure question={{ figureUrl: q.figureUrl }} position={q.questionNumber ?? undefined} />;
+    return (
+      <div className="my-3">
+        <QuestionFigure question={{ figureUrl: q.figureUrl }} position={q.questionNumber ?? undefined} />
+      </div>
+    );
   }
   const alt = q.questionNumber != null ? `Figur till fråga ${q.questionNumber}` : "Figur till fråga";
   return (

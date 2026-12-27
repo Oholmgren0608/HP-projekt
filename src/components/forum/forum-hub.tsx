@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { PageTop } from "@/components/fjall/page-top";
 import { useEffect, useMemo, useState } from "react";
 import {
   ArrowUp,
@@ -109,15 +110,10 @@ export function ForumHub() {
 
   return (
     <div className="space-y-7">
-      <header className="space-y-3">
-        <h1 className="text-3xl font-semibold text-[var(--ink)] sm:text-4xl">
-          Förstå varför svaret är rätt
-        </h1>
-        <p className="max-w-2xl text-[var(--ink-muted)]">
-          Varje quizfråga har sin egen diskussion. Ställ en fråga om en uppgift du tycker är svår,
+      <PageTop title="Förstå varför svaret är rätt">
+        Varje quizfråga har sin egen diskussion. Ställ en fråga om en uppgift du tycker är svår,
           svara andra och rösta upp de förklaringar som hjälpte dig.
-        </p>
-      </header>
+      </PageTop>
 
       <div className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_18rem]">
         <div className="space-y-5">

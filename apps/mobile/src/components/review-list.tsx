@@ -2,7 +2,7 @@ import { useRef, useState } from "react";
 import { Modal, Pressable, View, type ScrollViewInstance } from "react-native";
 import { SafeAreaProvider } from "react-native-safe-area-context";
 import { kindBadge, type ChoiceQuestion } from "@/lib/practice";
-import { answerStatus, excerpt, reviewItems, startFilter, type ReviewFilter } from "~/lib/review";
+import { answerStatus, excerpt, reviewItems, startFilter, type ReviewFilter } from "@/lib/review";
 import { useScrollToTop } from "~/lib/use-scroll-top";
 import { useTheme } from "~/theme/theme";
 import { Feedback } from "./feedback";

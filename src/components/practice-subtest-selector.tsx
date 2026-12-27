@@ -1,5 +1,6 @@
 "use client";
 
+import { PageTop } from "@/components/fjall/page-top";
 import { useState } from "react";
 import { useQuestions } from "@/lib/content/use-questions";
 import type { PracticeKind } from "@/lib/practice";
@@ -91,12 +92,9 @@ export function PracticeSubtestSelector({ subtest }: Props) {
   return (
     <div className="space-y-8 sm:space-y-10">
       {/* Header */}
-      <div>
-        <h1 className="text-3xl font-semibold text-[var(--ink)] sm:text-4xl">
-          {info.title}
-        </h1>
-        <p className="mt-3 max-w-2xl text-[var(--ink-muted)]">{info.description}</p>
-      </div>
+      <PageTop title={info.title}>
+          {info.description}
+        </PageTop>
 
       {/* Question Count Selector */}
       <div className="kort p-6 sm:p-8">
@@ -137,7 +135,7 @@ export function PracticeSubtestSelector({ subtest }: Props) {
 
           <div className="rounded-lg bg-[var(--mist)] p-5">
             <p className="text-sm text-[var(--ink-soft)]">
-              <span className="font-medium text-[var(--ink)]">Tip:</span> Börja med färre
+              <span className="font-medium text-[var(--ink)]">Tips:</span> Börja med färre
               frågor om du är ny på delprovet. Du kan öva hur många gånger du vill och ditt
               resultat sparas för analys.
             </p>

@@ -68,11 +68,24 @@ const STARS = Array.from({ length: 46 }, (_, i) => ({
   r: 1 + (i % 3) * 0.7,
 }));
 
+type Star = (typeof STARS)[number];
+
+/** Nattens stjärnor, på de platser som `visible` godkänner. */
+export function Stars({ visible }: { visible: (star: Star) => boolean }) {
+  return (
+    <g className="fjall-night" fill="#fff">
+      {STARS.filter(visible).map((star) => (
+        <circle key={`${star.cx}-${star.cy}`} {...star} />
+      ))}
+    </g>
+  );
+}
+
 /** Stjärnor bakom rubriken och texten skulle se ut som skräp i texten. */
-const behindText = ({ cx, cy }: { cx: number; cy: number }, narrow: boolean) => (narrow ? cy < 150 : cx < 640 && cy > 40);
+const behindText = ({ cx, cy }: Star, narrow: boolean) => (narrow ? cy < 150 : cx < 640 && cy > 40);
 
 /** Sol på dagen, måne på natten. */
-function SkyOrb({ x, y, scale }: { x: number; y: number; scale: number }) {
+export function SkyOrb({ x, y, scale }: { x: number; y: number; scale: number }) {
   return (
     <g transform={`translate(${x} ${y}) scale(${scale})`}>
       <g className="fjall-day" fill="#ffe08a">
@@ -108,12 +121,8 @@ function Mountains({ id, narrow = false }: { id: string; narrow?: boolean }) {
           <stop offset="1" style={{ stopColor: "var(--peak-2)" }} />
         </linearGradient>
       </defs>
+      <Stars visible={(star) => !behindText(star, narrow)} />
       <g className="fjall-night">
-        <g fill="#fff">
-          {STARS.filter((star) => !behindText(star, narrow)).map((star) => (
-            <circle key={`${star.cx}-${star.cy}`} {...star} />
-          ))}
-        </g>
         <path
           d="M-160 270 Q140 40 420 150 T820 70 T1360 170 V310 Q960 200 800 210 T420 270 T-160 380Z"
           fill={`url(#${id}-aurora)`}
@@ -209,6 +218,28 @@ export function Scene({ sky }: { sky: SceneSky }) {
       <Tree x={414} y={282} scale={0.78} />
       <Tree x={373} y={297} scale={0.46} />
     </svg>
+  );
+}
+
+/** Ledens topp med flaggan, i en bild som är 620 bred och 200 hög. */
+export function SummitPeak() {
+  return (
+    <>
+      <path
+        d="M0 200 Q90 150 150 158 L232 74 Q250 52 270 60 L298 30 Q310 16 322 30 L356 70 Q374 62 392 86 L468 160 Q540 150 620 200Z"
+        fill="var(--peak-1)"
+      />
+      <path
+        d="M310 22 Q318 24 322 30 L356 70 Q374 62 392 86 L468 160 Q540 150 620 200 H360 Q392 150 346 104 Q318 70 310 22Z"
+        fill="var(--peak-2)"
+      />
+      <path
+        d="M270 60 L298 30 Q310 16 322 30 L356 70 Q342 84 330 74 L316 96 Q304 72 290 88 L268 100 Q262 78 250 74 Q258 58 270 60Z"
+        fill="var(--snow)"
+      />
+      <path d="M310 24 V-54" stroke="var(--pole)" strokeWidth={5} strokeLinecap="round" />
+      <path d="M313 -53 q18 -9 36 1 q-6 11 1 22 q-18 -8 -37 1Z" fill="var(--flag)" />
+    </>
   );
 }
 

@@ -1,3 +1,4 @@
+import { MathText } from "@/components/math-text";
 import { QuestionFigure } from "@/components/question-figure";
 import { QuestionSource } from "@/components/question-source";
 import { QuizOptions } from "@/components/quiz/quiz-options";
@@ -23,10 +24,16 @@ export function PracticeCard({
       <p className="text-[13px] font-medium text-[var(--ink-muted)]">Övningsfråga · {question.kind.toUpperCase()}</p>
       {anledning ? <p className="mt-1 text-sm text-[var(--ink-muted)]">{anledning}</p> : null}
       {question.passage ? (
-        <div className="mt-3 whitespace-pre-line text-[var(--ink)]">{question.passage}</div>
+        <div className="mt-3 whitespace-pre-line text-[var(--ink)]">
+          <MathText>{question.passage}</MathText>
+        </div>
       ) : null}
-      <QuestionFigure question={question} />
-      {answer ? <p className="mt-3 whitespace-pre-line font-medium text-[var(--ink)]">{question.prompt}</p> : null}
+      {question.figureUrl ? (
+        <div className="mt-3">
+          <QuestionFigure question={question} />
+        </div>
+      ) : null}
+      {answer ? <p className="mt-3 whitespace-pre-line font-medium text-[var(--ink)]"><MathText>{question.prompt}</MathText></p> : null}
       <QuestionSource id={question.id} />
       {answer ? (
         <>

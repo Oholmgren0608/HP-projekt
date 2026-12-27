@@ -62,8 +62,8 @@ Confirmed differentiators against hpguiden, HP-appen and similar:
   "HP Topp" in IBM Plex Sans SemiBold. Files and rules in `docs/logga/`.
 - Voice: calm and matter-of-fact ("lugn och saklig", confirmed 2026-11-06). Direct, no guilt or hype, e.g. "Veckan har
   krympt så att dagarna inte blir för tunga".
-- Look: "Fjäll" on every page (2026-12-26, `DESIGN.md`, AGENTS.md §7): a drawn mountain with day and night on the start page, snowy
-  hills at the bottom of the others, and a clearly cartoonish mountain goat as companion (Oscar, 2026-12-25). Green and red mean
+- Look: "Fjäll" on every page (2026-12-26, `DESIGN.md`, AGENTS.md §7): a drawn mountain with day and night on the start page, the
+  same sky behind the title of the other pages where a visit starts (Marcus, 2026-12-27), snowy hills at the bottom, and a clearly cartoonish mountain goat as companion (Oscar, 2026-12-25). Green and red mean
   right and wrong answers only.
 
 ## Evidence on Hand

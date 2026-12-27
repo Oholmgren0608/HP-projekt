@@ -18,8 +18,9 @@ import {
 import { loadQuestions } from "@/lib/content/questions-provider";
 import { kindBadge, type ChoiceQuestion } from "@/lib/practice";
 import { QuizOptions } from "@/components/quiz/quiz-options";
-import { QuestionFigure } from "@/components/question-figure";
-import { QuestionSource } from "@/components/question-source";
+import { QuestionView } from "@/components/question-view";
+import { Explanation } from "@/components/answer-feedback";
+import { excerpt } from "@/lib/review";
 import { useAuth } from "@/lib/supabase/auth-context";
 import { LoginPanel } from "@/components/auth/login-panel";
 import {
@@ -37,7 +38,6 @@ import {
 } from "@/lib/forum";
 import { formatRelativeTime } from "@/lib/format";
 import { cn } from "@/lib/utils";
-import { QuestionPassage } from "@/components/question-passage";
 
 const MAX_INDENT = 3;
 
@@ -122,7 +122,8 @@ export function ForumThreadScreen({ questionId }: { questionId: string }) {
 
   const info = forumKindInfo(thread?.kind ?? question?.kind ?? "");
   const tree = useMemo(() => buildTree(posts), [posts]);
-  const titel = thread?.title ?? question?.prompt ?? questionId;
+  // Rubriken sparas förkortad, så när frågan finns visas den i sin helhet under rubriken.
+  const titel = question ? `Diskussion om en ${kindBadge(question.kind)}-fråga` : (thread?.title ?? questionId);
   // Samma gräns som i listan: frågan ensam är obesvarad, med svar är den inte det.
   const antalInlägg = posts.filter((p) => !p.is_deleted).length;
   const ärTrådstartare = Boolean(user && thread && user.id === thread.created_by);
@@ -142,7 +143,7 @@ export function ForumThreadScreen({ questionId }: { questionId: string }) {
       : await postQuestion({
           questionId,
           kind: question?.kind ?? "okand",
-          title: question?.prompt?.slice(0, 200) ?? questionId,
+          title: question ? excerpt(question).slice(0, 200) : questionId,
           body: text,
         });
     setBusy(false);
@@ -224,29 +225,20 @@ export function ForumThreadScreen({ questionId }: { questionId: string }) {
           {titel}
         </h1>
 
-        <QuestionPassage
-          passage={question?.passage}
-          className="mt-3"
-          textClassName="rounded-lg border border-[var(--line)] bg-[var(--paper)] px-4 py-3 text-sm leading-relaxed text-[var(--ink-soft)]"
-        />
-
         {question ? (
           <>
-            <QuestionSource id={question.id} />
-            <QuestionFigure question={question} position={1} />
-            <div className="mt-4">
-              <QuizOptions
-                questionId={question.id}
-                options={question.options}
-                selected={null}
-                correctIndex={question.correctIndex}
-              />
-            </div>
-            <div className="mt-4 rounded-lg border border-[var(--line)] bg-[var(--mist)] p-4">
-              <p className="text-xs font-medium text-[var(--ink-muted)]">
-                Förklaring
-              </p>
-              <p className="mt-1 text-sm leading-relaxed text-[var(--ink-soft)]">{question.explain}</p>
+            <div className="mt-5">
+              <QuestionView question={question}>
+                <QuizOptions
+                  questionId={question.id}
+                  options={question.options}
+                  selected={null}
+                  correctIndex={question.correctIndex}
+                />
+                <div className="pt-2">
+                  <Explanation question={question} chosen={null} />
+                </div>
+              </QuestionView>
             </div>
             <p className="mt-3 text-sm">
               <Link

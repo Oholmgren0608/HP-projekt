@@ -1,6 +1,7 @@
 "use client";
 
 import { useRef, useState } from "react";
+import { PageTop } from "@/components/fjall/page-top";
 import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
 import {
@@ -140,15 +141,10 @@ export function FeedbackForm() {
 
   return (
     <div className="mx-auto max-w-2xl space-y-6 sm:space-y-8">
-      <header>
-        <h1 className="text-3xl font-semibold text-[var(--ink)] sm:text-4xl">
-          Berätta vad du tycker
-        </h1>
-        <p className="mt-3 text-[var(--ink-muted)]">
-          Idéer och förbättringar i den ena kanalen, fel och buggar i den andra. Det
+      <PageTop title="Berätta vad du tycker">
+        Idéer och förbättringar i den ena kanalen, fel och buggar i den andra. Det
           tar under en minut att skicka.
-        </p>
-      </header>
+      </PageTop>
 
       <div className="grid gap-3 sm:grid-cols-2">
         {KINDS.map((k) => {

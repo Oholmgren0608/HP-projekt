@@ -1,6 +1,6 @@
 # Dela upp förklaringar
 
-Appen visar en förklaring i delar: lösning, uträkningar, slutsats och varför varje fel alternativ är fel. Uppdelningen är
+Appen och webbplatsen visar en förklaring i delar: lösning, uträkningar, slutsats och varför varje fel alternativ är fel. Uppdelningen är
 markeringar i den befintliga texten. **Inga ord skrivs om.** Koden som läser markeringarna är `src/lib/explanation.ts`.
 
 1. Två AI:er delar upp samma frågor var för sig enligt reglerna nedan och skriver `A.json` och `B.json`.
@@ -8,7 +8,7 @@ markeringar i den befintliga texten. **Inga ord skrivs om.** Koden som läser ma
 3. En människa avgör resten i `avgjorda.json` (samma format), som skickas med som tredje fil.
 4. `npm test` i `apps/mobile` kontrollerar alla sparade förklaringar mot frågebanken.
 
-Ändras en fråga eller dess förklaring stämmer inte fingeravtrycket längre. Då visar appen hela texten tills den har delats upp igen.
+Ändras en fråga eller dess förklaring stämmer inte fingeravtrycket längre. Då visas hela texten tills den har delats upp igen.
 
 ## Regler för uppdelningen
 

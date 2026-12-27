@@ -1,5 +1,6 @@
 "use client";
 
+import { PageTop } from "@/components/fjall/page-top";
 import { Disclosure } from "@/components/disclosure";
 import { ScoreBar } from "@/components/plan-badges";
 import { useScores } from "@/components/scores-context";
@@ -24,14 +25,9 @@ export function ResultsView() {
 
   return (
     <div className="space-y-10">
-      <div>
-        <h1 className="text-3xl font-semibold text-[var(--ink)] sm:text-4xl">
-          {plan ? "Poäng och prognos" : "Mata in dina HP-resultat"}
-        </h1>
-        <p className="mt-3 max-w-2xl text-[var(--ink-muted)]">
+      <PageTop title={plan ? "Poäng och prognos" : "Mata in dina HP-resultat"}>
           Fyll i norm och råpoäng per delprov. När du sparar räknas prioriteringarna per delprov om.
-        </p>
-      </div>
+        </PageTop>
 
       <StudyTimeNotice />
 

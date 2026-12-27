@@ -138,8 +138,9 @@ components:
 ## Overview
 
 A drawn mountain with day and night. The user is on the way up, and the start page shows the trail. The other pages share its
-colours, fonts, cards and buttons, and stand on the same snowy hills, but leave the big picture to the start page so that the
-question or the text has the stage. Copy stays calm and matter-of-fact.
+colours, fonts, cards and buttons, and stand on the same snowy hills. The pages where a visit starts (Öva, Prov, Poäng, Tips, …)
+also have the sky and the mountain behind their title (Marcus, 2026-12-27). Questions, tests, long texts, threads and Sherpan's chat
+have no scenery, so that the question or the text has the stage. Copy stays calm and matter-of-fact.
 
 - One accent colour, blue, for direction: the primary action, links, active navigation, focus.
 - Green and red exist only to say right or wrong (exceptions below).
@@ -175,7 +176,8 @@ the red outline on buttons that delete, reject or report (`.fjall-btn-danger`). 
 
 h1–h3 get Fredoka by themselves; don't set a font on them. Sentence case, no uppercase labels above headings.
 
-- **Page title:** `text-3xl font-semibold sm:text-4xl`, one per page. Only the start page's hero is larger.
+- **Page title:** `PageTop` on a page where a visit starts, otherwise `text-3xl font-semibold sm:text-4xl`; one per page. Only the start
+  page's hero is larger.
 - **Section:** 20–24px. **Card title:** 16–18px. **UI text:** 14px. **Reading:** 17px with 28px lines, about 68 characters wide.
 - `tabular-nums` for timers, scores and stats; decimal comma in Swedish numbers.
 
@@ -183,6 +185,8 @@ h1–h3 get Fredoka by themselves; don't set a font on them. Sentence case, no u
 
 - 240px sidebar from `md`; below that a 56px top bar and a bottom tab bar. Both are solid and respect the safe area.
 - Content is at most 1080px wide, 16px side padding on mobile and 32px from `sm`. Practice and reading narrow to about 720px.
+- **Sky** (`PageTop` in `src/components/fjall/page-top.tsx`): the title and one or two sentences on a sky that fades into the paper.
+  It lies behind the content and the first card overlaps it. The view renders it, so it is gone while a session runs.
 - The hills (`Valley`) lie at the bottom of the page behind the content, with the footer below. Sherpan's chat has neither.
 - With the sidebar open, a 768px window leaves about 460px of content: give card grids their extra columns from `lg` or `xl`.
 
@@ -195,7 +199,19 @@ h1–h3 get Fredoka by themselves; don't set a font on them. Sentence case, no u
 - **Input:** `.fjall-input`, the same height and radius as a button.
 - **Chip and filter:** `rounded-lg`; the selected one has the tint and a blue line.
 - **Answer option:** a full-width row, `rounded-lg`, with the letter in a circle. Selected: tint and blue. After answering: the right
-  row green, a wrong choice red. The only place where green and red appear at full strength.
+  row green, a wrong choice red, with "Rätt svar" and "Ditt svar" in words. The only place where green and red appear at full strength.
+  Always `QuizOptions`.
+- **Question:** `QuestionView` orders the parts per delprov. KVA has its two quantities in boxes side by side, NOG its two statements in
+  rows with "Tillräcklig information …" right above the options, DTK the question above the figure, LÄS and ELF the text beside the
+  question from `xl`. UHR's words and the source line are always unchanged.
+- **Answer:** `AnswerFeedback` says right or wrong, writes out both answers and then explains in reading size on the plain card. The colour
+  stays in the heading. For NOG the answer key decides "Räcker" and "Räcker inte", never the wording of the explanation.
+- **Review list:** `QuestionReviewList`, one closed row per question, starting with the mistakes.
+- **Maths:** `MathText` draws `(15 + x)/2` and `√(5/9)` as a fraction and a root. The stored text stays as it is, also for screen readers.
+- **Figure:** `FigureZoom` enlarges UHR's figures on the page.
+- **Trail:** `/ova` shows the delprov as two trails with four stops each. A delprov in focus says "Fokus".
+- **Result:** `ResultScene` ends a session at the summit with the goat. It cheers from half right and otherwise stands calmly; it never
+  hangs its head over a result.
 - **Menu and dialog:** the only things with a soft shadow (`shadow-pop`).
 - **Icons:** lucide-react, muted at rest.
 
@@ -207,5 +223,5 @@ A 160ms fade between views and the button's press. All motion stops under `prefe
 
 - Don't write a new button, card or input by hand; use the shared classes.
 - Don't use a colour that is not a token, or a new tone without both a light and a dark value.
-- Don't put the start page's hero, gradients or the goat on study pages; they compete with the question.
+- Don't put the sky, a landscape or the goat next to a question; they compete with it. The goat in Dagens repetition is the exception.
 - Don't use emoji, glows, frosted glass or pill-shaped buttons.

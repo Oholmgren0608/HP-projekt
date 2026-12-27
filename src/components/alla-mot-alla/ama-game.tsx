@@ -20,10 +20,10 @@ import {
 } from "@/lib/alla-mot-alla/api";
 import { distributionPercent, formatPoints, kindsText, placement, topWithMe } from "@/lib/alla-mot-alla/format";
 import { errorMessage } from "@/components/duel/duel-utils";
-import { QuestionFigure } from "@/components/question-figure";
-import { ExplainFigure } from "@/lib/content/explain-figures";
-import { QuestionSource } from "@/components/question-source";
-import { QuestionPassage } from "@/components/question-passage";
+import { QuestionReviewList } from "@/components/question-review";
+import { QuestionView } from "@/components/question-view";
+import { QuizOptions } from "@/components/quiz/quiz-options";
+import { poolReview } from "@/lib/pool-review";
 import { cn } from "@/lib/utils";
 import { KindPicker } from "./kind-picker";
 import { Avatar } from "@/components/avatar";
@@ -34,8 +34,6 @@ type AvatarMap = Record<string, string>;
 const AvatarsContext = createContext<AvatarMap>({});
 
 const badge = (kind: string) => kindBadge(kind as Parameters<typeof kindBadge>[0]);
-const letter = (i: number | null | undefined) =>
-  i === null || i === undefined || i < 0 ? "–" : String.fromCharCode(65 + i);
 
 const H1 = "text-3xl font-semibold text-[var(--ink)] sm:text-4xl";
 const CARD = "kort p-5 sm:p-6";
@@ -317,63 +315,26 @@ export function AmaGame({ gameId }: { gameId: string }) {
           </div>
         </div>
 
-        <QuestionPassage
-          passage={q.passage}
-          className="mt-4"
-          textClassName="rounded-lg border border-[var(--line)] bg-[var(--paper)] p-5 text-[15px] leading-relaxed text-[var(--ink-soft)]"
-        />
-        <QuestionFigure question={{ figureUrl: q.figure_url }} position={q.index + 1} />
-        <p className="mt-4 text-lg font-medium text-[var(--ink)]">{q.prompt}</p>
-        <QuestionSource id={q.id} />
-
-        <div className="mt-4 space-y-2.5 sm:space-y-3" role="radiogroup" aria-label="Svarsalternativ">
-          {q.options.map((opt, i) => {
-            const mine = state.my_answer?.chosen === i;
-            const active = reveal ? mine : answered ? mine : selected === i;
-            const isRight = reveal !== null && reveal.correct_index === i;
-            const isWrongChoice = reveal !== null && mine && !isRight;
-            return (
-              <button
-                key={`${q.id}-${i}`}
-                type="button"
-                role="radio"
-                aria-checked={active}
-                disabled={answered || reveal !== null || g.phase !== "question"}
-                onClick={() => setSelected(i)}
-                className={cn(
-                  "relative flex w-full items-start gap-3 overflow-hidden rounded-lg border px-3 py-3 text-left transition sm:px-4",
-                  isRight
-                    ? "border-[var(--success-ink)]/40 bg-card"
-                    : isWrongChoice
-                      ? "border-[var(--destructive)]/30 bg-card"
-                      : active
-                        ? "border-[var(--brand)] bg-[var(--accent-soft)]"
-                        : "border-[var(--line-strong)] bg-[var(--paper)] enabled:hover:border-[var(--ink-soft)]",
-                )}
-              >
-                <span
-                  className={cn(
-                    "mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full border text-xs font-medium",
-                    isRight
-                      ? "border-[var(--success-ink)] bg-[var(--success-ink)] text-primary-foreground"
-                      : isWrongChoice
-                        ? "border-[var(--destructive)] bg-[var(--destructive)] text-primary-foreground"
-                        : active
-                          ? "border-[var(--brand)] bg-[var(--brand)] text-primary-foreground"
-                          : "border-[var(--line)] bg-card text-[var(--ink-muted)]",
-                  )}
-                >
-                  {letter(i)}
-                </span>
-                <span className="flex-1 text-[var(--ink)]">{opt}</span>
-                {percents ? (
-                  <span className="shrink-0 text-sm tabular-nums text-[var(--ink-muted)]">
-                    {reveal!.distribution[i]} st · {percents[i]} %
-                  </span>
-                ) : null}
-              </button>
-            );
-          })}
+        <div className="mt-5">
+          <QuestionView key={q.id} question={{ ...q, figureUrl: q.figure_url }} position={q.index + 1}>
+            <QuizOptions
+              questionId={q.id}
+              options={q.options}
+              selected={state.my_answer ? state.my_answer.chosen : reveal ? null : selected}
+              onSelect={setSelected}
+              disabled={answered || g.phase !== "question"}
+              correctIndex={reveal?.correct_index}
+              trailing={
+                percents
+                  ? (i) => (
+                      <span className="mt-0.5 shrink-0 text-sm tabular-nums text-[var(--ink-muted)]">
+                        {reveal!.distribution[i]} st · {percents[i]} %
+                      </span>
+                    )
+                  : undefined
+              }
+            />
+          </QuestionView>
         </div>
 
         {g.phase === "question" ? (
@@ -610,29 +571,12 @@ function Finished({ state, busy, onAgain }: { state: AmaState; busy: boolean; on
 
       {final && final.review.length > 0 ? (
         <section className={CARD}>
-          <h2 className="font-[family-name:var(--font-display)] font-semibold text-xl text-[var(--ink)]">Genomgång</h2>
-          <ol className="mt-4 divide-y divide-[var(--line)]">
-            {final.review.map((item) => (
-              <li key={item.index} className="py-4 first:pt-0 last:pb-0">
-                <p className="text-xs text-[var(--ink-muted)]">
-                  Fråga {item.index + 1} · {badge(item.question.kind)} · {formatPoints(item.my_points)} poäng
-                </p>
-                <QuestionPassage passage={item.question.passage} className="mt-2" textClassName="rounded-lg border border-[var(--line)] bg-[var(--paper)] p-4 text-sm leading-relaxed text-[var(--ink-soft)]" />
-                <QuestionFigure question={{ figureUrl: item.question.figure_url }} position={item.index + 1} />
-                <p className="mt-1 font-medium text-[var(--ink)]">{item.question.prompt}</p>
-                <QuestionSource id={item.question.id} className="mt-1" />
-                <p className="mt-2 text-sm text-[var(--ink-soft)]">
-                  Rätt svar:{" "}
-                  <span className="font-medium text-[var(--success-ink)]">
-                    {letter(item.correct_index)} {item.question.options[item.correct_index]}
-                  </span>
-                  {" · "}Du: <span className="font-medium tabular-nums">{letter(item.my_chosen)}</span>
-                </p>
-                <p className="mt-2 text-sm leading-relaxed text-[var(--ink-muted)]">{item.explain}</p>
-                <ExplainFigure questionId={item.question.id} />
-              </li>
-            ))}
-          </ol>
+          <h2 className="mb-4 text-xl font-semibold text-[var(--ink)]">Genomgång</h2>
+          <QuestionReviewList
+            {...poolReview(final.review)}
+            actions={false}
+            note={(i) => `${formatPoints(final.review[i].my_points)} poäng`}
+          />
         </section>
       ) : null}
     </div>

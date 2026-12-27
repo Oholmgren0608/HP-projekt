@@ -1,8 +1,10 @@
 import { describe, expect, it } from "vitest";
+import bank from "@/lib/content/fallback-bank.json";
 import {
   calcLines,
   explanationParts,
   groupExplanation,
+  paragraphs,
   questionFingerprint,
   solutionSections,
   splitProblem,
@@ -106,4 +108,47 @@ it("en uppräkning av uträkningar får en rad var", () => {
     "vård och omsorg 8,4 − 5,6 = 2,8",
     "och Region D 8 − 5 = 3 enheter, totalt 7,4",
   ]);
+});
+
+describe("förklaringar utan indelning", () => {
+  type Question = Parameters<typeof explanationParts>[0] & { id: string; kind: string };
+  const questions = bank.questions as Question[];
+
+  it("delar långa texter i stycken utan att ändra ett ord", () => {
+    const changed = questions.filter((question) => paragraphs(question.explain).join(" ") !== question.explain);
+    expect(changed.map((question) => question.id)).toEqual([]);
+    const longest = Math.max(...questions.filter((x) => x.kind === "xyz").flatMap((x) => paragraphs(x.explain).map((p) => p.length)));
+    expect(longest).toBeLessThan(500);
+  });
+
+  it("NOG: facit avgör vad som räcker, och förklaringen säger samma sak", () => {
+    const nog = questions.filter((question) => question.kind === "nog");
+    const disagree: string[] = [];
+    let compared = 0;
+    for (const question of nog) {
+      const sections = solutionSections("nog", explanationParts(question, undefined), question.correctIndex);
+      expect(sections.map((s) => s.title)).toEqual(expect.arrayContaining(["Påstående (1)", "Påstående (2)"]));
+      for (const s of sections) {
+        const text = s.parts[0].text;
+        const says = /\. (Inte (?:heller )?t|T)illräckligt\.$/.exec(text);
+        if (!says || !s.title || s.enough === null) continue;
+        compared++;
+        if ((says[1] === "T") !== s.enough) disagree.push(question.id);
+      }
+    }
+    expect(compared).toBeGreaterThan(400);
+    expect(disagree).toEqual([]);
+  });
+
+  it("läser inte ”Tillsammans” i förutsättningen som prövningen av båda", () => {
+    const parts = ["Tillsammans planterar A och B 40 träd.", "(1) A planterar 10.", "(2) B planterar 30.", "Vart och ett räcker."].map(
+      (text) => ({ role: "text", text, options: [] }) as const,
+    );
+    expect(solutionSections("nog", parts as never, 3).map((s) => [s.title, s.enough])).toEqual([
+      [null, null],
+      ["Påstående (1)", true],
+      ["Påstående (2)", true],
+      [null, null],
+    ]);
+  });
 });

@@ -1,5 +1,6 @@
 "use client";
 
+import { PageTop } from "@/components/fjall/page-top";
 import { ProfilePictureEditor } from "@/components/profile-picture-editor";
 import { useEffect, useState, type FormEvent } from "react";
 import Link from "next/link";
@@ -337,13 +338,10 @@ export function ProfileScreen() {
   if (!user) {
     return (
       <div className="mx-auto max-w-xl space-y-6 text-center">
-        <h1 className="text-3xl font-semibold text-[var(--ink)] sm:text-4xl">
-          Din profil
-        </h1>
-        <p className="text-[var(--ink-muted)]">
+        <PageTop center title="Din profil">
           Logga in för att se din profil, din träningsstatistik och dina
           duellresultat.
-        </p>
+        </PageTop>
         <LoginPanel />
         <HelpAndFeedbackCard />
         <LocalDataCard signedIn={false} />
@@ -395,11 +393,7 @@ export function ProfileScreen() {
 
   return (
     <div className="space-y-8 sm:space-y-10">
-      <div>
-        <h1 className="text-3xl font-semibold text-[var(--ink)] sm:text-4xl">
-          Din profil
-        </h1>
-      </div>
+      <PageTop title="Din profil" />
 
       {/* 1. Kontouppgifter */}
       <section className="kort p-5 sm:p-6">

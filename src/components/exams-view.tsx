@@ -1,5 +1,6 @@
 "use client";
 
+import { PageTop } from "@/components/fjall/page-top";
 import { useState } from "react";
 import { OfficialExamsBrowser } from "@/components/official-exams-browser";
 import { ProvpassSession, type ExamPhase } from "@/components/provpass-session";
@@ -19,14 +20,9 @@ export function ExamsView() {
   return (
     <div className="space-y-8 sm:space-y-10">
       {active === null ? (
-        <div>
-          <h1 className="text-3xl font-semibold text-[var(--ink)] sm:text-4xl">
-            Prov
-          </h1>
-          <p className="mt-3 max-w-2xl text-[var(--ink-muted)]">
-            Träna i provets tempo med frågor från gamla högskoleprov och appens egna, eller läs gamla provhäften från UHR.
-          </p>
-        </div>
+        <PageTop title="Prov">
+          Träna i provets tempo med frågor från gamla högskoleprov och appens egna, eller läs gamla provhäften från UHR.
+        </PageTop>
       ) : null}
 
       <div className={cn("grid gap-4", active === null && "md:grid-cols-2")}>

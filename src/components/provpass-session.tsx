@@ -1,6 +1,7 @@
 "use client";
 
 import { useMemo, useRef, useState } from "react";
+import { ResultScene } from "@/components/fjall/result-scene";
 import { useQuestions } from "@/lib/content/use-questions";
 import { useHydrated } from "@/lib/use-hydrated";
 import {
@@ -254,33 +255,18 @@ export function ProvpassSession({
   }
 
   const kinds = [...new Set(questions.map((q) => q.kind))];
-  const percent = score.total ? Math.round((score.correct / score.total) * 100) : 0;
   const estimated = score.total ? estimateNormFromPercent((score.correct / score.total) * 100) : 0;
   const blockPart = settings.block === "verbal" ? "verbal del" : "kvantitativ del";
 
   return (
     <section className="kort p-5 sm:p-6">
-      <p className="text-[13px] text-[var(--ink-muted)]">
-        Helt provpass, {BLOCK_LABELS[settings.block].toLowerCase()}: resultat
-      </p>
-      <dl className="mt-3 grid gap-3 sm:grid-cols-2">
-        <div className="rounded-lg border border-[var(--line)] px-4 py-3">
-          <dt className="text-[13px] text-[var(--ink-muted)]">Rätt svar</dt>
-          <dd className="mt-1 text-[28px] font-medium leading-tight tabular-nums text-[var(--ink)]">
-            {score.correct}/{score.total}
-            <span className="ml-2 text-base text-[var(--ink-muted)]">({percent} %)</span>
-          </dd>
-        </div>
-        <div className="rounded-lg border border-[var(--line)] px-4 py-3">
-          <dt className="text-[13px] text-[var(--ink-muted)]">
-            Uppskattad normerad poäng, {blockPart}
-          </dt>
-          <dd className="mt-1 text-[28px] font-medium leading-tight tabular-nums text-[var(--ink)]">
-            {formatNorm(estimated)}
-            <span className="ml-2 text-base text-[var(--ink-muted)]">av 2,0</span>
-          </dd>
-        </div>
-      </dl>
+      <ResultScene
+        label={`Helt provpass, ${BLOCK_LABELS[settings.block].toLowerCase()}`}
+        correct={score.correct}
+        total={score.total}
+      >
+        Uppskattad normerad poäng, {blockPart}: {formatNorm(estimated)} av 2,0
+      </ResultScene>
       <p className="mt-3 max-w-2xl text-sm leading-relaxed text-[var(--ink-muted)]">
         Uppskattningen bygger på andelen rätt och är inte UHR:s normeringstabell, som ändras
         från prov till prov. På provdagen räknas {blockPart} på två pass. Resultatet är sparat i

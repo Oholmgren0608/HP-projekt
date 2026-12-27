@@ -1,5 +1,7 @@
 "use client";
 
+import { FigureZoom } from "@/components/figure-zoom";
+
 /**
  * Renderar `question.figureUrl` som en bild när den finns (DTK-diagram,
  * formler m.m.). Vanlig <img> i stället för next/image: figure_url är en
@@ -9,7 +11,7 @@
  *
  * Figurerna ur UHR:s prov (`/uhr/…`, utklippta ur provhäftet) visas i full
  * bredd – en DTK-sida har små tal som inte går att läsa i en liten ruta – och
- * kan öppnas i full storlek för att zooma på mobilen.
+ * kan förstoras på sidan (`FigureZoom`).
  */
 export function QuestionFigure({
   question,
@@ -26,9 +28,8 @@ export function QuestionFigure({
 
   if (question.figureUrl.startsWith("/uhr/")) {
     return (
-      <figure className="my-3">
-        {/* Ett tryck på bilden öppnar den i full storlek, där den går att zooma på mobilen. */}
-        <a href={question.figureUrl} target="_blank" rel="noopener" aria-label={`${alt}, öppna i full storlek`}>
+      <figure>
+        <FigureZoom src={question.figureUrl} alt={alt}>
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src={question.figureUrl}
@@ -36,17 +37,7 @@ export function QuestionFigure({
             loading="lazy"
             className="h-auto w-auto max-w-full rounded-lg border border-[var(--line)] bg-white dark:brightness-[0.92]"
           />
-        </a>
-        <figcaption className="mt-1 text-xs">
-          <a
-            href={question.figureUrl}
-            target="_blank"
-            rel="noopener"
-            className="text-[var(--brand)] underline-offset-2 hover:underline"
-          >
-            Öppna figuren i full storlek
-          </a>
-        </figcaption>
+        </FigureZoom>
       </figure>
     );
   }
@@ -57,7 +48,7 @@ export function QuestionFigure({
       src={question.figureUrl}
       alt={alt}
       loading="lazy"
-      className="my-3 max-h-96 w-auto max-w-full rounded-lg border border-[var(--line)] bg-card object-contain"
+      className="max-h-96 w-auto max-w-full rounded-lg border border-[var(--line)] bg-card object-contain"
     />
   );
 }

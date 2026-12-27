@@ -11,11 +11,10 @@ import {
   reviewSrsCard,
   type SrsCard,
 } from "@/lib/error-srs";
-import { QuestionFigure } from "@/components/question-figure";
-import { QuestionPassage } from "@/components/question-passage";
-import { ExplainFigure } from "@/lib/content/explain-figures";
 import { findQuestionById } from "@/lib/practice";
-import { QuestionSource } from "@/components/question-source";
+import { AnswerFeedback, Explanation } from "@/components/answer-feedback";
+import { QuestionView } from "@/components/question-view";
+import { QuizOptions } from "@/components/quiz/quiz-options";
 import { Goat } from "@/components/fjall/goat";
 
 export function DailySrsReview() {
@@ -74,8 +73,18 @@ export function DailySrsReview() {
   const card = cards[0];
   const options = card.options ?? [];
   const hasOptions = options.length > 0;
-  const chosenText = selected !== null ? options[selected] : null;
-  const pickedCorrect = chosenText !== null && chosenText === card.back;
+  const question = {
+    id: card.id,
+    kind: card.kind,
+    prompt: card.front,
+    passage: card.passage,
+    options,
+    correctIndex: options.indexOf(card.back),
+    explain: card.explain,
+    // Bilden hämtas ur banken, så att även kort som skapades innan bilden fanns får den.
+    figureUrl: findQuestionById(card.id)?.figureUrl,
+  };
+  const pickedCorrect = selected !== null && selected === question.correctIndex;
 
   function grade(remembered: boolean) {
     recordEvent({ type: "srs_review", count: 1 });
@@ -118,121 +127,43 @@ export function DailySrsReview() {
             : "Visa svaret, sedan om du kommer ihåg eller behöver se kortet igen i morgon."}
         </p>
 
-        <QuestionPassage
-          passage={card.passage}
-          className="mt-5"
-          textClassName="rounded-lg border border-[var(--line)] bg-[var(--paper)] p-5 text-[15px] leading-relaxed text-[var(--ink-soft)]"
-        />
-
-        {/* Bilden hämtas ur banken, så att även kort som skapades innan bilden fanns får den. */}
-        <QuestionFigure question={{ figureUrl: findQuestionById(card.id)?.figureUrl }} />
-
-        <p className={`text-lg font-medium text-[var(--ink)] ${card.passage ? "mt-4" : "mt-5"}`}>
-          {card.front}
-        </p>
-        <QuestionSource id={card.id} />
-
-        {hasOptions ? (
-          <div className="mt-4 space-y-2.5 sm:space-y-3" role="radiogroup" aria-label="Svarsalternativ">
-            {options.map((opt, i) => {
-              const isCorrect = opt === card.back;
-              const isChosen = selected === i;
-              const showResult = revealed;
-              const showCorrect = showResult && isCorrect;
-              const showWrong = showResult && isChosen && !isCorrect;
-
-              return (
-                <button
-                  key={`${card.id}-${i}`}
-                  type="button"
-                  role="radio"
-                  aria-checked={isChosen}
-                  disabled={revealed}
-                  onClick={() => pickOption(i)}
-                  className={`flex w-full items-start gap-3 rounded-lg border px-3 py-3 text-left transition disabled:opacity-100 sm:px-4 ${
-                    showCorrect
-                      ? "border-[var(--success-ink)]/40 bg-[var(--success-soft)]"
-                      : showWrong
-                        ? "border-[var(--destructive)]/30 bg-[var(--coral-soft)]"
-                        : revealed
-                          ? "cursor-default border-[var(--line-strong)] bg-[var(--paper)]"
-                          : "border-[var(--line-strong)] bg-[var(--paper)] hover:border-[var(--ink-soft)]"
-                  }`}
-                >
-                  <span
-                    className={`mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full border text-xs font-medium ${
-                      showCorrect
-                        ? "border-[var(--success-ink)] bg-[var(--success-ink)] text-primary-foreground"
-                        : showWrong
-                          ? "border-[var(--destructive)] bg-[var(--destructive)] text-primary-foreground"
-                          : "border-[var(--line)] bg-card text-[var(--ink-muted)]"
-                    }`}
-                  >
-                    {String.fromCharCode(65 + i)}
-                  </span>
-                  <span className="flex-1 text-[var(--ink)]">{opt}</span>
-                  {showCorrect ? (
-                    <span className="mt-0.5 text-xs font-medium text-[var(--success-ink)]">
-                      Rätt
-                    </span>
-                  ) : null}
-                  {showWrong ? (
-                    <span className="mt-0.5 text-xs font-medium text-[var(--destructive)]">
-                      Fel
-                    </span>
-                  ) : null}
-                </button>
-              );
-            })}
-          </div>
-        ) : null}
-
-        {revealed ? (
-          <div className="mt-4 space-y-3">
-            {hasOptions && selected !== null ? (
-              <p className="text-sm font-medium text-[var(--ink)]">
-                {pickedCorrect ? "Rätt — du valde rätt alternativ." : "Fel — du valde fel alternativ."}
-              </p>
+        <div className="mt-5">
+          <QuestionView key={card.id} question={question}>
+            {hasOptions ? (
+              <QuizOptions
+                questionId={card.id}
+                options={options}
+                selected={selected}
+                onSelect={pickOption}
+                correctIndex={revealed ? question.correctIndex : undefined}
+              />
             ) : null}
-            <p className="rounded-lg border border-[var(--success-ink)]/30 bg-[var(--success-soft)] px-4 py-3 text-[var(--ink)]">
-              <span className="block text-xs font-medium text-[var(--ink-muted)]">
-                Rätt svar
-              </span>
-              {card.back}
-            </p>
-            <div className="text-sm leading-relaxed text-[var(--ink-soft)]">
-              <span className="block text-xs font-medium text-[var(--ink-muted)]">
-                Förklaring
-              </span>
-              <p className="mt-1 whitespace-pre-wrap">{card.explain}</p>
-              <ExplainFigure questionId={card.id} />
-            </div>
-            <div className="flex flex-wrap gap-3">
-              <button
-                type="button"
-                onClick={() => grade(false)}
-                className="fjall-btn"
-              >
-                Glömt — igen i morgon
+            {revealed ? (
+              <>
+                {hasOptions ? (
+                  <AnswerFeedback question={question} chosen={selected} revealOnly scrollIntoView />
+                ) : (
+                  <>
+                    <p className="font-semibold text-[var(--ink)]">Svar: {card.back}</p>
+                    <Explanation question={question} chosen={null} />
+                  </>
+                )}
+                <div className="flex flex-wrap gap-3 pt-2">
+                  <button type="button" onClick={() => grade(false)} className="fjall-btn">
+                    Glömt — igen i morgon
+                  </button>
+                  <button type="button" onClick={() => grade(true)} className="fjall-btn fjall-btn-primary">
+                    Kommer ihåg
+                  </button>
+                </div>
+              </>
+            ) : (
+              <button type="button" onClick={() => setRevealed(true)} className="fjall-btn">
+                Visa svar
               </button>
-              <button
-                type="button"
-                onClick={() => grade(true)}
-                className="fjall-btn fjall-btn-primary"
-              >
-                Kommer ihåg
-              </button>
-            </div>
-          </div>
-        ) : (
-          <button
-            type="button"
-            onClick={() => setRevealed(true)}
-            className="fjall-btn fjall-btn-primary mt-5"
-          >
-            Visa svar
-          </button>
-        )}
+            )}
+          </QuestionView>
+        </div>
       </div>
     </div>
   );

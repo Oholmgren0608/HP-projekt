@@ -9,16 +9,16 @@ import { useQuestions } from "@/lib/content/use-questions";
 import { QuestionReviewList } from "@/components/question-review";
 import { formatClock } from "@/lib/practice-timer";
 import { formatCountdown } from "@/lib/countdown";
-import { ExplainFigure } from "@/lib/content/explain-figures";
 import { useQuizCountdown } from "@/lib/use-quiz-countdown";
 import { recordQuizOutcome } from "@/lib/quiz-outcome";
 import { useQuiz } from "@/lib/use-quiz";
+import { primaryLabel, sessionSeconds } from "@/lib/practice-flow";
 import { useHoldReload } from "@/lib/sync/use-hold-reload";
 import { QuizOptions } from "@/components/quiz/quiz-options";
 import { QuizProgress } from "@/components/quiz/quiz-progress";
-import { QuestionFigure } from "@/components/question-figure";
-import { QuestionSource } from "@/components/question-source";
-import { QuestionPassage } from "@/components/question-passage";
+import { ResultScene } from "@/components/fjall/result-scene";
+import { QuestionView } from "@/components/question-view";
+import { AnswerFeedback } from "@/components/answer-feedback";
 
 type Props = {
   subtest: PracticeKind;
@@ -44,7 +44,9 @@ export function FreePracticeSession({
   const [deadline] = useState(() =>
     timeLimitSeconds && timeLimitSeconds > 0 ? Date.now() + timeLimitSeconds * 1000 : null,
   );
+  const [finishedAt, setFinishedAt] = useState<number | null>(null);
   const [timedOut, setTimedOut] = useState(false);
+  const topRef = useRef<HTMLDivElement>(null);
 
   const seed = `free:${subtest}:${sessionStartTime}`;
   const { ready: questionsReady } = useQuestions();
@@ -59,6 +61,7 @@ export function FreePracticeSession({
   function logQuizOnce(locked: Record<string, number>) {
     if (loggedRef.current) return;
     loggedRef.current = true;
+    setFinishedAt(Date.now());
     recordQuizOutcome({
       source: "free",
       questions,
@@ -73,7 +76,11 @@ export function FreePracticeSession({
     });
   }
 
-  const quiz = useQuiz({ questions, onFinish: logQuizOnce });
+  const quiz = useQuiz({
+    questions,
+    onFinish: logQuizOnce,
+    keepUnsubmitted: reveal !== "immediate",
+  });
 
   const {
     index,
@@ -102,13 +109,6 @@ export function FreePracticeSession({
 
   /** Registrerat svar på aktuell fråga (visas bara när rättningen sker direkt). */
   const committed = reveal === "immediate" && current ? answers[current.id] : undefined;
-  const isLast = index >= total - 1;
-  const primaryLabel = isLast
-    ? "Visa resultat"
-    : reveal === "immediate" && committed === undefined
-      ? "Svara"
-      : "Nästa fråga";
-
   // En fråga rapporteras högst en gång per pass: annars dubbelräknas XP,
   // statistik och dagliga uppdrag när man går tillbaka och skickar samma svar igen.
   const reportedRef = useRef<Set<string>>(new Set());
@@ -121,7 +121,13 @@ export function FreePracticeSession({
     // Direkt rättning: registrera svaret och stanna kvar på frågan så att
     // rätt/fel hinner visas innan man går vidare.
     if (reveal === "immediate") commitAnswer();
-    else submitAnswer();
+    else leave(submitAnswer);
+  }
+
+  /** Nästa fråga börjar överst, även när rättningen gjorde sidan lång. */
+  function leave(move: () => void) {
+    move();
+    if ((topRef.current?.getBoundingClientRect().top ?? 0) < 0) topRef.current?.scrollIntoView({ block: "start" });
   }
 
   const score = useMemo(
@@ -129,7 +135,7 @@ export function FreePracticeSession({
     [finalAnswers, questions],
   );
 
-  const elapsedSeconds = Math.floor((now - sessionStartTime) / 1000);
+  const elapsedSeconds = sessionSeconds(sessionStartTime, now, finishedAt);
 
   // Klockan för "Tid:"-märket; när en tidsgräns finns sköter nedräkningen ticken.
   useEffect(() => {
@@ -143,7 +149,7 @@ export function FreePracticeSession({
   }
 
   return (
-    <div className="kort p-5 sm:p-6">
+    <div ref={topRef} className="kort scroll-mt-20 p-5 sm:p-6 md:scroll-mt-4">
       <div className="flex flex-wrap items-start justify-between gap-3 border-b border-[var(--line)] pb-4">
         <div>
           <p className="text-xs font-medium text-[var(--brand)]">
@@ -206,92 +212,47 @@ export function FreePracticeSession({
 
           <QuizProgress current={answeredCount} total={total} />
 
-          <QuestionPassage
-            passage={current.passage}
-            textClassName="rounded-lg border border-[var(--line)] bg-[var(--paper)] p-5 text-[15px] leading-relaxed text-[var(--ink-soft)]"
-          />
-
-          <QuestionFigure question={current} position={index + 1} />
-
-          <p className="text-lg font-medium text-[var(--ink)]">{current.prompt}</p>
-          <QuestionSource id={current.id} />
-
-          {committed !== undefined ? (
+          <QuestionView key={current.id} question={current} position={index + 1}>
             <QuizOptions
               questionId={current.id}
               options={current.options}
-              selected={committed}
-              correctIndex={current.correctIndex}
-            />
-          ) : (
-            <QuizOptions
-              questionId={current.id}
-              options={current.options}
-              selected={selected}
+              selected={committed ?? selected}
               onSelect={setSelected}
+              correctIndex={committed === undefined ? undefined : current.correctIndex}
             />
-          )}
-
-          {committed !== undefined ? (
-            <div
-              className={`rounded-lg border px-4 py-3 ${
-                committed === current.correctIndex
-                  ? "border-[var(--success-ink)]/40 bg-[var(--success-soft)]"
-                  : "border-[var(--destructive)]/30 bg-[var(--coral-soft)]"
-              }`}
-            >
-              <p className="text-sm font-medium text-[var(--ink)]">
-                {committed === current.correctIndex
-                  ? "Rätt svar!"
-                  : `Fel — rätt svar är ${String.fromCharCode(65 + current.correctIndex)}.`}
-              </p>
-              <p className="mt-1 whitespace-pre-wrap text-sm leading-relaxed text-[var(--ink-soft)]">
-                {current.explain}
-              </p>
-              <ExplainFigure questionId={current.id} />
+            {committed !== undefined ? <AnswerFeedback question={current} chosen={committed} scrollIntoView /> : null}
+            <div className="flex flex-wrap gap-3 pt-2">
+              <button
+                type="button"
+                disabled={committed === undefined && selected === null}
+                onClick={committed !== undefined ? () => leave(submitAnswer) : handleSubmit}
+                className="fjall-btn fjall-btn-primary"
+              >
+                {primaryLabel({ isLast: index >= total - 1, immediate: reveal === "immediate", graded: committed !== undefined })}
+              </button>
+              <button
+                type="button"
+                onClick={() => leave(goPrevious)}
+                disabled={index === 0}
+                className="fjall-btn"
+              >
+                Föregående
+              </button>
             </div>
-          ) : null}
-
-          <div className="flex flex-wrap gap-3 pt-2">
-            <button
-              type="button"
-              disabled={committed === undefined && selected === null}
-              onClick={committed !== undefined ? submitAnswer : handleSubmit}
-              className="fjall-btn fjall-btn-primary"
-            >
-              {primaryLabel}
-            </button>
-            <button
-              type="button"
-              onClick={goPrevious}
-              disabled={index === 0}
-              className="fjall-btn"
-            >
-              Föregående
-            </button>
-          </div>
+          </QuestionView>
         </div>
       ) : null}
 
       {phase === "review" ? (
         <div className="mt-5 space-y-5">
-          <div className="rounded-lg bg-[var(--mist)] p-5">
-            <p className="text-sm text-[var(--ink-muted)]">Resultat</p>
-            <p className="font-[family-name:var(--font-display)] font-semibold text-4xl text-[var(--ink)]">
-              {score.correct}/{score.total}
-              <span className="ml-2 text-xl text-[var(--ink-muted)]">
-                ({score.total ? Math.round((score.correct / score.total) * 100) : 0} %)
-              </span>
+          <ResultScene label="Resultat" correct={score.correct} total={score.total}>
+            {kindBadge(subtest)} · Tid: {formatClock(elapsedSeconds)}
+          </ResultScene>
+          {timedOut ? (
+            <p className="text-sm text-[var(--ink)]">
+              Tiden tog slut — besvarade frågor rättades och obesvarade räknades som fel.
             </p>
-            <p className="mt-1 text-sm text-[var(--ink-muted)]">
-              Tid: {formatClock(elapsedSeconds)} · {kindBadge(subtest)}
-            </p>
-            {timedOut ? (
-              <p className="mt-2 text-sm text-[var(--ink)]">
-                Tiden tog slut — besvarade frågor rättades och obesvarade räknades som fel.
-              </p>
-            ) : null}
-          </div>
+          ) : null}
 
           <QuestionReviewList questions={questions} answers={finalAnswers ?? {}} />
 

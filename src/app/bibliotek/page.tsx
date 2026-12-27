@@ -1,3 +1,4 @@
+import { PageTop } from "@/components/fjall/page-top";
 import type { Metadata } from "next";
 import { Disclosure } from "@/components/disclosure";
 import { ReadingLibrary } from "@/components/reading-library";
@@ -12,14 +13,9 @@ export const metadata: Metadata = {
 export default function ReadingLibraryPage() {
   return (
     <div className="space-y-8 sm:space-y-10">
-      <div>
-        <h1 className="text-3xl font-semibold text-[var(--ink)] sm:text-4xl">
-          Läsbibliotek
-        </h1>
-        <p className="mt-3 max-w-2xl text-[var(--ink-muted)]">
+      <PageTop title="Läsbibliotek">
           Egna sakprosatexter för HP-träning — inte kopior av tidnings- eller UHR-texter.
-        </p>
-      </div>
+        </PageTop>
 
       <ReadingLibrary />
 

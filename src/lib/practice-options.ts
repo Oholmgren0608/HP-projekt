@@ -68,7 +68,7 @@ export const PRACTICE_OPTIONS: SubTestInfo[] = [
     id: "kva",
     label: shortFor("kva"),
     title: nameFor("kva"),
-    description: "A, B eller lika stora?",
+    description: "Är kvantitet I eller II störst, eller är de lika?",
     isReading: false,
   },
   {
@@ -82,7 +82,7 @@ export const PRACTICE_OPTIONS: SubTestInfo[] = [
     id: "dtk",
     label: shortFor("dtk"),
     title: nameFor("dtk"),
-    description: "Diagram, tabeller och kartor.",
+    description: "Läs av, jämför och räkna på värden.",
     isReading: false,
   },
 ];

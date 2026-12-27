@@ -1,5 +1,6 @@
 "use client";
 
+import { PageTop } from "@/components/fjall/page-top";
 import { useEffect, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import { useAuth } from "@/lib/supabase/auth-context";
@@ -52,13 +53,10 @@ export function AmaHub({ initialCode }: { initialCode: string }) {
   if (!user) {
     return (
       <div className="mx-auto max-w-xl space-y-6 text-center">
-        <h1 className="text-3xl font-semibold text-[var(--ink)] sm:text-4xl">
-          Alla mot alla
-        </h1>
-        <p className="text-[var(--ink-muted)]">
+        <PageTop center title="Alla mot alla">
           Tävla med HP-frågor mot vänner eller andra spelare, alla på samma fråga samtidigt. Logga in
           för att spela.
-        </p>
+        </PageTop>
         <LoginPanel />
       </div>
     );
@@ -66,15 +64,10 @@ export function AmaHub({ initialCode }: { initialCode: string }) {
 
   return (
     <div className="space-y-8 sm:space-y-10">
-      <div>
-        <h1 className="text-3xl font-semibold text-[var(--ink)] sm:text-4xl">
-          Alla mot alla
-        </h1>
-        <p className="mt-2 max-w-2xl text-[var(--ink-muted)]">
+      <PageTop title="Alla mot alla">
           Alla får samma fråga samtidigt. Rätt svar ger 600 poäng och upp till 400 till för snabbhet.
           Tio frågor ur ORD, XYZ, KVA och NOG.
-        </p>
-      </div>
+        </PageTop>
 
       {error ? (
         <p className="rounded-lg border border-[var(--destructive)]/30 bg-[var(--coral-soft)] px-4 py-3 text-sm text-[var(--destructive)]" role="alert">

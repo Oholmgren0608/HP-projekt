@@ -1,0 +1,272 @@
+[
+  {
+    "id": "ovn-elf-010",
+    "options": [
+      "To suggest that Augustine was puzzled by silent reading in company, and not necessarily by silent reading as such",
+      "To suggest that Ambrose read silently out of consideration for the visitors who were waiting for him",
+      "To indicate that the visitors, like Augustine, regarded silent reading as something strange",
+      "To explain how Augustine came to be in a position to watch the bishop reading"
+    ],
+    "reason": "Rätt svar har fått förbehållet 'not necessarily'; texten säger att Augustinus gissningar gäller varför man läser tyst i sällskap, inte om det var möjligt."
+  },
+  {
+    "id": "ovn-elf-028",
+    "options": [
+      "Largely disappointed, since the strong opening makes the weak ending harder to forgive",
+      "Highly appreciative of most of it, despite serious reservations about the final third and the ending",
+      "Enthusiastic, apart from the slow opening chapters, which may test some readers' patience",
+      "Impressed by the author's restraint, though doubtful that she can keep it up in future books"
+    ],
+    "reason": "Rätt svar nämner nu både sista tredjedelen och slutet; recensionens två sista stycken kritiserar dem var för sig."
+  },
+  {
+    "id": "ovn-elf-029",
+    "options": [
+      "It shows that she has begun to learn which verbs are exceptions.",
+      "It shows that she is learning more from other children than from adults.",
+      "It shows that she has started to correct the mistakes she made at two.",
+      "It shows that she has found a regularity and is extending it to other verbs by herself."
+    ],
+    "reason": "Rätt svar säger nu vad regeln förs över på; texten säger att barnet använder mönstret även på verb som inte följer det."
+  },
+  {
+    "id": "ovn-elf-042",
+    "options": [
+      "To concede that some introduced species, though far from all, do the damage that the hostile language implies.",
+      "To suggest that island wildlife is more at risk from introduced species than wildlife elsewhere.",
+      "To point out that military activity has been an important cause of species introductions.",
+      "To illustrate what typically happens when a species is introduced to a new area."
+    ],
+    "reason": "Rätt svar har fått inskottet 'though far from all'; stycke 3 kallar sådana fall 'unrepresentative'."
+  },
+  {
+    "id": "ovn-elf-046",
+    "options": [
+      "It shows how unfairly the press treated a pioneer of science.",
+      "It presents him as a flawed but sympathetic man rather than as a heroic victim.",
+      "It explains why his forecasts were better than his critics thought.",
+      "It shows that his stubbornness was the key to his later success."
+    ],
+    "reason": "Rätt svar har fått 'but sympathetic'; stycke 2 säger att FitzRoy blir desto mer sympatisk av sina brister."
+  },
+  {
+    "id": "ovn-elf-056",
+    "options": [
+      "It confirms that the reconstructions rely largely on guesswork.",
+      "It is felt more strongly by scholars than by ordinary visitors.",
+      "It shows that ancient taste in colour differed sharply from ours.",
+      "It may owe more to an old ideal of beauty than to the copies themselves."
+    ],
+    "reason": "Rätt svar säger nu 'ideal of beauty'; stycke 1 talar om ett skönhetsideal och stycke 2 knyter obehaget till det."
+  },
+  {
+    "id": "ovn-elf-062",
+    "options": [
+      "Statistics on away matches had not been collected systematically.",
+      "Researchers disagreed about how the advantage should be measured.",
+      "The possible causes nearly always occurred together, so none could be studied alone.",
+      "The advantage differed too much between sports to have a single cause."
+    ],
+    "reason": "Rätt svar har fått följden utskriven; stycke 1 säger att faktorerna inte gick att skilja åt eftersom de nästan alltid förekom tillsammans."
+  },
+  {
+    "id": "ovn-elf-070",
+    "options": [
+      "Counting only those present at the moment of peak attendance.",
+      "Estimating the density from a sample of sections of the crowd.",
+      "Treating the most crowded part of the area as typical of the crowd as a whole.",
+      "Measuring the area of the crowd from photographs taken from the air."
+    ],
+    "reason": "Rätt svar säger nu 'the crowd as a whole'; stycke 2 säger att tätheten varierar stort inom en och samma folkmassa."
+  },
+  {
+    "id": "ovn-elf-079",
+    "options": [
+      "By accepting their claim but saying that it is weaker than the one really at stake.",
+      "By showing that early choices did not in fact constrain later keyboards.",
+      "By arguing that the cost of retraining typists has been overstated.",
+      "By claiming that they have misunderstood what path dependence means."
+    ],
+    "reason": "Rätt svar säger nu att påståendet är svagare än det som står på spel; stycke 5 ställer 'the modest claim' mot 'the stronger claim'."
+  },
+  {
+    "id": "ovn-elf-084",
+    "options": [
+      "It produces forests that store carbon more quickly than planted ones do.",
+      "It may be overlooked partly because there is little to show for it in the early years.",
+      "It is only possible on land that was covered by forest until recently.",
+      "It costs less than planting, but its results are much harder to rely on."
+    ],
+    "reason": "Rätt svar säger nu 'in the early years'; stycke 4 säger att det de första åren bara finns buskar att visa upp."
+  },
+  {
+    "id": "ovn-elf-086",
+    "options": [
+      "To show how easily researchers are tempted to report their data dishonestly.",
+      "To suggest that studies of food supplements are especially unreliable.",
+      "To argue that most of the findings published in science are probably false.",
+      "To show how a false impression can arise even when all the researchers act honestly."
+    ],
+    "reason": "Rätt svar handlar nu om forskarnas ärlighet; stycke 2 säger att problemet inte kräver att någon fuskar."
+  },
+  {
+    "id": "ovn-elf-094",
+    "options": [
+      "Laboratory mice suffer needlessly because the rooms they live in are kept too cold.",
+      "Results from studies on mice cannot be relied on to apply to human beings.",
+      "A routine detail of laboratory life may have been quietly affecting some research results.",
+      "Animal houses should be heated to a temperature that suits mice rather than staff."
+    ],
+    "reason": "Rätt svar har begränsats till 'some research results'; texten säger att 'some findings' kan bero på temperaturen."
+  },
+  {
+    "id": "ovn-elf-097",
+    "options": [
+      "To give farmers a harvest to fall back on if pests destroy the protected crop.",
+      "To reduce the chance that surviving resistant insects will produce resistant offspring.",
+      "To lure the pests away from the protected crop so that it suffers less damage.",
+      "To make it possible to spot resistant insects before they spread through a region."
+    ],
+    "reason": "Rätt svar har fått 'surviving'; texten talar om de få resistenta individer som överlever på den skyddade grödan."
+  },
+  {
+    "id": "ovn-elf-099",
+    "options": [
+      "A single country could try it on its own, without the consent of the rest of the world.",
+      "Every country would find it far more attractive than cutting its own emissions.",
+      "Countries would no longer be willing to share the costs of acting on climate.",
+      "It suggests that the risks of the method have been badly underestimated."
+    ],
+    "reason": "Rätt svar har fått tillägget 'on its own'; stycke 2 säger att ett enda land kunde försöka ensamt."
+  },
+  {
+    "id": "ovn-elf-104",
+    "options": [
+      "Tidying up the code later usually costs less than people expect.",
+      "Programs built quickly are easier for managers to understand.",
+      "Getting a product out early can matter more to a business than being thorough.",
+      "Shortcuts are usually removed the next time the program is changed."
+    ],
+    "reason": "Rätt svar säger nu vad som ska bli klart tidigt; stycke 1 har exemplet med företaget som släpper en grov produkt i tid."
+  },
+  {
+    "id": "ovn-elf-117",
+    "options": [
+      "It shows that international agreements work better than action by single companies.",
+      "It proves that climate change can be dealt with quickly once substitutes are found.",
+      "It is misleading, because the damage to the ozone layer has proved to be permanent.",
+      "Its lessons apply only in part, since the ozone problem was in several ways easier to solve."
+    ],
+    "reason": "Rätt svar säger nu på vilket sätt problemen skiljer sig; texten nämner få tillverkare, få produkter och billiga ersättningar."
+  },
+  {
+    "id": "ovn-elf-122",
+    "options": [
+      "They gave widows and poor families too small a share of the land.",
+      "Villagers often disagreed among themselves about who really held which field.",
+      "They left a family exposed to ruin after one bad harvest on its plot.",
+      "They could not be recorded in a way that allowed totals or comparisons between districts."
+    ],
+    "reason": "Rätt svar har fått 'between districts'; stycke 2 säger att sedvänjorna inte kunde jämföras från ett distrikt till ett annat."
+  },
+  {
+    "id": "ovn-elf-126",
+    "options": [
+      "Concerts have become more popular as people have grown richer.",
+      "The music they perform has become more demanding over time.",
+      "Otherwise too few people would choose music when other jobs paid better.",
+      "Concert halls and instruments have become more expensive."
+    ],
+    "reason": "Rätt svar har fått med orsaken; stycke 2 säger att de som kunde ha blivit musiker annars skulle ta bättre betalda arbeten."
+  },
+  {
+    "id": "ovn-elf-144",
+    "options": [
+      "It blames the respondents for the error rather than the pollsters' own methods.",
+      "It is supported by most investigations into polling failures.",
+      "It points to an error that is easier to correct than other kinds of error.",
+      "It explains why supporters of small parties are hard to reach."
+    ],
+    "reason": "Rätt svar säger nu vem som får skulden; stycke 1 säger att förklaringen lägger felet hos de svarande och friar metoderna."
+  },
+  {
+    "id": "ovn-elf-149",
+    "options": [
+      "The figure is heavily lowered by the many children who died in their first few years.",
+      "Records from that time tend to understate the age at which people died.",
+      "People who reached old age were too few to affect the average.",
+      "The figure is based mainly on records of the poorest groups in society."
+    ],
+    "reason": "Rätt svar anger nu när barnen dog; texten säger att en stor del dog före fem års ålder."
+  },
+  {
+    "id": "ovn-elf-154",
+    "options": [
+      "Governments often design censuses so as to reduce the size of unpopular groups.",
+      "The way a census sorts people can help to shape the groups that it seems merely to count.",
+      "Census categories should be revised often so that they keep up with society.",
+      "Groups that are left off a census form tend to disappear within a few decades."
+    ],
+    "reason": "Rätt svar har fått 'help to'; texten beskriver hur kategorierna bidrar till att människor beskriver och organiserar sig efter dem."
+  },
+  {
+    "id": "ovn-elf-155",
+    "options": [
+      "Export earnings strengthen the currency so much that other industries decline.",
+      "Oil revenue allows rulers to raise taxes without fear of protest from citizens.",
+      "Governments spend their oil money on the army instead of on farming and industry.",
+      "Rulers who are not financed by taxes have less reason to explain themselves to citizens."
+    ],
+    "reason": "Rätt svar säger nu 'explain themselves'; texten säger att skattebetalare frågar hur pengarna används och att oljestater kan strunta i det."
+  },
+  {
+    "id": "ovn-elf-160",
+    "options": [
+      "Some people who were able to write chose to make a mark instead of signing.",
+      "Registers were kept more carefully in some places than they were in others.",
+      "Many people who never learnt to write their names may still have been able to read.",
+      "People could learn to sign their names without being able to read at all."
+    ],
+    "reason": "Rätt svar har fått 'their names'; texten säger att den som satte ett märke i stället för namnteckning ändå kan ha kunnat läsa."
+  },
+  {
+    "id": "ovn-elf-186",
+    "options": [
+      "Whether the person looks at the photographs again after the visit is over",
+      "How many photographs the person takes during a single visit",
+      "Whether the object photographed is famous or little known",
+      "Whether the camera serves as an aid to looking closely or as a substitute for looking"
+    ],
+    "reason": "Rätt svar har fått 'closely' och ett utskrivet 'looking'; stycke 2 skiljer mellan foton för att se närmare och foton för att sluta titta."
+  },
+  {
+    "id": "ovn-elf-188",
+    "options": [
+      "It vanished completely once the experiment was repeated with proper care.",
+      "It appeared with classical music of every kind but not with other sounds.",
+      "It came from a passing change in mood and alertness, not from anything special about Mozart.",
+      "It turned out to be stronger in infants than in the university students first studied."
+    ],
+    "reason": "Rätt svar har fått 'and alertness'; stycke 2 säger att det avgörande var lyssnarens humör och vakenhet."
+  },
+  {
+    "id": "ovn-elf-191",
+    "options": [
+      "Doctors were wrong to treat the homesickness of soldiers as a disease.",
+      "A feeling long dismissed as an illness or a weakness may in fact help to keep people balanced.",
+      "People who often think about the past are more optimistic than other people.",
+      "Nostalgia is mainly felt by people who live far from the place where they grew up."
+    ],
+    "reason": "Rätt svar nämner nu även sjukdom; stycke 1 säger att läkare behandlade nostalgi som en sjukdom i två sekler."
+  },
+  {
+    "id": "ovn-elf-197",
+    "options": [
+      "Givers think of the moment of opening, while receivers think of the use the gift gets later.",
+      "Givers tend to spend more money on gifts that the receiver has not asked for.",
+      "Receivers often feel awkward about being given exactly the things they asked for.",
+      "Receivers value being surprised more highly than most givers tend to expect."
+    ],
+    "reason": "Rätt svar är omformulerat och något fylligare; svaret i texten säger att mottagaren tänker på om saken används under månaderna som följer."
+  }
+]

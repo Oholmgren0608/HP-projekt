@@ -1,5 +1,6 @@
 "use client";
 
+import { PageTop } from "@/components/fjall/page-top";
 import { useEffect } from "react";
 import { useSearchParams } from "next/navigation";
 import { Disclosure } from "@/components/disclosure";
@@ -19,14 +20,9 @@ export function TipsView() {
 
   return (
     <div className="space-y-10">
-      <div>
-        <h1 className="text-3xl font-semibold text-[var(--ink)] sm:text-4xl">
-          Tips per delprov
-        </h1>
-        <p className="mt-3 max-w-2xl text-[var(--ink-muted)]">
+      <PageTop title="Tips per delprov">
           Vad varje del testar, vanliga fel och konkreta råd.
-        </p>
-      </div>
+        </PageTop>
 
       <nav className="flex flex-wrap gap-2" aria-label="Hoppa till delprov">
         {SECTION_TIPS.map((tip) => (

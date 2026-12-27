@@ -4,9 +4,7 @@ import { useEffect, useRef, useState, type ReactNode } from "react";
 import { kindBadge, type ChoiceQuestion } from "@/lib/practice";
 import type { useQuiz } from "@/lib/use-quiz";
 import { QuizOptions } from "@/components/quiz/quiz-options";
-import { QuestionFigure } from "@/components/question-figure";
-import { QuestionSource } from "@/components/question-source";
-import { QuestionPassage } from "@/components/question-passage";
+import { QuestionView } from "@/components/question-view";
 import { cn } from "@/lib/utils";
 
 type Quiz = ReturnType<typeof useQuiz>;
@@ -151,98 +149,87 @@ export function ExamQuiz({
         ) : null}
       </div>
 
-      <QuestionPassage
-        passage={current.passage}
-        className="mt-5"
-        textClassName="rounded-lg border border-[var(--line)] bg-[var(--paper)] p-5 text-[15px] leading-relaxed text-[var(--ink-soft)]"
-      />
-
-      <QuestionFigure question={current} position={quiz.index + 1} />
-
-      <p className="mt-5 text-lg font-medium text-[var(--ink)]">{current.prompt}</p>
-      <QuestionSource id={current.id} />
-
-      <div className="mt-4">
-        <QuizOptions
-          questionId={current.id}
-          options={current.options}
-          selected={quiz.selected}
-          onSelect={(i) => {
-            setConfirming(false);
-            quiz.setSelected(i);
-          }}
-        />
-      </div>
-
-      {confirming ? (
-        <div
-          role="alert"
-          className="mt-5 rounded-lg bg-[var(--mist)] px-4 py-3"
-        >
-          <p className="text-sm font-medium text-[var(--ink)]">
-            {unanswered === 1
-              ? "1 fråga är obesvarad."
-              : `${unanswered} frågor är obesvarade.`}{" "}
-            Obesvarade frågor räknas som fel.
-          </p>
-          <div className="mt-3 flex flex-wrap gap-2">
+      <div className="mt-5">
+        <QuestionView key={current.id} question={current} position={quiz.index + 1}>
+          <QuizOptions
+            questionId={current.id}
+            options={current.options}
+            selected={quiz.selected}
+            onSelect={(i) => {
+              setConfirming(false);
+              quiz.setSelected(i);
+            }}
+          />
+          {confirming ? (
+            <div
+              role="alert"
+              className="rounded-lg bg-[var(--mist)] px-4 py-3"
+            >
+              <p className="text-sm font-medium text-[var(--ink)]">
+                {unanswered === 1
+                  ? "1 fråga är obesvarad."
+                  : `${unanswered} frågor är obesvarade.`}{" "}
+                Obesvarade frågor räknas som fel.
+              </p>
+              <div className="mt-3 flex flex-wrap gap-2">
+                <button
+                  type="button"
+                  onClick={handIn}
+                  className="fjall-btn fjall-btn-primary fjall-btn-sm"
+                >
+                  Lämna in ändå
+                </button>
+                <button
+                  type="button"
+                  onClick={() => {
+                    setConfirming(false);
+                    const first = questions.findIndex((q, i) => !isAnswered(q, i));
+                    if (first >= 0) goTo(first);
+                  }}
+                  className="fjall-btn fjall-btn-sm"
+                >
+                  Gå till första obesvarade
+                </button>
+              </div>
+            </div>
+          ) : null}
+          <div className="flex flex-wrap items-center gap-2 pt-1 sm:gap-3">
             <button
               type="button"
-              onClick={handIn}
-              className="fjall-btn fjall-btn-primary fjall-btn-sm"
+              onClick={() => goTo(quiz.index - 1)}
+              disabled={quiz.index === 0}
+              className={NAV_BUTTON}
             >
-              Lämna in ändå
+              Föregående
             </button>
-            <button
-              type="button"
-              onClick={() => {
-                setConfirming(false);
-                const first = questions.findIndex((q, i) => !isAnswered(q, i));
-                if (first >= 0) goTo(first);
-              }}
-              className="fjall-btn fjall-btn-sm"
-            >
-              Gå till första obesvarade
-            </button>
+            {isLast ? (
+              <button
+                type="button"
+                onClick={handIn}
+                className={cn(NAV_BUTTON, !confirming && "fjall-btn-primary")}
+              >
+                Lämna in
+              </button>
+            ) : (
+              <button
+                type="button"
+                onClick={() => goTo(quiz.index + 1)}
+                className={cn(NAV_BUTTON, !confirming && "fjall-btn-primary")}
+              >
+                {quiz.selected === null ? "Hoppa över" : "Nästa"}
+              </button>
+            )}
+            {!isLast ? (
+              <button
+                type="button"
+                onClick={handIn}
+                className="ml-auto text-sm font-medium text-[var(--ink-muted)] underline-offset-4 hover:text-[var(--ink)] hover:underline"
+              >
+                Lämna in
+              </button>
+            ) : null}
           </div>
-        </div>
-      ) : null}
-
-      <div className="mt-5 flex flex-wrap items-center gap-2 sm:gap-3">
-        <button
-          type="button"
-          onClick={() => goTo(quiz.index - 1)}
-          disabled={quiz.index === 0}
-          className={NAV_BUTTON}
-        >
-          Föregående
-        </button>
-        {isLast ? (
-          <button
-            type="button"
-            onClick={handIn}
-            className={cn(NAV_BUTTON, !confirming && "fjall-btn-primary")}
-          >
-            Lämna in
-          </button>
-        ) : (
-          <button
-            type="button"
-            onClick={() => goTo(quiz.index + 1)}
-            className={cn(NAV_BUTTON, !confirming && "fjall-btn-primary")}
-          >
-            {quiz.selected === null ? "Hoppa över" : "Nästa"}
-          </button>
-        )}
-        {!isLast ? (
-          <button
-            type="button"
-            onClick={handIn}
-            className="ml-auto text-sm font-medium text-[var(--ink-muted)] underline-offset-4 hover:text-[var(--ink)] hover:underline"
-          >
-            Lämna in
-          </button>
-        ) : null}
+        </QuestionView>
       </div>
     </section>
   );
