@@ -107,9 +107,12 @@ If a task seems to need one of these, stop and ask.
   the model only sends values, `src/lib/larare/drawings.ts` checks them (measures must match the coordinates, otherwise the model
   gets the reason back) and `drawing-card.tsx` draws them. Never render SVG, HTML or code from the model; formulas go through the
   parser in `expression.ts`, never `eval`.
-  Its page is a full-height chat laid out like LearnHarness (Oscar, 2026-12-25; our own code and HP Topp's colours, nothing copied):
-  lesson list on the left, plan on the right, and the open question answered in the chat box (`question-dock.tsx`). `AppShell` drops the
-  footer and hills there when logged in, and opened lessons stay mounted so a running answer survives switching.
+  A lesson shows **one step at a time** (Marcus, 2026-12-27; it replaced the long chat with the question in the chat box): how the last
+  answer went, a short text and one question whole in its own card (`open-question.tsx`), with earlier steps behind a button. What a step
+  is, is decided in `steps.ts`. The student picks an answer and then "Gissar", "Tror det" or "Säker" (`confidence.ts`), which sends it.
+  "Vet inte, hjälp mig" asks for a hint: the tool call gets its result, the question stays on the screen, and the later answer is sent as
+  text that starts with "[Svar på fråga" and is never shown as a bubble. The start page suggests one thing to do (`suggestion.ts`).
+  `AppShell` drops the footer and hills there when logged in, and opened lessons stay mounted so a running answer survives switching.
   The mode Planera makes a studieplan (tool `studieplan`): two weeks of passes from the student's results, saved only when the student
   approves it. The rules (missed passes move forward, when to suggest a review, sync merge) are pure functions in `plan.ts`; storage is in
   `plan-store.ts` (key `hp-lift-larare-plan-v1`, synced). Sherpan never changes a saved plan without the student's yes.
@@ -169,6 +172,11 @@ If a task seems to need one of these, stop and ask.
 - Score forecast / normerad poäng: the conversion is in `src/lib/progress-history.ts`. `estimateNormFromPercent()` turns % correct into a
   rough 0,0–2,0 (not UHR's official normering table) and `prognosisFromExercises()` builds the forecast (a delprov counts from 10 answers);
   rounding and limits are in `clampNorm()` in `src/lib/hp-scores.ts`. Don't change this logic without being asked.
+- "Börja om mätningen" (Marcus, 2026-12-27): a student who has studied elsewhere can restart the forecast and Sherpan's picture, for
+  everything or only kvant or verbal. **Nothing is deleted**, so it can be undone: `restart.ts` stores from when results count, and which
+  mastered questions and error cards are reset (they have no date). Read results through `loadCountedHistory`, `loadCountedKnowledge`,
+  `loadCountedSrs` and `loadMasteredQuestionIds`; the uncounted loaders are only for writing. Entered HP scores, XP, streaks and seen
+  questions are not affected. The start page asks after 30 days without practice.
 - Practice answers are public by design (offline/guest). Anything competitive or paid must never depend on secrets that exist in the public bank, bundle or localStorage.
 - Duel answers are graded only on the server. Duel-pool questions never reach the client with correct_index.
   Competitive questions live in the closed question pool (`questions.pool = 'spel'`, ADR `docs/adr/0001-stangd-fragepool.md`):

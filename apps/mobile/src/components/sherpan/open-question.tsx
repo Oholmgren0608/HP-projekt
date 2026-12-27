@@ -1,4 +1,4 @@
-import { useState, type ReactNode } from "react";
+import { useEffect, useRef, useState, type ReactNode } from "react";
 import { View } from "react-native";
 import { CONFIDENCE } from "@/lib/larare/confidence";
 import type { ToolCall } from "@/lib/larare/conversation";
@@ -18,6 +18,8 @@ type Answering = {
   helped: boolean;
   onAnswer: (answer: CardAnswer) => void;
   onHelp: () => void;
+  /** Säkerheten visas under alternativen och ska synas. */
+  onChosen: () => void;
 };
 
 /** Frågan på skärmen, hel i ett kort: underlag, alternativ och hur säker eleven är. */
@@ -75,7 +77,7 @@ function QuestionCard({ label, note, children }: { label: string; note?: string;
 }
 
 /** Först svaret, sedan hur säker man är. Det andra valet skickar svaret. */
-function Answers({ options, plain, canHelp, helped, onAnswer, onHelp }: Answering & {
+function Answers({ options, plain, canHelp, helped, onAnswer, onHelp, onChosen }: Answering & {
   /** null = fritextfråga. */
   options: string[] | null;
   plain?: string[] | null;
@@ -86,6 +88,16 @@ function Answers({ options, plain, canHelp, helped, onAnswer, onHelp }: Answerin
   const [thinking, setThinking] = useState(false);
   const written = text.trim();
   const ready = options ? selected !== null : written.length > 0;
+
+  const chosen = useRef(onChosen);
+  useEffect(() => {
+    chosen.current = onChosen;
+  }, [onChosen]);
+  useEffect(() => {
+    if (selected === null) return;
+    const frame = requestAnimationFrame(() => chosen.current());
+    return () => cancelAnimationFrame(frame);
+  }, [selected]);
 
   function submit(sakerhet: number) {
     onAnswer({

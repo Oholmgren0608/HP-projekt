@@ -32,6 +32,10 @@ _Avoid_: Poängformulär
 En bild som Sherpan visar i en lektion: geometrisk figur, koordinatsystem, tallinje, delar (bråk, procent, förhållanden) eller tabell och diagram. Sherpan skickar värden, appen kontrollerar att de går ihop och ritar bilden.
 _Undvik_: AI-genererad bild, illustration
 
+**Omstart** (UI: "Börja om mätningen"):
+Eleven räknar om från noll efter att ha pluggat på annat håll. Resultat från före omstarten räknas inte i prognosen eller hos Sherpan, men finns kvar, så omstarten går att ångra.
+_Undvik_: radera resultat, nollställa kontot
+
 **Sherpan**:
 Appens AI-lärare (hette "AI-läraren" till 2026-12-25; koden och adressen säger fortfarande `larare`), en lärare byggd på Claude Haiku 5.5 på `/larare`. I en lektion kartlägger den först vad eleven kan, gör sedan en plan och undervisar ett steg i taget med en gissa-först-fråga före och en kontrollfråga efter varje steg. I en övning ger den uppgifter ur frågebanken med ledtrådar i steg, och den ser frågornas figurer. Kräver konto och har ett dagligt tak. I läget Planera föreslår den en studieplan. (Den gamla veckoplanen och nivåtestet togs bort 2026-12-19.)
 _Avoid_: Chattbot, AI-assistent, "en sherpa" om en person

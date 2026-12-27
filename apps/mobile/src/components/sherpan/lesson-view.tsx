@@ -118,6 +118,7 @@ export function LessonView({ lesson, visible, bankReady, onChange, kvar, onKvar,
               helped={helped}
               onAnswer={(answer) => conversation.answerCard(question.id, answer)}
               onHelp={() => conversation.askHelp(question.id)}
+              onChosen={() => scroll.current?.scrollToEnd({ animated: true })}
             />
           ) : null}
         </View>
@@ -139,7 +140,7 @@ export function LessonView({ lesson, visible, bankReady, onChange, kvar, onKvar,
                 value={draft}
                 onChange={setDraft}
                 onSend={() => (asking ? conversation.askHelp(question.id, draft) : conversation.sendText())}
-                canSend={!busy && draft.trim().length > 0}
+                canSend={!busy && !lastIsUser && draft.trim().length > 0}
                 label={asking ? "Vad undrar du om uppgiften?" : "Skriv till Sherpan"}
                 maxLength={MAX_USER_TEXT_CHARS}
               />

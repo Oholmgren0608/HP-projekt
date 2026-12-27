@@ -234,7 +234,7 @@ export function useLesson({
 
   function sendText(quick?: string) {
     const text = (quick ?? draft).trim();
-    if (!text || busy || waiting) return;
+    if (!text || busy || waiting || lastIsUser) return;
     if (quick === undefined) setDraft("");
     say(lesson, text);
   }

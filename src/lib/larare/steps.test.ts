@@ -60,6 +60,11 @@ describe("hjälp innan eleven svarar", () => {
     expect(helpedQuestion({ ...lesson, messages: [...messages, user("Hur då?"), sherpan(text("Så här"))] })?.id).toBe("q1");
   });
 
+  it("går inte att svara på när ledtråden inte kom fram, så att samtalet inte får två elevmeddelanden i rad", () => {
+    expect(helpedQuestion({ ...lesson, messages: messages.slice(0, 3) })).toBeNull();
+    expect(helpedQuestion({ ...lesson, messages: [...messages, user("Hur då?")] })).toBeNull();
+  });
+
   it("servern godkänner samtalet med ledtråden och svaret", () => {
     const sent = [...messages, user(cardAnswerText("q1", "Elevens svar: 4"))];
     expect(validateLarareRequest({ mode: "lektion", context: "", messages: sent }).ok).toBe(true);

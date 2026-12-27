@@ -18,6 +18,8 @@ export function openQuestions(lesson: Pick<Lesson, "messages" | "pending">): Too
 
 /** Frågan som eleven fick en ledtråd till och ännu inte har svarat på, om Sherpan inte har gått vidare. */
 export function helpedQuestion(lesson: Pick<Lesson, "messages" | "answers" | "hjalp">): ToolCall | null {
+  // Väntar eleven på Sherpan går det inte att skicka ett meddelande till.
+  if (lesson.messages[lesson.messages.length - 1]?.role === "user") return null;
   for (let i = lesson.messages.length - 1; i >= 0; i--) {
     const { role, content } = lesson.messages[i];
     if (role !== "assistant" || typeof content === "string") continue;

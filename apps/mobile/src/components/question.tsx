@@ -63,9 +63,22 @@ export function QuestionBody({ question: { kind, passage, prompt } }: { question
       </>
     );
   }
+  // Bilden har en egen ram, men en text ligger direkt på kortet.
+  if (!passage || dtkFigureFor(passage)) {
+    return (
+      <>
+        <Passage passage={passage} />
+        <Txt variant="question">{prompt}</Txt>
+      </>
+    );
+  }
   return (
     <>
-      <Passage passage={passage} />
+      {passage.split(/\n\s*\n/).map((paragraph, i) => (
+        <Txt key={i} selectable style={{ fontSize: 17, lineHeight: 27 }}>
+          {paragraph}
+        </Txt>
+      ))}
       <Txt variant="question">{prompt}</Txt>
     </>
   );

@@ -204,6 +204,10 @@ h1–h3 get Fredoka by themselves; don't set a font on them. Sentence case, no u
 - **Question:** `QuestionView` orders the parts per delprov. KVA has its two quantities in boxes side by side, NOG its two statements in
   rows with "Tillräcklig information …" right above the options, DTK the question above the figure, LÄS and ELF the text beside the
   question from `xl`. UHR's words and the source line are always unchanged.
+- **NOG in plain words:** in Sherpan's lessons each NOG option has a plain label ("Bara (1) räcker") with the exam's own words always
+  under it (`plainOptions`). The practice pages and tests show the exam's words alone.
+- **Sherpan's lesson:** one step on the screen. Gold segments at the top show the way, the last answer is one closed row, and the question
+  has a card of its own. No solid blue button in the lesson: the choice of how sure you are sends the answer.
 - **Answer:** `AnswerFeedback` says right or wrong, writes out both answers and then explains in reading size on the plain card. The colour
   stays in the heading. For NOG the answer key decides "Räcker" and "Räcker inte", never the wording of the explanation.
 - **Review list:** `QuestionReviewList`, one closed row per question, starting with the mistakes.
