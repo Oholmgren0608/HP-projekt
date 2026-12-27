@@ -38,14 +38,15 @@ If a task seems to need one of these, stop and ask.
 - Next.js 16 (App Router), React 19, TypeScript (strict), Tailwind CSS
 - Supabase: Postgres, Auth, Storage, RLS
 - Hosted on **Cloudflare Workers** (Oscar, 2026-12-19; Vercel is no longer used). The Worker is built with vinext
-  (`vite.config.ts`, `cloudflare.config.ts`, `src/worker.ts`) and deployed with `npm run deploy:vinext`. `next build` is still
+  (`vite.config.ts`, `cloudflare.config.ts`, `src/worker.ts`). **Merging to `main` deploys to production**: Cloudflare Workers Builds
+  builds every push to `main` and reports it as the check "Workers Builds: hp-lift" on the commit. `next build` is still
   run as a check, so both builds must keep working. Secrets (`SUPABASE_SERVICE_ROLE_KEY`, `ANTHROPIC_API_KEY`,
   `REVIEW_ALLOWED_EMAILS`, `CRON_SECRET`) are Worker secrets; plain variables such as `LARARE_DAGLIGT_TAK` are in
   `cloudflare.config.ts`.
   The public address is `https://hp-lift.mangeolennart.workers.dev` (Oscar, 2026-12-19) until a custom domain is chosen; it is
   no longer behind Cloudflare Access, so staff-only access rests on the server checks and RLS (rule 2). The Worker is on the
-  Cloudflare account `58e8028bb8cdf1db81e9b64a57efb25c`: `cf` sees two accounts, so deploy with
-  `CLOUDFLARE_ACCOUNT_ID=58e8028bb8cdf1db81e9b64a57efb25c npm run deploy:vinext`. The build needs `NEXT_PUBLIC_SUPABASE_URL`
+  Cloudflare account `58e8028bb8cdf1db81e9b64a57efb25c`: `cf` sees two accounts, so a manual deploy is
+  `CLOUDFLARE_ACCOUNT_ID=58e8028bb8cdf1db81e9b64a57efb25c npm run deploy:vinext`. A manual build needs `NEXT_PUBLIC_SUPABASE_URL`
   and `NEXT_PUBLIC_SUPABASE_ANON_KEY` in `.env.local` (public values, not committed).
 - Name: **HP Topp** (Oscar, 2026-11-21; it was called HP Lift, a name another app already uses). Keys and ids keep the old
   name on purpose: the localStorage keys `hp-lift-*`, the auth storage key `hp-lift-auth` and the IndexedDB `hp-lift`
