@@ -6,8 +6,9 @@
 
 web
 
-A mobile app is planned as a Capacitor wrapper around the same Next.js app (see `docs/KNOWN_ISSUES.md` and the
-offline investigation). Its design language stays web; offline practice is a core requirement for it.
+An iPhone app is being prototyped in React Native with Expo (`apps/mobile/`, plan in `docs/ios-app/plan.md`). It shares the
+study logic in `src/lib` with the website but has its own screens, in the Fjäll look. Offline practice is a core requirement
+for it.
 
 ## Users
 

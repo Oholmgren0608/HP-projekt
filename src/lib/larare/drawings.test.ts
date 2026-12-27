@@ -1,7 +1,8 @@
 import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import { describe, expect, it } from "vitest";
-import { DrawingCard, placeLengths, placePointLabels, stackLabels } from "@/components/larare/drawing-card";
+import { DrawingCard } from "@/components/larare/drawing-card";
+import { placeLengths, placePointLabels, stackLabels } from "./drawing-layout";
 import { isDrawing, isInteractive, isInvalid, parseToolCall, textMessage } from "./conversation";
 import { angleBetween, DRAWING_TOOL_NAMES, measureOf, niceStep, parseDrawing, type DrawingToolName } from "./drawings";
 import { compileExpression } from "./expression";

@@ -1,6 +1,12 @@
 # HP Topp som iOS-app – plan för första versionen
 
-Status: **förslag, väntar på godkännande** (2026-12-27). Ingen kod är skriven och inget är provat på en iPhone.
+Status: **godkänd av Marcus 2026-12-27. Steg 0–5 är byggda på grenen `ios-app-prototyp`. Steg 6 återstår: inget är
+provat på en iPhone.** Oscar ska säga ja till React Native i stället för Capacitor innan grenen slås ihop med `main`.
+
+Byggt och provat i webbläsarens förhandsvisning: övning med figurer, repetition, provpass som överlever omstart,
+inloggning, kontobyte, synk och Sherpan. Inloggning, synk och Sherpan provades mot en lokal låtsasserver, eftersom
+utvecklingsdatorn saknar databasens riktiga adress. Alla steg ligger i en gren i stället för en PR per steg, på Marcus
+begäran. Så startar du appen: [`apps/mobile/README.md`](../../apps/mobile/README.md).
 
 Första versionen är en **prototyp för en riktig iPhone**, inte en App Store-version. Den ska visa om React Native
 håller för det svåraste i HP Topp innan resten av skärmarna byggs.

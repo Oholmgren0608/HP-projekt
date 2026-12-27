@@ -44,6 +44,7 @@ För lokal utveckling med hot reload: `npm run dev` (samma port).
 - `npm run build` — produktionsbygge
 - `npm run start` — kör byggt resultat
 - `npm run lint` — ESLint
+- iPhone-appen (prototyp) har egna kommandon, se [`apps/mobile/README.md`](apps/mobile/README.md)
 - `npm run fragebank:validate` / `fragebank:kontroll` / `fragebank:upload` /
   `fragebank:export` — arbetsflödet för nya övningsfrågor (se nedan)
 - `npm run fragebank:aldre` / `fragebank:balansera` — andra kontrollen och

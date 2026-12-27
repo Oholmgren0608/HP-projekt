@@ -47,6 +47,8 @@ If a task seems to need one of these, stop and ask.
   Cloudflare account `58e8028bb8cdf1db81e9b64a57efb25c`: `cf` sees two accounts, so deploy with
   `CLOUDFLARE_ACCOUNT_ID=58e8028bb8cdf1db81e9b64a57efb25c npm run deploy:vinext`. The build needs `NEXT_PUBLIC_SUPABASE_URL`
   and `NEXT_PUBLIC_SUPABASE_ANON_KEY` in `.env.local` (public values, not committed).
+- iPhone app (prototype, Marcus, 2026-12-27): React Native 0.88 with **Expo SDK 58** in `apps/mobile/`, with its own
+  `package.json` and lockfile. Plan and pass/fail criteria: `docs/ios-app/plan.md`. How it works: `apps/mobile/README.md`.
 - Name: **HP Topp** (Oscar, 2026-11-21; it was called HP Lift, a name another app already uses). Keys and ids keep the old
   name on purpose: the localStorage keys `hp-lift-*`, the auth storage key `hp-lift-auth` and the IndexedDB `hp-lift`
   (renaming them logs users out and loses guest data), and the Cloudflare Worker `hp-lift` until the domain switch.
@@ -66,6 +68,8 @@ If a task seems to need one of these, stop and ask.
   Workers. Scheduled jobs are Cron Triggers in `cloudflare.config.ts`, run by the `scheduled()` handler in `src/worker.ts`. vinext
   overwrites `.next/types/routes.d.ts` with its own version, which breaks `npx tsc --noEmit`; `build:vinext` runs
   `next typegen` afterwards to restore it, and after `dev:vinext` run `npx next typegen` yourself.
+- iPhone app: run in `apps/mobile/`: `npm ci`, `npm start` (Expo), `npm run web` (preview, port 43125), `npm run typecheck`,
+  `npm run lint`, `npm test`, `npm run bundle:ios`. A change in `src/lib` must pass the checks in both places.
 - Tests: Vitest. `npm test` runs all tests once; `npm run test:watch` watches. Test files are `*.test.ts` next to the code
   they test, and shared helpers live in `src/test/` (an in-memory Supabase and simulated devices for sync tests). Tests run
   in the `node` environment. Type check, lint, `npm test` and `npm run build` are the checks, and your summary must say which
@@ -123,6 +127,12 @@ If a task seems to need one of these, stop and ask.
   - `subtests.ts` — the eight delprov; `study-plan.ts` (shared types) + `score-profile.ts` — per-delprov priorities from the entered scores; `hp-scores.ts` + `progress-history.ts` —
     scores and forecast; `error-srs.ts` — error cards for "Dagens repetition"
   - `studiehjalp/`, `duel/`, `alla-mot-alla/`, `gamification/`, `feedback/` — feature logic; `pool-time.ts` — game-pool delprov and time per question
+- `apps/mobile/` — the iPhone app. `app/` holds the screens (expo-router), `src/components/` its own UI and `src/shims/` the
+  app's versions of the modules that differ from the web (`platform`, `supabase/config`, `content/bank-source`,
+  `content/bank-cache`). `@/` is the shared `src/`, `~/` is the app's own `src/`. Logic belongs in `src/lib` and is shared; only
+  screens and drawing are written twice. A new feature needs a decision on whether the app gets it too.
+  The app shows only our own questions, never UHR's, until UHR has answered in writing about apps (`docs/ios-app/plan.md`).
+  Sherpan asks for consent before the first message there (`src/lib/sherpan-consent.ts`).
 - `supabase/migrations/` — schema and RLS
 - `supabase/manual/` — rollback and verification SQL run by hand, not migrations. `supabase/combined_migrations.sql` is an old copy of
   0001–0009 that is already applied; don't run it.

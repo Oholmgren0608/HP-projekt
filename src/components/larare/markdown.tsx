@@ -1,73 +1,28 @@
 import { Fragment, memo, type ReactNode } from "react";
+import { parseInline, parseMarkdown } from "@/lib/larare/markdown";
 
-/**
- * Minimal markdown för lärarens svar: stycken, punkt- och nummerlistor,
- * rubriker, **fetstil**, *kursiv* och `kod`. Bygger React-element direkt,
- * så ingen HTML från modellen når sidan.
- */
-
+/** Texten tolkas i `lib/larare/markdown.ts` och blir React-element, så ingen HTML från modellen når sidan. */
 function inline(text: string, keyPrefix: string): ReactNode[] {
-  const out: ReactNode[] = [];
-  const re = /(\*\*[^*]+\*\*|\*[^*\s][^*]*\*|`[^`]+`)/g;
-  let last = 0;
-  let m: RegExpExecArray | null;
-  let i = 0;
-  while ((m = re.exec(text)) !== null) {
-    if (m.index > last) out.push(text.slice(last, m.index));
-    const token = m[0];
-    const key = `${keyPrefix}-${i++}`;
-    if (token.startsWith("**")) out.push(<strong key={key}>{token.slice(2, -2)}</strong>);
-    else if (token.startsWith("`")) {
-      out.push(
+  return parseInline(text).map((part, i) => {
+    const key = `${keyPrefix}-${i}`;
+    if (part.kind === "strong") return <strong key={key}>{part.text}</strong>;
+    if (part.kind === "em") return <em key={key}>{part.text}</em>;
+    if (part.kind === "code") {
+      return (
         <code key={key} className="rounded bg-[var(--mist)] px-1 py-0.5 text-[0.95em]">
-          {token.slice(1, -1)}
-        </code>,
+          {part.text}
+        </code>
       );
-    } else out.push(<em key={key}>{token.slice(1, -1)}</em>);
-    last = m.index + token.length;
-  }
-  if (last < text.length) out.push(text.slice(last));
-  return out;
-}
-
-type Block =
-  | { kind: "p"; lines: string[] }
-  | { kind: "ul"; items: string[] }
-  | { kind: "ol"; items: string[] }
-  | { kind: "h"; text: string };
-
-function parse(source: string): Block[] {
-  const blocks: Block[] = [];
-  for (const raw of source.replace(/\r\n/g, "\n").split("\n")) {
-    const line = raw.trimEnd();
-    const last = blocks[blocks.length - 1];
-    const ul = /^\s*[-*•]\s+(.*)$/.exec(line);
-    const ol = /^\s*\d+[.)]\s+(.*)$/.exec(line);
-    const h = /^#{1,4}\s+(.*)$/.exec(line);
-    if (!line.trim()) {
-      blocks.push({ kind: "p", lines: [] });
-    } else if (h) {
-      blocks.push({ kind: "h", text: h[1] });
-    } else if (ul) {
-      if (last?.kind === "ul") last.items.push(ul[1]);
-      else blocks.push({ kind: "ul", items: [ul[1]] });
-    } else if (ol) {
-      if (last?.kind === "ol") last.items.push(ol[1]);
-      else blocks.push({ kind: "ol", items: [ol[1]] });
-    } else if (last?.kind === "p") {
-      last.lines.push(line);
-    } else {
-      blocks.push({ kind: "p", lines: [line] });
     }
-  }
-  return blocks.filter((b) => b.kind !== "p" || b.lines.length > 0);
+    return part.text;
+  });
 }
 
 /** memo: hela samtalet ritas om för varje bit som strömmar in, men tidigare svar är oförändrade. */
 export const Markdown = memo(function Markdown({ text }: { text: string }) {
   return (
     <div className="space-y-3 leading-relaxed text-[var(--ink)]">
-      {parse(text).map((b, i) => {
+      {parseMarkdown(text).map((b, i) => {
         const key = `b${i}`;
         if (b.kind === "h") {
           return (

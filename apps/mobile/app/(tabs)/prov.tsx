@@ -1,6 +1,6 @@
 import { router } from "expo-router";
 import { useMemo, useState } from "react";
-import { Alert, Platform, View } from "react-native";
+import { View } from "react-native";
 import { useQuestions } from "@/lib/content/use-questions";
 import { kindBadge, type PracticeKind } from "@/lib/practice";
 import {
@@ -16,6 +16,7 @@ import {
   type ProvpassSettings,
 } from "@/lib/practice-modes";
 import { Button, Card, Chip, Chips, Loading, Screen, Txt } from "~/components/ui";
+import { confirmAction } from "~/lib/confirm";
 import { loadExam, startExam } from "~/lib/exam-store";
 import { useRevision } from "~/lib/use-revision";
 
@@ -57,15 +58,7 @@ export default function Exams() {
 
   function startNew() {
     if (!ongoing) return start();
-    const question = "Det pågående passet tas bort utan att räknas.";
-    if (Platform.OS === "web") {
-      if (window.confirm(question)) start();
-      return;
-    }
-    Alert.alert("Starta ett nytt pass?", question, [
-      { text: "Avbryt", style: "cancel" },
-      { text: "Starta nytt", style: "destructive", onPress: start },
-    ]);
+    confirmAction("Starta ett nytt pass?", "Det pågående passet tas bort utan att räknas.", "Starta nytt", start);
   }
 
   return (

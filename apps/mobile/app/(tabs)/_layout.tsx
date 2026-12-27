@@ -22,7 +22,6 @@ export default function TabsLayout() {
         tabBarInactiveTintColor: c.inkMuted,
         tabBarStyle: { backgroundColor: c.card, borderTopColor: c.line, borderTopWidth: 2, height: 60 + bottom, paddingTop: 4 },
         tabBarLabelStyle: { fontFamily: FONT.bold, fontSize: 11 },
-        tabBarHideOnKeyboard: true,
         sceneStyle: { backgroundColor: c.paper },
       }}
     >
