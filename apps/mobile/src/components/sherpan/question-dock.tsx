@@ -9,14 +9,14 @@ import { Button, Chip, Chips, Txt } from "../ui";
 
 const SURE = [0, 25, 50, 75, 100];
 
-/** Rutan i chattfältets plats: går att fälla ihop så att samtalet syns. */
+/** Rutan i chattfältets plats: går att fälla ihop så att samtalet syns. Den krymper så att knappen syns ovanför tangentbordet. */
 export function Dock({ label, startOpen = true, children, footer }: { label: string; startOpen?: boolean; children: ReactNode; footer: ReactNode }) {
   const { c } = useTheme();
   const { height } = useWindowDimensions();
   const [open, setOpen] = useState(startOpen);
   const Chevron = open ? ChevronDown : ChevronUp;
   return (
-    <View role="region" aria-label={label} style={{ borderWidth: 2, borderColor: c.lineStrong, borderRadius: 22, backgroundColor: c.card, overflow: "hidden" }}>
+    <View role="region" aria-label={label} style={{ flexShrink: 1, borderWidth: 2, borderColor: c.lineStrong, borderRadius: 22, backgroundColor: c.card, overflow: "hidden" }}>
       <Pressable
         role="button"
         aria-expanded={open}
@@ -33,8 +33,8 @@ export function Dock({ label, startOpen = true, children, footer }: { label: str
           <Chevron size={16} color={c.brand} />
         </View>
       </Pressable>
-      <View style={{ display: open ? "flex" : "none" }}>
-        <ScrollView style={{ maxHeight: height * 0.42 }} keyboardShouldPersistTaps="handled" contentContainerStyle={{ paddingHorizontal: 16, paddingBottom: 12, gap: 12 }}>
+      <View style={{ flexShrink: 1, display: open ? "flex" : "none" }}>
+        <ScrollView style={{ flexGrow: 0, flexShrink: 1, maxHeight: height * 0.42 }} keyboardShouldPersistTaps="handled" contentContainerStyle={{ paddingHorizontal: 16, paddingBottom: 12, gap: 12 }}>
           {children}
         </ScrollView>
         <View style={{ borderTopWidth: 2, borderColor: c.line, padding: 12 }}>{footer}</View>

@@ -33,11 +33,14 @@ export function useLesson({
   onChange,
   onKvar,
   onSavePlan,
+  maySend,
 }: {
   lesson: Lesson;
   onChange: (lesson: Lesson) => void;
   onKvar: (kvar: number) => void;
   onSavePlan: (plan: StudieplanInput) => void;
+  /** Kontrolleras före varje anrop. iOS-appen svarar nej när eleven har tagit tillbaka sitt godkännande. */
+  maySend?: () => boolean;
 }) {
   const [busy, setBusy] = useState(false);
   const [streaming, setStreaming] = useState("");
@@ -50,6 +53,10 @@ export function useLesson({
   const started = useRef(false);
 
   async function run(current: Lesson, autoTurns = 0): Promise<void> {
+    if (maySend && !maySend()) {
+      setBusy(false);
+      return;
+    }
     setBusy(true);
     setError(null);
     setStreaming("");

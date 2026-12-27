@@ -208,6 +208,7 @@ Allt provas på en riktig iPhone. "Auto" betyder att det också ska finnas ett a
 - Integritetsuppgifter, åldersgräns, säljaruppgifter för EU och ett testkonto åt Apples granskare.
 - Får appen visa UHR-figurer följer omkring 33 MB bilder med. Nya frågor får inte peka på bilder som en äldre
   installerad app saknar.
+- Inloggningen sparas i appens vanliga lagring. Flytta den till iPhonens nyckelring (`expo-secure-store`).
 - Slutlig domän och applänkar för inbjudningar och e-postlänkar.
 
 Apples regler ändras. Kontrollera dem på nytt när App Store-versionen planeras.

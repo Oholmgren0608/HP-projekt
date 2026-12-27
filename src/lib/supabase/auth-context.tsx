@@ -9,7 +9,7 @@ import {
   type ReactNode,
 } from "react";
 import type { User } from "@supabase/supabase-js";
-import { getSupabase, isSupabaseConfigured } from "./client";
+import { getSupabase, isSupabaseConfigured, signOutHere } from "./client";
 
 /** Nuvarande URL utan hash — OAuth ska komma tillbaka till samma sida. */
 function currentUrl(): string {
@@ -222,11 +222,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
       });
       return { error: error?.message ?? null };
     },
-    signOut: async () => {
-      const supabase = getSupabase();
-      if (!supabase) return;
-      await supabase.auth.signOut();
-    },
+    signOut: signOutHere,
     setUsername: async (name) => {
       const supabase = getSupabase();
       if (!supabase) return { error: "Supabase är inte konfigurerat" };

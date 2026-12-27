@@ -381,4 +381,54 @@ describe("synk mellan två enheter", () => {
     await world.login(phone, UID);
     expect(answered(world.cloud(UID, HISTORY))).toBe(10);
   });
+
+  it("T18: loggar man in igen på samma konto nollställs inte XP när man svarar på nästa fråga", async () => {
+    const phone = world.device("telefon");
+    await world.openApp(phone);
+    await world.login(phone, UID);
+    world.practice(phone, "ord", 10, "t18");
+    await world.settle(phone);
+    const before = xpOf(world.cloud(UID, GAMIFICATION));
+
+    await world.logout(phone);
+    await world.login(phone, UID);
+    phone.mods.engine.recordEvent({ type: "question", correct: true });
+    await world.settle(phone);
+
+    const after = xpOf(world.cloud(UID, GAMIFICATION));
+    expect(after.questionsAnswered).toBe(before.questionsAnswered + 1);
+    expect(after.xp).toBeGreaterThan(before.xp);
+  });
+
+  it("T19: byts kontot i iOS-appen, där modulerna inte laddas om, hämtas det nya kontots övning", async () => {
+    const other = world.device("dator");
+    await world.openApp(other);
+    await world.login(other, "user-b");
+    world.practice(other, "ord", 7, "t19-b");
+    await world.settle(other);
+
+    const phone = world.device("telefon");
+    await world.openApp(phone);
+    await world.login(phone, "user-a");
+    world.practice(phone, "mek", 10, "t19-a");
+    await world.settle(phone);
+    // Sessionen gick inte att förnya utan nät, så kontots data ligger kvar.
+    phone.storage.setItem("hp-lift-auth", "{}");
+    phone.userId = null;
+    await world.openApp(phone);
+
+    phone.userId = "user-b";
+    phone.mods.sync.onAuthChanged("user-b");
+    for (let round = 0; round < 40; round++) {
+      await vi.advanceTimersByTimeAsync(250);
+      if (!phone.win.reloadRequested) continue;
+      // Appens omladdning bygger bara om skärmarna.
+      phone.win.reloadRequested = false;
+      phone.mods.sync.onAuthChanged("user-b");
+    }
+
+    expect(answered(phone.storage.getItem(HISTORY))).toBe(7);
+    expect(phone.mods.engine.getGamificationState().stats.questionsAnswered).toBe(7);
+    expect(answered(world.cloud("user-b", HISTORY))).toBe(7);
+  });
 });

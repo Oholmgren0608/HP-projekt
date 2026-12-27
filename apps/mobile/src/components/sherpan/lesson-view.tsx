@@ -24,7 +24,7 @@ const SYFTE: Record<StallFragaInput["syfte"], string> = { gissa: "Gissa först",
 type OpenCard = RefObject<React.ComponentRef<typeof View> | null>;
 
 /** En lektion. Dolda lektioner ligger kvar så att ett pågående svar inte avbryts. */
-export function LessonView({ lesson, visible, bankReady, onChange, kvar, onKvar, hasPlan, onSavePlan, onOpenPlan }: {
+export function LessonView({ lesson, visible, bankReady, onChange, kvar, onKvar, hasPlan, onSavePlan, onOpenPlan, maySend }: {
   lesson: Lesson;
   visible: boolean;
   bankReady: boolean;
@@ -34,8 +34,10 @@ export function LessonView({ lesson, visible, bankReady, onChange, kvar, onKvar,
   hasPlan: boolean;
   onSavePlan: (plan: StudieplanInput) => void;
   onOpenPlan: () => void;
+  /** Gäller godkännandet fortfarande? */
+  maySend: () => boolean;
 }) {
-  const conversation = useLesson({ lesson, onChange, onKvar, onSavePlan });
+  const conversation = useLesson({ lesson, onChange, onKvar, onSavePlan, maySend });
   const { busy, streaming, error, draft, setDraft, questions, waiting, lastIsUser, retry } = conversation;
   const [planOpen, setPlanOpen] = useState(false);
   const scroll = useRef<ScrollViewInstance>(null);
@@ -110,8 +112,8 @@ export function LessonView({ lesson, visible, bankReady, onChange, kvar, onKvar,
           ) : null}
         </View>
       </ScrollView>
-      <View style={{ paddingHorizontal: 12, paddingBottom: 8 }}>
-        <View style={[styles.column, { gap: 6 }]}>
+      <View style={{ flexShrink: 1, paddingHorizontal: 12, paddingBottom: 8 }}>
+        <View style={[styles.column, { flexShrink: 1, gap: 6 }]}>
           {waiting ? (
             <Pending
               key={questions[0].id}

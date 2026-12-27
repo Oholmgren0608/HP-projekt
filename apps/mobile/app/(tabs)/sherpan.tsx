@@ -55,10 +55,10 @@ export default function SherpanScreen() {
       />
     );
   }
-  return <Sherpan />;
+  return <Sherpan userId={user.id} />;
 }
 
-function Sherpan() {
+function Sherpan({ userId }: { userId: string }) {
   const { c } = useTheme();
   const { top } = useSafeAreaInsets();
   const larare = useLarare(useScores());
@@ -95,6 +95,7 @@ function Sherpan() {
               hasPlan={plan !== null}
               onSavePlan={larare.approvePlan}
               onOpenPlan={larare.openPlan}
+              maySend={() => hasConsent(userId)}
             />
           ) : null;
         })}

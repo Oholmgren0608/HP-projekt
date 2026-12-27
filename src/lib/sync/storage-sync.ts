@@ -200,9 +200,13 @@ export function onValueReplaced(fn: (key: string) => void): () => void {
   return () => replacedListeners.delete(fn);
 }
 
+function notifyReplaced(key: string): void {
+  for (const fn of replacedListeners) fn(key);
+}
+
 function replaceLocal(key: string, value: string): boolean {
   if (!safeSetItem(key, value)) return false;
-  for (const fn of replacedListeners) fn(key);
+  notifyReplaced(key);
   return true;
 }
 
@@ -538,13 +542,15 @@ function moveToArchive(userId: string): void {
 
 /**
  * Lägger tillbaka undanlagd data. Har gästen hunnit skriva samma nyckel slås
- * gästens data ihop med kontots (inget gemensamt ursprung).
+ * gästens data ihop med kontots (inget gemensamt ursprung). Returnerar sant om
+ * något lades tillbaka.
  */
-function restoreArchivedState(userId: string): void {
+function restoreArchivedState(userId: string): boolean {
   const archiveKey = ARCHIVE_PREFIX + userId;
   const raw = safeGetItem(archiveKey);
-  if (!raw) return;
+  if (!raw) return false;
   safeRemoveItem(archiveKey);
+  const restored: string[] = [];
   try {
     const snapshot = JSON.parse(raw) as LocalSnapshot;
     const archived = snapshot.records ?? {};
@@ -553,6 +559,7 @@ function restoreArchivedState(userId: string): void {
       if (!SYNCED.has(key) || typeof value !== "string") continue;
       const rec: SyncRecord = archived[key] ?? { ver: null, dirty: true, legacy: true };
       const local = safeGetItem(key);
+      restored.push(key);
       if (local === null) {
         safeSetItem(key, value);
         records[key] = rec;
@@ -565,6 +572,8 @@ function restoreArchivedState(userId: string): void {
   } catch {
     // Korrupt arkiv: ignorera.
   }
+  restored.forEach(notifyReplaced);
+  return restored.length > 0;
 }
 
 /** Raderar all sparad träning lokalt: synkade nycklar, undanlagd data och synkposter. */
@@ -591,6 +600,7 @@ function clearSyncedLocalState() {
   safeRemoveItem(LEGACY_META_KEY);
   safeRemoveItem(OWNER_KEY);
   writeSeq.clear();
+  SYNCED_KEYS.forEach(notifyReplaced);
 }
 
 /**
@@ -608,7 +618,7 @@ export function forgetAccountOnDevice(userId: string): void {
  * Anropas från AuthProvider när auth-tillståndet ändras (även flera gånger
  * med samma användare, t.ex. INITIAL_SESSION och TOKEN_REFRESHED).
  * - Inloggad: lägger tillbaka undanlagd data och stämmer av mot molnet.
- *   Ändrades lokal data laddas sidan om.
+ *   Lades något tillbaka eller ändrades lokal data laddas sidan om.
  * - Inloggad på ett annat konto än det som den lokala kopian hör till (sessionen
  *   gick ut, så utloggningen kördes aldrig): lägger undan det förra kontots data
  *   och laddar om innan något synkas.
@@ -650,15 +660,17 @@ export function onAuthChanged(userId: string | null) {
   if (owner !== null && owner !== userId) {
     moveToArchive(owner);
     safeSetItem(OWNER_KEY, userId);
+    // iOS-appens omladdning nollställer inte modulen: kontot ska synkas när AuthProvider startar igen.
+    activeUserId = null;
     reload();
     return;
   }
   safeSetItem(OWNER_KEY, userId);
   installListeners();
-  restoreArchivedState(userId);
+  const restored = restoreArchivedState(userId);
   if (!isSupabaseConfigured()) return;
   void enqueue(() => reconcileAll(userId)).then((changed) => {
-    if (changed && activeUserId === userId) reload();
+    if ((changed || restored) && activeUserId === userId) reload();
   });
 }
 
