@@ -27,7 +27,8 @@ Får telefonen ingen kontakt: kör `npx expo start --tunnel`, eller tillåt Node
 | `npm run typecheck`, `npm run lint`, `npm test` | Kontroller |
 | `npm run bundle:ios` | Paketerar koden som i en riktig version |
 
-`npm run bank` körs automatiskt och skriver appens frågebank till `generated/`: bara egna frågor, aldrig UHR:s.
+`npm run bank` körs automatiskt och skriver appens frågebank till `generated/`: bara egna frågor, aldrig UHR:s. Det skriver också de uppdelade
+förklaringarna från `content/forklaringar/` (`scripts/forklaringar/README.md`). En fråga utan uppdelning visar hela texten.
 
 ## Så hänger det ihop
 

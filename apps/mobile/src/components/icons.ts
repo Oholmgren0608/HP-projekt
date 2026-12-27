@@ -9,6 +9,7 @@ export { default as ChevronUp } from "lucide-react-native/icons/chevron-up";
 export { default as House } from "lucide-react-native/icons/house";
 export { default as LayoutGrid } from "lucide-react-native/icons/layout-grid";
 export { default as Maximize2 } from "lucide-react-native/icons/maximize-2";
+export { default as Minus } from "lucide-react-native/icons/minus";
 export { default as MountainSnow } from "lucide-react-native/icons/mountain-snow";
 export { default as PanelLeft } from "lucide-react-native/icons/panel-left";
 export { default as Plus } from "lucide-react-native/icons/plus";

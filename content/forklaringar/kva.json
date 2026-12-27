@@ -1,0 +1,42 @@
+{
+ "ovn-kva-005": {
+  "fp": "1rg905g",
+  "text": "⟦t⟧Ökningen i kronor beror både på procentsatsen och på lönen före höjningen. Lisa hade den högre lönen men fick den lägre procentsatsen, så de två faktorerna drar åt olika håll. ⟦t⟧Om Lisa tjänade 40 000 kr och Per 20 000 kr blir ökningarna 4 000 kr och 3 000 kr, så I är större. ⟦t⟧Om Lisa tjänade 32 000 kr och Per 30 000 kr blir ökningarna 3 200 kr och 4 500 kr, så II är större. ⟦t⟧(Om Lisa tjänade 30 000 kr och Per 20 000 kr blir båda ökningarna 3 000 kr.) ⟦t⟧Lisas ökning är större bara om hennes lön är mer än 1,5 gånger så hög som Pers, och det framgår inte av texten. ⟦s⟧Jämförelsen kan alltså gå åt båda hållen, och varken att I är större, att II är större eller att de är lika gäller alltid. ⟦f:A,B⟧Fällan är att låta den högre lönen avgöra och svara att I är större, eller att låta den högre procentsatsen avgöra och svara att II är större."
+ },
+ "ovn-kva-024": {
+  "fp": "14egum9",
+  "text": "⟦t⟧Båda kvantiteterna är positiva, så de kan jämföras genom att man kvadrerar dem. ⟦m⟧(√0,4)² = 0,4 och 0,6² = 0,36. ⟦t⟧Eftersom 0,4 > 0,36 är √0,4 > 0,6 (√0,4 ≈ 0,63), ⟦s⟧så I är större. ⟦f:B⟧Fällan är att tro att √0,4 = 0,2 och svara att II är större – men 0,2² = 0,04, inte 0,4. ⟦f:C,D⟧Kvantiteterna är inte lika, och inget är okänt, så informationen räcker."
+ },
+ "ovn-kva-032": {
+  "fp": "12f8om0",
+  "text": "⟦t⟧När x ökar från 2 till 6 ökar f(x) från 5 till 13, så ⟦m⟧k = (13 − 5)/(6 − 2) = 8/4 = 2. ⟦t⟧Av f(2) = 2 · 2 + m = 5 följer m = 1, alltså är f(x) = 2x + 1. Då är ⟦m⟧f(10) = 21 och 2 · f(5) = 2 · 11 = 22, ⟦s⟧så II är större. ⟦f:C⟧Fällan är att tro att f(10) = 2 · f(5) eftersom 10 = 2 · 5 och svara att de är lika – det gäller bara om m = 0, alltså om linjen går genom origo. ⟦f:A,D⟧Funktionen är helt bestämd, så informationen räcker, och I är inte större."
+ },
+ "ovn-kva-085": {
+  "fp": "u1zye4",
+  "text": "⟦t⟧Skriv olikheten som x³ − x > 0, alltså ⟦m⟧x(x − 1)(x + 1) > 0. ⟦t⟧Produkten är positiv när x > 1 och när −1 < x < 0. ⟦t⟧Med x = 2 är 8 > 2, så villkoret gäller och I är större. ⟦t⟧Med x = −0,5 är x³ = −0,125, som är större än −0,5, så villkoret gäller och II är större. ⟦f:A⟧Fällan är att dela båda leden med x utan att tänka på att olikheten vänder när x är negativt, få x² > 1 och tro att x > 1, och svara att I är större. ⟦f:C⟧Likhet är omöjlig, eftersom x = 1 ger 1 > 1, som inte stämmer. ⟦s⟧Både I större och II större är möjliga, så informationen är otillräcklig."
+ },
+ "ovn-kva-092": {
+  "fp": "1mnmi2b",
+  "text": "⟦t⟧Utveckla med kvadreringsregeln: ⟦m⟧(√5 + √3)² = 5 + 2 · √5 · √3 + 3 = 8 + 2√15. ⟦t⟧Jämfört med 15 gäller det alltså om 2√15 är större än 7. Kvadrera båda (de är positiva): ⟦m⟧(2√15)² = 4 · 15 = 60 och 7² = 49. ⟦t⟧Eftersom 60 > 49 är 2√15 > 7, ⟦s⟧så I är större (I ≈ 15,75). ⟦f:B⟧Fällan är att glömma dubbla produkten och räkna (√5 + √3)² = 5 + 3 = 8, vilket ger svaret att II är större. ⟦f:C,D⟧Lika kan de inte vara eftersom 60 ≠ 49, och det finns inga okända, så informationen räcker."
+ },
+ "ovn-kva-095": {
+  "fp": "22jnnp",
+  "text": "⟦t⟧Kvadrera båda leden: ⟦m⟧x = x², alltså x² − x = 0 och x(x − 1) = 0. ⟦t⟧Både x = 0 och x = 1 uppfyller den ursprungliga ekvationen (√0 = 0 och √1 = 1). ⟦t⟧Med x = 0 är II större, men med x = 1 är I större, ⟦s⟧så informationen är otillräcklig. ⟦f:A⟧Fällan är att dividera båda leden med √x och bara få x = 1, vilket ger svaret att I är större – men det får man bara göra om x ≠ 0. ⟦f:C⟧Inget av de möjliga värdena är 1/2, så kvantiteterna kan inte heller vara lika."
+ },
+ "ovn-kva-100": {
+  "fp": "19wxazo",
+  "text": "⟦t⟧Skriv om med primfaktorer: ⟦m⟧4^10 = 2^20 och 25^5 = 5^10. ⟦t⟧Då är ⟦m⟧I = 2^20 · 5^10 = 2^10 · (2^10 · 5^10) = 2^10 · 10^10 = 1024 · 10^10. ⟦t⟧Kvantitet II är 10^13 = 1000 · 10^10. ⟦s⟧Eftersom 1024 > 1000 är I större. ⟦f:C⟧Fällan är att avrunda 2^10 till 1000 och svara att de är lika. ⟦f:B⟧Den som slår ihop baserna utan att ta hänsyn till de olika exponenterna, till exempel 4^10 · 25^5 = 100^5 = 10^10, får felaktigt att II är större. ⟦f:D⟧Det finns inga okända, så informationen räcker."
+ },
+ "ovn-kva-130": {
+  "fp": "1xbk1wo",
+  "text": "⟦t⟧Rita en rektangel med hörnen (0, 0), (4, 0), (4, 3) och (0, 3) runt triangeln. Rektangeln har arean 4 · 3 = 12. ⟦t⟧Dra bort de tre rätvinkliga trianglar som ligger innanför rektangeln men utanför triangeln: mellan (0, 0) och (4, 1) är kateterna 4 och 1, arean 2; mellan (4, 1) och (1, 3) är kateterna 3 och 2, arean 3; mellan (1, 3) och (0, 0) är kateterna 1 och 3, arean 1,5. ⟦t⟧Triangelns area blir ⟦m⟧12 − (2 + 3 + 1,5) = 5,5 areaenheter, ⟦s⟧så II är större. ⟦f:C⟧Fällan är att tro att triangeln täcker halva rektangeln och svara att de är lika – det gäller bara när en av triangelns sidor är en hel sida av rektangeln och det tredje hörnet ligger på den motsatta sidan, och här ligger bara ett av hörnen i rektangelns hörn. ⟦f:A,D⟧Arean är mindre än 6, så I är inte större, och hörnen är givna, så informationen räcker."
+ },
+ "ovn-kva-164": {
+  "fp": "8l5vcf",
+  "text": "⟦t⟧Med sidan 6 cm som bas är höjden 2 · 12/6 = 4 cm. ⟦t⟧Det motstående hörnet ligger alltså 4 cm från linjen genom basen, och därför är var och en av de två andra sidorna minst 4 cm – en sträcka från en punkt till en linje är aldrig kortare än det vinkelräta avståndet. ⟦t⟧Basen är 6 cm, så den kortaste sidan är minst 4 cm. ⟦t⟧Är vinkeln vid basens ena ändpunkt rät är sidan från den ändpunkten till det motstående hörnet exakt 4 cm (sidorna blir 4 cm, 6 cm och √52 cm), och kvantiteterna är lika. ⟦t⟧Är triangeln likbent med sidorna 5 cm, 5 cm och 6 cm är den kortaste sidan 5 cm, och I är större. ⟦f:A,C⟧Fällan är att se att höjden är 4 cm och svara att de är lika, eller att se att ingen sida kan vara kortare än 4 cm och svara att I är större. ⟦s⟧Båda fallen är möjliga, så informationen är otillräcklig."
+ },
+ "ovn-kva-206": {
+  "fp": "mts3to",
+  "text": "⟦t⟧Den felaktiga poängsumman var ⟦m⟧25 · 70 = 1 750. ⟦t⟧Rättelsen ökar summan med 95 − 45 = 50 till 1 800, och den nya medelpoängen är ⟦m⟧1 800/25 = 72. ⟦t⟧Man kan också se det direkt: 50 extra poäng fördelade på 25 elever höjer medelvärdet med 50/25 = 2. ⟦f:A⟧Fällan är att dela ökningen med fel antal, till exempel med 24 för ”de andra eleverna”, och få en något större höjning så att I verkar större. ⟦s⟧Kvantiteterna är lika."
+ }
+}

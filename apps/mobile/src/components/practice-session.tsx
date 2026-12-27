@@ -1,5 +1,5 @@
 import { X } from "~/components/icons";
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useMemo, useRef, useState } from "react";
 import { View, type ScrollViewInstance } from "react-native";
 import { formatCountdown } from "@/lib/countdown";
 import { recordEvent } from "@/lib/gamification/engine";
@@ -9,8 +9,10 @@ import { useHoldReload } from "@/lib/sync/use-hold-reload";
 import type { RevealMode } from "@/lib/practice-modes";
 import { useQuiz } from "@/lib/use-quiz";
 import { useQuizCountdown } from "@/lib/use-quiz-countdown";
-import { useScrollToTop } from "~/lib/use-scroll-top";
-import { Options, Passage, ReviewList, Verdict } from "./question";
+import { useReveal, useScrollToTop } from "~/lib/use-scroll-top";
+import { Feedback } from "./feedback";
+import { Options, Passage } from "./question";
+import { ReviewList } from "./review-list";
 import { Button, Card, Notice, Progress, Screen, styles, Txt } from "./ui";
 
 /** Ett övningspass i ett delprov. Frågebanken måste vara laddad. */
@@ -69,13 +71,8 @@ export function PracticeSession({
     else quiz.submitAnswer();
   }
 
-  // Skärmen visar förklaringen direkt efter ett svar, längst ned.
   const committed = reveal === "immediate" && current ? answers[current.id] : undefined;
-  useEffect(() => {
-    if (committed === undefined) return;
-    const timer = setTimeout(() => scroll.current?.scrollToEnd({ animated: true }), 60);
-    return () => clearTimeout(timer);
-  }, [committed]);
+  const revealFeedback = useReveal(scroll);
 
   if (phase === "review") {
     const score = tally(questions, quiz.finalAnswers ?? {});
@@ -148,7 +145,7 @@ export function PracticeSession({
       ) : (
         <>
           <Options options={current.options} selected={committed} correctIndex={current.correctIndex} />
-          <Verdict question={current} chosen={committed} />
+          <Feedback key={current.id} question={current} chosen={committed} onShown={revealFeedback} />
         </>
       )}
     </Screen>

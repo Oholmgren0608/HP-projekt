@@ -1,9 +1,9 @@
-import { Pressable, View } from "react-native";
+import { Pressable, useWindowDimensions, View } from "react-native";
 import { dtkFigureFor } from "@/lib/content/dtk-figures";
-import { kindBadge, type ChoiceQuestion } from "@/lib/practice";
 import { useTheme } from "~/theme/theme";
 import { DtkFigure } from "./dtk-figure";
-import { Card, styles, Txt } from "./ui";
+import { Check, X } from "./icons";
+import { Txt } from "./ui";
 
 /** Frågans underlag: figuren om texten har en, annars texten. */
 export function Passage({ passage }: { passage?: string | null }) {
@@ -36,6 +36,8 @@ export function Options({
 }) {
   const { c } = useTheme();
   const review = correctIndex !== undefined;
+  // Med stor text får märkningen inte plats bredvid alternativet.
+  const stacked = useWindowDimensions().fontScale > 1.3;
   return (
     <View role={review ? "list" : "radiogroup"} aria-label="Svarsalternativ" style={{ gap: 10 }}>
       {options.map((option, i) => {
@@ -43,6 +45,7 @@ export function Options({
         const letter = String.fromCharCode(65 + i);
         const mark = !review ? (chosen ? c.brand : null) : i === correctIndex ? c.successInk : chosen ? c.coralInk : null;
         const status = !review ? "" : i === correctIndex ? (chosen ? "Ditt svar, rätt" : "Rätt svar") : chosen ? "Ditt svar, fel" : "";
+        const Mark = i === correctIndex ? Check : X;
         const box = {
           minHeight: 52,
           flexDirection: "row",
@@ -73,12 +76,17 @@ export function Options({
                 {letter}
               </Txt>
             </View>
-            <Txt style={{ flex: 1 }}>{option}</Txt>
-            {status ? (
-              <Txt variant="smallBold" tone={i === correctIndex ? "successInk" : "coralInk"}>
-                {status.replace(", rätt", "").replace(", fel", "")}
-              </Txt>
-            ) : null}
+            <View style={{ flex: 1, flexDirection: stacked ? "column" : "row", alignItems: stacked ? "flex-start" : "center", gap: stacked ? 2 : 10 }}>
+              <Txt style={stacked ? undefined : { flex: 1 }}>{option}</Txt>
+              {status ? (
+                <View style={{ flexDirection: "row", alignItems: "center", gap: 4 }}>
+                  <Mark size={16} strokeWidth={3} color={mark ?? c.ink} />
+                  <Txt variant="smallBold" tone={i === correctIndex ? "successInk" : "coralInk"}>
+                    {status.replace(/, .*/, "")}
+                  </Txt>
+                </View>
+              ) : null}
+            </View>
           </>
         );
         return review ? (
@@ -89,57 +97,6 @@ export function Options({
           <Pressable key={i} role="radio" aria-checked={chosen} aria-label={`${letter}: ${option}`} onPress={() => onSelect?.(i)} style={box}>
             {content}
           </Pressable>
-        );
-      })}
-    </View>
-  );
-}
-
-/** Rätt eller fel, med förklaringen. */
-export function Verdict({ question, chosen }: { question: ChoiceQuestion; chosen: number | undefined }) {
-  const { c } = useTheme();
-  const right = chosen === question.correctIndex;
-  const letter = String.fromCharCode(65 + question.correctIndex);
-  return (
-    <View role="status" style={{ borderRadius: 16, padding: 16, gap: 6, backgroundColor: right ? c.successSoft : c.coralSoft }}>
-      <Txt variant="bold" tone={right ? "successInk" : "coralInk"}>
-        {right ? "Rätt svar!" : chosen === undefined ? `Obesvarad. Rätt svar är ${letter}.` : `Fel. Rätt svar är ${letter}.`}
-      </Txt>
-      <Txt selectable>{question.explain}</Txt>
-    </View>
-  );
-}
-
-/** Alla frågor med svar och förklaringar efter ett pass. */
-export function ReviewList({ questions, answers }: { questions: ChoiceQuestion[]; answers: Record<string, number> }) {
-  return (
-    <View style={{ gap: 16 }}>
-      {questions.map((q, i) => {
-        const chosen = answers[q.id];
-        const right = chosen === q.correctIndex;
-        // Frågor i rad om samma text: texten visas bara en gång.
-        const repeated = i > 0 && q.passage !== undefined && questions[i - 1].passage === q.passage;
-        return (
-          <Card key={q.id}>
-            <View style={styles.between}>
-              <Txt variant="smallBold" tone="inkMuted">
-                {i + 1}. {kindBadge(q.kind)}
-              </Txt>
-              <Txt variant="smallBold" tone={right ? "successInk" : chosen === undefined ? "inkMuted" : "coralInk"}>
-                {right ? "Rätt" : chosen === undefined ? "Obesvarad" : "Fel"}
-              </Txt>
-            </View>
-            {repeated ? (
-              <Txt variant="small" tone="inkMuted">
-                Samma underlag som frågan ovanför.
-              </Txt>
-            ) : (
-              <Passage passage={q.passage} />
-            )}
-            <Txt variant="question">{q.prompt}</Txt>
-            <Options options={q.options} selected={chosen} correctIndex={q.correctIndex} />
-            <Verdict question={q} chosen={chosen} />
-          </Card>
         );
       })}
     </View>

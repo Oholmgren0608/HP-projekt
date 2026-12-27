@@ -1,0 +1,42 @@
+{
+ "ovn-nog-051": {
+  "fp": "1m7suen",
+  "text": "⟦t⟧Kvadratens diagonaler är diametrar i cirkeln.\n⟦t⟧(1) Kvadratens sida är längre än 5 cm, men mer än så vet man inte. Arean kan till exempel vara 36 cm² eller 49 cm². (1) räcker inte.\n⟦t⟧(2) πr² = 18π ger r² = 18. ⟦t⟧Diagonalen d i kvadraten är 2r, och en kvadrats area är d²/2. Arean blir ⟦m⟧(2r)²/2 = 2r² = 36 cm². ⟦t⟧(2) räcker.\n⟦s⟧Tillräcklig information erhålls i (2) men ej i (1)."
+ },
+ "ovn-nog-070": {
+  "fp": "mcp9pq",
+  "text": "⟦t⟧(1) n kan vara 7, 14, 21, 28, 35, 42 eller 49. (1) räcker inte.\n⟦t⟧(2) n + 1 kan vara 9, 18, 27, 36 eller 45, så n kan vara 8, 17, 26, 35 eller 44. (2) räcker inte.\n⟦t⟧Tillsammans: det enda talet som finns i båda uppräkningarna är 35. ⟦s⟧Tillräcklig information erhålls i (1) tillsammans med (2)."
+ },
+ "ovn-nog-088": {
+  "fp": "x64n21",
+  "text": "⟦t⟧(1) x² + 2x − 15 = 0 kan skrivas (x + 5)(x − 3) = 0, så x = −5 eller x = 3. (1) räcker inte.\n⟦t⟧(2) x³ = −125. Olika tal har alltid olika kuber, och (−5)³ = −125, så x = −5. (2) räcker.\n⟦s⟧Tillräcklig information erhålls i (2) men ej i (1)."
+ },
+ "ovn-nog-090": {
+  "fp": "5eoav5",
+  "text": "⟦t⟧(1) (x + y)/y = x/y + y/y = x/y + 1. Ekvationen x/y + 1 = 7/3 ger x/y = 4/3. (1) räcker.\n⟦t⟧(2) Dividera båda leden med 3y: x/y = 4/3. (2) räcker också.\n⟦s⟧Vart och ett av påståendena ger ensamt x/y = 4/3, så tillräcklig information erhålls i (1) och (2) var för sig."
+ },
+ "ovn-nog-125": {
+  "fp": "1tfxvcr",
+  "text": "⟦t⟧(1) De två andra sidorna är tillsammans 7 cm, men de kan fördelas på olika sätt. Sidorna 5, 4 och 3 cm ger arean 6 cm², medan sidorna 5, 5 och 2 cm ger arean √24 ≈ 4,9 cm² (höjden mot sidan 2 cm är √(25 − 1) = √24 cm). (1) räcker inte.\n⟦t⟧(2) Det finns många rätvinkliga trianglar med omkretsen 12 cm, till exempel den med sidorna 3, 4 och 5 cm (arean 6 cm²) och en likbent rätvinklig triangel med kateterna 12/(2 + √2) ≈ 3,5 cm (arean ≈ 6,2 cm²). (2) räcker inte.\n⟦t⟧Tillsammans: Det framgår inte om sidan 5 cm är hypotenusa eller katet.\n⟦t⟧Om 5 cm är hypotenusan gäller för kateterna a och b att ⟦m⟧a + b = 7 och a² + b² = 25. ⟦t⟧Då är 2ab = 49 − 25 = 24, och arean ab/2 är 6 cm².\n⟦t⟧Om 5 cm är en katet gäller för den andra kateten b och hypotenusan c att ⟦m⟧b + c = 7 och c² − b² = 25. ⟦t⟧Eftersom c² − b² = (c − b)(c + b) är c − b = 25/7, vilket ger b = 12/7 och c = 37/7. ⟦t⟧Arean är ⟦m⟧5 · (12/7)/2 = 30/7 ≈ 4,3 cm².\n⟦s⟧Arean kan alltså vara 6 cm² eller 30/7 cm², så tillräcklig information erhålls ej genom de båda påståendena."
+ },
+ "ovn-nog-136": {
+  "fp": "f6c3ao",
+  "text": "⟦t⟧Om längdskalan från ABC till DEF är k, så är DEF:s area k² gånger ABC:s area. Skalan får man genom att jämföra två sidor som motsvarar varandra.\n⟦t⟧(1) Skalan är okänd. (1) räcker inte.\n⟦t⟧(2) Den längsta sidan i ABC motsvarar den längsta sidan i DEF, inte den kortaste, så skalan är okänd. Ingen area är heller känd. (2) räcker inte.\n⟦t⟧Tillsammans: ABC kan vara likbent med sidorna 5, 5 och 6 cm. ⟦t⟧Höjden mot sidan 6 cm är då √(25 − 9) = 4 cm, så arean är 12 cm². ⟦t⟧DEF:s kortaste sida, 4 cm, motsvarar då 5 cm, så k = 4/5 och DEF:s area är 12 · 16/25 = 7,68 cm².\n⟦t⟧ABC kan också ha sidan 6 cm och höjden 4 cm mot den, men med höjdens fotpunkt 2 cm från det ena hörnet. ⟦t⟧De andra sidorna blir √(2² + 4²) = √20 ≈ 4,5 cm och √(4² + 4²) = √32 ≈ 5,7 cm, och arean är 12 cm². ⟦t⟧Nu motsvarar 4 cm sidan √20 cm, så k² = 16/20 och DEF:s area är 12 · 16/20 = 9,6 cm².\n⟦s⟧Tillräcklig information erhålls alltså ej genom de båda påståendena."
+ },
+ "ovn-nog-137": {
+  "fp": "1dz0bod",
+  "text": "⟦t⟧Minutvisaren vrider sig 360° på 60 minuter, alltså 6° per minut. Timvisaren vrider sig 30° på 60 minuter, alltså 0,5° per minut. ⟦t⟧Klockan 3 pekar minutvisaren mot 12 och timvisaren 90° längre fram.\n⟦t⟧(1) Efter m minuter har minutvisaren vridit sig 6m grader från 12, och timvisaren står 90 + 0,5m grader från 12. ⟦t⟧Visarna pekar åt samma håll när ⟦m⟧6m = 90 + 0,5m, alltså 5,5m = 90 och m = 180/11 = 16 4/11 (cirka 16,4 minuter). ⟦t⟧Mellan klockan 3 och 4 händer det bara vid denna tidpunkt. (1) räcker.\n⟦t⟧(2) Minutvisaren passerar siffran 3 kvart över tre, så det har gått mer än 15 minuter, men exakt hur många är okänt. (2) räcker inte.\n⟦s⟧Tillräcklig information erhålls alltså i (1) men ej i (2). ⟦f⟧Den som tror att visarna möts precis kvart över tre glömmer att timvisaren hinner flytta sig under kvarten."
+ },
+ "ovn-nog-142": {
+  "fp": "1bxro9h",
+  "text": "⟦t⟧(1) Golvet är 360 cm × 240 cm, men plattornas storlek är okänd. Plattor med sidan 30 cm ger 12 · 8 = 96 plattor, medan plattor med sidan 40 cm ger 9 · 6 = 54 plattor. (1) räcker inte.\n⟦t⟧(2) Plattornas sida är √900 = 30 cm, men golvets storlek är okänd. (2) räcker inte.\n⟦t⟧Tillsammans: Längs golvets längd får 360/30 = 12 plattor plats och längs bredden 240/30 = 8 plattor. Det går åt 12 · 8 = 96 plattor. ⟦t⟧Samma svar fås om golvets area 3,6 · 2,4 = 8,64 m² = 86 400 cm² delas med 900 cm². ⟦f⟧(Den som räknar om 900 cm² till 0,9 m² i stället för 0,09 m² får fel antal.)\n⟦s⟧Tillräcklig information erhålls alltså i (1) tillsammans med (2)."
+ },
+ "ovn-nog-162": {
+  "fp": "1femns2",
+  "text": "⟦t⟧Avståndet mellan cyklisterna minskar varje timme med summan av deras farter.\n⟦t⟧(1) Avståndet minskar med 20 + 16 = 36 km per timme, så de möts efter 36/36 = 1 timme. (1) räcker.\n⟦t⟧(2) Cyklisterna har då cyklat 20 km respektive 16 km, men det säger ingenting om hur fort det gick. ⟦t⟧Med farterna 20 och 16 km/h tar det 1 timme, och med farterna 10 och 8 km/h tar det 2 timmar. (2) räcker inte.\n⟦s⟧Tillräcklig information erhålls i (1) men ej i (2)."
+ },
+ "ovn-nog-192": {
+  "fp": "tf0abp",
+  "text": "⟦t⟧Låt vindens fart vara w km/h, där w > 0. Planets fart över marken är dess fart i luften minus w på vägen dit och plus w på vägen tillbaka.\n⟦t⟧(1) Planets fart är okänd. Flyger det 400 km/h och vinden är 50 km/h tar resan 400/350 + 400/450 ≈ 2,0 timmar, men flyger det 100 km/h och vinden är 20 km/h tar resan 400/80 + 400/120 ≈ 8,3 timmar. (1) räcker inte.\n⟦t⟧(2) Avståndet är okänt. Är det 200 km och vinden 20 km/h tar resan 200/180 + 200/220 ≈ 2,0 timmar, och är det 800 km tar resan mer än 8 timmar. (2) räcker inte.\n⟦t⟧Tillsammans: Tiden blir ⟦m⟧400/(200 − w) + 400/(200 + w) = 400 · 400/(40 000 − w²) = 160 000/(40 000 − w²) timmar. ⟦t⟧Planet kom fram, så w < 200. Eftersom w > 0 är nämnaren mindre än 40 000, och tiden är alltid mer än 4 timmar, hur svag vinden än är. ⟦t⟧Till exempel ger w = 40 tiden 2,5 + 1,67 ≈ 4,17 timmar. Planet förlorar mer tid i motvinden än det vinner i medvinden. ⟦s⟧Tillräcklig information erhålls i (1) tillsammans med (2)."
+ }
+}

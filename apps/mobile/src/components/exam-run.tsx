@@ -13,7 +13,8 @@ import { useQuizCountdown } from "@/lib/use-quiz-countdown";
 import { finishExam, saveProgress, type ExamProgress, type StoredExam } from "~/lib/exam-store";
 import { useScrollToTop } from "~/lib/use-scroll-top";
 import { useTheme } from "~/theme/theme";
-import { Options, Passage, ReviewList } from "./question";
+import { Options, Passage } from "./question";
+import { ReviewList } from "./review-list";
 import { Button, Card, Notice, Progress, Screen, styles, Txt } from "./ui";
 
 /** Ett provpass från första frågan till genomgången. Går att lämna och fortsätta. */
