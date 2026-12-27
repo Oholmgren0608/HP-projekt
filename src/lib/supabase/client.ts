@@ -1,4 +1,5 @@
 import { createClient } from "@supabase/supabase-js";
+import { AUTH_STORAGE, DETECT_SESSION_IN_URL, SUPABASE_ANON_KEY, SUPABASE_URL } from "@/lib/supabase/config";
 import type {
   AdminApplication,
   AuditEntry,
@@ -1140,8 +1141,7 @@ export type Database = {
  * `isSupabaseConfigured()` before using `getSupabase()`.
  */
 
-export const SUPABASE_URL = process.env.NEXT_PUBLIC_SUPABASE_URL ?? "";
-export const SUPABASE_ANON_KEY = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY ?? "";
+export { SUPABASE_ANON_KEY, SUPABASE_URL };
 
 export function isSupabaseConfigured(): boolean {
   return Boolean(SUPABASE_URL && SUPABASE_ANON_KEY);
@@ -1160,14 +1160,23 @@ export function getSupabase() {
       auth: {
         persistSession: true,
         autoRefreshToken: true,
-        detectSessionInUrl: true,
+        detectSessionInUrl: DETECT_SESSION_IN_URL,
         // Separate from app data keys in localStorage (the sync adapter
         // enumerates app storage keys and must not touch the session).
         storageKey: "hp-lift-auth",
+        storage: AUTH_STORAGE,
       },
     });
   }
   return browserClient;
+}
+
+/** Loggar ut överallt. Går servern inte att nå loggas åtminstone den här enheten ut. */
+export async function signOutHere(): Promise<void> {
+  const auth = getSupabase()?.auth;
+  if (!auth) return;
+  const { error } = await auth.signOut();
+  if (error) await auth.signOut({ scope: "local" });
 }
 
 export function requireSupabase() {

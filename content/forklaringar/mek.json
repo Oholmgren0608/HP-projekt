@@ -1,0 +1,642 @@
+{
+ "ovn-mek-001": {
+  "fp": "1qjha7y",
+  "text": "⟦t⟧Marginellt betyder i liten, närmast obetydlig grad, vilket stämmer med ”bara” och med att de flesta kunderna redan hade handlat under julhandeln. ⟦f:D⟧Påtagligt betyder att ökningen var tydligt märkbar och motsägs av förklaringen efter semikolon. ⟦f:B⟧Nämnvärt betyder så mycket att det är värt att nämna, alltså betydligt, och används nästan bara efter nekande ord som i ”inte nämnvärt”; efter ”bara” ger det ingen mening. ⟦f:A⟧Skenbart skulle betyda att ökningen inte var verklig utan bara såg ut att vara det, men inget i texten tyder på det; att kunderna redan hade handlat förklarar i stället varför ökningen blev så liten."
+ },
+ "ovn-mek-002": {
+  "fp": "1pbjemo",
+  "text": "⟦t⟧Att underblåsa en konflikt är att elda på den, och det gör tidningen när den bara låter de mest kompromisslösa rösterna höras, så att motsättningarna verkar djupare än de är. ⟦f:B⟧Förringa betyder att få något att framstå som mindre viktigt än det är, och förringa / ytligare kan därför låta logiskt, men ett urval av enbart kompromisslösa röster får motsättningarna att verka större, och enkäten visar att de i själva verket var mindre än de framstod. ⟦f:C,D⟧Förringa / djupare och underblåsa / ytligare säger båda emot sig själva."
+ },
+ "ovn-mek-003": {
+  "fp": "1y4rugh",
+  "text": "⟦t⟧Förebådade betyder varslade om något som skulle komma, och prisraset och bankkonkurserna beskrivs just som tidiga varningstecken på krisen. ⟦f:A⟧Förestod betyder ledde eller förvaltade, som när någon förestår en verksamhet, och ger ingen mening med tecken som subjekt. Förestå kan också betyda att något snart ska inträffa, som i ”en förändring förestår”, men då tar verbet inget objekt, och det betyder inte heller föregick. ⟦f:B,C⟧Förebrådde betyder klandrade och föreskrev betyder beordrade eller bestämde; inget av det kan tecken göra, och orden liknar förebådade bara till formen."
+ },
+ "ovn-mek-004": {
+  "fp": "1jyv8hs",
+  "text": "⟦t⟧Texten rättar en vanlig föreställning, och i själva verket inleder just en sådan rättelse, medan dessutom skulle lägga till något i samma riktning som föreställningen. ⟦t⟧Försumbar, alltså så liten att den knappt spelar någon roll, stämmer med räkneexemplet där vinsten bara blir drygt två minuter, medan avsevärd motsägs av exemplet. ⟦t⟧Eftersom högre fart ger så lite finns det mer att vinna på att undvika köer och stopp; ⟦f:C,D⟧mer att förlora på det vore ologiskt för den som vill komma fram snabbare."
+ },
+ "ovn-mek-005": {
+  "fp": "1el2495",
+  "text": "⟦t⟧Tvärtom används när man förnekar något och sedan hävdar motsatsen, och här ställs att mossan är mycket vanlig mot påståendet att den skulle vara ovanlig. ⟦f:A⟧Däremot ställer två olika saker eller egenskaper mot varandra, som i ”den är inte dyr, däremot är den svår att få tag på”, och passar inte när det andra ledet bara säger motsatsen till det som just förnekats. ⟦f:C⟧Likaså betyder på samma sätt och kräver något likartat att jämföra med, vilket saknas. ⟦f:D⟧Ändå betyder trots det och skulle kräva en motsättning mellan leden, men det andra ledet förklarar i stället det första."
+ },
+ "ovn-mek-006": {
+  "fp": "19xdgf6",
+  "text": "⟦t⟧”Emellertid” och förbudet mot de gifter som låg bakom nedgången signalerar en vändning till det bättre: beståndet har återhämtat sig, och arten räknas inte längre som hotad. ⟦f:A,C⟧Minskat ytterligare strider mot den vändning som ”emellertid” markerar och vore en orimlig följd av att orsaken till nedgången togs bort. ⟦f:B,C⟧Livskraftig går inte ihop med ”inte längre”, eftersom en art som har återhämtat sig har blivit livskraftig och inte slutat vara det."
+ },
+ "ovn-mek-007": {
+  "fp": "1ay4fe3",
+  "text": "⟦t⟧Att ingen ved brinner utan syre visar att syre är ett nödvändigt villkor, och att syre ensamt inte räcker för att tända ett vedträ visar att det inte är ett tillräckligt villkor. ⟦f:B⟧Tillräckligt / nödvändigt vänder på förhållandet och motsägs av båda påståendena i andra meningen. ⟦f:C⟧Önskvärt är för svagt, eftersom det antyder att veden kan brinna utan syre, medan texten säger att den inte kan det. ⟦f:D⟧Tillräckligt men inte önskvärt motsägs dessutom av att syre ensamt inte räcker och ger ingen mening."
+ },
+ "ovn-mek-008": {
+  "fp": "y0lbeh",
+  "text": "⟦t⟧Påfallande betyder anmärkningsvärt eller förvånande, och det är förvånande att så få kände till ändringen när den hade diskuterats så mycket. ⟦f:A,B⟧Begripligt och förutsägbart skulle betyda att resultatet var väntat, men med tanke på den stora uppmärksamheten borde betydligt fler ha känt till ändringen. ⟦f:D⟧Likgiltigt betyder att något saknar betydelse och passar inte ihop med ”med tanke på”, som här inleder skälet till att resultatet är förvånande."
+ },
+ "ovn-mek-009": {
+  "fp": "1xs5lfc",
+  "text": "⟦t⟧”Men” i första meningen inleder en invändning mot bilden av en revolution, och knappast ger just den, medan faktiskt skulle bekräfta att förändringen gick fort och motsägs av resten av texten. ⟦t⟧Att man främst tryckte texter som redan var spridda i handskrift visar att det nya till en början liknade det gamla; ⟦f:A,C⟧texter som var sällsynta skulle tvärtom tala för en snabb förnyelse. ⟦t⟧Sista meningen är en slutsats av det som sagts och kräver därför följaktligen, medan trots det skulle markera en motsättning som inte finns."
+ },
+ "ovn-mek-011": {
+  "fp": "1anxfj2",
+  "text": "⟦t⟧Oegentligheter betyder fusk eller otillåtna förfaranden, och texten säger att revisorerna inte fann några tecken på sådant men att redovisningen hade en annan svaghet, vilket ”däremot” markerar. ⟦t⟧Knapphändig betyder sparsam eller ofullständig och förklarar både att pengarna var svåra att följa och att revisorerna krävde en utförligare redogörelse. ⟦f:A,D⟧Oklarheter fungerar inte, eftersom en redovisning som är svår att följa just innehåller oklarheter, och texten skulle då motsäga sig själv. ⟦f:B,D⟧Överskådlig betyder lätt att få överblick över och kan inte vara skälet till att något är svårt att följa."
+ },
+ "ovn-mek-012": {
+  "fp": "kt0tva",
+  "text": "⟦t⟧Andra meningen säger att tonsättarens namn blev känt för en bredare publik först efter återupptäckten, och så gott som okänd betyder just nästan helt okänd. ⟦f:A,D⟧Allt annat än okänd betyder tvärtom välkänd och motsäger därför fortsättningen. ⟦t⟧Det man åtnjuter är till exempel anseende, alltså gott rykte och aktning. ⟦f:C,D⟧Avseende betyder hänseende eller hänsyn, som i uttrycken ”i detta avseende” och ”fästa avseende vid”, och är inget som man kan åtnjuta."
+ },
+ "ovn-mek-013": {
+  "fp": "5w0e1k",
+  "text": "⟦t⟧Ett cirkulärt resonemang förutsätter det som ska bevisas: för att tro på krönikörens försäkran måste man redan lita på honom, och det är just hans tillförlitlighet som skulle visas. ⟦f:B⟧Anakronistiskt betyder att något placeras i fel tid, vilket inte har med felet att göra. ⟦f:C⟧Motsägelsefullt skulle innebära att resonemanget säger emot sig självt, men problemet är att det går i cirkel. ⟦f:D⟧Induktivt betyder att man drar en allmän slutsats från många enskilda fall, och det beskriver inte att en källa används för att bekräfta sig själv."
+ },
+ "ovn-mek-014": {
+  "fp": "18b4fut",
+  "text": "⟦t⟧Visserligen medger något som sedan begränsas av ”men”: räntehöjningar fungerar mot inflationen men har nackdelar. ⟦f:A,C⟧Knappast skulle säga att räntorna inte dämpar inflationen, vilket motsägs av att de gör det med fördröjning. ⟦t⟧”Till priset av” anger vad något kostar, och stigande arbetslöshet är en sådan kostnad som också förklarar centralbankernas försiktighet, medan sjunkande arbetslöshet vore en fördel och inte ett pris."
+ },
+ "ovn-mek-016": {
+  "fp": "c04jeo",
+  "text": "⟦t⟧I kraft av betyder med stöd av eller på grund av, och meningen ställer två möjliga grunder för inflytandet mot varandra: en formell position och kontaktnätet. ⟦f:A⟧I brist på betyder att något saknas och kan inte ange vad inflytandet byggde på. ⟦f:C,D⟧Med hänsyn till betyder att man tar något i beaktande, och på bekostnad av anger att något offras; inget av dem passar i konstruktionen inte … utan genom, där det första ledet måste ange en grund för inflytandet precis som det andra."
+ },
+ "ovn-mek-018": {
+  "fp": "1oqs71c",
+  "text": "⟦t⟧I synnerhet lyfter fram en del av det som just sagts som särskilt berörd, och de södra delarna, där det knappt regnade alls, pekas ut som extra hårt drabbade. ⟦f:B⟧Däremot skulle ställa de södra delarna i motsats till resten av landet, vilket motsägs av att det var torrast just där. ⟦f:C⟧Åtminstone skulle antyda att man bara vet säkert om de södra delarna, vilket strider mot i hela landet. ⟦f:D⟧Ordet dessutom passar inte heller, eftersom det lägger till något nytt, medan de södra delarna redan ingår i hela landet."
+ },
+ "ovn-mek-020": {
+  "fp": "re6crt",
+  "text": "⟦t⟧Andra meningen förklarar varför en teori som inte har motbevisats ändå inte kan sägas vara sann: hur många observationer som än stöder den kan den inte slutgiltigt bekräftas. ⟦f:A,B⟧Motsäger ger ingen mening, eftersom observationer som strider mot teorin enligt samma mening kan kullkasta den, och falsk passar inte eftersom fortsättningen handlar om varför en teori inte kan bevisas. ⟦t⟧Det sista ledet kräver prövbar, eftersom teorin enligt förklaringen efter kolon måste kunna visa sig vara fel. ⟦f:B,D⟧Väl underbyggd ligger nära till hands men motsägs av resonemanget: enligt Popper är det inte stödet från många observationer som gör en teori vetenskaplig."
+ },
+ "ovn-mek-022": {
+  "fp": "21so2e",
+  "text": "⟦t⟧Kulmen på betyder höjdpunkten eller slutpunkten för en lång utveckling, och reformen beskrivs just som resultatet av flera decenniers arbete snarare än som ett plötsligt genombrott. ⟦f:A⟧Upptakten till är början på något, men reformen kom efter opinionsarbetet, inte före det. ⟦f:B⟧Ett avsteg från betyder en avvikelse från en linje, och reformen var tvärtom det som opinionsarbetet hade strävat efter. ⟦f:D⟧Ett förstadium till är ett tidigt steg på vägen mot något, men här var reformen själva målet som arbetet ledde fram till."
+ },
+ "ovn-mek-023": {
+  "fp": "14n7hi",
+  "text": "⟦t⟧Att förhala en fråga är att dra ut på den och skjuta upp avgörandet, vilket stämmer med att beslutet har skjutits upp tre gånger i rad. ⟦t⟧Föreningarna vill att politikerna ska ta ställning, alltså bestämma sig, i stället för att beställa nya utredningar. ⟦f:A,D⟧Forcera betyder att driva igenom något i högt tempo och motsägs av de upprepade uppskjutningarna. ⟦f:C,D⟧Att skynda långsamt betyder att gå försiktigt och eftertänksamt fram, och det är just vad föreningarna kritiserar politikerna för; det kan därför inte vara det de kräver i stället för fler utredningar."
+ },
+ "ovn-mek-025": {
+  "fp": "1jsnr89",
+  "text": "⟦t⟧Första meningen avfärdar en felaktig förklaring, och den andra ger den riktiga; det kräver i stället. ⟦f:A,D⟧Likväl betyder ändå och skulle markera en motsättning mot något som sagts, men här ersätts en förklaring med en annan. ⟦t⟧När de känsliga bakterierna slås ut försvinner konkurrensen, så de motståndskraftiga får fritt utrymme att föröka sig; allt svårare att säger emot det. ⟦t⟧Eftersom varje kur slår ut känsliga bakterier och lämnar de resistenta kvar, påskyndar onödiga kurer urvalet. ⟦f:B,D⟧Hejdar skulle betyda att kurerna bromsade urvalet, vilket strider mot hela resonemanget."
+ },
+ "ovn-mek-026": {
+  "fp": "5byh6t",
+  "text": "⟦t⟧Ringa betyder liten eller obetydlig, och det stämmer med att bidraget knappt påverkade hushållens beteende trots de stora kostnaderna. ⟦f:B⟧Avsedd effekt skulle betyda att bidraget fungerade som det var tänkt, men kontrasten mellan stora kostnader och nästan ingen påverkan visar motsatsen. ⟦f:C⟧Omvänd effekt skulle betyda att beteendet ändrades åt motsatt håll mot det avsedda, men enligt texten ändrades det knappt alls. ⟦f:D⟧Bestående betyder långvarig, och det går inte ihop med en effekt som knappt märktes."
+ },
+ "ovn-mek-028": {
+  "fp": "d5q8n8",
+  "text": "⟦t⟧En slocknad vulkan väntas aldrig mer få utbrott och kan därför betraktas som ofarlig, och det är just den bedömningen som geologernas varning om en aktiv magmakammare står i motsättning till; därför inleds varningen med ”trots att”. ⟦f:A⟧Vilande ligger nära till hands, men en vilande vulkan är en som kan vakna igen; den är alltså inte ofarlig, och varningen vore ingen motsättning utan en bekräftelse. ⟦f:C⟧Verksam betyder att vulkanen är aktiv och går inte ihop med att den inte haft något utbrott i mannaminne eller med att den ansågs ofarlig. ⟦f:D⟧Instabil följer inte av att vulkanen länge varit lugn, så ”därför” blir ologiskt, och en instabil vulkan är inte heller ofarlig."
+ },
+ "ovn-mek-029": {
+  "fp": "hn196z",
+  "text": "⟦t⟧Decimera betyder att kraftigt minska en grupp genom att många dör, vilket är vad en pestepidemi gör. ⟦f:A,D⟧Fördrev betyder drev bort, men pesten minskade befolkningen genom att människor dog, inte genom att de drevs bort; dessutom förutsätter resten av texten att många hade dött och lämnat gårdar efter sig. ⟦t⟧Ordet ”dock” visar att andra meningen beskriver något positivt mitt i katastrofen, och när jordägarna konkurrerade om arbetskraften stärktes de överlevande böndernas ställning. ⟦f:C,D⟧Försvagade motsägs av att det fanns gott om gårdar och att jordägarna måste konkurrera om bönderna."
+ },
+ "ovn-mek-031": {
+  "fp": "15xsuf9",
+  "text": "⟦t⟧Ett ord betecknar det som det syftar på, och i persiskan syftade ordet på en paviljong; ⟦f:C,D⟧ersatte ger ingen mening, eftersom ett ord inte kan ersätta en byggnad. ⟦t⟧Att betydelsen har förskjutits, alltså glidit över till något annat, stämmer med att de flesta i dag tänker på ett litet försäljningsstånd. ⟦f:B,D⟧Bevarats går inte ihop med att den persiska och den nutida betydelsen skiljer sig åt. ⟦s⟧Slutsatsen sammanfattar exemplet: lånord är mer föränderliga till sin betydelse än man kan tro. ⟦f:B,C⟧Mer beständiga skulle tvärtom betyda att betydelsen sällan ändras, vilket motsägs av exemplet."
+ },
+ "ovn-mek-032": {
+  "fp": "11hhuq9",
+  "text": "⟦t⟧Repressalier är straff- eller hämndåtgärder mot någon, och uppsägning eller omplacering av den som har slagit larm är just sådana åtgärder. ⟦f:A⟧Reservationer är formella invändningar mot ett beslut, till exempel när en ledamot reserverar sig i en nämnd; det är inget en arbetsgivare riktar mot en anställd. ⟦f:B⟧Rekvisitioner är skriftliga beställningar av varor eller material. ⟦f:D⟧Resolutioner är formella uttalanden som antas av en församling eller organisation. ⟦f:A,B,D⟧Inget av de tre sista orden kan exemplifieras med uppsägning eller omplacering."
+ },
+ "ovn-mek-033": {
+  "fp": "x1mgl9",
+  "text": "⟦t⟧Missväxtåren fick många att lämna landet och var alltså en drivkraft bakom utvandringen. ⟦f:B,C⟧Konsekvens skulle innebära att missväxten var en följd av något, men texten anger inget som den skulle vara en följd av; tvärtom beskrivs den som en orsak. ⟦t⟧Ordet ”även” och bisatsen om att allt fler lockades att följa efter visar att utvandringen fortsatte också när skördarna var goda. ⟦f:A,C⟧Minskade säger emot att allt fler lockades att resa, och med ”även” blir meningen ologisk."
+ },
+ "ovn-mek-034": {
+  "fp": "2l24bq",
+  "text": "⟦t⟧Frångå betyder överge eller avvika från, och regissören lämnade just 1700-talsmiljön när handlingen flyttades till ett nutida kontor. ⟦f:A,C,D⟧Framhäva betyder lyfta fram och betona, efterlikna betyder göra något likt förebilden och återskapa betyder bygga upp något på nytt så som det var. Alla tre skulle innebära att 1700-talsmiljön behölls eller förstärktes, vilket strider mot ”i stället förlägga handlingen till ett nutida kontorslandskap” och mot recensenternas tvekan inför förflyttningen."
+ },
+ "ovn-mek-035": {
+  "fp": "erwa6n",
+  "text": "⟦t⟧Ordet ”men” visar att ekonomerna pekar på en baksida av regleringen, nämligen att den förvärrar bostadsbristen; ⟦f:B,D⟧lindrar skulle vara en fördel och ingen motsättning. ⟦t⟧När hyrorna hålls nere under vad efterfrågan motiverar ger nya hyresrätter lägre intäkter, så det blir mindre lönsamt att bygga dem. ⟦f:C,D⟧Mer lönsamt följer inte av att hyrorna inte får stiga. ⟦t⟧När det byggs få nya lägenheter och få flyttar blir det svårt att få ett eget kontrakt, och den som snabbt behöver bostad är därför ofta hänvisad till andrahandsmarknaden. ⟦f:B,C⟧Ointresserad av följer inte av något i texten; bristen på förstahandskontrakt gör tvärtom ofta andrahandsmarknaden till den enda utvägen."
+ },
+ "ovn-mek-037": {
+  "fp": "18a7nf8",
+  "text": "⟦t⟧Blinkandet beror på att luftens rörelser hela tiden ändrar ljusets väg, alltså förvränger det. ⟦f:A,B⟧Förstärker ger ingen förklaring till blinkandet; luft i rörelse gör inte ljuset starkare. ⟦t⟧Om det är luften som orsakar blinkandet, blir effekten störst där ljuset måste passera mest luft, det vill säga nära horisonten, så stjärnorna blinkar mest där. ⟦f:A,D⟧Minst säger emot slutet av meningen, där det tjockare luftlagret anges som skäl."
+ },
+ "ovn-mek-038": {
+  "fp": "1l7qf0a",
+  "text": "⟦t⟧Elda på betyder underblåsa eller förstärka, och det stämmer med att upproret fick allt bredare stöd efter avrättningarna. ⟦t⟧”Men i stället” visar att resultatet blev det motsatta mot avsikten att krossa motståndet. ⟦f:B,C⟧Kväva och avvärja skulle betyda att avrättningarna lyckades stoppa motståndet, alltså att avsikten uppfylldes, vilket strider mot ”i stället”. ⟦f:D⟧Splittra betyder att motståndet delades upp och försvagades, och det motsägs av att upproret fick allt bredare stöd."
+ },
+ "ovn-mek-039": {
+  "fp": "brx0az",
+  "text": "⟦t⟧Den andra meningen invänder mot den första: alla har visserligen tillträde till forumet, men det betyder inte att alla blir hörda. ⟦f:A,B⟧Sakna tillgång passar inte, eftersom den första meningen just säger att vem som helst kan nå ut, och invändningen skulle då bli meningslös. ⟦t⟧Premierar betyder belönar eller gynnar; när algoritmerna gynnar inlägg som väcker starka reaktioner samlas uppmärksamheten hos ett litet antal konton. ⟦f:A,B,C⟧Begränsar skulle inte förklara varför uppmärksamheten koncentreras, och ett ökande antal konton går inte ihop med att uppmärksamheten koncentreras."
+ },
+ "ovn-mek-040": {
+  "fp": "t7lwwp",
+  "text": "⟦t⟧Normalt ligger äldre lager under yngre, så om ett yngre mynt ligger under ett äldre har lagren rörts om, till exempel genom grävning eller plöjning. ⟦t⟧”Men” och ”i själva verket” visar att intrycket av orörda lager var falskt. ⟦f:A⟧Bevarats orörda upprepar bara det felaktiga intrycket; i orörda lager skulle det äldsta myntet ha legat längst ned. ⟦f:C⟧Eroderat betyder att jord har nötts bort, vilket kan ta bort lager men inte förklarar att ordningen mellan dem har kastats om. ⟦f:D⟧Packats samman betyder att lagren har pressats ihop, och det ändrar inte heller i vilken ordning de ligger."
+ },
+ "ovn-mek-041": {
+  "fp": "mik6ky",
+  "text": "⟦t⟧Oskuldspresumtionen är principen att en misstänkt ska betraktas som oskyldig tills skulden är bevisad, och det är just den som förklaras efter kolon. ⟦f:B,D⟧Legalitetsprincipen är en annan rättsprincip, nämligen att ingen får straffas för en gärning som inte var brottslig enligt lag när den begicks; den stämmer inte med förklaringen. ⟦t⟧Eftersom den misstänkte ska betraktas som oskyldig ligger bevisbördan på åklagaren, som har väckt åtalet. ⟦f:C,D⟧Domstolen kan locka eftersom det är den som till slut avgör skuldfrågan, men den är ingen part i målet: den prövar om åklagaren har lyckats bevisa skulden och ska inte själv visa att den tilltalade är skyldig."
+ },
+ "ovn-mek-042": {
+  "fp": "xy736f",
+  "text": "⟦t⟧Övertydligt betyder att något sägs så tydligt att det blir påträngande, och det stämmer med att varje scen tycks finnas till för att inpränta, alltså trumma in, samma poäng. ⟦f:A⟧Subtilt betyder finstämt och svårt att upptäcka, vilket är motsatsen till ett budskap som upprepas i varje scen. ⟦f:B⟧Tvetydigt betyder att budskapet kan tolkas på flera sätt, men en film som hela tiden driver samma moraliska poäng lämnar just inget tolkningsutrymme. ⟦f:C⟧Spretigt betyder att något drar åt många olika håll; det kan låta som rimlig kritik mot en film, men här driver varje scen samma poäng, så budskapet är tvärtom ensidigt."
+ },
+ "ovn-mek-043": {
+  "fp": "1b1kyg6",
+  "text": "⟦t⟧När rovdjuret försvinner kan bytesdjuren föröka sig fritt, så antalet hjortar växte, vilket också förklarar det hårda betestrycket; minskade går inte ihop med det. ⟦t⟧Föryngras betyder att nya, unga träd växer upp och ersätter de gamla, och när hjortarna äter upp de unga träden föryngras bestånden knappt alls. ⟦f:A,D⟧Bredde ut sig säger emot att betestrycket var hårt. ⟦t⟧Med vargen tillbaka minskade betestrycket, och en del av vegetationen återhämtade sig; bisatsen om att forskarna är oense om vargens roll förutsätter att det skedde en förbättring. ⟦f:A,C⟧Försvann skulle inte heller följa av att rovdjuret återvände."
+ },
+ "ovn-mek-045": {
+  "fp": "13s669n",
+  "text": "⟦t⟧Ordet ”nämligen” inleder en förklaring till geologernas reaktion, och att Wegener inte kunde förklara drivkraften är ett skäl till skepsis, alltså tvivel, inte till entusiasm. ⟦t⟧”Först på 1960-talet” visar att teorin till slut blev allmänt accepterad, och ett brett genombrott betyder just att den fick stöd av många. ⟦f:B,C⟧Tillfälligt skulle betyda att genombrottet snart gick över, men inget i texten tyder på det; kartläggningen av havsbottnarna beskrivs som det som avgjorde saken."
+ },
+ "ovn-mek-046": {
+  "fp": "1opjs2f",
+  "text": "⟦t⟧Att bromsa förloppet betyder att sjukdomen utvecklas långsammare, och det förklarar att patienterna får flera år med god livskvalitet trots att behandlingen varken botar sjukdomen eller reparerar skador som redan har uppstått. ⟦f:D⟧Att vända förloppet skulle betyda att sjukdomen gick tillbaka och att skadorna läkte, men texten säger just att behandlingen inte kan reparera dem. ⟦f:C⟧Påskynda skulle tvärtom göra att sjukdomen förvärrades snabbare. ⟦f:B⟧Förutsäga handlar om att förstå förloppet, inte om att påverka det, och kan därför inte ge patienterna fler goda år."
+ },
+ "ovn-mek-047": {
+  "fp": "yybbin",
+  "text": "⟦t⟧När ett land industrialiseras flyttar människor från landsbygden till städerna, där fabrikerna finns, och nästa mening talar just om inflyttningen; andelen stadsbor ökade alltså kraftigt, och minskade säger emot det. ⟦t⟧När många flyttar in snabbare än det hinner byggas skapas en bostadsbrist; ⟦f:A,D⟧inflyttning kan inte avhjälpa, alltså råda bot på, en brist på bostäder. ⟦t⟧Med en svår bostadsbrist får många dela på få bostäder, så trångboddheten blev anmärkningsvärt hög. ⟦f:A,B⟧Påfallande låg går inte ihop med bostadsbristen."
+ },
+ "ovn-mek-048": {
+  "fp": "hwkrlb",
+  "text": "⟦t⟧Styrka ett anspråk betyder att ge stöd åt det, och en inskrift som visade vem som hade rätt att ärva kunde just användas som bevis för den personens anspråk. ⟦f:A⟧Ersatte skulle betyda att stenarna trädde i stället för arvsanspråken, vilket inte ger någon mening; stenen var ett stöd för anspråket, inte en ersättning för det. ⟦f:C⟧Dolde går emot att inskriften öppet visade vem som var arvinge. ⟦f:D⟧Avstod från skulle betyda att den som reste stenen gav upp sin rätt, men en inskrift som pekar ut arvingen gör tvärtom anspråket tydligare."
+ },
+ "ovn-mek-049": {
+  "fp": "3jdfhs",
+  "text": "⟦t⟧Ljusa ytor reflekterar mycket solljus, medan mörka ytor tar upp mer av det. ⟦t⟧När isen ersätts av mörkt vatten reflekteras alltså mindre solljus och mer värme stannar kvar, så att havet värms upp ännu mer. ⟦f:C,D⟧Mer reflekterat solljus skulle tvärtom kyla och kan inte förklara att havet värms upp. ⟦t⟧Eftersom uppvärmningen leder till ännu mer avsmältning förstärker processen sig själv; ⟦f:A,D⟧bromsar säger emot ”ännu mer” i slutet av meningen."
+ },
+ "ovn-mek-051": {
+  "fp": "1nwpd6i",
+  "text": "⟦t⟧Sagorna skildrar händelser som hade utspelat sig, alltså ägt rum, flera hundra år innan de skrevs ned. ⟦f:B,D⟧Tecknats ned motsägs av att berättelserna fördes vidare muntligt under den tiden. ⟦t⟧Det långa avståndet mellan händelserna och nedteckningen gör att historiker är försiktiga med att använda sagorna som källor; ⟦f:A,D⟧angelägna om skulle betyda att de gärna gör det, vilket inte går ihop med ”därför” och med skälet som ges. ⟦t⟧Skälet är att berättelserna kan ha förvanskats, alltså ändrats och förvrängts, när de fördes vidare. ⟦f:A,B⟧Skrivits om kan locka, eftersom det också betyder att berättelserna har ändrats, men under den långa tiden fördes de vidare muntligt och fanns alltså inte i skrift."
+ },
+ "ovn-mek-052": {
+  "fp": "n0mstv",
+  "text": "⟦t⟧Texten förklarar prisskillnaderna med att produktion och förbrukning finns på olika håll, så ordet ska ange att det är den främsta orsaken; ⟦f:B,D⟧knappast skulle avfärda just den förklaring som resten av texten bygger vidare på. ⟦t⟧Att ledningarna kan bli fullt utnyttjade visar att överföringskapaciteten är begränsad. ⟦f:C,D⟧Överdimensionerad betyder att ledningarna har mer kapacitet än som behövs, och då skulle de inte slå i taket. ⟦t⟧När ingen mer el kan föras söderut blir utbudet i söder mindre än efterfrågan, och priset stiger; ⟦f:B,C⟧sjunker skulle inte följa av att tillgången begränsas."
+ },
+ "ovn-mek-053": {
+  "fp": "1yt2qsw",
+  "text": "⟦t⟧Texten visar att vittnen kan minnas saker som aldrig har hänt, och slutsatsen är alltså att vittnesmål är mindre tillförlitliga än man tror. ⟦f:B,D⟧Subjektiva går åt fel håll: att minnet kan påverkas av ledande frågor visar att vittnesmål är mer, inte mindre, subjektiva än många tror. ⟦t⟧Rekonstrueras betyder att minnet byggs upp på nytt varje gång, och det förklarar att nya, felaktiga detaljer kan komma in. ⟦f:C,D⟧Förstärks ställs inte i motsats till en inspelning och förklarar inte varför falska detaljer uppstår, så ”inte … utan” och ”därför” blir ologiska."
+ },
+ "ovn-mek-055": {
+  "fp": "14cg8ef",
+  "text": "⟦t⟧Texten efter kolon beskriver att språket kan försvinna, och ett sådant språk är utrotningshotat. ⟦f:A,C⟧Självbärande betyder att något klarar sig av egen kraft, vilket är motsatsen till ett språk som inte längre förs vidare till barnen. ⟦t⟧Eftersom problemet är att barnen inte lär sig språket hemma, satsar projekten på språkbad för barn, där de får höra och använda språket. ⟦f:A,B⟧Inspelningar av de äldre talarna kan locka, eftersom det är de äldre som fortfarande kan språket, men inspelningar är just dokumentation, och texten säger att projekten satsar på något i stället för att enbart dokumentera språket. Inspelningar gör inte heller att barnen lär sig tala språket."
+ },
+ "ovn-mek-056": {
+  "fp": "15sll87",
+  "text": "⟦t⟧Ett förbund av handelsstäder som hade makt i Östersjöområdet dominerade handeln där; ⟦f:C,D⟧övergav skulle betyda att förbundet lämnade den handel som var grunden för dess makt. ⟦t⟧Båda förklaringarna i bisatsen, att staterna gynnade egna köpmän och att handeln över Atlanten blev viktigare, är skäl till att Hansans makt avtog, alltså minskade. ⟦f:A,D⟧Kulminerade betyder nådde sin höjdpunkt och går inte ihop med orsaker som försvagar förbundet. ⟦t⟧Nationalstaterna gynnade sina egna köpmän på Hansans bekostnad; ⟦f:A,C⟧att motarbeta sina egna köpmän skulle inte ha försvagat Hansan."
+ },
+ "ovn-mek-058": {
+  "fp": "pjtgiw",
+  "text": "⟦t⟧Ordet ”men” och fortsättningen om undantag visar att rätten inte är obegränsad. ⟦f:B,C⟧Villkorad blir fel, eftersom texten tvärtom beskriver villkor som begränsar rätten. ⟦t⟧När ett utlämnande skulle skada till exempel rikets säkerhet kan uppgifterna sekretessbeläggas, alltså hållas hemliga; ⟦f:C,D⟧offentliggöras är motsatsen och går inte ihop med att handlingen inte lämnas ut. ⟦t⟧Myndigheten måste motivera, alltså ange skälen för, sitt beslut. ⟦f:B,D⟧Förtiga betyder att hålla tyst om något, och att myndigheten skulle vara skyldig att tiga om sina skäl strider mot tanken bakom offentlighetsprincipen."
+ },
+ "ovn-mek-059": {
+  "fp": "1qu8qrx",
+  "text": "⟦t⟧Texten efter kolon beskriver ett resultat som ingen nu levande hade sett, och restaureringen var alltså spektakulär, det vill säga uppseendeväckande. ⟦f:A,D⟧Obetydlig motsägs av den kraftiga förändringen. ⟦t⟧”Dock” inleder kritik, och om ursprungliga skuggningar har försvunnit tillsammans med smutsen har konservatorerna tagit bort för mycket; ingreppet var alltså alltför hårdhänt. ⟦f:C,D⟧Konservativt betyder här återhållsamt och bevarande; ordet kan locka eftersom det påminner om konservatorerna, men ett alltför återhållsamt ingrepp hade snarare lämnat för mycket kvar och kan inte förklara att något av originalet gick förlorat."
+ },
+ "ovn-mek-060": {
+  "fp": "1gzh4ga",
+  "text": "⟦t⟧Att iakttagelserna fick allmänt erkännande först några decennier senare visar att kollegorna avfärdade resultaten; ⟦f:A,B⟧anamma betyder ta till sig och anta, och det motsägs av det sena erkännandet. ⟦t⟧Den andra meningen förklarar motståndet: läkarna tog illa upp av tanken att de själva skulle föra smitta vidare och såg den som kränkande. ⟦f:B,D⟧Självklar går inte ihop med att idén möttes av motstånd och fick erkännande först långt senare."
+ },
+ "ovn-mek-061": {
+  "fp": "1sc3le",
+  "text": "⟦t⟧Okommenterat betyder utan att något sägs om saken, och citattecknen och förklaringarna är just kommentarer som visar att ordet ännu inte uppfattas som en självklar del av språket. ⟦f:B⟧Ironiserande kan locka eftersom citattecken ibland markerar ironi, men då skulle citattecknen tala för att ordet ofta används ironiskt, inte sällan; dessutom visar förklaringarna att skribenten är osäker på om läsarna förstår ordet, inte att skribenten driver med det. ⟦f:C,D⟧Nedlåtande och felaktigt passar grammatiskt, men varken citattecken eller förklaringar säger något om att ordet används föraktfullt eller på fel sätt."
+ },
+ "ovn-mek-062": {
+  "fp": "y87w5r",
+  "text": "⟦t⟧Kontraproduktiv betyder att något motverkar sitt eget syfte, och kampanjen som skulle minska nedskräpningen tycks i stället ha ökat den. ⟦f:A⟧Verkningslös ligger nära till hands eftersom kampanjen inte nådde sitt mål, men ordet betyder att den saknade verkan, och här hade den tvärtom en verkan, fast i fel riktning. ⟦f:B,D⟧Kortlivad skulle handla om att kampanjen pågick en kort tid, och kontroversiell om att den väckte strid; inget av det förklaras av det som står efter kolonet, som handlar om kampanjens effekt och inte om hur den togs emot."
+ },
+ "ovn-mek-063": {
+  "fp": "ugrgqi",
+  "text": "⟦t⟧Om det man har lärt sig befästs, alltså stärks och blir mer varaktigt, under sömnen, går den som vakar hela natten miste om den förstärkningen och minns mindre. ⟦s⟧Därför är strategin tvivelaktig. ⟦f:C⟧Tvivelaktig / bleknar börjar rätt, men om minnena bleknade under sömnen skulle den som hoppar över sömnen tvärtom minnas mer, och det motsäger slutet av texten. ⟦f:A,D⟧Vedertagen betyder allmänt accepterad; det kan låta rimligt eftersom många faktiskt pluggar hela natten, men ”nämligen” ska inleda ett skäl för omdömet, och texten ger skäl emot strategin, inte för den. ⟦f:D⟧Vedertagen / bleknar motsäger dessutom slutet av texten på samma sätt som tvivelaktig / bleknar."
+ },
+ "ovn-mek-064": {
+  "fp": "2pyl5p",
+  "text": "⟦t⟧Att offra något är att ge upp det för att vinna något annat, och översättaren gav upp rimmen för att kunna återge bilderna exakt; därför saknar en del läsare originalets klang. ⟦f:B⟧Förenkla kan locka, eftersom ett enklare rimschema också hade gett henne större frihet, men då skulle raderna fortfarande rimma, och hon ansåg ju att bilderna var viktigare än att få raderna att rimma alls. ⟦f:A,C⟧Efterlikna och renodla innebär att hon behöll eller till och med skärpte rimschemat, vilket strider mot att hon prioriterade bilderna framför rimmen."
+ },
+ "ovn-mek-065": {
+  "fp": "1145dtz",
+  "text": "⟦t⟧En självuppfyllande farhåga bidrar själv till att det befarade inträffar. ⟦t⟧Spararnas oro får dem att ta ut sina pengar, och uttagen kan ge banken betalningsproblem trots att den var sund från början; det är vad ”faktiskt” och ”även om” pekar på. ⟦f:A⟧Självförvållade liknar självuppfyllande men skulle betyda att banken själv hade orsakat farhågorna, och texten betonar tvärtom att bankens ekonomi var sund; det är spararnas reaktion som skapar problemen. ⟦f:B⟧Självreglerande betyder att något återgår i balans av sig självt, och att banken skulle slippa betalningsproblem stämmer inte med att spararna tömmer den på pengar. ⟦f:D⟧Självuppfyllande / slippa betalningsproblem börjar rätt men säger emot sig själv, eftersom farhågorna då inte skulle ha besannats."
+ },
+ "ovn-mek-066": {
+  "fp": "49qv81",
+  "text": "⟦t⟧Att ta något med en nypa salt är att inte helt tro på det, och hyresgästerna hade goda skäl att tvivla: samma löfte hade getts vid förra renoveringen, och då drog arbetet ut över ett halvår. ⟦f:A⟧Lättnad hade varit en naturlig reaktion om de trodde på löftet, men upplysningen efter semikolonet visar att samma löfte redan har svikits en gång, och det förklarar en misstro, inte en lättnad. ⟦f:C⟧Att ta något med fattning betyder att ta ett tråkigt besked lugnt, och här var beskedet i sig positivt. ⟦f:D⟧Tillförsikt betyder att man litar på att något ska gå bra, vilket strider mot att samma löfte inte hölls förra gången."
+ },
+ "ovn-mek-067": {
+  "fp": "17zhsvr",
+  "text": "⟦t⟧Ett lågt valdeltagande gör att resultatet säger mindre om vad alla röstberättigade tycker, så det försvagade resultatets tyngd. ⟦t⟧”Ändå” visar att kommunstyrelsen hade ett skäl att följa resultatet trots denna svaghet, och skälet var att utfallet var entydigt: nästan nio av tio röstade nej. ⟦f:C,D⟧Jämnt passar inte, eftersom nio av tio är motsatsen till ett jämnt utfall, och ett jämnt utfall vore inte heller något skäl att följa resultatet. ⟦f:B,D⟧Stärkte gör ”ändå” obegripligt: om deltagandet hade gett resultatet större tyngd fanns det ingen svaghet som kommunstyrelsen behövde se förbi."
+ },
+ "ovn-mek-070": {
+  "fp": "97fnzy",
+  "text": "⟦t⟧Anekdotiska belägg bygger på enskilda människors berättelser och erfarenheter snarare än på systematiska undersökningar, och det är just vad stödet för huskuren består av: människor som minns att de blev friska fort. ⟦f:A⟧Omfattande kan locka eftersom det är många som är övertygade, men ”men” i andra meningen visar att texten ifrågasätter beläggens värde, och många personliga erfarenheter blir inte för det till starka belägg. ⟦f:B⟧Hypotetiska kan locka eftersom texten nämner hur länge förkylningen ”hade varat”, men beläggen själva är verkliga erfarenheter; det hypotetiska är det som saknas, nämligen en jämförelse. ⟦f:D⟧Motstridiga skulle betyda att beläggen pekar åt olika håll, men texten beskriver bara erfarenheter som talar för kuren."
+ },
+ "ovn-mek-071": {
+  "fp": "1vfnt98",
+  "text": "⟦t⟧Emellertid markerar en motsättning mot förhoppningarna i första meningen: effekten är begränsad. ⟦t⟧Efter kolonet följer två skäl till det, och ”dessutom” lägger till det andra skälet, att ett varmare klimat kan få marken att släppa ut kol. ⟦f:B,D⟧Alltså skulle göra begränsningen till en slutsats av det som sagts innan, men första meningen talar tvärtom för en stor effekt. ⟦f:C,D⟧Därmed skulle göra utsläppen från marken till en följd av bristen på kväve och vatten, men de två sakerna har inget sådant samband; det är två oberoende begränsningar."
+ },
+ "ovn-mek-072": {
+  "fp": "1tzmw7a",
+  "text": "⟦t⟧Att konkurrera ut något är att ta över dess marknad så att det inte längre kan hävda sig, och det stämmer med att kanalen i dag främst används av fritidsbåtar och turister i stället för av godstrafik. ⟦f:A,C⟧Komplettera och ansluta till kan låta rimliga, eftersom järnväg och kanal mycket väl kan samverka, men då hade kanalen behållit eller stärkt sin roll för godset, och slutet av meningen visar att den har förlorat den. ⟦f:B⟧Dra nytta av skulle betyda att järnvägen hade fördel av kanalen, och det förklarar inte heller varför godstrafiken försvann från kanalen."
+ },
+ "ovn-mek-073": {
+  "fp": "g9ctxg",
+  "text": "⟦t⟧Det man befarade var att den gemensamma rikssvenskan i radio och tv skulle utplåna dialekterna, alltså få dem att försvinna helt. ⟦t⟧Utvecklingen har i stället varit mer komplex än så: en del har försvunnit, men annat lever kvar. ⟦f:B,D⟧Genomgripande skulle betyda att förändringen har gått ännu längre än att dialekterna utplånats, vilket motsägs av att regionala drag lever kvar. ⟦f:A,D⟧Gynna passar inte med ”befarade”, och att alla fick höra samma rikssvenska är inget skäl till att dialekterna skulle stärkas."
+ },
+ "ovn-mek-076": {
+  "fp": "zx1tdp",
+  "text": "⟦t⟧En efterhandskonstruktion är en bild av ett förlopp som skapas i efterhand och inte stämmer med hur det faktiskt såg ut. ⟦t⟧Att ingen uttryckte tvivel under planeringen visar att misslyckandet inte alls framstod som uppenbart då; påståendet har alltså konstruerats efteråt. ⟦f:C⟧Självklarhet strider mot detta, eftersom ordet skulle bekräfta påståendet i stället för att avfärda det. ⟦f:D⟧Förhandsbedömning kan locka eftersom påståendet handlar om vad som gick att se i början, men påståendet görs efter att projektet har misslyckats, och texten visar att ingen gjorde en sådan bedömning i förväg. ⟦f:B⟧En bortförklaring är ett sätt att slippa ansvar, och att hävda att misslyckandet var uppenbart fritar ingen; texten handlar dessutom om huruvida påståendet stämmer, inte om vem som bär skulden."
+ },
+ "ovn-mek-077": {
+  "fp": "1cs768c",
+  "text": "⟦t⟧”Tvärtom” visar att bigårdarna inte bara låter bli att hjälpa vildbina utan kan skada dem, och konkurrensen om blommorna förklarar hur: honungsbina kan tränga undan vildbina. ⟦t⟧Därför gör den som vill hjälpa vildbina större nytta genom att så blommande växter, som ger dem mer föda, än genom att skaffa en kupa. ⟦f:A,C⟧Gynna strider både mot ”tvärtom” och mot att bina konkurrerar om samma föda. ⟦f:B⟧Tränga undan / mindre börjar rätt men drar fel slutsats: om kuporna skadar vildbina är det kupan som gör mindre nytta, inte blommorna."
+ },
+ "ovn-mek-078": {
+  "fp": "19ufb7l",
+  "text": "⟦t⟧Förbehållslöst beröm ges utan reservationer. ⟦t⟧”Visserligen … men” visar att berömmet begränsades, och det som står efter kolonet förklarar hur: rapporten tog lika mycket upp bristerna i elevhälsan och schemaläggningen. ⟦f:A⟧Oförtjänt passar grammatiskt, men ”långt ifrån oförtjänt” skulle betyda att berömmet var välförtjänt, och bristerna i elevhälsan säger inget om huruvida lärarna förtjänade beröm. ⟦f:C⟧Uppriktigt skulle betyda att berömmet var spelat, men att rapporten också tar upp brister på andra områden visar inte att inspektörerna inte menade vad de skrev om lärarna. ⟦f:D⟧”Långt ifrån återhållsamt” skulle betyda att berömmet var översvallande, vilket strider mot att det vägdes upp av kritik."
+ },
+ "ovn-mek-080": {
+  "fp": "uqdkdp",
+  "text": "⟦t⟧När konditionen förbättras snabbare än senor och leder anpassar sig börjar passen snart kännas lätta, och den som ökar så snart det sker belastar senor och leder mer än de är redo för. ⟦s⟧Det förklarar varför många nybörjare ökar för snabbt. ⟦f:B,D⟧Tunga passar inte: att öka när passen börjar kännas tunga vore ologiskt och följer inte av att konditionen förbättras snabbt; det är när passen känns lätta som man frestas att öka. ⟦f:C,D⟧För försiktigt kan låta rimligt, eftersom många nybörjare säkert är osäkra på hur mycket de klarar, men texten varnar för att belasta kroppen mer än den tål, alltså för en ökning som går för fort och inte för långsamt."
+ },
+ "ovn-mek-081": {
+  "fp": "w0ccd0",
+  "text": "⟦t⟧Bindande betyder att den som berörs är skyldig att rätta sig efter något. ⟦t⟧Att JO varken kan upphäva ett beslut eller tvinga myndigheten att ändra det är just vad det innebär att kritiken inte är bindande, och ”alltså” visar att andra meningen är en följd av det som står i luckan. ⟦f:D⟧Offentlig kan locka om man bara läser första meningen, men texten säger uttryckligen att uttalandena är offentliga. ⟦f:A⟧Befogad betyder berättigad; att kritiken inte skulle vara befogad följer inte av att JO saknar makt att ändra beslut, och texten ger ingen anledning att tvivla på kritiken. ⟦f:B⟧Att kritiken inte är slutgiltig skulle betyda att den kan omprövas eller ändras senare, och det förklarar inte att JO saknar möjlighet att upphäva beslut eller tvinga fram ändringar."
+ },
+ "ovn-mek-082": {
+  "fp": "talglk",
+  "text": "⟦t⟧Negativ parlamentarism innebär att statsministern inte behöver ha stöd av en majoritet; det räcker att en majoritet inte röstar emot. ⟦t⟧Därför kan en regering tillträda även om nejrösterna är fler än jarösterna, så länge nejrösterna inte utgör en majoritet av alla ledamöter, vilket kan hända när många avstår. ⟦f:B,D⟧Tolereras av kan locka, eftersom negativ parlamentarism ofta beskrivs som att regeringen måste tålas av riksdagen, men att tolereras av en majoritet betyder just att majoriteten inte röstar emot. Meningen skulle då påstå att kandidaten inte behöver det som den direkt därefter sägs behöva. ⟦f:C,D⟧Eftersom skulle göra de många nejrösterna till skälet till att regeringen kan tillträda, vilket är ologiskt; de är tvärtom ett hinder som regeringen klarar sig förbi, och det uttrycks med även om."
+ },
+ "ovn-mek-083": {
+  "fp": "1c8paym",
+  "text": "⟦t⟧Nepotism betyder att någon som har makt gynnar sina släktingar, till exempel genom att ge dem tjänster, och det är vad borgmästaren gör när han utser sin svåger och sin brorson. ⟦f:A⟧Paternalism kan locka eftersom ordet kommer av latinets ord för far och därför låter som något som har med familjen att göra, men det betyder förmyndaraktighet, alltså att bestämma över andra för deras eget bästa. ⟦f:C⟧Protektionism betyder att skydda det inhemska näringslivet mot utländsk konkurrens, till exempel med tullar. ⟦f:D⟧Populism är en politik som ställer ”folket” mot en elit och ofta utlovar enkla lösningar; den har inget särskilt med att tillsätta släktingar att göra."
+ },
+ "ovn-mek-084": {
+  "fp": "168yec8",
+  "text": "⟦t⟧Att påven förklarade dokumentet ogiltigt redan samma år visar att Magna Carta i sin ursprungliga form blev kortlivad. ⟦t⟧”Ändå” markerar en kontrast till det korta livet, och sista meningen förklarar vilken: när senare generationer såg dokumentet som ett bevis för att även kungen var bunden av lagen gick dess betydelse långt utöver det ursprungliga syftet att lösa en konflikt mellan kungen och baronerna. ⟦f:A,D⟧Bestående säger emot att dokumentet ogiltigförklarades samma år. ⟦f:B,D⟧Inskränktes till skulle betyda att betydelsen stannade vid den ursprungliga konflikten, men det motsägs av att senare generationer åberopade dokumentet i en mycket vidare fråga, och det ger heller ingen kontrast till det korta livet, vilket ”ändå” kräver."
+ },
+ "ovn-mek-085": {
+  "fp": "rtsqqm",
+  "text": "⟦t⟧Landsförvisa betyder att tvinga någon att lämna sitt land, eller som här sin stadsstat, och det är vad andra meningen beskriver: politikern fick lämna Aten i tio år. ⟦f:B⟧Avsätta kan locka, eftersom syftet var att göra sig av med en politiker som blivit för mäktig, men att avsätta betyder att skilja någon från ett ämbete och förklarar inte att den drabbade måste lämna staden. ⟦f:C⟧Omyndigförklara betyder att frånta någon rätten att bestämma över sig själv och sin egendom, vilket motsägs av att politikern behöll både egendomen och sina rättigheter. ⟦f:A⟧Åtala betyder att väcka talan mot någon i domstol för ett brott; texten beskriver en omröstning bland medborgarna och nämner inget brott."
+ },
+ "ovn-mek-086": {
+  "fp": "zkszi3",
+  "text": "⟦t⟧Att de politiska striderna ”i stället” utkämpades mellan riksdagens partier visar att kungen hade lite att säga till om, alltså att kungamakten var beskuren. ⟦t⟧Eftersom makten låg hos riksdagen måste en kung som ville stärka sin ställning ta makt från just riksdagen, och därför var kuppen snarare ett angrepp på riksdagens makt än på en enskild motståndare. ⟦f:A,D⟧Utvidgad strider mot ”i stället”: om kungen hade haft stor makt hade de politiska striderna inte förts mellan riksdagens partier. ⟦f:C,D⟧Mindre skulle betyda att kuppen främst riktades mot en enskild person, men det följer inte av att makten låg hos riksdagen, och ”därför” kräver en slutsats av just det."
+ },
+ "ovn-mek-087": {
+  "fp": "jso1ln",
+  "text": "⟦t⟧Retroaktivt betyder med verkan bakåt i tiden. ⟦t⟧Om ingen får dömas för en gärning som inte var straffbar när den begicks, kan en ny strafflag inte användas på gärningar som begicks innan den trädde i kraft, och ”alltså” visar att andra meningen är en slutsats av den första. ⟦f:B⟧Preventivt betyder förebyggande; straff är tvärtom tänkta att verka förebyggande, och ordet har inget med tidpunkten för gärningen att göra. ⟦f:C⟧Villkorligt kan locka eftersom villkorlig dom är en straffrättslig term, men den syftar på en påföljd och säger inget om när en lag får tillämpas. ⟦f:D⟧Kollektivt skulle handla om att straffa en hel grupp för någons gärning, vilket inte följer av första meningen."
+ },
+ "ovn-mek-088": {
+  "fp": "e82frm",
+  "text": "⟦t⟧En generell välfärdspolitik ger förmåner till alla, oavsett inkomst, och det är den sortens politik som förespråkarna försvarar. ⟦t⟧Argumentet bygger på att medelklassen, som själv tar del av förmånerna, blir mer villig att betala skatt för dem, så att det finns pengar till generösare förmåner. ⟦f:A,D⟧Behovsprövad kan locka eftersom texten handlar om att hjälpa de fattiga, men en behovsprövad politik är just den som riktar stödet enbart till dem som behöver det, och det är den som förespråkarna enligt texten jämför sig med och anser fungera sämre. ⟦f:B,D⟧Ovillig strider mot slutet av meningen: om medelklassen blev mindre villig att betala skatt skulle förmånerna knappast kunna bli generösare."
+ },
+ "ovn-mek-089": {
+  "fp": "1hktsbk",
+  "text": "⟦t⟧En milstolpe är en händelse som markerar ett viktigt steg i en utveckling, och ”eftersom” motiverar varför freden ses så: en grundläggande princip för det moderna statssystemet fick där ett tidigt uttryck. ⟦t⟧Att forskare menar att bilden är förenklad är en invändning som ”även om” lägger till, inte skälet till bedömningen. ⟦f:B⟧Anakronism kan locka, eftersom kritiken mot den gängse bilden går ut på att senare tiders föreställningar läses in i freden, men en anakronism är något som hör hemma i en annan tid, och det motiveras inte av att principen fick ett tidigt uttryck där. ⟦f:A,C⟧En parentes är en kort episod utan större betydelse, och en kuriositet är något märkligt men oviktigt; båda strider mot att freden lyfts fram just för att den gav uttryck åt en grundläggande princip."
+ },
+ "ovn-mek-090": {
+  "fp": "1fgnfvp",
+  "text": "⟦t⟧Saltsjöbadsavtalet slöts mellan arbetsmarknadens parter själva och uttrycker deras vilja att lösa tvister utan att staten behövde gå in, till exempel med lagstiftning. ⟦t⟧När parterna hade kommit överens om ordnade former för förhandlingar och konflikter blev strejker och lockouter ovanligare. ⟦f:A,D⟧Genom statlig inblandning kan låta rimligt, eftersom staten ofta medlar i arbetsmarknadskonflikter, men ett avtal som parterna sluter med varandra visar en vilja att klara sig själva och inte att låta staten lösa tvisterna. ⟦f:C,D⟧Vanligare går inte ihop med att avtalet gav fasta regler för hur konflikterna skulle hanteras; texten framställer avtalet som en förklaring till lugnet, inte till fler konflikter."
+ },
+ "ovn-mek-091": {
+  "fp": "1ogi3od",
+  "text": "⟦t⟧Koncentreras betyder samlas på ett ställe. ⟦t⟧Om motståndarpartiets väljare samlas i några få kretsar vinner partiet dem med onödigt stor marginal, och överskottsrösterna gör ingen nytta någon annanstans; samtidigt sprids resten av väljarna ut så att partiet förlorar i de övriga kretsarna. ⟦f:A⟧Splittras kan locka, eftersom att dela upp motståndarens väljare också är en metod vid gerrymandering, men det är den metod som beskrivs i textens sista led, och splittrade väljare ger inte stora segermarginaler i ett fåtal kretsar. ⟦f:B⟧Utjämnas skulle betyda att väljarna fördelas jämnt, vilket strider mot att partiet vinner stort på några få ställen. ⟦f:C⟧Försvagas går inte ihop med att motståndarpartiet vinner just dessa kretsar med stor marginal."
+ },
+ "ovn-mek-092": {
+  "fp": "3coswh",
+  "text": "⟦t⟧Att rösta taktiskt är att avstå från sitt förstahandsval för att rösten ska påverka utgången, och det är vad texten beskriver: väljaren stöder den av de ledande kandidaterna som hon ogillar minst, eftersom en röst på en kandidat utan chans inte påverkar vem som vinner. ⟦f:B⟧Ideologiskt skulle betyda att väljaren röstar efter sin övertygelse, vilket strider mot att hon väljer bort den kandidat som hon helst vill se vald. ⟦f:C⟧Blankt betyder att man röstar utan att ange något namn eller parti, vilket strider mot att väljaren lägger sin röst på en kandidat. ⟦f:D⟧Slentrianmässigt betyder av gammal vana och utan eftertanke, men väljarna i texten gör tvärtom ett genomtänkt val utifrån vilka kandidater som har chans att vinna."
+ },
+ "ovn-mek-093": {
+  "fp": "flyft",
+  "text": "⟦t⟧Ett prejudicerande avgörande blir vägledande för hur liknande fall ska bedömas i framtiden. ⟦t⟧”Men i praktiken” ställer det mot att avgörandena formellt bara gäller det enskilda målet, och kolonet förklarar vad det innebär: lägre domstolar följer dem i liknande frågor. ⟦f:B⟧Preliminära betyder tillfälliga, i väntan på ett slutligt besked, men Högsta domstolens avgöranden är tvärtom slutliga, och ordet förklarar inte att andra domstolar följer dem. ⟦f:A⟧Presumtiva betyder blivande eller förmodade, som i ”en presumtiv köpare”, och ger ingen mening här. ⟦f:D⟧Prestigefyllda kan låta rimligt, men att något har hög status är inte detsamma som att det fungerar som rättesnöre i andra mål, och ordet bildar ingen motsats till att avgörandena formellt bara gäller det enskilda målet."
+ },
+ "ovn-mek-094": {
+  "fp": "1yu7z6t",
+  "text": "⟦t⟧”Men” ställer motiven i kontrast till att brytningen ser ut som en trosfråga, och andra meningen visar vad det i stället handlade om: indragningen av kyrkans egendom gav tillgångar åt en statskassa med stora skulder. ⟦s⟧Motiven var alltså i hög grad ekonomiska, och indragningen kom väl till pass för statskassan, det vill säga var till nytta för den. ⟦f:A,D⟧Religiösa går inte ihop med ”men”, som kräver något annat än en trosfråga. ⟦f:C,D⟧Gick ut över betyder drabbade, men när kronan fick kyrkans egendom tillfördes statskassan resurser i stället för att belastas."
+ },
+ "ovn-mek-095": {
+  "fp": "1p2frm3",
+  "text": "⟦t⟧Kringskuren betyder begränsad, och kolonet räknar upp två begränsningar: teologiska skrifter granskades fortfarande, och Gustav III inskränkte snart friheten igen. ⟦f:B⟧Skenbar kan locka eftersom texten tar upp brister, men en skenbar frihet är en frihet som bara ser ut att finnas; texten säger att vissa skrifter undantogs och att friheten senare minskades, inte att den aldrig fanns. ⟦f:C⟧Ovillkorlig betyder utan förbehåll och strider mot både ”men” och undantagen efter kolonet. ⟦f:D⟧Förhastad betyder genomförd i alltför stor brådska, och inget i texten tyder på att förordningen kom till för snabbt."
+ },
+ "ovn-mek-096": {
+  "fp": "11v96rm",
+  "text": "⟦t⟧När många utspridda åkerlappar blir till större sammanhängande ägor har de slagits samman. ⟦t⟧”Men” och kolonet visar att reformen också fick stora följder för bygemenskapen, alltså genomgripande följder, och när många gårdar flyttades ut splittrades den gamla bykärnan. ⟦f:A,D⟧Delades upp kan locka eftersom ordet skifte betyder fördelning och reformen faktiskt splittrade byarna, men åkerlapparna delades inte upp; de fördes samman till större ägor. ⟦f:B⟧Marginella följder strider mot det som räknas upp efter kolonet: att många gårdar flyttas ut ur byn är ingen liten förändring. ⟦f:D⟧Förtätades betyder att bebyggelsen blev tätare, vilket motsägs av att många gårdar flyttades ut."
+ },
+ "ovn-mek-097": {
+  "fp": "116n8fv",
+  "text": "⟦t⟧Ludditerna har blivit en symbol för motstånd mot ny teknik över huvud taget, alltså ett blint motstånd utan urskillning. ⟦t⟧”Dock” visar att historikerna invänder mot den bilden, och kolonet förklarar invändningen: arbetarna valde ut sina mål och hade konkreta krav, så bilden är förenklad. ⟦f:B,C⟧Träffande skulle betyda att historikerna instämmer i bilden, vilket strider mot ”dock” och mot förklaringen efter kolonet. ⟦f:A,C⟧Välgrundat kan locka, eftersom historikerna faktiskt menar att protesterna hade goda skäl, men det är historikernas eget synsätt och inte den gängse bilden som de vänder sig emot; om symbolen redan stod för ett välgrundat motstånd skulle det inte finnas något för ”dock” att invända mot."
+ },
+ "ovn-mek-098": {
+  "fp": "scm1ja",
+  "text": "⟦t⟧Ett meritokratiskt system fördelar positioner efter förtjänst och förmåga, och kolonet förklarar att det var provresultaten och inte börden som skulle avgöra. ⟦f:A⟧Aristokratiskt betyder att makten ligger hos en ärftlig överklass, alltså att börden avgör, vilket är tvärtemot vad kolonet säger. ⟦f:C⟧Plutokratiskt betyder att de rika styr; det kan locka eftersom texten nämner att välbärgade familjer hade fördelar, men det gällde ”i praktiken”, medan luckan beskriver hur systemet var tänkt ”i princip”. ⟦f:D⟧Teokratiskt betyder att makten utövas av präster eller i religionens namn, och texten nämner ingen religion."
+ },
+ "ovn-mek-100": {
+  "fp": "9ml89c",
+  "text": "⟦t⟧Att mynta ett ord eller begrepp betyder att skapa det och föra in det i språket. ⟦t⟧Eftersom ordet redan hade använts av andra kan Per Albin Hansson inte ha myntat det, och ”alltså” visar att det är just den slutsatsen som dras av första meningen. ⟦f:A⟧Lånade kan locka eftersom han faktiskt tog över ett ord som andra hade använt, men med lånade skulle meningen påstå att han inte gjorde det, vilket strider mot första meningen. ⟦f:B⟧Förkastade betyder avvisade, men han använde ju ordet. ⟦f:C⟧Missförstod följer inte av att ordet hade använts tidigare, och ”men han gav det ett nytt innehåll” beskriver en medveten omtolkning, inte ett misstag."
+ },
+ "ovn-mek-101": {
+  "fp": "1o4dg6m",
+  "text": "⟦t⟧Jävig är en domare som på grund av en relation till en part eller ett eget intresse i saken inte bör döma i ett mål, eftersom förtroendet för opartiskheten annars kan rubbas. ⟦t⟧Det passar med att domaren lämnade ifrån sig målet på grund av sin bekantskap med den tilltalades syster, trots att ingen trodde att hon faktiskt skulle döma partiskt. ⟦f:A,C,D⟧Ovederhäftig betyder opålitlig eller slarvig med fakta, försumlig betyder att man slarvar med sina plikter och självsvåldig betyder egenmäktig, att man gör som man själv vill utan hänsyn till regler. Inget av det har något samband med att domaren känner en anhörig till den tilltalade."
+ },
+ "ovn-mek-102": {
+  "fp": "nl16qw",
+  "text": "⟦t⟧Eftersom bestämmelsen gällde exceptionella situationer var den tänkt som en sista utväg, något man tar till först när inget annat fungerar. ⟦t⟧”Men” visar att den kom att användas på ett annat sätt: så flitigt att presidentens förordningar ersatte lagar som riksdagen skulle ha stiftat. ⟦s⟧Därmed urholkade den riksdagens roll, det vill säga tömde den på innehåll. ⟦f:A,D⟧Rutinåtgärd betyder något som görs regelbundet och strider mot ”exceptionella situationer”; det beskriver snarare hur bestämmelsen kom att användas, vilket ”men” ställer i kontrast till hur den var tänkt. ⟦f:B,D⟧Befäste betyder stärkte, men när presidenten styr genom förordningar minskar tvärtom riksdagens betydelse som lagstiftare."
+ },
+ "ovn-mek-103": {
+  "fp": "1ahs3i0",
+  "text": "⟦t⟧Vilseledande betyder att något ger en felaktig bild, och kolonet förklarar varför beteckningen gjorde det: den antydde att muren skyddade mot angripare utifrån, när syftet i själva verket var att hindra östtyskarna själva från att lämna landet. ⟦f:B⟧Tvetydig betyder att något kan förstås på flera sätt, men beteckningen var tvärtom entydig – den pekade ut ett syfte som inte var det verkliga. ⟦f:C⟧Föråldrad betyder att något har blivit omodernt, och texten säger inget om att beteckningen en gång stämde men sedan slutade göra det. ⟦f:D⟧Nedsättande betyder förklenande, och att kalla muren en skyddsvall framställde den tvärtom i positiv dager."
+ },
+ "ovn-mek-105": {
+  "fp": "nur1f0",
+  "text": "⟦t⟧En pyrrhusseger är en seger som har kostat så mycket att den nästan är att likna vid ett nederlag. ⟦t⟧Regeringen vann omröstningen, men priset blev att samarbetspartierna kände sig överkörda och att koalitionen sprack. ⟦f:A⟧Jordskredsseger betyder en seger med mycket stor marginal; texten säger inget om marginalen, och ”men” kräver något negativt om segern. ⟦f:B⟧En gordisk knut är ett mycket svårlöst problem; uttrycket kan locka eftersom regeringen till slut fick igenom en svår reform, men det beskriver inte en seger som blev för dyrköpt. ⟦f:D⟧En formsak är något som bara behöver genomföras för formens skull, vilket strider mot att regeringen måste göra stora eftergifter för att vinna."
+ },
+ "ovn-mek-106": {
+  "fp": "180zgpj",
+  "text": "⟦t⟧”Inte enbart … också” visar att hjälpen hade två sidor: den var ett uttryck för generositet mot länder som drabbats av kriget, men USA hade också ett eget politiskt syfte, nämligen att begränsa kommunismens inflytande. ⟦t⟧Starka västeuropeiska ekonomier skulle göra kommunismen mindre lockande. ⟦f:B,D⟧Egenintresse kan locka eftersom texten handlar om USA:s egna syften, men det är just egenintresset som beskrivs efter kolonet; meningen skulle då säga att hjälpen inte enbart var egenintresse utan också egenintresse, vilket inte är någon kontrast. ⟦f:C,D⟧Sprida går inte ihop med att USA ville stärka Västeuropa; USA var kommunismens motståndare."
+ },
+ "ovn-mek-107": {
+  "fp": "17airbj",
+  "text": "⟦t⟧Avspänning betyder att spänningen mellan två parter minskar, och kolonet ger exempel på det: supermakterna slöt rustningsavtal och handlade mer med varandra. ⟦t⟧”Även om rivaliteten i grunden bestod” visar att det inte handlade om vänskap, bara om en lättnad i spänningen. ⟦f:A⟧Kapprustning betyder att parterna tävlar om att rusta mest, vilket strider mot avtalen om att begränsa kärnvapnen. ⟦f:C⟧Stiltje betyder att ingenting händer, men texten beskriver tvärtom nya avtal och ökad handel. ⟦f:D⟧Isolering skulle betyda att supermakterna höll sig avskilda från varandra, vilket motsägs av att de slöt avtal och handlade mer."
+ },
+ "ovn-mek-108": {
+  "fp": "hbrwmi",
+  "text": "⟦t⟧En tendentiös källa är skriven av någon som har intresse av att framställa händelserna på ett visst sätt, vilket är precis vad första meningen beskriver. ⟦t⟧”Tvärtom” och ”eftersom” visar sedan vilka uppgifter som ändå kan vara trovärdiga: sådana som går emot upphovsmannens intressen, eftersom han inte hade något skäl att hitta på dem. ⟦f:A,C⟧Beroende kan locka eftersom det också är ett källkritiskt begrepp, men en beroende källa bygger på en annan källa i stället för på egna iakttagelser, och det har inget med upphovsmannens intressen att göra. ⟦f:B,C⟧Uppgifter som ligger i linje med upphovsmannens intressen är just sådana som han kunde ha skäl att hitta på, så de är inte särskilt trovärdiga."
+ },
+ "ovn-mek-109": {
+  "fp": "11f4i1z",
+  "text": "⟦t⟧Realpolitik är en politik som utgår från praktiska intressen och maktförhållanden snarare än från ideal och principer, och det är just så statsministern motiverar avtalet. ⟦f:B⟧Idealism vore motsatsen, att låta värderingar styra, vilket statsministern uttryckligen avvisar. ⟦f:C⟧Neutralitetspolitik kan locka eftersom den förknippas med små länder och med att inte ta ställning, men den innebär att stå utanför militära allianser och konflikter, och det är inte det motiveringen handlar om. ⟦f:D⟧Isolationism betyder att ett land håller sig utanför internationellt samarbete, vilket strider mot att landet sluter ett handelsavtal."
+ },
+ "ovn-mek-111": {
+  "fp": "1kwim35",
+  "text": "⟦t⟧Sedvanerätt är regler som inte är nedskrivna i lag utan bygger på vad som av hävd har ansetts tillåtet. ⟦t⟧Det stämmer med att regeringsformen inte säger vad allemansrätten närmare innebär, och det förklarar varför gränserna ibland är oklara: oskrivna regler är mindre exakta än skrivna. ⟦f:A,B⟧Förordningar och internationella konventioner är nedskrivna regler som snarare skulle göra gränserna tydliga, så de förklarar inte att det ”därför” kan vara oklart var gränsen går. ⟦f:D⟧Markägarens medgivande strider mot första meningen, där det står att man inte behöver fråga ägaren."
+ },
+ "ovn-mek-114": {
+  "fp": "13in837",
+  "text": "⟦t⟧En satiriker driver med och kritiserar samhällets brister, och att folket hade slutat bry sig om politik så länge det fick mat och nöjen är något som Juvenalis beklagade, inte välkomnade. ⟦t⟧Makthavare som erbjuder förströelse vill få folket att glömma sitt missnöje, alltså dämpa det, i stället för att åtgärda det som orsakar missnöjet. ⟦f:A⟧Välkomnade passar inte med att Juvenalis var satiriker eller med att uttrycket i dag används kritiskt. ⟦f:B⟧Väcka missnöje är tvärtemot vad förströelsen är tänkt att åstadkomma. ⟦f:A,D⟧Dölja kan locka eftersom förströelse kan skymma problemen, men ”i stället för” kräver något som makthavarna borde göra men låter bli; att dölja orsakerna är inget alternativ till förströelsen utan snarare en del av den."
+ },
+ "ovn-mek-115": {
+  "fp": "2xw0wq",
+  "text": "⟦t⟧Symbolpolitik är politik som främst syftar till att markera en hållning eller ge ett intryck av handlingskraft snarare än till att få verklig effekt, och kolonet beskriver just det: straffskärpningen skulle knappast påverka brottsligheten men såg handlingskraftig ut inför valet. ⟦f:B⟧Sakpolitik är tvärtom politik som inriktas på själva sakfrågorna och deras lösningar. ⟦f:A⟧Kohandel betyder att partier byter eftergifter med varandra, ungefär ”jag stöder ditt förslag om du stöder mitt”, och texten nämner inga sådana uppgörelser. ⟦f:C⟧Detaljstyrning kan locka eftersom förslaget gäller ett mycket smalt område, men ordet betyder att en överordnad styr andras arbete in i minsta detalj, och det är inte vad kritiken handlar om."
+ },
+ "ovn-mek-116": {
+  "fp": "1vw7s8n",
+  "text": "⟦t⟧Eftersom kungen varken föreslår statsminister eller undertecknar regeringsbeslut saknar han politisk makt, och hans uppgifter är i huvudsak ceremoniella, till exempel att representera landet. ⟦t⟧Den som i dag lägger fram förslaget till ny statsminister är riksdagens talman, och förslaget prövas sedan av riksdagen. ⟦f:A,D⟧Politiska och verkställande uppgifter strider mot att kungen har förlorat just de befogenheter som räknas upp i andra meningen. ⟦f:C,D⟧Godkänner kan locka eftersom talmannen har en central roll i regeringsbildningen, men det är riksdagen som godkänner eller förkastar förslaget i en omröstning; talmannen lägger fram det."
+ },
+ "ovn-mek-117": {
+  "fp": "13xmgol",
+  "text": "⟦t⟧Legitimitet betyder att ett styre uppfattas som rättmätigt och godtas av dem som styrs. ⟦t⟧Kolonet förklarar att det är medborgarnas uppfattning som avgör: även om alla formella regler har följts saknar styret förtroende om folket tror att valen är riggade. ⟦f:A⟧Legalitet kan locka eftersom ordet liknar legitimitet, men det betyder just laglighet, och ett styre kan inte vara lagligt utan att ha legalitet. ⟦f:B⟧Suveränitet betyder högsta makt över ett territorium, oberoende av andra stater, och har inget med medborgarnas förtroende att göra. ⟦f:D⟧Kontinuitet betyder obruten fortsättning över tid, och texten säger inget om hur länge styret har bestått."
+ },
+ "ovn-mek-118": {
+  "fp": "4sbwdm",
+  "text": "⟦t⟧Eftersom ingen kan se hur en väljare har röstat kan den som köper en röst aldrig kontrollera att han fick det han betalade för; väljaren kan ta emot pengarna och ändå rösta som hon vill. ⟦s⟧Därför blir det i praktiken lönlöst, alltså meningslöst, att köpa röster. ⟦f:B⟧Olagligt kan locka eftersom röstköp är förbjudet, men det är lagen och inte valhemligheten som gör röstköp olagligt, och ”nämligen” förklarar en praktisk följd, inte en juridisk. ⟦f:C⟧Lönsamt strider mot att köparen aldrig kan veta om köpet har gett något. ⟦f:C,D⟧Förhindra ger ingen mening: köparen vill ju att väljaren ska rösta på partiet, inte förhindra det."
+ },
+ "ovn-mek-119": {
+  "fp": "nhroos",
+  "text": "⟦t⟧Godtyckliga betyder bestämda utan saklig grund, efter eget gottfinnande, och kolonet förklarar varför gränserna var det: de drogs på kartor långt bort, ibland som raka linjer, utan hänsyn till var olika folk bodde. ⟦f:A⟧Tillfälliga skulle betyda att gränserna bara var tänkta att gälla en kort tid, men texten säger inget om hur länge de bestod. ⟦f:B,C⟧Porösa betyder lätta att ta sig över, och befästa betyder försvarade med militära anläggningar; inget av det förklaras av att gränserna drogs på kartor utan hänsyn till folkgrupperna."
+ },
+ "ovn-mek-120": {
+  "fp": "2btavn",
+  "text": "⟦t⟧Nämndemännen ställs i texten mot den lagfarne domaren, och de är lekmän, alltså personer som inte behöver ha någon juridisk utbildning. ⟦t⟧Tanken med att låta vanliga medborgare delta i dömandet är att stärka allmänhetens förtroende för domstolarna, eftersom rättskipningen då inte enbart ligger i händerna på yrkesjurister. ⟦f:A,D⟧Jurister skulle göra kontrasten mot den lagfarne domaren meningslös, och nämndemän väljs inte för sin juridiska utbildning. ⟦f:C,D⟧Undergräva betyder försvaga, och ingen inrättar ett system i avsikt att försvaga förtroendet för domstolarna."
+ },
+ "ovn-mek-122": {
+  "fp": "1oq2r35",
+  "text": "⟦t⟧Livsviktig betyder nödvändig för att något ska kunna leva, och det är just vad den andra meningen beskriver: isen flyter och isolerar vattnet under, så att djupa sjöar sällan bottenfryser och fiskarna kan övervintra. ⟦f:B⟧Ödesdiger kan låta som ”avgörande”, men ordet betyder att något får olyckliga, ofta förödande följder, vilket är motsatsen till vad texten beskriver. ⟦f:C⟧Betecknande för betyder typisk för, och isens egenskap är inte typisk för sjöarnas djur och växter utan en förutsättning för att de ska överleva. ⟦f:D⟧Oväsentlig, alltså utan betydelse, säger emot hela beskrivningen av hur isen skyddar fiskarna."
+ },
+ "ovn-mek-125": {
+  "fp": "1rlmu8o",
+  "text": "⟦t⟧Den andra meningen förklarar med ordet ”nämligen” varför uttrycket är missvisande: det som räknas är antalet avkommor och inte styrka. ⟦t⟧Uttrycket ger alltså en skev bild av evolutionen. ⟦t⟧Av samma skäl är den klena fågeln med många ungar mer framgångsrik, så den överträffar den starka men barnlösa artfränden. ⟦f:A,C⟧Förlorar mot bygger på just den föreställning som texten vänder sig emot, att styrka är det som avgör. ⟦f:A,D⟧Fångar väl passar inte, eftersom förklaringen efter ”nämligen” då skulle säga emot det påstående den ska motivera."
+ },
+ "ovn-mek-126": {
+  "fp": "52jqt1",
+  "text": "⟦t⟧”Ändå” visar att problemet inte är löst bara för att användningen av freoner nästan har upphört: det dröjer flera decennier innan ozonhålet har slutit sig. ⟦t⟧Förklaringen är att freonerna är långlivade: de bryts ned så långsamt att de finns kvar och skadar ozonlagret många år efter att utsläppen har upphört. ⟦f:A,C⟧Flyktiga kan låta som en passande egenskap hos en gas, men ordet betyder att ett ämne lätt förångas och förklarar inte varför det stannar kvar i atmosfären. ⟦f:B,C⟧Vidgats passar inte, eftersom det man väntar på när utsläppen har upphört är att skadan ska läka och inte att den ska bli större."
+ },
+ "ovn-mek-127": {
+  "fp": "1wnksf7",
+  "text": "⟦t⟧Eftersom lavarna tar upp allt de behöver direkt ur luften får de också i sig de föroreningar som finns där, och det gör dem känsliga. ⟦t⟧När stadsluften var full av svaveldioxid kunde de därför inte växa där, och träden var nästan fria från lavar. ⟦f:B⟧Tåliga / täckta av hänger ihop sinsemellan, men sambandet går åt fel håll: att ta upp näring direkt ur luften gör lavarna mer utsatta för föroreningar, inte mer motståndskraftiga. ⟦f:C,D⟧Känsliga / täckta av och tåliga / fria från säger båda emot sig själva."
+ },
+ "ovn-mek-128": {
+  "fp": "vqqf57",
+  "text": "⟦t⟧När det inte blev några större haverier låg det nära till hands att tro att varningarna hade varit överdrivna. ⟦t⟧”Men” inleder en annan möjlig förklaring: förberedelserna kan ha avvärjt problemen, och just därför syntes de aldrig, vilket den sista satsen om förebyggande arbete utan synliga spår bekräftar. ⟦f:A,D⟧Befogade passar inte, eftersom det inte är den slutsats man drar av att ingenting hände, och ”men” skulle då inte inleda någon motsättning. ⟦f:B,D⟧Förvärrade säger emot både att millennieskiftet passerade utan större haverier och att förebyggande arbete beskrivs som något som lyckas."
+ },
+ "ovn-mek-129": {
+  "fp": "1f2saph",
+  "text": "⟦t⟧Endemiska arter finns bara inom ett begränsat område och ingen annanstans. ⟦t⟧Att öarna har varit isolerade förklarar att många arter har utvecklats just där, och om en art bara finns på öarna är den utdöd när den försvinner därifrån. ⟦f:A⟧Utrotningshotade kan locka eftersom meningen talar om att arter dör ut, men att en art är hotad följer inte av öarnas isolering, och en hotad art som också finns på andra håll är inte utdöd för att den försvinner från öarna. ⟦f:B⟧Invasiva arter har spridits till nya områden och tagit över där, vilket är motsatsen till arter som har utvecklats isolerat på platsen. ⟦f:C⟧Fridlysta arter är skyddade genom lag, men skyddet följer inte av att öarna saknar landförbindelse och förklarar inte varför arten skulle vara utdöd om den försvinner från öarna."
+ },
+ "ovn-mek-130": {
+  "fp": "ian4z5",
+  "text": "⟦t⟧Texten skiljer mellan ett samband och en orsak: att kaffedrickarna levde längre betyder inte att kaffet orsakade den längre livslängden. ⟦t⟧Om kaffedrickarna i stället hade högre inkomst eller bättre hälsa kan de skillnaderna förklara sambandet, alltså vara den egentliga orsaken. ⟦f:B,D⟧Sammanföll med passar inte, eftersom studien just visade att mycket kaffe och längre liv gick hand i hand; det vore motsägelsefullt att säga att resultatet inte betyder det. ⟦f:C,D⟧Dölja kan låta rimligt eftersom andra skillnader kan störa en studie, men här har sambandet redan upptäckts, så skillnaderna har inte dolt det; problemet är att de kan ligga bakom det."
+ },
+ "ovn-mek-131": {
+  "fp": "ss4821",
+  "text": "⟦t⟧Bestående betyder att något finns kvar för alltid, och det följer av att förstörda hårceller inte växer ut igen och att skadan inte går att bota. ⟦f:D⟧Övergående säger emot detta, eftersom en övergående skada skulle läka av sig själv. ⟦f:A⟧Akuta kan locka eftersom en enda mycket hög smäll kan skada hörseln plötsligt, men akut beskriver hur snabbt något uppstår och inte att det inte går att bota, och det är det som texten förklarar. ⟦f:C⟧Ärftliga är fel eftersom en bullerskada per definition orsakas av buller och inte går i arv."
+ },
+ "ovn-mek-132": {
+  "fp": "13udbw",
+  "text": "⟦t⟧Samtidigt ställer nackdelen, sårbarheten, mot fördelen med höga skördar. ⟦t⟧När plantorna är nästan identiska finns inget som stoppar en anpassad skadegörare, så den kan sprida sig obehindrat. ⟦t⟧En blandning av sorter minskar risken att allt slås ut på en gång, på samma sätt som en försäkring skyddar mot en stor förlust. ⟦f:B,D⟧Chansning passar inte, eftersom blandningen beskrivs som ett sätt att minska risken och inte som ett vågspel. ⟦f:B⟧Långsamt säger emot förklaringen om att plantorna är genetiskt nästan identiska, som just visar varför spridningen går lätt. ⟦f:A⟧Därför skulle göra sårbarheten till en följd av de höga skördarna, men det är den genetiska likheten och inte skördens storlek som gör odlingarna sårbara."
+ },
+ "ovn-mek-133": {
+  "fp": "1yrpugm",
+  "text": "⟦t⟧När lufttrycket är lägre kokar vattnet vid en lägre temperatur, och eftersom det kokande vattnet då är svalare tar det längre tid för potatisen att bli mjuk. ⟦f:C⟧Lägre / kortare är ett vanligt misstag: vattnet börjar visserligen koka tidigare, men det är vattnets temperatur och inte tidpunkten för uppkoket som avgör hur fort maten blir klar. ⟦f:D⟧Högre / kortare hänger ihop sinsemellan men har sambandet mellan tryck och kokpunkt baklänges. ⟦f:B⟧Högre / längre har också sambandet baklänges, och dessutom hänger luckorna inte ihop: om vattnet kokade vid en högre temperatur skulle potatisen bli klar fortare, inte långsammare."
+ },
+ "ovn-mek-134": {
+  "fp": "11jug4m",
+  "text": "⟦t⟧Koldioxid som haven tar upp stannar inte i atmosfären och bidrar därför inte till växthuseffekten, så upptaget har dämpat uppvärmningen. ⟦t⟧”Men upptaget har ett pris” visar att det som följer är en nackdel: surare vatten gör det svårare för musslor och koraller att bygga sina skal och skelett av kalk. ⟦f:A,C⟧Påskyndat kan locka för den som tänker på koldioxid som något enbart skadligt, men om upptaget hade påskyndat uppvärmningen vore det redan en nackdel, och ”men upptaget har ett pris” skulle då inte ställa något mot en fördel. ⟦f:B,C⟧Lättare passar inte, eftersom det skulle beskriva en fördel och inte ett pris."
+ },
+ "ovn-mek-135": {
+  "fp": "6l7by3",
+  "text": "⟦t⟧I en dubbelblind studie vet varken försökspersonerna eller de som bedömer dem vem som får det verksamma medlet, och det är just den kunskapen som enligt texten kan ha låtit förväntningarna påverka resultatet. ⟦f:A⟧Randomiserad är ett lockande alternativ eftersom det också är ett kännetecken på en god studie, men det betyder att slumpen avgör vem som hamnar i vilken grupp; patienter och läkare kan ändå veta vem som får vad. ⟦f:B,D⟧Retrospektiv betyder att studien blickar bakåt i redan insamlade uppgifter, och longitudinell att samma personer följs under lång tid; inget av det hindrar att förväntningar påverkar bedömningarna."
+ },
+ "ovn-mek-136": {
+  "fp": "11ponq9",
+  "text": "⟦t⟧Om fler atomer sönderfaller varje sekund avger ämnet mer strålning, och det är alltså mer farligt på kort sikt. ⟦t⟧”Å andra sidan” inleder en motvikt: eftersom atomerna sönderfaller så fort tar de snart slut, och faran avtar betydligt snabbare än hos ämnet med lång halveringstid. ⟦f:A⟧Mindre / avtar bygger på det vanliga antagandet att ett ämne som försvinner snabbt också är minst farligt, men det strider mot att fler atomer sönderfaller per sekund. ⟦f:C,D⟧Tilltar är fel eftersom antalet kvarvarande atomer bara minskar, och därmed minskar också strålningen över tid."
+ },
+ "ovn-mek-137": {
+  "fp": "1o8xicl",
+  "text": "⟦t⟧En våg som är lägre än en meter lyfter ett fartyg så lite att besättningen knappt märker av den, och ”först” i nästa mening visar att vågen blir farlig först nära kusten. ⟦f:B,C⟧Kapsejsa av och inte undkomma bygger på bilden av tsunamin som en förödande våg, men den bilden gäller först när vågen tornar upp sig vid kusten och inte ute på öppet hav där den är lägre än en meter. ⟦f:D⟧Lätt styra undan passar inte, eftersom meningen säger att vågen passerar under fartyget; dessutom finns det ingen anledning att väja för en så låg våg."
+ },
+ "ovn-mek-138": {
+  "fp": "wlf66n",
+  "text": "⟦t⟧Steril betyder helt fri från levande mikroorganismer. ⟦t⟧Eftersom uppvärmningen bara dödar de flesta sjukdomsframkallande bakterier finns det andra bakterier kvar som kan föröka sig, och därför måste mjölken förvaras kallt. ⟦f:A⟧Homogeniserad är också en term från mejeriet, men homogenisering är en annan behandling, där fettet finfördelas så att grädden inte flyter upp, och den har inget med bakterier eller förvaring att göra. ⟦f:B⟧Att mjölken inte blir näringsfattig förklarar inte heller varför den måste hållas kall. ⟦f:D⟧Syrlig blir mjölken när bakterier förökar sig i den, så att den inte blir syrlig är inget skäl att förvara den kallt."
+ },
+ "ovn-mek-139": {
+  "fp": "ryp5wv",
+  "text": "⟦t⟧Samtidigt ställer två sidor av mutationerna mot varandra: många är skadliga, men de är också nödvändiga för evolutionen. ⟦t⟧Det naturliga urvalet verkar på den variation som redan finns genom att gynna vissa varianter framför andra. ⟦f:C,D⟧Ger upphov till bygger på en vanlig missuppfattning; urvalet skapar ingen ny variation, och texten säger dessutom att det är mutationerna som gör att variationen uppstår. ⟦f:A,D⟧Därför och därmed anger en följd, men att mutationer är en förutsättning för evolutionen följer inte av att många av dem är skadliga."
+ },
+ "ovn-mek-140": {
+  "fp": "qmq6kv",
+  "text": "⟦t⟧Redundans betyder att ett system har fler delar eller uppsättningar än vad som strikt behövs, så att en reserv kan ta över om något går sönder. ⟦t⟧Det är vad meningen beskriver: flera oberoende uppsättningar fast en enda skulle räcka. ⟦f:A⟧Kompatibilitet är också en teknisk term men betyder att olika delar eller system fungerar tillsammans, och det är inte det man betalar för här. ⟦f:B,C⟧Precision handlar om noggrannhet och automatisering om att maskiner sköter uppgifter utan människor; inget av det förklarar varför det behövs fler uppsättningar än en."
+ },
+ "ovn-mek-141": {
+  "fp": "1q98eqr",
+  "text": "⟦t⟧En våtmark fungerar som en svamp som magasinerar, alltså lagrar, vatten när det regnar mycket och sedan släpper ifrån sig det långsamt. ⟦t⟧Eftersom man i dag inser att funktionerna var viktiga återställer man våtmarker som har dikats ut. ⟦f:A,C⟧Avledde kan locka eftersom det också handlar om att ta hand om vatten, men att avleda betyder att leda bort, och det är precis vad diken gör; våtmarkerna håller i stället kvar vattnet. ⟦f:B,C⟧Dränerar betyder att man torrlägger marken, vilket är vad man gjorde förr och inte vad som följer av insikten att våtmarkerna behövs."
+ },
+ "ovn-mek-142": {
+  "fp": "bv5607",
+  "text": "⟦t⟧Den som intervjuar hundraåringar når bara dem som har överlevt, och de rökare som dog i förtid kommer därför aldrig med i undersökningen. ⟦t⟧Att några av de överlevande har rökt är då inget belägg för att rökning är ofarligt, eftersom man inte ser alla rökare som inte nådde hundra år. ⟦f:B,D⟧”Ändå” visar att den andra meningen går emot det intryck som den första ger, vilket utesluter ett starkt. ⟦f:C,D⟧Är överrepresenterade är omöjligt, eftersom den som har dött inte kan intervjuas."
+ },
+ "ovn-mek-145": {
+  "fp": "14d2vdm",
+  "text": "⟦t⟧Att de flesta införda arter aldrig blir något problem förklaras av att de dör ut eller förblir fåtaliga. ⟦t⟧”Men” inleder undantaget: utan naturliga fiender som håller nere antalet kan en art föröka sig explosionsartat och slå ut inhemska arter. ⟦f:A,D⟧Dominerande och talrika säger emot att arterna aldrig blir något problem, eftersom en art som tar över i sin nya miljö just är ett problem. ⟦f:B,D⟧Sparsamt passar inte, eftersom en art som förökar sig långsamt knappast skulle slå ut andra arter, och det är ju frånvaron av fiender som gör ökningen så kraftig."
+ },
+ "ovn-mek-146": {
+  "fp": "w7by40",
+  "text": "⟦t⟧Det är immunförsvaret som angriper det nya organet eftersom det uppfattas som främmande, och för att förhindra det måste läkemedlen dämpa immunförsvaret. ⟦f:B⟧Stärker kan låta naturligt, eftersom ett starkt immunförsvar oftast är något bra, men här skulle det öka risken att organet stöts bort. ⟦f:A⟧Skyddar passar inte av samma skäl: problemet är inte att immunförsvaret behöver skydd utan att det reagerar mot organet. ⟦f:C⟧Återställer skulle innebära att immunförsvaret behöver lagas, men ett fullt fungerande immunförsvar är just det som stöter bort organet."
+ },
+ "ovn-mek-147": {
+  "fp": "18suxgs",
+  "text": "⟦t⟧Texten beskriver en kedjereaktion där varje utslagen ledning överbelastar nästa, så att ett lokalt fel eskalerar, alltså växer, till ett omfattande avbrott. ⟦s⟧Det gör nätet sårbart på ett oförutsägbart sätt. ⟦f:B,D⟧Begränsas passar inte, eftersom ett fel som begränsas inte kan bli ett omfattande strömavbrott. ⟦f:A⟧Robust betyder motståndskraftigt och säger emot kedjereaktionen. ⟦f:D⟧Självläkande kan låta tekniskt rimligt, eftersom belastningen förs över till andra ledningar, men överföringen leder enligt texten till nya fel och inte till att nätet reparerar sig."
+ },
+ "ovn-mek-148": {
+  "fp": "1ruizws",
+  "text": "⟦t⟧”Men i själva verket skyddar det dem” visar att snötäcket först kan verka skadligt. ⟦t⟧Luften i snön gör att den leder värme dåligt, och därför håller den kvar markens värme som ett isolerande täcke. ⟦t⟧Om snön skyddar växterna är det farligast när den uteblir, så att marken ligger bar mot den kalla luften. ⟦f:B,D⟧Bra passar inte, eftersom ett material som leder värme bra skulle släppa ut markens värme i stället för att isolera. ⟦f:C,D⟧Gynnsamt passar inte med ”men”, som kräver en motsättning till att snön skyddar. ⟦f:D⟧Ligger kvar länge säger emot att snön är ett skydd; om snön skyddar är det snarare bra att den ligger kvar."
+ },
+ "ovn-mek-149": {
+  "fp": "ntja8c",
+  "text": "⟦t⟧En bakåtkompatibel produkt kan använda program och filer som är gjorda för äldre versioner, så att spelarna kan fortsätta med sina gamla spel. ⟦t⟧”Men” ställer fördelen mot den högre kostnaden, och fördelen är att övergången underlättades för den som redan ägde den äldre modellen. ⟦f:A⟧Plattformsoberoende är också en teknisk term men betyder att ett program kan köras på flera olika sorters system; det säger inget om att gamla spel fungerar på en ny konsol. ⟦f:D⟧Portabel betyder bärbar eller lätt att flytta. ⟦f:C,D⟧Försvårade passar inte, eftersom det inte skulle bilda någon motsättning till att konsolen blev dyrare och dessutom strider mot att spelarna kunde behålla sina spel."
+ },
+ "ovn-mek-151": {
+  "fp": "nmltan",
+  "text": "⟦t⟧Ändå markerar att det som följer går emot vad man kunde vänta sig efter den första meningen: trots att bilarna inte har några avgaser är de inte klimatneutrala. ⟦t⟧Förklaringen efter kolon nämner två faktorer, batteritillverkningen och elens ursprung, så klimatnyttan beror bland annat på hur elen har producerats. ⟦f:A,C⟧Därför skulle göra avsaknaden av avgaser till orsaken till att bilarna inte är klimatneutrala, vilket är ologiskt. ⟦f:B,C⟧Inte alls säger emot själva förklaringen, som ju anger elens ursprung som ett skäl till att bilarna inte är klimatneutrala."
+ },
+ "ovn-mek-153": {
+  "fp": "dghxg",
+  "text": "⟦t⟧Försvarbart betyder att något går att motivera, och det är vad texten säger om ett riskabelt läkemedel när nyttan klart överväger riskerna. ⟦f:A⟧Kontraindicerat är en medicinsk term som kan låta passande, men den betyder att ett läkemedel inte bör användas, till exempel på grund av en viss sjukdom hos patienten, och det är motsatsen till vad texten argumenterar för. ⟦f:C⟧Obeprövat passar inte, eftersom man inte kan veta att nyttan överväger riskerna om preparatet inte har prövats. ⟦f:D⟧Receptfritt har ingen koppling till resonemanget, och ett preparat med betydande risker är dessutom knappast receptfritt."
+ },
+ "ovn-mek-154": {
+  "fp": "69ztgr",
+  "text": "⟦t⟧”Men” ställer blomflugornas ofarlighet mot deras utseende, och ränderna efterliknar getingens. ⟦t⟧Fåglar som har dåliga erfarenheter av getingar tar därför blomflugorna för getingar och undviker dem. ⟦f:D⟧Avviker från / angriper hänger ihop sinsemellan men passar inte med ”men”: att ofarliga flugor ser annorlunda ut än getingar är ingen motsättning, och gula och svarta ränder är just getingens kännetecken. ⟦f:C⟧Efterliknar / angriper är ologiskt, eftersom fåglar som har lärt sig att getingar sticks inte skulle angripa något som liknar en geting. ⟦f:B⟧Avviker från / undviker ger ingen förklaring till varför fåglarna skulle undvika flugorna."
+ },
+ "ovn-mek-156": {
+  "fp": "l9wfci",
+  "text": "⟦t⟧Exemplet visar att en egenskap som i hög grad är ärftlig ändå kan förändras när levnadsvillkoren ändras: medellängden har ökat tack vare bättre kost och hälsa. ⟦s⟧Ärftlighet betyder alltså inte att egenskapen är oföränderlig. ⟦f:A⟧Genetisk kan locka, men en ärftlig egenskap styrs just till stor del av generna, så meningen skulle då säga emot sig själv, och exemplet med kosten handlar inte om huruvida längd är genetisk. ⟦f:B⟧Normalfördelad är en statistisk term som ofta används om kroppslängd, men exemplet säger inget om hur längderna fördelar sig. ⟦f:D⟧Sällsynt har ingen koppling till exemplet, eftersom alla människor har en kroppslängd."
+ },
+ "ovn-mek-157": {
+  "fp": "18k4sx5",
+  "text": "⟦t⟧Avsaltningen lindrar bristen på sötvatten, men eftersom den drivs med el från fossila bränslen ökar den samtidigt utsläppen. ⟦t⟧Samtidigt som uttrycker att båda sakerna sker på en gång. ⟦f:A⟧I stället för att kan locka eftersom det också ställer två saker mot varandra, men det skulle betyda att tekniken inte förvärrar något, och det strider mot att den kräver mycket energi från fossila bränslen. ⟦f:C⟧Eftersom gör förvärringen till orsaken till att tekniken lindrar ett problem, vilket är ologiskt. ⟦f:D⟧Innan antyder att lindringen kommer först och förvärringen senare, men texten ger inget stöd för någon sådan ordning; båda följer av samma energiförbrukning."
+ },
+ "ovn-mek-158": {
+  "fp": "ljrhus",
+  "text": "⟦t⟧Om återvinning bara kräver en bråkdel av energin måste den burk som slängs ersättas med ny metall, som kostar mycket mer energi att framställa. ⟦s⟧Att slänga burken är därför slösaktigt. ⟦f:A⟧Försumbart kan locka eftersom en enda burk är en liten sak, men ”därför” knyter an till skillnaden i energiåtgång, och den gör att varje slängd burk innebär ett onödigt slöseri. ⟦f:B⟧Neutralt säger att det inte spelar någon roll, vilket strider mot den stora skillnaden i energiåtgång. ⟦f:C⟧Lönsamt är motsatsen till vad texten visar."
+ },
+ "ovn-mek-160": {
+  "fp": "abe4mh",
+  "text": "⟦t⟧En tumregel är en praktisk riktlinje som brukar fungera men som inte garanterar rätt resultat, och det stämmer med att principen säger hur man bör välja men inte vad som är sant. ⟦f:A⟧Naturlag kan locka eftersom principen är känd och har ett fast namn, men en naturlag beskriver hur naturen faktiskt beter sig, och principen säger enligt texten inget om vad som är sant. ⟦f:B⟧Teori passar inte heller, eftersom en vetenskaplig teori är en förklaring av något i världen som kan prövas mot iakttagelser, medan principen bara anger hur man väljer mellan förklaringar. ⟦f:D⟧Slutsats betyder resultatet av ett resonemang, och ”en slutsats för hur man bör välja” är varken idiomatiskt eller förenligt med att principen inte bevisar något."
+ },
+ "ovn-mek-161": {
+  "fp": "1ncolzs",
+  "text": "⟦t⟧Definitiv betyder slutgiltig. ⟦t⟧Så länge aktierna inte är sålda finns förlusten bara på papperet och kan i princip försvinna om kursen vänder; en försäljning gör den slutgiltig, och det förklarar varför många hellre väntar. ⟦f:B⟧Tillfällig är tvärtom vad förlusten är så länge aktierna behålls, inte vad en försäljning gör den till. ⟦f:A⟧Avdragsgill kan locka eftersom ordet hör hemma i samma ämne, och en förlust vid en försäljning kan ofta dras av i deklarationen, men det vore en fördel och förklarar inte varför försäljningen känns värre. ⟦f:D⟧Spekulativ betyder osäker eller grundad på antaganden, men det är förlusten på papperet som är osäker; en försäljning gör förlusten fastställd."
+ },
+ "ovn-mek-162": {
+  "fp": "11feyuv",
+  "text": "⟦t⟧Även om visar att pengarna är förlorade också i det fall att kommunen bygger färdigt: att fullfölja bygget ger inte tillbaka det som redan har lagts ner. ⟦t⟧Därför borde beslutet bara gälla de återstående kostnaderna, alltså det som fortfarande går att spara, ställda mot nyttan av arenan. ⟦f:B,D⟧Såvida inte uttrycker just det tankefel som texten varnar för, nämligen att pengarna bara skulle vara förlorade om bygget avbryts. ⟦f:C,D⟧De sammanlagda kostnaderna innefattar också de pengar som redan har gått åt, och att låta dem avgöra beslutet vore samma tankefel igen."
+ },
+ "ovn-mek-163": {
+  "fp": "ujjzdt",
+  "text": "⟦t⟧En pastisch är ett verk som medvetet efterliknar en äldre stil eller en annan författares sätt att skriva, ofta som en hyllning. ⟦t⟧Det stämmer med att författaren härmar 1800-talsromanen med förtjusning utan att driva med den. ⟦f:B,C⟧Travesti och satir passar inte, eftersom båda innebär att man gör sig lustig över något: en travesti är en förlöjligande omarbetning av ett allvarligt verk, och en satir hånar eller angriper sitt ämne. Det är just vad texten säger att författaren aldrig gör. ⟦f:A⟧En allegori är en berättelse där personer och händelser står för något annat, till exempel abstrakta idéer, och har inget med efterlikning av en stil att göra."
+ },
+ "ovn-mek-164": {
+  "fp": "x97ewa",
+  "text": "⟦t⟧Om barnen började uppfatta ritandet som något man gör för att få något, försvinner skälet att rita när belöningen upphör, och de ritar därför mindre än barn som aldrig belönades. ⟦s⟧Belöningen överskuggar alltså barnens egen lust, det vill säga ställer den i skuggan. ⟦f:A,C⟧Mer kan låta rimligt om man tänker sig att belöningen skapar en vana, men det stämmer inte med förklaringen att ritandet kom att handla om belöningen. ⟦f:C,D⟧Väcker passar inte, eftersom barnen redan tyckte om att rita, och en lust som väcktes skulle inte heller få dem att rita mindre."
+ },
+ "ovn-mek-165": {
+  "fp": "19yx0id",
+  "text": "⟦t⟧Minsta hållbarhet betyder att varan behåller sin kvalitet åtminstone fram till datumet. ⟦t⟧Det stämmer med att tillverkaren svarar för kvaliteten fram till dess men att varan ofta går att äta även efteråt. ⟦f:A⟧Maximala hållbarhet är just det missförstånd som texten beskriver: om datumet angav hur länge varan högst håller, vore det rimligt att slänga den när datumet har passerats. ⟦f:C⟧Genomsnittliga låter sakligt, men datumet är inget medelvärde utan en gräns som tillverkaren svarar för. ⟦f:D⟧Faktiska passar inte, eftersom varan enligt texten ofta håller längre än datumet; den faktiska hållbarheten kan alltså vara en annan."
+ },
+ "ovn-mek-166": {
+  "fp": "8jle82",
+  "text": "⟦t⟧Att målningen visar sig vara gjord av en mindre känd elev får värdet att sjunka, och ”trots att” markerar det paradoxala i att värdet ändras fast duken är densamma. ⟦s⟧Slutsatsen blir att priset bara delvis bestäms av det man ser: namnet och berättelsen bakom verket väger också tungt. ⟦f:B⟧Stiger stämmer inte, eftersom eleven saknar mästarens ryktbarhet. ⟦f:B,C⟧I första hand ger motsatt slutsats, för om det man ser vore det viktigaste skulle värdet knappast rasa när bara upphovsmannen byts ut, och helt och hållet säger emot iakttagelsen ännu tydligare. ⟦f:A⟧Inte alls går för långt: iakttagelsen visar att det man ser inte är det enda som avgör priset, men inte att det saknar betydelse."
+ },
+ "ovn-mek-167": {
+  "fp": "1354yk0",
+  "text": "⟦t⟧Att växlingarna följer båda språkens grammatik och att barnen väljer språk efter samtalspartnern visar att de behärskar språken och använder dem med omdöme, alltså språklig skicklighet. ⟦f:B⟧”Dock snarare” markerar att forskarna inte delar den äldre tolkningen, och språklig förvirring är just den tolkningen. ⟦f:C⟧Ett begränsat ordförråd kan låta som en rimlig förklaring, eftersom man kan tänka sig att barnet byter språk när ett ord fattas, men det är också en brist och går inte ihop med den motsättning som ”dock snarare” markerar. ⟦f:D⟧Social osäkerhet passar inte heller: att barnen anpassar språket efter vem de talar med tyder på social lyhördhet, inte på osäkerhet."
+ },
+ "ovn-mek-168": {
+  "fp": "19l3g4z",
+  "text": "⟦t⟧”Men” visar att deflationen, trots att den låter bra, är skadlig, och den kan alltså försvaga ekonomin. ⟦t⟧Den som tror att en vara blir billigare längre fram tjänar på att vänta, så hushållen skjuter upp sina inköp. ⟦t⟧Försäljningen minskar, företagen skär ned, och när efterfrågan sjunker ytterligare pressas priserna ännu mer; ”ytterligare” visar att priserna fortsätter åt samma håll, alltså nedåt. ⟦f:A,B⟧Stimulera säger emot ”men”, och tidigarelägger vore ologiskt när varorna väntas bli billigare. ⟦f:B,D⟧Höjer kan locka om man tänker att färre företag kan ta mer betalt, men det går inte ihop med ”ytterligare”, som förutsätter att priserna redan faller."
+ },
+ "ovn-mek-169": {
+  "fp": "yyn21b",
+  "text": "⟦t⟧Att ansvaret späds ut betyder att det fördelas på så många att var och en känner sig mindre ansvarig, och det förklarar varför benägenheten att ingripa minskar när fler ser olyckan. ⟦f:B⟧Skärps säger det motsatta och skulle få fler att ingripa. ⟦f:C⟧Övertas kan locka eftersom var och en tror att någon annan har tagit hand om saken, men poängen är att ingen faktiskt gör det; övertas skulle betyda att någon verkligen tog på sig ansvaret. ⟦f:D⟧Ifrågasätts betyder att ansvaret sätts i fråga eller bestrids, men åskådarna tvivlar inte på att någon borde ringa; de räknar med att någon annan redan har gjort det."
+ },
+ "ovn-mek-170": {
+  "fp": "ho1uqw",
+  "text": "⟦t⟧Om publiken applåderade mellan satserna långt in på 1800-talet är tystnaden en förhållandevis ny ordning. ⟦t⟧En sats som publiken tyckte särskilt mycket om kunde till och med spelas om, och ”till och med” anger det som ännu mer uppseendeväckande än applåderna. ⟦s⟧Tystnaden speglar därmed en senare syn på konsertsalen, inte tonsättarnas förväntningar. ⟦f:B,C⟧Gammal säger emot beskrivningen av 1800-talet. ⟦f:A,B⟧Att en uppskattad sats skulle strykas på begäran vore ologiskt. ⟦f:A,C⟧Motsäger vänder på innebörden: tystnaden går inte emot en senare tids syn på konsertsalen som ett tempel för konsten utan är ett uttryck för den, och det som tystnaden går emot är snarare tonsättarnas egna förväntningar."
+ },
+ "ovn-mek-171": {
+  "fp": "17srgvr",
+  "text": "⟦t⟧En prisokänslig efterfrågan påverkas lite av priset, och det stämmer med att rökarna fortsätter att köpa ungefär lika mycket när priset stiger och att skattehöjningen därför får mindre effekt än väntat. ⟦f:A⟧Elastisk är den nationalekonomiska termen för motsatsen: en elastisk efterfrågan minskar kraftigt när priset stiger. ⟦f:C,D⟧En konjunkturkänslig efterfrågan varierar med hur det går för ekonomin i stort, och en säsongsbunden efterfrågan varierar med årstiden; inget av det har med rökarnas beroende eller med reaktionen på ett högre pris att göra."
+ },
+ "ovn-mek-172": {
+  "fp": "3bqnt4",
+  "text": "⟦t⟧Ordlistan utgår från hur språket används och inte från vad redaktionen tycker om orden. ⟦t⟧Att ett ord finns med betyder därför inte att Akademien rekommenderar det. ⟦t⟧Det som avgör är att ordet har fått tillräcklig spridning, och det gäller oavsett om redaktionen gillar ordet eller inte. ⟦f:A,D⟧Eftersom skulle göra redaktionens smak till skälet att ta med ordet, vilket strider mot att ordlistan utgår från språkbruket. ⟦f:A,B⟧Tillfällig spridning går inte ihop med att ordlistan bygger på hur språket faktiskt används: ett ord som bara används under en kort tid har inte blivit en del av svenskan. ⟦f:B,D⟧Ifrågasätter ger ingen rimlig poäng, eftersom ingen skulle tro att Akademien ifrågasätter ett ord just för att det har tagits upp i ordlistan."
+ },
+ "ovn-mek-173": {
+  "fp": "pg2uok",
+  "text": "⟦t⟧Ett ankare håller fast något och hindrar det från att driva i väg. ⟦t⟧Det första budet fungerar på samma sätt: det drar motbuden till sig, och därför kan det löna sig att lägga det. ⟦f:B⟧Tak kan locka, men ett tak är en övre gräns, och texten beskriver inte att motbuden begränsas av det första budet utan att de dras närmare det. ⟦f:A⟧Ett ultimatum är ett slutligt krav som måste godtas för att inte få följder; ett första bud är tvärtom en utgångspunkt för motbud. ⟦f:C⟧Ett ideal är något man strävar efter, men motparten strävar inte efter den andras bud; budet påverkar bara var motbudet hamnar."
+ },
+ "ovn-mek-176": {
+  "fp": "1jnnebl",
+  "text": "⟦t⟧Ett land som tillverkar allt billigare än grannarna är bäst på allt i absolut mening, så det kan inte vara det som avgör vad landet ska tillverka. ⟦t⟧Avgörande är i stället var försprånget är störst: genom att lägga resurserna på de varorna och köpa resten får landet ut mest av det det har, även om det i och för sig hade kunnat göra resten billigare själv. ⟦f:C,D⟧Relativ passar inte, eftersom resonemanget går ut på att det är det relativa försprånget, alltså jämförelsen mellan landets olika varor, som avgör; ”inte i relativ mening” skulle säga emot det. ⟦f:A,D⟧Minst ger fel slutsats: landet ska koncentrera sig på det där försprånget är störst och köpa det där det är minst."
+ },
+ "ovn-mek-177": {
+  "fp": "2jn2mi",
+  "text": "⟦t⟧Kortvarig stämmer med att tillfredsställelsen redan efter några månader är tillbaka på samma nivå som före lönelyftet, trots att inkomsten fortfarande är högre; ”men” visar att glädjen inte varar. ⟦f:B⟧Fördröjd kan locka eftersom texten nämner några månader, men de månaderna anger när glädjen har klingat av, inte hur länge det dröjer innan den kommer. ⟦f:C⟧Kumulativ betyder att effekten byggs på och växer med tiden, vilket är motsatsen till att tillfredsställelsen återgår till samma nivå som förut. ⟦f:D⟧Omedelbar anger när effekten inträder, men det står inte i någon motsättning till att lönelyftet gör en gladare, och det som står efter kolonet handlar om att effekten avtar, inte om när den börjar."
+ },
+ "ovn-mek-178": {
+  "fp": "1iapf9e",
+  "text": "⟦t⟧Första meningen säger att ersättningsorden snart förlorar sin neutrala klang, och ”nämligen” inleder förklaringen: så länge attityderna består får också det nya ordet med tiden samma negativa laddning, det övertar den. ⟦t⟧Sista meningen bekräftar att problemet ligger i synen på det som orden betecknar. ⟦f:A,C⟧Förändras passar inte, eftersom förändrade attityder inte förklarar varför också det nya ordet blir negativt laddat; texten lägger tvärtom skulden på att synen på saken är densamma. ⟦f:B,C⟧Undgå skulle betyda att det nya ordet slapp laddningen, vilket strider mot att det sällan behåller sin neutrala klang."
+ },
+ "ovn-mek-179": {
+  "fp": "1pgm1ju",
+  "text": "⟦t⟧Att en sås skär sig betyder att fettet och vätskan skiljer sig åt, och det är precis vad texten beskriver efter kolonet. ⟦f:C⟧Reder sig betyder att såsen tjocknar och blir jämn, vilket är vad man vill uppnå och motsatsen till en grynig och oljig sås. ⟦f:A,D⟧Kokar in betyder att vätska avdunstar så att såsen blir mindre och mer koncentrerad, och bränns vid betyder att den fastnar och svartnar i kastrullen; båda kan hända när man lagar sås, men inget av dem innebär att fett och vätska skiljer sig åt."
+ },
+ "ovn-mek-180": {
+  "fp": "18q0xrj",
+  "text": "⟦t⟧Exemplen handlar om vilka böcker som har blivit ihågkomna på lång sikt: storsäljare har glömts bort, och verk som sålde dåligt har blivit klassiker. ⟦s⟧Det visar att försäljningen säger lite om huruvida en roman kommer att stå sig. ⟦f:B,D⟧Översättas kan låta rimligt, men exemplen säger ingenting om översättningar. ⟦f:A,B⟧Bottennappen passar inte, eftersom ”medan” ställer de här verken mot de bortglömda storsäljarna; att böcker som sålde dåligt i dag räknas till bottennappen vore ingen motsättning."
+ },
+ "ovn-mek-181": {
+  "fp": "suogtg",
+  "text": "⟦t⟧Undvikande betyder att man håller sig undan något obehagligt, och kolonet beskriver just det: man flyr från obehaget och belönas med lättnad, så att mönstret förstärks. ⟦f:A,B⟧Tidsbrist och bristande planering är vanliga förklaringar till att saker blir ogjorda, men texten handlar om att man väljer bort uppgiften för att den känns obehaglig, inte om att tiden inte räcker eller att man har planerat dåligt. ⟦f:C⟧Dålig självkänsla kan ibland göra en uppgift obehaglig, men texten säger inget om hur personen ser på sig själv; den beskriver bara flykten från obehaget och lättnaden efteråt."
+ },
+ "ovn-mek-183": {
+  "fp": "1g9oinn",
+  "text": "⟦t⟧Förvanska betyder ge en felaktig bild av eller förvränga. ⟦t⟧Det stämmer med exemplet: när ”rökfritt” särskrivs får skylten motsatt betydelse mot den avsedda, och ”men” visar att särskrivningar alltså kan vara något allvarligare än en skönhetsfläck. ⟦f:A⟧Förtydliga är motsatsen: exemplet visar att särskrivningen gör budskapet missvisande, inte tydligare. ⟦f:B,D⟧Nyansera betyder ge något fler och finare skiftningar, och formalisera betyder göra något mer formellt; båda orden passar in i samma sakliga stil, men inget av dem beskriver att ett budskap vänds till sin motsats."
+ },
+ "ovn-mek-184": {
+  "fp": "18ykm19",
+  "text": "⟦t⟧”Dock” visar att experimenten talar emot tron att alla lägger märke till en: deltagarna trodde att fler hade sett tröjan än vad som faktiskt var fallet, de överskattade alltså antalet. ⟦t⟧Sista meningen drar den allmänna slutsatsen: vi tror att andra granskar oss mer än de gör, eftersom vi själva är så upptagna av oss själva. ⟦f:A,D⟧Underskattat skulle betyda att fler lade märke till tröjan än deltagarna trodde; då vore oron för att alla ser fläcken befogad, och ”dock” skulle inte passa. ⟦f:C,D⟧Ignorerar ger fel slutsats: om vi trodde att andra ignorerade oss mer än de gör, skulle vi inte oroa oss för att alla ser fläcken."
+ },
+ "ovn-mek-186": {
+  "fp": "sjv5dr",
+  "text": "⟦t⟧Att åka snålskjuts är att dra nytta av något som andra betalar för, och det frestar när alla får nytta av belysningen oavsett om de själva har bidragit. ⟦t⟧I en större grupp blir den enskildes bidrag en mindre del av helheten, så det märks mindre om någon låter bli att betala, och frestelsen ökar. ⟦f:A,B⟧Dra sitt strå till stacken betyder bidra, och det är inget man ”frestas” till och inget problem. ⟦f:A,C⟧Bara om stämmer inte med att belysningen lyser för alla, och då skulle det heller inte finnas något skäl att låta bli att betala. ⟦f:B,C⟧Mindre säger emot förklaringen i sista meningen: det är i stora grupper som den enskildes bidrag märks mindre."
+ },
+ "ovn-mek-187": {
+  "fp": "1txlnkk",
+  "text": "⟦t⟧Undertryckas betyder hållas tillbaka, och det beskriver vad som händer när de som tvivlar håller tyst för att bevara stämningen. ⟦f:A⟧Spridas kan locka eftersom tvivel i en grupp ibland smittar av sig, men texten säger att invändningarna aldrig kommer fram; därför tror gruppen att den är enig. ⟦f:B⟧Förstärkas säger emot att gruppen uppfattar sig som mer enig än den är. ⟦f:D⟧Formuleras skulle betyda att tvivlen uttrycktes i ord, vilket är motsatsen till att den som har invändningar håller tyst."
+ },
+ "ovn-mek-188": {
+  "fp": "1wnff54",
+  "text": "⟦t⟧Felet kan se ut som ett steg tillbaka, men ”tvärtom” visar att det är ett tecken på framsteg: barnet har upptäckt att dåtid ofta bildas med -de och använder den regeln också på verb som inte följer den. ⟦t⟧Att barnet tidigare sa ”sprang” rätt förklaras av att det då bara härmade formen som en helhet, utan att ha uppfattat hur den var uppbyggd. ⟦f:A,D⟧Gått framåt passar inte med ”inte nödvändigtvis … tvärtom”, eftersom det som följer efter ”tvärtom” just ska visa att felet är ett framsteg. ⟦f:A,C⟧Att barnet har glömt en regel kan inte förklara att det använder regeln. ⟦f:C,D⟧Analyserade säger emot ”bara … som en helhet”: att analysera en form är att dela upp den i delar."
+ },
+ "ovn-mek-189": {
+  "fp": "yr966z",
+  "text": "⟦t⟧Allmänna nedgångar drabbar i stort sett alla aktier samtidigt, som när nästan hela börsen faller under en finanskris, och då hjälper det inte att man äger aktier i många företag. ⟦f:B⟧Företagsspecifika nedgångar är just den risk som spridningen skyddar mot, alltså det som händer när ett enskilt bolag går dåligt. ⟦f:C⟧Lokala nedgångar är begränsade till ett visst område och är, liksom de företagsspecifika, något som en bred spridning tvärtom kan skydda mot. ⟦f:A⟧Tillfälliga anger hur länge en nedgång varar, men exemplet med finanskrisen handlar om hur många aktier som faller, inte om hur länge."
+ },
+ "ovn-mek-190": {
+  "fp": "prbhf5",
+  "text": "⟦t⟧”I själva verket” ställer traditionernas verkliga ålder mot föreställningen att de är urgamla, så de är förhållandevis nya. ⟦t⟧Luciafirandet är ett exempel: det fick sin stora spridning först under 1900-talet, även om det bygger på äldre seder, och ”även om” markerar att de äldre rötterna inte gör hela firandet gammalt. ⟦s⟧Slutsatsen blir att känslan av tidlöshet beror på hur självklar traditionen har blivit. ⟦f:C,D⟧Gamla säger emot ”i själva verket”. ⟦f:B,C⟧Har ersatts av äldre seder är ologiskt, eftersom ett firande som sprids under 1900-talet inte kan ersättas av seder som är äldre. ⟦f:B,D⟧Ifrågasatt passar inte med tidlös: en tradition som många ifrågasätter känns knappast tidlös."
+ },
+ "ovn-mek-192": {
+  "fp": "hi9662",
+  "text": "⟦t⟧Normalt minskar efterfrågan när priset stiger, och ”dock ett undantag” visar att vissa lyxvaror fungerar annorlunda. ⟦t⟧Köparna vill ha dem för att det höga priset signalerar status, det vill säga visar omgivningen att de har råd. ⟦t⟧Om varan reas ut försvinner en del av det som gjorde den attraktiv, och den kan därför bli mindre eftertraktad. ⟦f:A,B⟧Ökar gör att lyxvarorna inte längre blir något undantag. ⟦f:B,D⟧Döljer passar inte, eftersom köparna vill ha varorna just för att de är dyra; ett pris som dolde statusen vore inget skäl att köpa. ⟦f:A,D⟧Mer eftertraktad stämmer med vad som gäller för de flesta varor, men ”därför” knyter slutsatsen till att priset signalerar status, och ett lägre pris signalerar mindre status."
+ },
+ "ovn-mek-193": {
+  "fp": "ef80p5",
+  "text": "⟦t⟧Ett stilbrott är när en text plötsligt byter till en stil som inte passar sammanhanget, och en privat och kärvänlig hälsning i slutet av en annars saklig ansökan är ett tydligt exempel. ⟦f:B⟧Anslag kan locka eftersom ordet hör till samma ämne, men anslaget är den ton som slås an i början av en text, och här gäller det slutet. ⟦f:C⟧Ett särdrag är en utmärkande egenskap och säger inget om att hälsningen bröt mot stilen. ⟦f:D⟧Understatement betyder underdrift, att uttrycka sig mindre starkt än man menar, och det passar inte på en överdrivet hjärtlig hälsning."
+ },
+ "ovn-mek-194": {
+  "fp": "1gn7oqs",
+  "text": "⟦t⟧”Inte bara” visar att det finns ytterligare ett skäl till att kunderna köper: den som har fått något känner sig skyldig att ge något tillbaka, och köpet blir ett sätt att göra det. ⟦t⟧”Även när” markerar att detta gäller också där man minst skulle vänta sig det, alltså när gåvan är obetydlig, som en smakbit, och givaren är en främling. ⟦f:A,C⟧Ovillig går inte ihop med att smakbiten gör kunderna mer benägna att köpa. ⟦f:B,C⟧Värdefull passar inte med ”även när”: att man vill återgälda en värdefull gåva vore väntat och inget anmärkningsvärt, och en smakbit är dessutom knappast värdefull."
+ },
+ "ovn-mek-197": {
+  "fp": "dq65zw",
+  "text": "⟦t⟧Förvalt betyder att sparandet gäller automatiskt om man inte aktivt väljer bort det, och det är precis den ordning som beskrivs: den som inte vill vara med måste själv anmäla det. ⟦f:A⟧Frivilligt kan locka, men sparandet är frivilligt i båda fallen, eftersom man antingen kan välja bort det eller låta bli att anmäla sig; ordet skiljer alltså inte de två ordningarna åt. ⟦f:C⟧Obligatoriskt passar inte, eftersom den som inte vill spara kan anmäla att den vill slippa. ⟦f:B⟧Skattefritt skulle i och för sig kunna göra sparandet mer lockande, men texten jämför bara vem som måste anmäla sig, inte hur sparandet beskattas."
+ },
+ "ovn-mek-199": {
+  "fp": "r80jso",
+  "text": "⟦t⟧Att färga helhetsintrycket betyder att påverka hela bilden av en person, och det är vad som händer när ett attraktivt utseende får personen att verka intelligent och pålitlig också. ⟦f:A⟧Spegla kan locka, men det skulle betyda att draget återgav helhetsintrycket, alltså att det var en följd av hur man uppfattar personen i övrigt; texten beskriver det omvända, att ett enda drag påverkar helheten. ⟦f:B⟧Balansera betyder väga upp, men här väger draget inte upp något utan drar hela intrycket åt samma håll. ⟦f:D⟧Underminera betyder undergräva, och ett positivt drag som får personen att verka bättre i övrigt undergräver inte helhetsintrycket."
+ },
+ "ovn-mek-200": {
+  "fp": "1dvesuz",
+  "text": "⟦t⟧Den som börjar tidigare har inte bara gjort fler insättningar; de tidiga insättningarna har också gett avkastning, som i sin tur har gett avkastning, under många fler år. ⟦s⟧Därför skiljer sig sparkapitalen med betydligt mer än summan av de extra insättningarna, och kapitalet växer allt snabbare ju större det blir. ⟦f:C,D⟧Mindre skulle betyda att de extra åren gav mindre än insättningarna själva, vilket strider mot att avkastningen läggs till kapitalet och växer. ⟦f:A,D⟧I jämn takt beskriver ett kapital som ökar lika mycket varje år, men när avkastningen själv ger avkastning blir ökningen större för varje år."
+ }
+}

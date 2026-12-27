@@ -37,14 +37,19 @@
  * av nätet eller en full localStorage.
  */
 
+import { onOnline, onVisible, reloadApp } from "@/lib/platform";
 import { getSupabase, isSupabaseConfigured } from "@/lib/supabase/client";
 import { mergeValues, NEEDS_BASE, TOMBSTONE, type Base } from "./merge";
 
 /** Synkposterna. Ersätter `hp-lift-sync-meta-v1` (lokala skrivtider). */
-const RECORDS_KEY = "hp-lift-sync-v2";
+export const RECORDS_KEY = "hp-lift-sync-v2";
 const LEGACY_META_KEY = "hp-lift-sync-meta-v1";
 /** Kontot som den lokala kopian hör till. Finns kvar om sessionen går ut. */
 const OWNER_KEY = "hp-lift-sync-owner-v1";
+/** Supabase-sessionen (storageKey i client.ts). */
+const SESSION_KEY = "hp-lift-auth";
+/** Finns när ett kontos data lagts undan för att sessionen gått ut. Visas i `SessionExpiredNotice`. */
+export const SESSION_EXPIRED_KEY = "hp-lift-session-expired-v1";
 
 /** Uppladdning så här länge efter senaste skrivningen. */
 const PUSH_DELAY_MS = 2_000;
@@ -151,6 +156,59 @@ let pushTimer: ReturnType<typeof setTimeout> | null = null;
 /** Räknas upp vid varje lokal skrivning, för att se om en nyckel ändrats under en uppladdning. */
 const writeSeq = new Map<string, number>();
 let listenersInstalled = false;
+/** Antal pågående pass som inte får avbrytas av en omladdning. */
+let reloadHolds = 0;
+let reloadPending = false;
+/** En utloggning som väntar på att passet blir klart. */
+let signOutPending = false;
+const replacedListeners = new Set<(key: string) => void>();
+
+// ---- Omladdning -----------------------------------------------------------
+
+/**
+ * Håller kvar appen medan ett pass pågår: synken väntar med att ladda om och
+ * med att rensa ett utloggat kontos data. Returnerar en funktion som släpper.
+ */
+export function holdReload(): () => void {
+  reloadHolds += 1;
+  let released = false;
+  return () => {
+    if (released) return;
+    released = true;
+    reloadHolds -= 1;
+    if (reloadHolds > 0) return;
+    if (signOutPending) onAuthChanged(null);
+    else if (reloadPending) reload();
+  };
+}
+
+function reload(): void {
+  if (reloadHolds > 0) {
+    reloadPending = true;
+    return;
+  }
+  reloadPending = false;
+  reloadApp();
+}
+
+/**
+ * Anropas när synken har bytt ut en nyckels lokala värde. För moduler som
+ * håller värdet i minnet och annars skulle skriva över det nya.
+ */
+export function onValueReplaced(fn: (key: string) => void): () => void {
+  replacedListeners.add(fn);
+  return () => replacedListeners.delete(fn);
+}
+
+function notifyReplaced(key: string): void {
+  for (const fn of replacedListeners) fn(key);
+}
+
+function replaceLocal(key: string, value: string): boolean {
+  if (!safeSetItem(key, value)) return false;
+  notifyReplaced(key);
+  return true;
+}
 
 // ---- Säkra localStorage-åtkomster (kvot/privat läge får aldrig krascha) ---
 
@@ -265,7 +323,9 @@ function markDirty(key: string): void {
     ...(rec ?? { ver: null }),
     ver: rec?.ver ?? null,
     dirty: true,
-    ...(activeUserId === null ? { guest: true } : {}),
+    // Har kopian en ägare utan aktiv session gick sessionen inte att förnya
+    // utan nät: då är det ägarens övning, inte en gästs.
+    ...(activeUserId === null && safeGetItem(OWNER_KEY) === null ? { guest: true } : {}),
   };
   writeRecords(records);
   writeSeq.set(key, (writeSeq.get(key) ?? 0) + 1);
@@ -349,7 +409,7 @@ async function reconcileKey(
   }
 
   if (rec && rec.ver === remote.ver && !rec.needsMerge) {
-    if (rec.dirty && local !== null && !rec.legacy && !rec.guest) {
+    if (rec.dirty && local !== null && !rec.legacy) {
       const seq = writeSeq.get(key) ?? 0;
       const res = await putValue(key, remote.ver, local);
       if (res.kind === "applied" && activeUserId === userId) afterPut(key, res.ver, local, local, seq);
@@ -360,7 +420,7 @@ async function reconcileKey(
   // Molnet har en version som den här enheten inte har sett.
   if (local === null || local === remote.raw || !rec?.dirty) {
     let changed = false;
-    if (remote.raw !== null && local !== remote.raw) changed = safeSetItem(key, remote.raw);
+    if (remote.raw !== null && local !== remote.raw) changed = replaceLocal(key, remote.raw);
     setRecord(key, syncedRecord(key, remote.ver, remote.raw));
     return changed;
   }
@@ -375,7 +435,7 @@ async function reconcileKey(
     if (res.kind === "error" || activeUserId !== userId) return false;
     if (res.kind === "applied") {
       const untouched = (writeSeq.get(key) ?? 0) === seq;
-      const changed = untouched && merged !== local && safeSetItem(key, merged);
+      const changed = untouched && merged !== local && replaceLocal(key, merged);
       afterPut(key, res.ver, merged, local, seq);
       return changed;
     }
@@ -445,41 +505,52 @@ function pushNow(): void {
 function installListeners(): void {
   if (listenersInstalled || typeof window === "undefined") return;
   listenersInstalled = true;
-  window.addEventListener("online", pushNow);
-  if (typeof document !== "undefined") {
-    document.addEventListener("visibilitychange", () => {
-      if (document.visibilityState === "visible") pushNow();
-    });
-  }
+  onOnline(pushNow);
+  onVisible(pushNow);
 }
 
 // ---- Undanlagd lokal data (utloggning utan dataförlust) --------------------
 
-/** Sparar undan den lokala kopian och synkposterna under användarens id. */
-function archiveLocalState(userId: string): void {
+/**
+ * Lägger undan den lokala kopian och synkposterna under användarens id och
+ * rensar den delade cachen. Får kopian inte plats bredvid originalet rensas
+ * originalet först. Räcker inte det sparas bara de osynkade nycklarna: resten
+ * finns i molnet.
+ */
+function moveToArchive(userId: string): void {
+  const records = readRecords();
   const values: Record<string, string> = {};
+  const unsynced: Record<string, string> = {};
   for (const key of SYNCED_KEYS) {
     const raw = safeGetItem(key);
-    if (raw !== null) values[key] = raw;
+    if (raw === null) continue;
+    values[key] = raw;
+    const rec = recordFor(records, key);
+    if (rec?.dirty || rec?.needsMerge) unsynced[key] = raw;
   }
-  if (Object.keys(values).length === 0) return;
-  const snapshot: LocalSnapshot = { at: Date.now(), values, records: readRecords() };
-  try {
-    localStorage.setItem(ARCHIVE_PREFIX + userId, JSON.stringify(snapshot));
-  } catch {
-    // Kvot/privat läge: hellre tappa arkivet än att krascha utloggningen.
-  }
+  const write = (part: Record<string, string>): boolean => {
+    if (Object.keys(part).length === 0) return true;
+    const kept = Object.fromEntries(Object.entries(records).filter(([key]) => key in part));
+    const snapshot: LocalSnapshot = { at: Date.now(), values: part, records: kept };
+    return safeSetItem(ARCHIVE_PREFIX + userId, JSON.stringify(snapshot));
+  };
+  const saved = write(values);
+  clearSyncedLocalState();
+  if (saved || write(values) || write(unsynced)) return;
+  console.warn("[sync] Kontots osynkade data fick inte plats och kunde inte läggas undan.");
 }
 
 /**
  * Lägger tillbaka undanlagd data. Har gästen hunnit skriva samma nyckel slås
- * gästens data ihop med kontots (inget gemensamt ursprung).
+ * gästens data ihop med kontots (inget gemensamt ursprung). Returnerar sant om
+ * något lades tillbaka.
  */
-function restoreArchivedState(userId: string): void {
+function restoreArchivedState(userId: string): boolean {
   const archiveKey = ARCHIVE_PREFIX + userId;
   const raw = safeGetItem(archiveKey);
-  if (!raw) return;
+  if (!raw) return false;
   safeRemoveItem(archiveKey);
+  const restored: string[] = [];
   try {
     const snapshot = JSON.parse(raw) as LocalSnapshot;
     const archived = snapshot.records ?? {};
@@ -488,6 +559,7 @@ function restoreArchivedState(userId: string): void {
       if (!SYNCED.has(key) || typeof value !== "string") continue;
       const rec: SyncRecord = archived[key] ?? { ver: null, dirty: true, legacy: true };
       const local = safeGetItem(key);
+      restored.push(key);
       if (local === null) {
         safeSetItem(key, value);
         records[key] = rec;
@@ -500,6 +572,8 @@ function restoreArchivedState(userId: string): void {
   } catch {
     // Korrupt arkiv: ignorera.
   }
+  restored.forEach(notifyReplaced);
+  return restored.length > 0;
 }
 
 /** Raderar all sparad träning lokalt: synkade nycklar, undanlagd data och synkposter. */
@@ -513,6 +587,11 @@ export function clearLocalData(): void {
   for (const key of archives) safeRemoveItem(key);
 }
 
+/** Kontot som datan på enheten hör till, eller null för en gäst. */
+export function accountOnDevice(): string | null {
+  return safeGetItem(OWNER_KEY);
+}
+
 /** Rensar den delade lokala cachen (alla synkade nycklar och synkposterna). */
 function clearSyncedLocalState() {
   for (const key of SYNCED_KEYS) safeRemoveItem(key);
@@ -521,6 +600,7 @@ function clearSyncedLocalState() {
   safeRemoveItem(LEGACY_META_KEY);
   safeRemoveItem(OWNER_KEY);
   writeSeq.clear();
+  SYNCED_KEYS.forEach(notifyReplaced);
 }
 
 /**
@@ -538,42 +618,59 @@ export function forgetAccountOnDevice(userId: string): void {
  * Anropas från AuthProvider när auth-tillståndet ändras (även flera gånger
  * med samma användare, t.ex. INITIAL_SESSION och TOKEN_REFRESHED).
  * - Inloggad: lägger tillbaka undanlagd data och stämmer av mot molnet.
- *   Ändrades lokal data laddas sidan om.
+ *   Lades något tillbaka eller ändrades lokal data laddas sidan om.
  * - Inloggad på ett annat konto än det som den lokala kopian hör till (sessionen
  *   gick ut, så utloggningen kördes aldrig): lägger undan det förra kontots data
  *   och laddar om innan något synkas.
  * - Utloggad: lägger undan kontots data, rensar och laddar om.
+ * - Startad utan session fast den lokala kopian hör till ett konto: sessionen har
+ *   gått ut, så datan läggs undan på samma sätt. Finns sessionen kvar i lagringen
+ *   gick den bara inte att förnya (inget nät), och då visas datan som vanligt.
  */
 export function onAuthChanged(userId: string | null) {
+  signOutPending = false;
   if (!userId) {
     const previousUserId = activeUserId;
+    if (previousUserId !== null && reloadHolds > 0) {
+      signOutPending = true;
+      return;
+    }
     activeUserId = null;
     if (pushTimer) clearTimeout(pushTimer);
     pushTimer = null;
     if (previousUserId !== null) {
-      if (forgetUserId !== previousUserId) archiveLocalState(previousUserId);
+      if (forgetUserId === previousUserId) clearSyncedLocalState();
+      else moveToArchive(previousUserId);
       forgetUserId = null;
-      clearSyncedLocalState();
-      window.location.reload();
+      reload();
+      return;
+    }
+    const expiredOwner = safeGetItem(OWNER_KEY);
+    if (expiredOwner !== null && safeGetItem(SESSION_KEY) === null) {
+      moveToArchive(expiredOwner);
+      safeSetItem(SESSION_EXPIRED_KEY, "1");
+      reload();
     }
     return;
   }
   if (activeUserId === userId) return;
   activeUserId = userId;
+  safeRemoveItem(SESSION_EXPIRED_KEY);
   const owner = safeGetItem(OWNER_KEY);
   if (owner !== null && owner !== userId) {
-    archiveLocalState(owner);
-    clearSyncedLocalState();
+    moveToArchive(owner);
     safeSetItem(OWNER_KEY, userId);
-    window.location.reload();
+    // iOS-appens omladdning nollställer inte modulen: kontot ska synkas när AuthProvider startar igen.
+    activeUserId = null;
+    reload();
     return;
   }
   safeSetItem(OWNER_KEY, userId);
   installListeners();
-  restoreArchivedState(userId);
+  const restored = restoreArchivedState(userId);
   if (!isSupabaseConfigured()) return;
   void enqueue(() => reconcileAll(userId)).then((changed) => {
-    if (changed && activeUserId === userId) window.location.reload();
+    if ((changed || restored) && activeUserId === userId) reload();
   });
 }
 

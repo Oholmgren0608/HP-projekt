@@ -2,7 +2,7 @@
 
 import { useId, useState, type FormEvent } from "react";
 import { useAuth } from "@/lib/supabase/auth-context";
-import { friendlyAuthError } from "@/components/auth/auth-forms";
+import { friendlyAuthError } from "@/lib/auth-errors";
 
 /**
  * Visas när användaren kommit tillbaka via länken i "Glömt lösenord?"-mejlet

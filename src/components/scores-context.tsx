@@ -20,6 +20,7 @@ import { buildScoreProfile, type ScoreProfile } from "@/lib/score-profile";
 import { useHydrated } from "@/lib/use-hydrated";
 import { appendScoreSnapshot, ensureScoreBaseline } from "@/lib/progress-history";
 import { SCORES_STORAGE_KEY } from "@/lib/hp-scores";
+import { onOtherTabWrite } from "@/lib/platform";
 
 type ScoresContextValue = {
   /** Sparat underlag. `null` = inget sparat — visa tomt läge, aldrig gissade siffror. */
@@ -46,15 +47,13 @@ export function ScoresProvider({ children }: { children: ReactNode }) {
 
   useEffect(() => {
     // Läs om underlaget så att skrivningar från andra flikar slår igenom.
-    const onStorage = (event: StorageEvent) => {
-      if (event.key !== null && event.key !== SCORES_STORAGE_KEY) return;
+    return onOtherTabWrite((key) => {
+      if (key !== null && key !== SCORES_STORAGE_KEY) return;
       setScores((current) => {
         const next = loadScores();
         return JSON.stringify(next) === JSON.stringify(current) ? current : next;
       });
-    };
-    window.addEventListener("storage", onStorage);
-    return () => window.removeEventListener("storage", onStorage);
+    });
   }, []);
 
   const updateScores = useCallback((next: ScoreInput) => {

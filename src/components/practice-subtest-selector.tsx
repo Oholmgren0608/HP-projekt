@@ -12,7 +12,7 @@ import {
   type PracticeModeSettings,
   type RevealMode,
 } from "@/lib/practice-modes";
-import { PRACTICE_OPTIONS, type SubTestInfo } from "./practice-hub";
+import { PRACTICE_OPTIONS, type SubTestInfo } from "@/lib/practice-options";
 import { FreePracticeSession } from "./free-practice-session";
 
 /** Rättningen kan visas direkt per fråga eller först efter hela passet. */

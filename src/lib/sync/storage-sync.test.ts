@@ -259,4 +259,176 @@ describe("synk mellan två enheter", () => {
     await world.login(shared, "user-a");
     expect(answered(shared.storage.getItem(HISTORY))).toBe(10);
   });
+
+  it("T12: gick sessionen ut visas inte kontots övning i gästläget, men den kommer tillbaka", async () => {
+    const world = new World(hoisted, START);
+    const phone = world.device("familjens telefon");
+    await world.openApp(phone);
+    await world.login(phone, UID);
+    world.practice(phone, "ord", 10, "t12");
+    await world.settle(phone);
+
+    phone.userId = null;
+    await world.openApp(phone);
+    expect(phone.storage.getItem(HISTORY)).toBeNull();
+    expect(phone.mods.engine.getGamificationState().xp).toBe(0);
+    expect(phone.storage.getItem("hp-lift-session-expired-v1")).toBe("1");
+
+    await world.login(phone, UID);
+    expect(answered(phone.storage.getItem(HISTORY))).toBe(10);
+    expect(answered(world.cloud(UID, HISTORY))).toBe(10);
+    expect(phone.storage.getItem("hp-lift-session-expired-v1")).toBeNull();
+  });
+
+  it("T13: utan nät går sessionen inte att förnya, och då är kontots övning kvar", async () => {
+    const world = new World(hoisted, START);
+    const phone = world.device("telefon");
+    await world.openApp(phone);
+    await world.login(phone, UID);
+    world.practice(phone, "ord", 10, "t13");
+    await world.settle(phone);
+
+    // Supabase behåller sessionen i lagringen men svarar att ingen är inloggad.
+    phone.storage.setItem("hp-lift-auth", "{}");
+    phone.userId = null;
+    await world.openApp(phone);
+    expect(answered(phone.storage.getItem(HISTORY))).toBe(10);
+    world.practice(phone, "mek", 5, "t13-offline");
+
+    await world.login(phone, UID);
+    expect(answered(phone.storage.getItem(HISTORY))).toBe(15);
+    expect(answered(world.cloud(UID, HISTORY))).toBe(15);
+  });
+
+  it("T14: är lagringen nästan full försvinner inte osynkad övning vid utloggning", async () => {
+    const world = new World(hoisted, START);
+    const phone = world.device("full telefon");
+    await world.openApp(phone);
+    await world.login(phone, UID);
+    world.server.offline = true;
+    world.practice(phone, "ord", 10, "t14");
+    await world.settle(phone);
+    // Kopian får inte plats bredvid originalet.
+    phone.storage.limitTo(Math.round(phone.storage.size() * 1.5));
+
+    await world.logout(phone);
+    expect(phone.storage.getItem(HISTORY)).toBeNull();
+    world.server.offline = false;
+    await world.login(phone, UID);
+    expect(answered(phone.storage.getItem(HISTORY))).toBe(10);
+  });
+
+  it("T15: får inte hela kopian plats läggs det osynkade undan och resten hämtas från molnet", async () => {
+    const world = new World(hoisted, START);
+    const phone = world.device("nästan full telefon");
+    await world.openApp(phone);
+    await world.login(phone, UID);
+    phone.storage.setItem("hp-reading-done-v1", JSON.stringify("x".repeat(20_000)));
+    phone.mods.sync.storageSet("hp-reading-done-v1", JSON.stringify("x".repeat(20_000)));
+    await world.settle(phone);
+    world.server.offline = true;
+    phone.mods.sync.storageSet(PRACTICE_MODE, JSON.stringify({ timeLimit: "normal", reveal: "after" }));
+    await world.settle(phone);
+    phone.storage.limitTo(15_000);
+
+    await world.logout(phone);
+    world.server.offline = false;
+    phone.storage.limitTo(Infinity);
+    await world.login(phone, UID);
+    expect(phone.storage.getItem(PRACTICE_MODE)).toContain("normal");
+    expect(phone.storage.getItem("hp-reading-done-v1")).toHaveLength(20_002);
+  });
+
+  it("T16: synken laddar inte om medan ett pass pågår, och inget skrivs över", async () => {
+    const world = new World(hoisted, START);
+    const laptop = world.device("dator");
+    await world.openApp(laptop);
+    await world.login(laptop, UID);
+    world.practice(laptop, "ord", 10, "t16-dator");
+    await world.settle(laptop);
+    const before = xpOf(world.cloud(UID, GAMIFICATION)).questionsAnswered;
+
+    const phone = world.device("telefon");
+    phone.userId = UID;
+    await world.boot(phone);
+    const release = phone.mods.sync.holdReload();
+    phone.mods.sync.onAuthChanged(UID);
+    for (let i = 0; i < 20; i++) await vi.advanceTimersByTimeAsync(250);
+    expect(phone.win.reloadRequested).toBe(false);
+    world.practice(phone, "mek", 5, "t16-telefon");
+    release();
+    expect(phone.win.reloadRequested).toBe(true);
+    await world.settle(phone);
+
+    expect(answered(world.cloud(UID, HISTORY))).toBe(15);
+    expect(xpOf(world.cloud(UID, GAMIFICATION)).questionsAnswered).toBe(before + 5);
+  });
+
+  it("T17: loggas man ut mitt i ett pass sparas resultatet på kontot, inte hos gästen", async () => {
+    const world = new World(hoisted, START);
+    const phone = world.device("telefon");
+    await world.openApp(phone);
+    await world.login(phone, UID);
+    const release = phone.mods.sync.holdReload();
+    phone.userId = null;
+    phone.mods.sync.onAuthChanged(null);
+    expect(phone.win.reloadRequested).toBe(false);
+    world.practice(phone, "ord", 10, "t17");
+    release();
+    await world.settle(phone);
+    expect(phone.storage.getItem(HISTORY)).toBeNull();
+
+    await world.login(phone, UID);
+    expect(answered(world.cloud(UID, HISTORY))).toBe(10);
+  });
+
+  it("T18: loggar man in igen på samma konto nollställs inte XP när man svarar på nästa fråga", async () => {
+    const phone = world.device("telefon");
+    await world.openApp(phone);
+    await world.login(phone, UID);
+    world.practice(phone, "ord", 10, "t18");
+    await world.settle(phone);
+    const before = xpOf(world.cloud(UID, GAMIFICATION));
+
+    await world.logout(phone);
+    await world.login(phone, UID);
+    phone.mods.engine.recordEvent({ type: "question", correct: true });
+    await world.settle(phone);
+
+    const after = xpOf(world.cloud(UID, GAMIFICATION));
+    expect(after.questionsAnswered).toBe(before.questionsAnswered + 1);
+    expect(after.xp).toBeGreaterThan(before.xp);
+  });
+
+  it("T19: byts kontot i iOS-appen, där modulerna inte laddas om, hämtas det nya kontots övning", async () => {
+    const other = world.device("dator");
+    await world.openApp(other);
+    await world.login(other, "user-b");
+    world.practice(other, "ord", 7, "t19-b");
+    await world.settle(other);
+
+    const phone = world.device("telefon");
+    await world.openApp(phone);
+    await world.login(phone, "user-a");
+    world.practice(phone, "mek", 10, "t19-a");
+    await world.settle(phone);
+    // Sessionen gick inte att förnya utan nät, så kontots data ligger kvar.
+    phone.storage.setItem("hp-lift-auth", "{}");
+    phone.userId = null;
+    await world.openApp(phone);
+
+    phone.userId = "user-b";
+    phone.mods.sync.onAuthChanged("user-b");
+    for (let round = 0; round < 40; round++) {
+      await vi.advanceTimersByTimeAsync(250);
+      if (!phone.win.reloadRequested) continue;
+      // Appens omladdning bygger bara om skärmarna.
+      phone.win.reloadRequested = false;
+      phone.mods.sync.onAuthChanged("user-b");
+    }
+
+    expect(answered(phone.storage.getItem(HISTORY))).toBe(7);
+    expect(phone.mods.engine.getGamificationState().stats.questionsAnswered).toBe(7);
+    expect(answered(world.cloud("user-b", HISTORY))).toBe(7);
+  });
 });

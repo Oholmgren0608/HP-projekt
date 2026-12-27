@@ -1,0 +1,802 @@
+{
+ "ovn-dtk-001": {
+  "fp": "1hy6tfb",
+  "text": "⟦t⟧Ökningen i procentenheter är skillnaden mellan de två andelarna i tabell 2: ⟦m⟧Region A 80,1 − 78,5 = 1,6, Region B 76,0 − 74,0 = 2,0, Region C 79,6 − 81,2 = −1,6 (en minskning) och Region D 78,4 − 70,3 = 8,1 procentenheter. ⟦s⟧Region D ökade alltså mest (Region E ökade med 1,4). ⟦f:A,C⟧Region A hade den högsta andelen år 2024 och Region C den högsta år 2014, men frågan gäller förändringen och inte nivån. ⟦f:C⟧Tabell 1 behövs inte: att Region C fick flest nya invånare säger inget om andelen sysselsatta."
+ },
+ "ovn-dtk-002": {
+  "fp": "mk8kiw",
+  "text": "⟦t⟧År 2024 var 76,0 procent av invånarna 20–64 år i Region B sysselsatta, så 100 − 76,0 = 24,0 procent var inte sysselsatta. ⟦t⟧Regionen hade 251 tusen invånare i den åldern, och ⟦m⟧0,24 · 251 000 ≈ 60 200, ⟦s⟧vilket ligger närmast ca 60 000. ⟦f:D⟧Ca 190 000 är i stället antalet sysselsatta (0,76 · 251 000 ≈ 190 800). ⟦f:B,C⟧Ca 70 000 får man med 2014 års uppgifter (0,26 · 268 000 ≈ 69 700), och ca 80 000 om man blandar åren och drar 2024 års sysselsatta från 2014 års befolkning (268 000 − 190 800 ≈ 77 200)."
+ },
+ "ovn-dtk-003": {
+  "fp": "143vnwd",
+  "text": "⟦t⟧Antalet sysselsatta är antalet invånare gånger andelen sysselsatta. ⟦t⟧Region A och Region E ökade både i befolkning och i andel och kan uteslutas direkt. ⟦t⟧Region B: 268 · 0,740 ≈ 198,3 tusen år 2014 och 251 · 0,760 ≈ 190,8 tusen år 2024, alltså en minskning. ⟦t⟧Region C: 535 · 0,812 ≈ 434,4 tusen och 610 · 0,796 ≈ 485,6 tusen, en ökning trots att andelen sjönk, eftersom befolkningen växte kraftigt. ⟦t⟧Region D: 190 · 0,703 ≈ 133,6 tusen och 176 · 0,784 ≈ 138,0 tusen, en ökning trots att befolkningen minskade, eftersom andelen steg med 8,1 procentenheter. ⟦s⟧Bara Region B hade alltså färre sysselsatta. ⟦f:A,C,D⟧Svaret Endast Region C får man om man bara ser att andelen sjönk där, svaret Region B och Region D om man bara ser vilka befolkningar som minskade, och svaret med alla tre om man räknar en region som lägre så fort någon av de två siffrorna minskat, utan att räkna ut antalet sysselsatta."
+ },
+ "ovn-dtk-004": {
+  "fp": "1li5hhy",
+  "text": "⟦t⟧Livsmedelsindexet steg från 104 år 2020 till 130 år 2024, alltså med 26 indexenheter. ⟦t⟧Den procentuella ökningen räknas från 2020 års nivå: ⟦m⟧26 / 104 = 0,25, ⟦s⟧det vill säga 25 procent. ⟦f:B⟧26 procent är ökningen i indexenheter, och indexenheter blir procent bara när man utgår från 100. ⟦f:C⟧30 procent är ökningen sedan basåret 2018 (130 − 100), inte sedan 2020. ⟦f:D⟧35 procent får man om man läser av fel rad, nämligen transporternas ökning mellan 2018 och 2024."
+ },
+ "ovn-dtk-005": {
+  "fp": "s6ni7e",
+  "text": "⟦t⟧Energiindexet sjönk från 150 till 126, alltså med 24 indexenheter. ⟦t⟧Räknat från 2022 års nivå är det ⟦m⟧24 / 150 = 0,16, ⟦t⟧en minskning med 16 procent, vilket är mindre än 20 procent. ⟦s⟧Den slutsatsen stämmer alltså. ⟦f:B⟧Att energipriserna steg med 58 procent mellan 2020 och 2022 är fel: 58 indexenheter från nivån 92 är 58 / 92 ≈ 0,63, alltså ungefär 63 procent. ⟦f:C⟧Mellan 2018 och 2024 steg energipriserna med 26 procent och livsmedelspriserna med 30 procent, så energipriserna steg inte mer. ⟦f:A⟧Om kläder var billigare än livsmedel går inte att avgöra, eftersom varje index bara jämför en varugrupp med samma varugrupp år 2018 och inte säger något om prisnivån i olika grupper."
+ },
+ "ovn-dtk-006": {
+  "fp": "6vkj9s",
+  "text": "⟦t⟧Livsmedelsindexet steg med 4 enheter 2018–2020, med 13 enheter 2020–2022 och med 13 enheter 2022–2024. ⟦t⟧I procent räknas varje ökning från periodens startvärde: ⟦m⟧4 / 100 = 0,04, 13 / 104 = 0,125 och 13 / 117 ≈ 0,111, ⟦t⟧alltså 4 procent, 12,5 procent respektive ungefär 11,1 procent. ⟦s⟧Störst var alltså ökningen 2020–2022. ⟦f:D⟧Påståendet att ökningen var lika stor under de två sista perioderna stämmer bara för indexenheterna – samma antal enheter ger en mindre procentuell ökning när startvärdet är högre. ⟦f:A⟧Perioden 2018–2020 hade den minsta ökningen."
+ },
+ "ovn-dtk-007": {
+  "fp": "1xiqunm",
+  "text": "⟦t⟧Förändringen 2022–2024 är skillnaden mellan åren i tabell 1: ⟦m⟧möbler 50,4 − 46,0 = 4,4, belysning 25,2 − 18,4 = 6,8, textil 22,8 − 27,5 = −4,7 och inredningsdetaljer 21,6 − 12,1 = 9,5 miljoner kronor. ⟦s⟧Inredningsdetaljer ökade alltså mest. ⟦f:A⟧Möbler har den högsta försäljningen och ökade mest mellan 2022 och 2023, men frågan gäller förändringen 2022–2024. ⟦f:B,C⟧Textil minskade, och belysningens ökning på 6,8 miljoner kronor är mindre än inredningsdetaljernas på 9,5 miljoner kronor."
+ },
+ "ovn-dtk-008": {
+  "fp": "w21hq1",
+  "text": "⟦t⟧De fyra produktområdenas sammanlagda försäljning 2024 är ⟦m⟧50,4 + 25,2 + 22,8 + 21,6 = 120,0 miljoner kronor. ⟦t⟧Belysningen stod för 25,2 miljoner kronor, och ⟦m⟧25,2 / 120,0 = 0,21, ⟦s⟧alltså 21 procent. ⟦f:C⟧25 procent får man om man läser försäljningen 25,2 miljoner kronor som en andel, vilket bara stämmer om totalen är 100. ⟦f:D⟧27 procent får man om man jämför belysningen med de övriga produktområdena (25,2 / 94,8 ≈ 0,27) i stället för med hela försäljningen. ⟦f:A⟧18 procent är inredningsdetaljernas andel 2024 (21,6 / 120,0) och ungefär belysningens andel 2022 (18,4 / 104,0 ≈ 0,18), alltså fel rad eller fel år."
+ },
+ "ovn-dtk-009": {
+  "fp": "3qlo1r",
+  "text": "⟦t⟧Exporten för varje produktområde är försäljningen 2024 gånger exportandelen: ⟦m⟧möbler 50,4 · 0,10 = 5,04, belysning 25,2 · 0,65 = 16,38, textil 22,8 · 0,15 = 3,42 och inredningsdetaljer 21,6 · 0,60 = 12,96 miljoner kronor. ⟦t⟧Sammanlagt exporterades 37,8 av 120,0 miljoner kronor, och ⟦m⟧37,8 / 120,0 = 0,315, ⟦s⟧alltså ca 32 procent. ⟦f:C⟧Ca 38 procent är medelvärdet av de fyra andelarna, (10 + 65 + 15 + 60) / 4 = 37,5, men det tar inte hänsyn till att möbler, som har lägst exportandel, står för den största försäljningen. ⟦f:A,D⟧Ca 46 procent får man om exporten jämförs med den övriga försäljningen (37,8 / 82,2 ≈ 0,46) i stället för med hela försäljningen, och ca 24 procent om man bara räknar med exporten av belysning och inredningsdetaljer ((16,38 + 12,96) / 120,0 ≈ 0,24)."
+ },
+ "ovn-dtk-010": {
+  "fp": "1sc5hqe",
+  "text": "⟦t⟧Skogsmarken utgör 62 procent av Län E:s landareal på 9 500 km², alltså ⟦m⟧0,62 · 9 500 = 5 890 km². ⟦t⟧Av skogsmarken var 6 procent skyddad, så 94 procent var inte skyddad: ⟦s⟧0,94 · 5 890 ≈ 5 537 km². ⟦f:C⟧5 320 km² får man om man drar 6 procentenheter från 62 procent och tar 56 procent av hela landarealen (0,56 · 9 500), men andelen skyddad skogsmark är räknad på skogsmarken och inte på landarealen. ⟦f:A⟧353 km² är den skyddade skogsmarken (0,06 · 5 890 ≈ 353), alltså motsatsen till det som efterfrågas, ⟦f:B⟧och 3 610 km² är den del av landarealen som inte är skogsmark (0,38 · 9 500)."
+ },
+ "ovn-dtk-011": {
+  "fp": "15ct97p",
+  "text": "⟦t⟧Skogsmarkens areal är landarealen gånger andelen skogsmark: ⟦m⟧Län A 16 600 · 0,76 ≈ 12 600 km², Län C 21 400 · 0,55 ≈ 11 800 km², Län F 11 900 · 0,84 ≈ 10 000 km² och Län E 9 500 · 0,62 = 5 890 km². ⟦s⟧Län A har alltså störst areal skogsmark. ⟦f:B,D⟧Län C har störst landareal men en lägre andel skogsmark, och Län F har högst andel skogsmark men en mindre landareal; båda hamnar under Län A när man räknar ut arealen. ⟦f:C⟧Län E ligger långt efter."
+ },
+ "ovn-dtk-012": {
+  "fp": "1xebbgf",
+  "text": "⟦t⟧Den skyddade skogsmarken är landareal · andel skogsmark · andel skyddad skogsmark. ⟦m⟧Län F: 11 900 · 0,84 · 0,05 ≈ 500 km². ⟦m⟧Län D: 3 800 · 0,30 · 0,11 ≈ 125 km². ⟦t⟧Kvoten blir ⟦m⟧500 / 125 ≈ 4, ⟦s⟧alltså ca 4 gånger så stor. ⟦f:D⟧Ca 9 gånger är kvoten mellan länens hela skogsarealer (9 996 / 1 140 ≈ 8,8); då glömmer man att Län D skyddar en större andel av sin skogsmark. ⟦f:B⟧Ca 3 gånger motsvarar kvoten mellan landarealerna (11 900 / 3 800 ≈ 3,1) eller mellan andelarna skogsmark (84 / 30 = 2,8). ⟦f:A⟧Ca 2 gånger får man om man bara jämför andelarna skyddad skogsmark, och dessutom åt fel håll (11 / 5 = 2,2)."
+ },
+ "ovn-dtk-013": {
+  "fp": "1w2eztz",
+  "text": "⟦t⟧Antalet med eftergymnasial utbildning är antalet invånare gånger andelen: ⟦m⟧0,46 · 8 000 = 3 680 i åldersgruppen 35–44 år och 0,28 · 5 500 = 1 540 i åldersgruppen 55–64 år. ⟦s⟧Skillnaden är 3 680 − 1 540 = 2 140. ⟦f:A⟧1 440 får man om man drar procentsatserna från varandra (46 − 28 = 18 procentenheter) och tar 18 procent av 8 000, men procentsatserna gäller grupper av olika storlek. ⟦f:C⟧2 500 är skillnaden i antal invånare mellan grupperna (8 000 − 5 500) och tar ingen hänsyn till utbildningsnivån. ⟦f:D⟧3 680 är bara antalet med eftergymnasial utbildning i åldersgruppen 35–44 år, innan man har dragit av motsvarande antal i åldersgruppen 55–64 år."
+ },
+ "ovn-dtk-014": {
+  "fp": "1yoijs4",
+  "text": "⟦t⟧Antalet med förgymnasial utbildning är antalet invånare gånger andelen: ⟦m⟧25–34 år 0,07 · 11 000 = 770, 35–44 år 0,10 · 8 000 = 800, 45–54 år 0,14 · 9 500 = 1 330 och 55–64 år 0,20 · 5 500 = 1 100. ⟦s⟧Flest fanns alltså i gruppen 45–54 år. ⟦f:D⟧Gruppen 55–64 år har den högsta andelen, 20 procent, men är den minsta åldersgruppen, så antalet blir lägre. ⟦f:A,B⟧Gruppen 25–34 år är störst men har den lägsta andelen, och gruppen 35–44 år hamnar på 800."
+ },
+ "ovn-dtk-015": {
+  "fp": "1ravito",
+  "text": "⟦t⟧Räkna först ut antalet med eftergymnasial utbildning i varje grupp: ⟦m⟧0,55 · 11 000 = 6 050, 0,46 · 8 000 = 3 680, 0,36 · 9 500 = 3 420 och 0,28 · 5 500 = 1 540, totalt 14 690. ⟦t⟧Andelen av dem som var 25–34 år blir ⟦m⟧6 050 / 14 690 ≈ 0,41, ⟦s⟧alltså ca 41 procent. ⟦f:D⟧55 procent är andelen med eftergymnasial utbildning inom gruppen 25–34 år, alltså en andel av fel helhet. ⟦f:A,B⟧Ca 33 procent får man om man bara ser på antalet invånare (11 000 / 34 000 ≈ 0,32) eller bara på procentsatserna (55 / 165 ≈ 0,33), och ca 25 procent om man räknar som om alla fyra grupperna bidrog lika mycket."
+ },
+ "ovn-dtk-016": {
+  "fp": "gvfug6",
+  "text": "⟦t⟧Cykelns andel steg från 12 till 17 procent. ⟦t⟧Skillnaden mellan två procentsatser anges i procentenheter: ⟦s⟧17 − 12 = 5 procentenheter. ⟦f:B,D⟧Att andelen ökade med 5 procent är fel, för räknat i procent ökade den med 5 / 12 ≈ 0,42, alltså ungefär 42 procent. Därför är också 42 procentenheter fel – det blandar ihop de två måtten. ⟦f:C⟧29 procent får man om man räknar ökningen från fel utgångsvärde (5 / 17 ≈ 0,29) i stället för från 12."
+ },
+ "ovn-dtk-017": {
+  "fp": "lyhbfx",
+  "text": "⟦t⟧Antalet kollektivtrafikresor är andelen gånger det totala antalet arbetsresor: ⟦m⟧0,24 · 42 000 = 10 080 år 2014 och 0,27 · 51 000 = 13 770 år 2024. ⟦s⟧Ökningen är 13 770 − 10 080 = 3 690, alltså ca 3 700. ⟦f:D⟧Ca 13 800 är antalet kollektivtrafikresor 2024, inte ökningen. ⟦f:A⟧Ca 1 500 får man om man bara räknar med att andelen ökade med 3 procentenheter (0,03 · 51 000 = 1 530) och glömmer att antalet resor också ökade. ⟦f:B⟧Ca 2 200 får man om man tvärtom bara räknar med att antalet resor ökade och använder 2014 års andel båda åren (0,24 · 51 000 − 10 080 = 2 160)."
+ },
+ "ovn-dtk-018": {
+  "fp": "fme7ot",
+  "text": "⟦t⟧Antalet cykelresor var ⟦m⟧0,12 · 42 000 = 5 040 år 2014 och 0,17 · 51 000 = 8 670 år 2024. ⟦t⟧Ökningen är 8 670 − 5 040 = 3 630 resor, och ⟦m⟧3 630 / 5 040 ≈ 0,72, ⟦s⟧alltså ca 72 procent. ⟦f:C⟧Ca 42 procent är ökningen av cykelns andel (5 / 12 ≈ 0,42), men eftersom det totala antalet resor också ökade blir ökningen av antalet cykelresor större. ⟦f:B⟧Ca 21 procent är ökningen av det totala antalet resor (9 000 / 42 000 ≈ 0,21), ⟦f:A⟧och ca 5 procent förväxlar ökningen på 5 procentenheter med en procentuell ökning."
+ },
+ "ovn-dtk-019": {
+  "fp": "12sjdzl",
+  "text": "⟦t⟧Kommun E ligger i klass 4, alltså minst 50 invånare per km². Med landarealen 610 km² blir det minst ⟦m⟧50 · 610 = 30 500 invånare. ⟦f:D⟧61 000 (100 · 610) är klassens övre gräns, som kommunen inte når upp till. ⟦f:A,B⟧15 250 och 6 100 får man med gränserna 25 och 10 invånare per km², som är de lägsta värdena i klass 3 respektive klass 2."
+ },
+ "ovn-dtk-020": {
+  "fp": "mhd2se",
+  "text": "⟦t⟧Kommun A ligger i klass 5 och hade alltså minst 100 · 420 = 42 000 invånare. ⟦t⟧En kommun hade med säkerhet färre invånare bara om även dess högsta möjliga antal ligger under 42 000. ⟦t⟧Kommun B ligger i klass 2 och hade färre än 25 · 1 350 = 33 750 invånare, ⟦s⟧alltså säkert färre än Kommun A. ⟦f:B⟧Kommun C ligger i en lägre klass än Kommun A men kan ha upp till nästan 50 · 860 = 43 000 invånare, alltså fler än Kommun A:s minimum. ⟦f:C,D⟧Kommun E kan ha nästan 100 · 610 = 61 000 och Kommun F nästan 25 · 1 900 = 47 500 invånare, så inte heller för dem är det säkert."
+ },
+ "ovn-dtk-021": {
+  "fp": "l2ih2d",
+  "text": "⟦t⟧Förskola och skola har 40 procent av de totala kostnaderna, alltså ⟦m⟧0,40 · 2 000 = 800 miljoner kronor, ⟦t⟧och grundskolan står för 50 procent av dem: ⟦m⟧0,50 · 800 = 400 miljoner kronor. ⟦s⟧Per invånare blir det 400 000 000 / 40 000 = 10 000 kronor. ⟦f:C⟧20 000 kronor är kostnaden per invånare för hela verksamheten förskola och skola (800 miljoner kronor / 40 000). ⟦f:D⟧25 000 kronor får man om man tar 50 procent av kommunens totala kostnader och hoppar över steget via förskola och skola (1 000 miljoner kronor / 40 000). ⟦f:A⟧6 000 kronor gäller förskolan, 0,30 · 800 = 240 miljoner kronor, alltså fel delpost."
+ },
+ "ovn-dtk-022": {
+  "fp": "1gpwo6d",
+  "text": "⟦t⟧Förskolan står för 30 procent av kostnaderna för förskola och skola, som i sin tur är 40 procent av de totala kostnaderna. ⟦t⟧Förskolan kostar alltså ⟦m⟧0,30 · 0,40 · 2 000 = 240 miljoner kronor, ⟦t⟧och kultur och fritid kostar ⟦m⟧0,04 · 2 000 = 80 miljoner kronor. ⟦s⟧Kvoten blir 240 / 80 = 3. ⟦f:C⟧7,5 gånger får man om man jämför procentsatserna 30 och 4 direkt (30 / 4), trots att de är andelar av olika helheter. ⟦f:B,D⟧10 gånger är kvoten för hela verksamheten förskola och skola (40 / 4), och 5 gånger gäller grundskolan (400 / 80), alltså fel delpost."
+ },
+ "ovn-dtk-023": {
+  "fp": "1wgb4sx",
+  "text": "⟦t⟧Räkna om andelarna till miljoner kronor. ⟦t⟧Förskola och skola kostar 0,40 · 2 000 = 800 och förskolan 0,30 · 800 = 240, medan statsbidrag och utjämning ger 280. ⟦s⟧Intäkterna från statsbidrag och utjämning är alltså större än kostnaderna för förskolan, och det påståendet stämmer. ⟦f:A⟧Grundskolan kostar 0,50 · 800 = 400 och vård och omsorg 0,34 · 2 000 = 680; den som jämför 50 procent med 34 procent direkt glömmer att procentsatserna gäller olika helheter. ⟦f:B⟧Vuxenutbildningen kostar 0,05 · 800 = 40, bara hälften så mycket som kultur och fritid med 0,04 · 2 000 = 80. ⟦f:C⟧Teknisk verksamhet kostar 0,07 · 2 000 = 140, vilket är mer än avgifterna och de övriga intäkterna på 130."
+ },
+ "ovn-dtk-024": {
+  "fp": "mn9ht2",
+  "text": "⟦t⟧Vinsten ökade från 16 till 40 miljoner kronor, alltså med 24 miljoner kronor. ⟦t⟧Räknat från 2017 års nivå blir det ⟦m⟧24 / 16 = 1,5, ⟦s⟧det vill säga en ökning med 150 procent. ⟦f:D⟧250 procent får man om man tar kvoten 40 / 16 = 2,5 som ökningen; vinsten blev 2,5 gånger så stor, vilket är en ökning med 150 procent. ⟦f:A⟧60 procent får man om man räknar ökningen från fel utgångsvärde (24 / 40), ⟦f:B⟧och 80 procent är omsättningens ökning (160 / 200), inte vinstens."
+ },
+ "ovn-dtk-025": {
+  "fp": "1cbcamg",
+  "text": "⟦t⟧Vinsten i förhållande till omsättningen är vinsten delad med omsättningen. ⟦t⟧År 2023 blir det ⟦m⟧36 / 300 = 0,12, ⟦s⟧alltså 12 procent, vilket är högst av alla åren. ⟦f:D⟧År 2024 var vinsten störst räknat i kronor, men 40 / 360 ≈ 0,111, alltså ungefär 11 procent. ⟦f:A,B⟧År 2018 och år 2021 blir kvoten 22 / 220 = 0,10 respektive 28 / 280 = 0,10, alltså 10 procent; år 2021 ökade vinsten mest jämfört med året före, men frågan gäller vinsten i förhållande till omsättningen. Övriga år ligger mellan 5 och 10 procent."
+ },
+ "ovn-dtk-026": {
+  "fp": "nyxqu0",
+  "text": "⟦t⟧Kostnaderna är omsättningen minus vinsten. ⟦t⟧År 2019 var de ⟦m⟧250 − 20 = 230 miljoner kronor och år 2020 240 − 12 = 228 miljoner kronor, ⟦s⟧alltså en minskning med 2 miljoner kronor. ⟦f:B,C⟧10 miljoner kronor är minskningen av omsättningen och 8 miljoner kronor minskningen av vinsten, och ingen av dem är kostnadernas förändring. ⟦f:D⟧18 miljoner kronor får man om man lägger ihop de två minskningarna. ⟦t⟧När vinsten minskar nästan lika mycket som omsättningen förändras kostnaderna nästan inte alls: 10 − 8 = 2."
+ },
+ "ovn-dtk-027": {
+  "fp": "nz2o07",
+  "text": "⟦t⟧Andelen är antalet medlemmar som var 40 år och äldre delat med regionens totala antal medlemmar: ⟦m⟧Region A 400 / 4 000 = 0,10, Region B 250 / 2 500 = 0,10, Region C 900 / 6 000 = 0,15 och Region D 450 / 1 500 = 0,30, ⟦t⟧det vill säga 10, 10, 15 respektive 30 procent. ⟦s⟧Region D hade alltså störst andel. ⟦f:C⟧Region C hade flest medlemmar i åldersgruppen, 900, men också flest medlemmar totalt, så andelen blir bara 15 procent. ⟦f:A,B⟧Region A och Region B hade båda den lägsta andelen."
+ },
+ "ovn-dtk-028": {
+  "fp": "1nx4ir3",
+  "text": "⟦t⟧Region C hade 2 400 medlemmar i åldern 7–12 år och 1 200 i åldern 20–39 år. ⟦t⟧Skillnaden är 1 200, och räknat från gruppen 20–39 år blir det ⟦m⟧1 200 / 1 200 = 1, ⟦s⟧alltså 100 procent fler. ⟦f:D⟧200 procent får man om man tar kvoten 2 400 / 1 200 = 2 som svaret, men dubbelt så många är 100 procent fler. ⟦f:B⟧50 procent får man om man räknar skillnaden från fel grupp (1 200 / 2 400); det anger i stället hur många procent färre 20–39-åringarna var. ⟦f:A⟧20 procent får man om man jämför gruppernas andelar av regionens medlemmar, 2 400 / 6 000 = 0,40 och 1 200 / 6 000 = 0,20; skillnaden mellan andelarna är 20 procentenheter, inte 20 procent."
+ },
+ "ovn-dtk-029": {
+  "fp": "1eqkc9s",
+  "text": "⟦t⟧Region B hade 250 och Region D 450 medlemmar som var 40 år och äldre, tillsammans 700. ⟦t⟧Regionerna hade tillsammans 2 500 + 1 500 = 4 000 medlemmar, så andelen blir ⟦m⟧700 / 4 000 = 0,175, ⟦s⟧alltså 17,5 procent. ⟦f:B⟧Var för sig är andelarna 250 / 2 500 = 0,10 i Region B och 450 / 1 500 = 0,30 i Region D. 20 procent är medelvärdet av de två andelarna, (10 + 30) / 2, men det tar inte hänsyn till att Region B, som har den lägre andelen, har fler medlemmar. ⟦f:D⟧40 procent får man om man lägger ihop andelarna 10 och 30 procent. ⟦f:C⟧35 procent är de två regionernas andel av förbundets alla medlemmar som var 40 år och äldre (700 / 2 000), alltså en andel av fel helhet."
+ },
+ "ovn-dtk-030": {
+  "fp": "1xvk6cx",
+  "text": "⟦t⟧Akvariet hade 600 000 besökare år 2024, vilket var 25 procent fler än år 2023. ⟦t⟧Antalet 2024 är alltså 1,25 gånger antalet 2023, och ⟦s⟧600 000 / 1,25 = 480 000. ⟦t⟧Kontroll: 25 procent av 480 000 är 120 000, och 480 000 + 120 000 = 600 000. ⟦f:A⟧450 000 får man om man drar av 25 procent av 2024 års antal, men procentsatsen gäller 2023 års antal. ⟦f:C,D⟧750 000 får man om man i stället lägger till 25 procent (600 000 · 1,25), och 800 000 om man räknar som om antalet hade minskat med 25 procent (600 000 / 0,75)."
+ },
+ "ovn-dtk-031": {
+  "fp": "1pig655",
+  "text": "⟦t⟧Antalet besökare 2023 får man genom att dela 2024 års antal med förändringsfaktorn, och ökningen är skillnaden mellan åren. ⟦m⟧Nöjesparken: 900 / 1,20 = 750 tusen, en ökning med 150 tusen. ⟦m⟧Akvariet: 600 / 1,25 = 480 tusen, en ökning med 120 tusen. ⟦m⟧Äventyrsbadet: 350 / 1,40 = 250 tusen, en ökning med 100 tusen. ⟦m⟧Botaniska trädgården: 330 / 1,10 = 300 tusen, en ökning med 30 tusen. ⟦s⟧Nöjesparken ökade alltså mest. ⟦f:C⟧Äventyrsbadet hade den största procentuella ökningen och klättrade flest placeringar, men utgick från ett mycket lägre antal besökare."
+ },
+ "ovn-dtk-032": {
+  "fp": "xp0yk6",
+  "text": "⟦t⟧Placeringen 2023 visar ordningen mellan besöksmålen det året. ⟦t⟧Djurparken låg på plats 4 och konstmuseet på plats 5, så djurparken hade fler besökare år 2023 (360 / 0,80 = 450 tusen mot 420 / 1,05 = 400 tusen), ⟦s⟧och den slutsatsen stämmer. ⟦f:B⟧Friluftsmuseet låg på plats 7 och äventyrsbadet på plats 8 år 2023, så friluftsmuseet hade fler besökare, inte färre (210 / 0,75 = 280 tusen mot 350 / 1,40 = 250 tusen). ⟦f:A⟧Slottet hade 540 / 0,90 = 600 tusen besökare år 2023 och förlorade alltså 600 − 540 = 60 tusen, medan friluftsmuseet förlorade 280 − 210 = 70 tusen, så det var friluftsmuseet som förlorade fler. ⟦f:C⟧Botaniska trädgården fick 10 procent fler besökare men föll ändå från plats 6 till plats 7, eftersom äventyrsbadet gick förbi."
+ },
+ "ovn-dtk-033": {
+  "fp": "1us8axo",
+  "text": "⟦t⟧Vid humaniora fanns 800 studenter, och svarsfrekvensen var 50 procent, så 0,50 · 800 = 400 studenter besvarade enkäten. ⟦t⟧Av dem var 60 procent nöjda: ⟦s⟧0,60 · 400 = 240. ⟦f:D⟧480 får man om man tar 60 procent av alla 800 studenter och glömmer att andelen nöjda bara gäller dem som svarade. ⟦f:C⟧400 är antalet svarande, ⟦f:A⟧och 160 är antalet svarande som inte var nöjda (0,40 · 400)."
+ },
+ "ovn-dtk-034": {
+  "fp": "jco0yn",
+  "text": "⟦t⟧Räkna först fram antalet svarande och antalet nöjda vid varje fakultet. ⟦t⟧Teknik: 0,10 · 2 000 = 200 svarande, varav 0,40 · 200 = 80 nöjda. Medicin: 800 svarande och 720 nöjda. Humaniora: 400 svarande och 240 nöjda. Samhällsvetenskap: 600 svarande och 300 nöjda. ⟦t⟧Sammanlagt svarade 2 000 studenter, och 80 + 720 + 240 + 300 = 1 340 av dem var nöjda. ⟦t⟧Andelen blir ⟦m⟧1 340 / 2 000 = 0,67, ⟦s⟧alltså 67 procent. ⟦f:C⟧60 procent är medelvärdet av de fyra andelarna, (40 + 90 + 60 + 50) / 4, men det tar inte hänsyn till att medicin, med den högsta andelen nöjda, har flest svarande. ⟦f:A⟧26,8 procent får man om man delar med alla 5 000 studenter i stället för med de 2 000 svarande, ⟦f:B⟧och 33 procent är andelen svarande som inte var nöjda."
+ },
+ "ovn-dtk-035": {
+  "fp": "nl1ebd",
+  "text": "⟦t⟧Vid medicin besvarade 0,80 · 1 000 = 800 studenter enkäten, och 0,90 · 800 = 720 av dem var nöjda. ⟦s⟧Redan de nöjda svarande är alltså fler än hälften av fakultetens 1 000 studenter, oavsett vad de 200 som inte svarade tycker, så den slutsatsen kan man dra. ⟦f:B⟧Vid samhällsvetenskap var 0,50 · 600 = 300 svarande nöjda, bara en fjärdedel av de 1 200 studenterna; hur de 600 som inte svarade tycker vet man inte, och bland de svarande var exakt hälften nöjda, inte fler. ⟦f:C⟧Vid teknik svarade bara 0,10 · 2 000 = 200 studenter mot 0,50 · 800 = 400 vid humaniora, trots att teknik har fler studenter. ⟦f:D⟧Vid humaniora var 240 svarande nöjda mot 300 vid samhällsvetenskap; den högre andelen nöjda vid humaniora gäller färre svarande."
+ },
+ "ovn-dtk-036": {
+  "fp": "89ahl8",
+  "text": "⟦t⟧Lagret vid slutet av en månad är lagret vid månadens början plus inleveransen minus utleveransen. ⟦t⟧Från 1 000 enheter blir det ⟦m⟧1 000 + 900 − 600 = 1 300 i januari, 1 300 + 800 − 600 = 1 500 i februari, 1 500 + 1 000 − 1 100 = 1 400 i mars, 1 400 + 500 − 700 = 1 200 i april och 1 200 + 750 − 500 = 1 450 i maj. ⟦t⟧I juni minskade lagret igen, eftersom utleveransen var större än inleveransen. ⟦s⟧Lagret var alltså störst vid slutet av februari. ⟦f:A⟧Januari hade det största överskottet av inleveranser, 300 enheter, men lagret fortsatte att växa i februari. ⟦f:C⟧Mars hade den största inleveransen men en ännu större utleverans, ⟦f:D⟧och maj kom inte upp till februaris nivå eftersom lagret hade minskat i mars och april."
+ },
+ "ovn-dtk-037": {
+  "fp": "12iph6v",
+  "text": "⟦t⟧Under januari–juni kom ⟦m⟧900 + 800 + 1 000 + 500 + 750 + 600 = 4 550 enheter in och 600 + 600 + 1 100 + 700 + 500 + 800 = 4 300 enheter ut. ⟦s⟧Lagret ökade alltså med 4 550 − 4 300 = 250 enheter, från 1 000 till 1 250. ⟦f:A⟧250 är bara förändringen; då har man glömt de 1 000 enheter som fanns från början. ⟦f:B⟧750 får man om man drar förändringen från startlagret i stället för att lägga till den, ⟦f:D⟧och 1 450 är lagret vid slutet av maj, innan junis inleverans på 600 och utleverans på 800 har räknats med."
+ },
+ "ovn-dtk-038": {
+  "fp": "1u5xhln",
+  "text": "⟦t⟧Vid slutet av februari fanns ⟦m⟧1 000 + 900 − 600 + 800 − 600 = 1 500 enheter, ⟦t⟧och vid slutet av april ⟦m⟧1 500 + 1 000 − 1 100 + 500 − 700 = 1 200 enheter. ⟦t⟧Skillnaden är 300 enheter, och räknat från aprils lager blir det ⟦m⟧300 / 1 200 = 0,25, ⟦s⟧alltså 25 procent större. ⟦f:A⟧20 procent får man om man räknar skillnaden från februaris lager (300 / 1 500); det anger i stället hur många procent mindre lagret var i april. ⟦f:D⟧125 procent är kvoten 1 500 / 1 200 = 1,25 uttryckt i procent: februaris lager var 125 procent av aprils, alltså 25 procent större. ⟦f:C⟧80 procent är aprils lager som andel av februaris (1 200 / 1 500)."
+ },
+ "ovn-dtk-039": {
+  "fp": "wle00o",
+  "text": "⟦t⟧Årets nederbörd är summan för alla tolv månader: ⟦m⟧40 + 30 + 25 + 30 + 40 + 60 + 90 + 90 + 60 + 55 + 45 + 35 = 600 mm. ⟦t⟧Under juni, juli och augusti föll 60 + 90 + 90 = 240 mm, och ⟦m⟧240 / 600 = 0,40, ⟦s⟧alltså 40 procent. ⟦f:D⟧60 procent är andelen som föll under årets övriga nio månader. ⟦f:B⟧25 procent motsvarar tre av årets tolv månader och hade bara stämt om nederbörden varit jämnt fördelad över året. ⟦f:A⟧15 procent är andelen för en enda sommarmånad, juli eller augusti (90 / 600)."
+ },
+ "ovn-dtk-040": {
+  "fp": "1vsiexq",
+  "text": "⟦t⟧Minskningen är skillnaden mellan de två månadernas medeltemperaturer: ⟦m⟧juli–augusti 17 − 16 = 1 grad, augusti–september 16 − 11 = 5 grader, september–oktober 11 − 5 = 6 grader och oktober–november 5 − (−2) = 7 grader. ⟦s⟧Mest sjönk temperaturen alltså mellan oktober och november. ⟦f:C⟧Den som räknar 5 − 2 = 3 grader för oktober–november, och glömmer att −2 °C ligger under nollan, väljer i stället september–oktober. ⟦t⟧Mellan november och december sjönk temperaturen med 3 grader, och under årets första hälft steg den."
+ },
+ "ovn-dtk-041": {
+  "fp": "10jbuwg",
+  "text": "⟦t⟧År 2024 röstade 75 procent av de 56 000 röstberättigade, alltså ⟦m⟧0,75 · 56 000 = 42 000 personer. ⟦t⟧Parti M fick 22 procent av rösterna: ⟦s⟧0,22 · 42 000 = 9 240 röster. ⟦f:D⟧12 320 får man om man tar 22 procent av alla röstberättigade och glömmer valdeltagandet (0,22 · 56 000). ⟦f:B⟧8 448 får man om man blandar åren och tar 2024 års andel av 2020 års antal röster (0,22 · 38 400), ⟦f:A⟧och 6 912 är Parti M:s röster år 2020 (0,18 · 38 400)."
+ },
+ "ovn-dtk-042": {
+  "fp": "fragfz",
+  "text": "⟦t⟧År 2020 röstade ⟦m⟧0,80 · 48 000 = 38 400 personer och år 2024 0,75 · 56 000 = 42 000 personer. ⟦t⟧Parti K fick ⟦m⟧0,32 · 38 400 = 12 288 röster år 2020 och 0,27 · 42 000 = 11 340 röster år 2024. ⟦t⟧Minskningen är 948 röster, och ⟦m⟧948 / 12 288 ≈ 0,077, ⟦s⟧alltså ungefär 8 procent. ⟦f:B⟧Ca 5 procent är minskningen av andelen i procentenheter (32 − 27), inte av antalet röster. ⟦f:D⟧Ca 16 procent är den relativa minskningen av andelen (5 / 32), men den bortser från att fler personer röstade år 2024. ⟦f:A⟧Ca 2 procent får man om man glömmer valdeltagandet och räknar på alla röstberättigade (0,32 · 48 000 = 15 360 och 0,27 · 56 000 = 15 120)."
+ },
+ "ovn-dtk-043": {
+  "fp": "n9clxj",
+  "text": "⟦t⟧År 2020 röstade ⟦m⟧0,80 · 48 000 = 38 400 personer och år 2024 0,75 · 56 000 = 42 000 personer. ⟦t⟧Parti L fick ⟦m⟧0,26 · 42 000 = 10 920 röster år 2024, ⟦s⟧alltså fler än 10 000, så den slutsatsen stämmer. ⟦f:B⟧Fler personer röstade alltså år 2024, trots att valdeltagandet sjönk, eftersom antalet röstberättigade ökade. ⟦f:C⟧Parti M:s andel ökade med 4 procentenheter, men antalet röster ökade från 0,18 · 38 400 ≈ 6 900 till 0,22 · 42 000 = 9 240, alltså med ungefär 34 procent och inte med 4 procent. ⟦f:D⟧Parti K och Parti L fick tillsammans 56 procent av rösterna år 2020, men det är 56 procent av dem som röstade: 0,56 · 38 400 ≈ 21 500, vilket bara är ungefär 45 procent av de 48 000 röstberättigade."
+ },
+ "ovn-dtk-044": {
+  "fp": "1win7qw",
+  "text": "⟦t⟧Vindkraften stod för 8 procent av 150 TWh år 2014, alltså ⟦m⟧0,08 · 150 = 12 TWh, ⟦t⟧och för 20 procent av 160 TWh år 2024, alltså ⟦m⟧0,20 · 160 = 32 TWh. ⟦s⟧Ökningen var 32 − 12 = 20 TWh. ⟦f:A⟧12 TWh är ökningen i procentenheter (20 − 8) läst som TWh. ⟦f:B,C⟧18 TWh och 19,2 TWh får man om man tar de 12 procentenheterna av 2014 års respektive 2024 års totala produktion (0,12 · 150 och 0,12 · 160), men då bortser man från att den totala produktionen ändrades mellan åren."
+ },
+ "ovn-dtk-045": {
+  "fp": "1mgm4sj",
+  "text": "⟦t⟧Kärnkraften producerade 0,35 · 150 = 52,5 TWh år 2014 och 0,28 · 160 = 44,8 TWh år 2024. ⟦t⟧Minskningen var 7,7 TWh, och ⟦m⟧7,7 / 52,5 ≈ 0,147, ⟦s⟧alltså ungefär 15 procent. ⟦f:A⟧Ca 7 procent får man om man tar minskningen i procentenheter (35 − 28) för en procentuell minskning. ⟦f:C⟧Ca 20 procent är den relativa minskningen av andelen (7 / 35), men den tar inte hänsyn till att den totala produktionen ökade. ⟦f:D⟧Ca 25 procent får man om man delar de 7 procentenheterna med 2024 års andel (7 / 28), alltså räknar från fel år."
+ },
+ "ovn-dtk-046": {
+  "fp": "lfies",
+  "text": "⟦t⟧Kraftvärmen producerade ⟦m⟧0,11 · 150 = 16,5 TWh år 2014 och 0,07 · 160 = 11,2 TWh år 2024, ⟦t⟧en minskning med 5,3 / 16,5 ≈ 32 procent. ⟦t⟧Kärnkraften minskade från 0,35 · 150 = 52,5 TWh till 0,28 · 160 = 44,8 TWh, alltså med 7,7 / 52,5 ≈ 15 procent. ⟦s⟧Kraftvärmen minskade alltså procentuellt mer, och den slutsatsen stämmer. ⟦f:A⟧Att kärnkraften minskade med 20 procent stämmer inte – 20 procent är andelens relativa minskning (7 / 35), men produktionen minskade bara med ungefär 15 procent eftersom den totala produktionen ökade. ⟦f:B⟧Vattenkraften minskade från 0,45 · 150 = 67,5 TWh till 0,41 · 160 = 65,6 TWh, så den var inte större år 2024. ⟦f:C⟧Vind- och solkraft stod tillsammans för 20 + 4 = 24 procent år 2024, alltså mindre än kärnkraftens 28 procent."
+ },
+ "ovn-dtk-047": {
+  "fp": "2ejb9m",
+  "text": "⟦t⟧Andelen aktiebolag är antalet aktiebolag delat med det totala antalet nyregistrerade företag (aktiebolag plus enskilda firmor). ⟦m⟧2021: 40 / 72 ≈ 0,556. ⟦m⟧2022: 36 / 62 ≈ 0,581. ⟦m⟧2023: 33 / 54 ≈ 0,611. ⟦m⟧2024: 38 / 65 ≈ 0,585. ⟦s⟧Andelen var alltså störst år 2023, trots att det registrerades färre aktiebolag då än de andra tre åren – det var antalet enskilda firmor som var särskilt lågt. ⟦f:A⟧År 2021 registrerades flest aktiebolag, men då registrerades också många enskilda firmor. ⟦f:B,D⟧År 2022 och år 2024 var andelen ungefär 58 procent."
+ },
+ "ovn-dtk-048": {
+  "fp": "tua8xi",
+  "text": "⟦t⟧Antalet nyregistrerade aktiebolag ökade från 22 000 år 2016 till 38 000 år 2024, alltså med 16 000. ⟦t⟧Räknat från 2016 års nivå är det ⟦m⟧16 / 22 ≈ 0,73, ⟦s⟧en ökning med ungefär 73 procent. ⟦f:A⟧Ca 16 procent är ökningen i tusental läst som procent. ⟦f:B⟧Ca 42 procent får man om man delar ökningen med 2024 års värde (16 / 38) i stället för med startvärdet. ⟦f:C⟧Ca 58 procent är 2016 års värde i förhållande till 2024 års (22 / 38), vilket inte är någon ökning."
+ },
+ "ovn-dtk-049": {
+  "fp": "16zd80f",
+  "text": "⟦t⟧Det totala antalet nyregistrerade företag (i tusental) var 52 år 2016, 55 år 2017, 54 år 2018, 55 år 2019, 65 år 2020, 72 år 2021, 62 år 2022, 54 år 2023 och 65 år 2024. ⟦s⟧Totalen var större än året före 2017, 2019, 2020, 2021 och 2024, alltså under 5 år. ⟦f:D⟧Svaret 6 får man om man bara ser till aktiebolagen, som ökade alla år utom 2022 och 2023. ⟦f:A⟧Svaret 3 får man om man bara ser till de enskilda firmorna, som ökade 2017, 2020 och 2024. ⟦f:B⟧Svaret 4 får man om man missar 2019, då aktiebolagen ökade med 3 000 medan de enskilda firmorna minskade med 2 000 – totalen ökade alltså med 1 000."
+ },
+ "ovn-dtk-050": {
+  "fp": "o38e6w",
+  "text": "⟦t⟧Männen ägnade 330 minuter åt förvärvsarbete och 150 minuter åt hushållsarbete, sammanlagt 480 minuter. ⟦t⟧Hushållsarbetets andel är ⟦m⟧150 / 480 ≈ 0,31, ⟦s⟧alltså ungefär 31 procent. ⟦f:A⟧Ca 10 procent är hushållsarbetets andel av hela dygnet (150 / 1 440). ⟦f:C⟧Ca 44 procent är motsvarande andel för kvinnorna (210 / 480), alltså fel stapel. ⟦f:D⟧Ca 69 procent är förvärvsarbetets andel för männen (330 / 480)."
+ },
+ "ovn-dtk-051": {
+  "fp": "10gi3rr",
+  "text": "⟦t⟧Kvinnorna ägnade 210 minuter och männen 150 minuter åt hushållsarbete, en skillnad på 60 minuter. ⟦t⟧Hur många procent mer tid kvinnorna ägnade räknas i förhållande till männens tid: ⟦m⟧60 / 150 = 0,40, ⟦s⟧alltså 40 procent mer. ⟦f:A⟧Ca 29 procent får man om man delar skillnaden med kvinnornas tid (60 / 210) – det svarar i stället på hur många procent mindre tid männen ägnade. ⟦f:C⟧Ca 60 procent är skillnaden i minuter läst som procent. ⟦f:D⟧Ca 71 procent är männens tid i förhållande till kvinnornas (150 / 210)."
+ },
+ "ovn-dtk-052": {
+  "fp": "xo6ziy",
+  "text": "⟦t⟧Kvinnorna ägnade ⟦m⟧270 + 210 = 480 minuter åt förvärvsarbete och hushållsarbete, och männen 330 + 150 = 480 minuter. ⟦s⟧Den sammanlagda tiden var alltså lika stor, och den slutsatsen stämmer. ⟦f:B⟧En sjättedel av dygnet är 1 440 / 6 = 240 minuter, och männen ägnade 300 minuter åt fritid, alltså mer än en sjättedel. ⟦f:C⟧Männen ägnade 330 minuter åt förvärvsarbete och 300 minuter åt fritid, alltså mer tid åt förvärvsarbete. ⟦f:D⟧Skillnaden mellan könen var procentuellt störst för hushållsarbete (60 minuter, vilket är 40 procent av männens tid och ca 29 procent av kvinnornas), inte för förvärvsarbete (60 minuter, ca 22 procent av kvinnornas tid och ca 18 procent av männens)."
+ },
+ "ovn-dtk-053": {
+  "fp": "1olmzdr",
+  "text": "⟦t⟧Antalet invånare 65 år och äldre ligger mellan klassens lägsta och högsta andel gånger kommunens folkmängd. ⟦t⟧Kommun A ligger visserligen i klass 1, men den har 85 000 invånare och alltså minst 0,14 · 85 000 = 11 900 invånare som är 65 år eller äldre. ⟦t⟧Kommun E har färre än 0,22 · 45 000 = 9 900, Kommun C färre än 0,26 · 30 000 = 7 800 och Kommun B färre än 0,34 · 12 000 = 4 080 (Kommun D och Kommun F har också färre än Kommun A). ⟦s⟧Kommun A hade alltså flest, trots att den har den lägsta andelen. ⟦f:B⟧Kommun B har den högsta andelen men få invånare, ⟦f:C,D⟧och Kommun C och Kommun E har högre andel än Kommun A men betydligt färre invånare."
+ },
+ "ovn-dtk-054": {
+  "fp": "i7qbk6",
+  "text": "⟦t⟧Kommun C ligger i klass 3 och hade alltså minst 0,22 · 30 000 = 6 600 och färre än 0,26 · 30 000 = 7 800 invånare 65 år och äldre. ⟦t⟧Kommun E ligger i klass 2 och hade minst 0,18 · 45 000 = 8 100 och färre än 0,22 · 45 000 = 9 900. ⟦t⟧Tillsammans hade de alltså minst 6 600 + 8 100 = 14 700 och färre än 7 800 + 9 900 = 17 700. ⟦s⟧Av alternativen ligger bara 16 900 inom det intervallet. ⟦f:A,B⟧13 800 och 14 600 är lägre än det minsta möjliga antalet ⟦f:D⟧och 18 100 är högre än det största möjliga."
+ },
+ "ovn-dtk-055": {
+  "fp": "qo6pf8",
+  "text": "⟦t⟧Länet har ⟦m⟧85 000 + 12 000 + 30 000 + 8 000 + 45 000 + 20 000 = 200 000 invånare. ⟦t⟧Det minsta möjliga antalet invånare 65 år och äldre får man med varje klass lägsta andel: ⟦m⟧11 900 + 3 600 + 6 600 + 2 080 + 8 100 + 5 200 = 37 480, ⟦t⟧alltså 18,74 procent av länets invånare. ⟦t⟧Det största möjliga får man med klassernas övre gränser: ⟦m⟧15 300 + 4 080 + 7 800 + 2 400 + 9 900 + 6 000 = 45 480, ⟦t⟧och andelen måste alltså vara lägre än 22,74 procent. ⟦s⟧Bara 20 procent ligger i intervallet. ⟦f:D⟧25 procent får man om man tar medelvärdet av kommunernas klassmitter (16, 32, 24, 28, 20 och 28) utan att ta hänsyn till att kommunerna har olika många invånare – Kommun A, med den lägsta andelen, har mer än 40 procent av länets invånare. ⟦f:A,C⟧23 procent ligger strax över det högsta möjliga värdet och 17 procent under det lägsta."
+ },
+ "ovn-dtk-056": {
+  "fp": "12f8tk5",
+  "text": "⟦t⟧Antalet mjölkkor är antalet gårdar gånger antalet kor per gård. ⟦m⟧Nord: 1 200 · 30 = 36 000 och 420 · 80 = 33 600, en minskning med 2 400 / 36 000 ≈ 6,7 procent. ⟦m⟧Väst: 2 500 · 40 = 100 000 och 900 · 95 = 85 500, en minskning med 14,5 procent. ⟦m⟧Öst: 1 800 · 35 = 63 000 och 700 · 75 = 52 500, en minskning med 10 500 / 63 000 ≈ 16,7 procent. ⟦m⟧Syd: 3 000 · 45 = 135 000 och 1 250 · 120 = 150 000, alltså en ökning. ⟦s⟧Öst minskade alltså mest i procent. ⟦f:B⟧Väst minskade mest i antal kor (14 500), men från en högre nivå. ⟦f:A⟧Nord hade den största procentuella minskningen av antalet gårdar (65 procent), men där blev gårdarna i gengäld mycket större."
+ },
+ "ovn-dtk-057": {
+  "fp": "hzq1a2",
+  "text": "⟦t⟧År 2024 fanns ⟦m⟧420 · 80 + 900 · 95 + 700 · 75 + 1 250 · 120 = 33 600 + 85 500 + 52 500 + 150 000 = 321 600 mjölkkor i de fyra regionerna, ⟦t⟧varav 150 000 i Region Syd. Andelen är ⟦m⟧150 000 / 321 600 ≈ 0,47, ⟦s⟧alltså ca 47 procent. ⟦f:C⟧Ca 38 procent är Region Syds andel av gårdarna (1 250 / 3 270), men gårdarna i Syd är större än i de andra regionerna. ⟦f:B⟧Ca 32 procent får man om man bara jämför antalet kor per gård (120 / (80 + 95 + 75 + 120)) utan att väga in antalet gårdar. ⟦f:A⟧Ca 25 procent får man om man antar att korna var jämnt fördelade på de fyra regionerna."
+ },
+ "ovn-dtk-058": {
+  "fp": "rlpv51",
+  "text": "⟦t⟧Antalet mjölkkor var ⟦m⟧36 000 + 100 000 + 63 000 + 135 000 = 334 000 år 2004 och 33 600 + 85 500 + 52 500 + 150 000 = 321 600 år 2024. ⟦t⟧Mjölkproduktionen var alltså ⟦m⟧334 000 · 8 = 2 672 000 ton år 2004 och 321 600 · 10 = 3 216 000 ton år 2024. ⟦t⟧Ökningen är ⟦m⟧544 000 / 2 672 000 ≈ 0,20, ⟦s⟧alltså ca 20 procent. ⟦f:A⟧En minskning med ca 4 procent är förändringen av antalet kor (321 600 / 334 000 ≈ 0,963) – då har man glömt att varje ko gav mer mjölk. ⟦f:C⟧En ökning med 25 procent gäller bara mjölken per ko (från 8 till 10 ton) – då har man glömt att antalet kor minskade. ⟦f:D⟧En minskning med ca 62 procent är förändringen av antalet gårdar (från 8 500 till 3 270)."
+ },
+ "ovn-dtk-059": {
+  "fp": "12zh3bw",
+  "text": "⟦t⟧Elcyklarnas andel var ⟦m⟧60 / (60 + 540) = 60 / 600 = 10 procent år 2020 och 150 / (150 + 400) = 150 / 550 ≈ 27,3 procent år 2024. ⟦s⟧Andelen ökade alltså med ungefär 27,3 − 10 ≈ 17 procentenheter. ⟦f:B⟧Ca 20 procentenheter får man om man räknar på intäkterna i stället för på antalet sålda cyklar: elcyklarna gav 60 000 · 22 000 kronor = 1 320 av 3 480 miljoner kronor (ca 37,9 procent) år 2020 och 150 000 · 18 000 kronor = 2 700 av 4 700 miljoner kronor (ca 57,4 procent) år 2024. ⟦f:C⟧Ca 26 procentenheter får man om man jämför elcyklarna med övriga cyklar i stället för med alla cyklar (150 / 400 = 37,5 procent och 60 / 540 ≈ 11,1 procent, en skillnad på ca 26). ⟦f:D⟧Ca 27 procentenheter är elcyklarnas andel år 2024, inte ökningen sedan 2020."
+ },
+ "ovn-dtk-060": {
+  "fp": "12hjsvd",
+  "text": "⟦t⟧År 2024 såldes 150 000 elcyklar för i genomsnitt 18 000 kronor, alltså för 150 000 · 18 000 = 2 700 miljoner kronor, och 400 000 övriga cyklar för 5 000 kronor, alltså för 2 000 miljoner kronor. ⟦t⟧Elcyklarnas andel av de sammanlagda intäkterna på 4 700 miljoner kronor är ⟦m⟧2 700 / 4 700 ≈ 0,57, ⟦s⟧alltså ca 57 procent. ⟦f:A⟧Ca 27 procent är elcyklarnas andel av antalet sålda cyklar (150 / 550). ⟦f:B⟧Ca 38 procent får man med 2020 års uppgifter (1 320 av 3 480 miljoner kronor). ⟦f:D⟧Ca 78 procent får man om man bara jämför priserna (18 000 / 23 000) utan att ta hänsyn till hur många cyklar av varje typ som såldes."
+ },
+ "ovn-dtk-061": {
+  "fp": "6ktgy0",
+  "text": "⟦t⟧Övriga cyklar gav ⟦m⟧540 000 · 4 000 = 2 160 miljoner kronor år 2020 och 400 000 · 5 000 = 2 000 miljoner kronor år 2024. ⟦s⟧Intäkterna minskade alltså med 160 / 2 160 ≈ 0,074, ungefär 7 procent. ⟦f:C⟧En minskning med ca 26 procent gäller bara antalet sålda cyklar (från 540 000 till 400 000), ⟦f:D⟧och en ökning med 25 procent gäller bara priset (från 4 000 till 5 000 kronor). ⟦f:A⟧En minskning med ca 1 procent får man om man lägger ihop de två procentsatserna (−26 + 25), men procentuella förändringar ska multipliceras och inte adderas: 0,74 · 1,25 ≈ 0,93, alltså en minskning med ca 7 procent."
+ },
+ "ovn-dtk-062": {
+  "fp": "7979zb",
+  "text": "⟦t⟧Utgifterna år 2024 får man genom att ta procentandelarna av 400 000 kronor: ⟦m⟧boende 0,28 · 400 000 = 112 000, transporter 60 000, fritid och kultur 48 000 och restauranger 24 000 kronor. ⟦t⟧Jämfört med 2014 ökade ⟦m⟧boende med 112 000 − 96 000 = 16 000, transporter med 60 000 − 54 000 = 6 000, fritid och kultur med 48 000 − 30 000 = 18 000 och restauranger med 24 000 − 14 000 = 10 000 kronor. ⟦s⟧Fritid och kultur ökade alltså mest i kronor. ⟦f:A⟧Boende är den största utgiftsgruppen och ökade nästan lika mycket, men inte mest. ⟦f:D⟧Restauranger ökade mest i procent (ca 71 procent) men inte i kronor."
+ },
+ "ovn-dtk-063": {
+  "fp": "19k2s1a",
+  "text": "⟦t⟧Utgifterna för livsmedel var 50 000 kronor per hushåll år 2014 och 0,14 · 400 000 = 56 000 kronor år 2024. ⟦t⟧Ökningen är ⟦m⟧6 000 / 50 000 = 0,12, ⟦s⟧alltså 12 procent. ⟦f:B⟧14 procent är livsmedlens andel av utgifterna år 2024, inte en förändring. ⟦f:C⟧18 procent är ungefär ökningen av de totala utgifterna (från 340 000 till 400 000 kronor, ca 17,6 procent), inte av livsmedelsutgifterna. ⟦f:D⟧112 procent får man om man tar kvoten 56 000 / 50 000 = 1,12 som svar – den betyder att utgifterna var 112 procent av 2014 års nivå, alltså 12 procent högre."
+ },
+ "ovn-dtk-064": {
+  "fp": "4pn7j6",
+  "text": "⟦t⟧Utgifterna för kläder var 22 000 kronor per hushåll år 2014 och 0,05 · 400 000 = 20 000 kronor år 2024, alltså lägre, ⟦s⟧och den slutsatsen stämmer. ⟦f:A⟧Transporterna ökade från 54 000 till 0,15 · 400 000 = 60 000 kronor, alltså med 6 000 / 54 000 ≈ 11 procent – 15 procent är transporternas andel år 2024, inte en förändring. ⟦f:B⟧Boendets andel år 2014 var 96 000 / 340 000 ≈ 28,2 procent, alltså något större än de 28 procenten år 2024. ⟦f:C⟧Restaurangutgifterna ökade från 14 000 till 0,06 · 400 000 = 24 000 kronor, alltså med 10 000 / 14 000 ≈ 71 procent, vilket inte är mer än 75 procent."
+ },
+ "ovn-dtk-065": {
+  "fp": "jyjza3",
+  "text": "⟦t⟧Antalet färdigställda bostäder per 1 000 invånare är: ⟦m⟧Region A 6 000 / 900 ≈ 6,7, Region B 2 500 / 270 ≈ 9,3, Region C 4 000 / 480 ≈ 8,3 och Region D 1 500 / 150 = 10,0. ⟦s⟧Region D hade alltså flest i förhållande till folkmängden, trots att det byggdes minst där räknat i antal. ⟦f:A⟧I Region A färdigställdes flest bostäder, men där bor också överlägset flest. ⟦f:B,C⟧Region B kommer tvåa och Region C trea."
+ },
+ "ovn-dtk-066": {
+  "fp": "1fjgc71",
+  "text": "⟦t⟧I hela landet färdigställdes 9 300 bostäder i flerbostadshus, varav 2 900 i Region C. ⟦t⟧Andelen är ⟦m⟧2 900 / 9 300 ≈ 0,31, ⟦s⟧alltså ca 31 procent. ⟦f:B⟧Ca 29 procent är Region C:s andel av alla färdigställda bostäder (4 000 / 14 000), alltså fel kolumn. ⟦f:A⟧Ca 21 procent får man om man delar Region C:s bostäder i flerbostadshus med alla bostäder i landet (2 900 / 14 000). ⟦f:D⟧Ca 73 procent är flerbostadshusens andel av bostäderna i Region C (2 900 / 4 000 ≈ 0,725), alltså en andel räknad åt fel håll."
+ },
+ "ovn-dtk-067": {
+  "fp": "eecsx4",
+  "text": "⟦t⟧I hela landet färdigställdes 4 700 småhus och folkmängden var 1 800 tusen. ⟦s⟧Det blir 4 700 / 1 800 ≈ 2,6 småhus per 1 000 invånare. ⟦f:B⟧Ca 3,2 får man om man räknar ut värdet för varje region (2,0, 4,4, 2,3 och 4,0) och tar medelvärdet av dem utan att väga efter folkmängden – då får de små regionerna B och D, som har höga värden, för stor vikt. ⟦f:C,D⟧Ca 5,2 gäller flerbostadshus (9 300 / 1 800) och ca 7,8 alla bostäder (14 000 / 1 800)."
+ },
+ "ovn-dtk-068": {
+  "fp": "v05gri",
+  "text": "⟦t⟧Den procentuella ökningen räknas från 2023 års värde. ⟦m⟧Maj: från 70 000 till 84 000, alltså 14 / 70 = 0,20 eller 20 procent. ⟦m⟧Juni: 11 / 110 = 10 procent. ⟦m⟧Juli: 6 / 150 = 4 procent. ⟦m⟧Augusti: 18 / 120 = 15 procent. ⟦s⟧Maj hade alltså den största procentuella ökningen. ⟦f:D⟧Augusti hade den största ökningen i antal resenärer (18 000), men från en högre nivå, ⟦f:C⟧och juli hade flest resenärer men ökade minst av de fyra månaderna."
+ },
+ "ovn-dtk-069": {
+  "fp": "1uwxqao",
+  "text": "⟦t⟧I januari 2024 reste 44 000 och i juli 2024 156 000. ⟦t⟧Juli hade alltså 156 − 44 = 112 tusen fler resenärer, och ⟦m⟧112 / 44 ≈ 2,55, ⟦s⟧vilket betyder ungefär 255 procent fler. ⟦f:A⟧Ca 112 procent är skillnaden i tusental läst som procent. ⟦f:C⟧Ca 275 procent får man med 2023 års värden (110 / 40), alltså fel år. ⟦f:D⟧Ca 355 procent får man om man tar kvoten 156 / 44 ≈ 3,55 som svar – juli hade ungefär 355 procent av januaris antal, alltså ungefär 255 procent fler."
+ },
+ "ovn-dtk-070": {
+  "fp": "91r5s3",
+  "text": "⟦t⟧Under andra halvåret (juli–december) reste ⟦m⟧150 + 120 + 75 + 60 + 45 + 52 = 502 tusen år 2023 och 156 + 138 + 72 + 63 + 50 + 54 = 533 tusen år 2024, ⟦s⟧alltså 31 000 fler. Den slutsatsen stämmer. ⟦f:B⟧Under första halvåret ökade antalet från 358 till 391 tusen, alltså med 33 / 358 ≈ 9 procent, vilket inte är mer än 10 procent. ⟦f:C⟧Hela årets ökning var 924 − 860 = 64 tusen, och maj och augusti stod för 14 + 18 = 32 tusen – exakt hälften och alltså inte mer än hälften. ⟦f:D⟧Juli hade flest resenärer år 2024 men ökade bara med 4 procent, medan till exempel maj ökade med 20 procent."
+ },
+ "ovn-dtk-071": {
+  "fp": "1pc9226",
+  "text": "⟦t⟧Elbilarnas andel av personbilarna i trafik var ⟦m⟧40 / 4 300 ≈ 0,9 procent år 2019 och 360 / 4 400 ≈ 8,2 procent år 2024. ⟦s⟧Ökningen är 8,2 − 0,9 ≈ 7,3, alltså ungefär 7 procentenheter. ⟦f:B⟧Ca 8 procentenheter får man om man glömmer att dra bort 2019 års andel. ⟦f:C⟧Ca 11 procentenheter får man om man räknar laddhybriderna som elbilar: (40 + 60) / 4 300 ≈ 2,3 procent år 2019 och (360 + 240) / 4 400 ≈ 13,6 procent år 2024. ⟦f:D⟧Ca 39 procentenheter får man om man tar elbilarnas andel av nyregistreringarna år 2024 (40 procent) som deras andel av alla bilar i trafik, men nyregistreringarna är bara en liten del av bilarna i trafik."
+ },
+ "ovn-dtk-072": {
+  "fp": "5xf6xt",
+  "text": "⟦t⟧År 2024 nyregistrerades 280 000 personbilar, varav 40 procent var elbilar: ⟦m⟧0,40 · 280 000 = 112 000. ⟦t⟧Vid slutet av 2024 fanns 360 000 elbilar i trafik. Andelen som nyregistrerats under 2024 är alltså ⟦m⟧112 000 / 360 000 ≈ 0,31, ⟦s⟧ca 31 procent. ⟦f:C⟧Ca 35 procent får man om man delar med ökningen av antalet elbilar sedan 2019 (360 000 − 40 000 = 320 000) i stället för med alla elbilar i trafik. ⟦f:A,D⟧Ca 40 procent är elbilarnas andel av nyregistreringarna och ca 8 procent elbilarnas andel av alla personbilar i trafik."
+ },
+ "ovn-dtk-073": {
+  "fp": "1t5rr9r",
+  "text": "⟦t⟧Antalet bensinbilar i trafik minskade från 2 600 000 till 2 300 000, alltså med 300 / 2 600 ≈ 11,5 procent, vilket är mer än 10 procent. ⟦s⟧Den slutsatsen stämmer. ⟦f:A⟧Laddhybriderna ökade från 60 000 till 240 000; de blev fyra gånger så många, men det är en ökning med 180 / 60 = 300 procent och inte 400 procent. ⟦f:B⟧Övriga bilar var 100 000 båda åren, men eftersom det totala antalet bilar ökade från 4 300 000 till 4 400 000 minskade deras andel något (från ca 2,33 till ca 2,27 procent). ⟦f:C⟧Elbilarna var 360 / 4 400 ≈ 8,2 procent av bilarna i trafik vid slutet av 2024, alltså mindre än en tiondel."
+ },
+ "ovn-dtk-074": {
+  "fp": "10qfskz",
+  "text": "⟦t⟧Varje kommuns totala avfall per invånare är summan av de tre staplarna: Kommun A 440 kg, Kommun B 480 kg, Kommun C 440 kg och Kommun D 420 kg. ⟦t⟧Materialåtervinningens andel blir då: ⟦m⟧Kommun A 160 / 440 ≈ 36 procent, Kommun B 200 / 480 ≈ 42 procent, Kommun C 140 / 440 ≈ 32 procent och Kommun D 180 / 420 ≈ 43 procent. ⟦s⟧Kommun D hade alltså störst andel. ⟦f:B⟧Kommun B hade flest kilo materialåtervinning per invånare, men också mest avfall totalt per invånare, så andelen blir något lägre. ⟦t⟧Antalet invånare behövs inte, eftersom andelen är densamma oavsett folkmängd."
+ },
+ "ovn-dtk-075": {
+  "fp": "12xj8e3",
+  "text": "⟦t⟧Mängden är kilo per invånare gånger antalet invånare: ⟦m⟧Kommun A 60 · 50 000 = 3 000 000 kg, Kommun B 100 · 20 000 = 2 000 000 kg, Kommun C 40 · 80 000 = 3 200 000 kg och Kommun D 90 · 30 000 = 2 700 000 kg. ⟦s⟧Sammanlagt blir det 10 900 000 kg, alltså 10 900 ton (1 ton = 1 000 kg). ⟦f:A⟧1 090 ton blir det om man räknar fel på en tiopotens vid omvandlingen till ton. ⟦f:C⟧13 050 ton får man om man tar medelvärdet av kommunernas kilo per invånare (72,5 kg) gånger alla 180 000 invånare – då får de små kommunerna B och D, som har höga värden, för stor vikt. ⟦f:D⟧52 200 ton får man om man multiplicerar summan av de fyra kilotalen (290 kg) med alla invånare."
+ },
+ "ovn-dtk-076": {
+  "fp": "1u2ox3y",
+  "text": "⟦t⟧Energiåtervinningen var ⟦m⟧220 · 50 000 kg = 11 000 ton i Kommun A, 180 · 20 000 kg = 3 600 ton i Kommun B, 260 · 80 000 kg = 20 800 ton i Kommun C och 150 · 30 000 kg = 4 500 ton i Kommun D, sammanlagt 39 900 ton. ⟦t⟧Allt hushållsavfall var ⟦m⟧440 · 50 000 + 480 · 20 000 + 440 · 80 000 + 420 · 30 000 kg, alltså 22 000 + 9 600 + 35 200 + 12 600 = 79 400 ton. ⟦t⟧Andelen är ⟦m⟧39 900 / 79 400 ≈ 0,50, ⟦s⟧ca 50 procent. ⟦f:B⟧Ca 46 procent får man om man inte väger in antalet invånare, till exempel genom att bara lägga ihop kilotalen per invånare (810 / 1 780) – men Kommun C, som har störst andel energiåtervinning, har också flest invånare. ⟦f:A,D⟧Ca 59 procent är andelen i Kommun C (260 / 440) och ca 36 procent andelen i Kommun D (150 / 420)."
+ },
+ "ovn-dtk-077": {
+  "fp": "whiib",
+  "text": "⟦t⟧Kommunen hade 3 200 + 2 900 = 6 100 invånare i åldern 60–79 år och 800 + 400 = 1 200 invånare som var 80 år och äldre, sammanlagt 7 300 invånare som var 60 år och äldre. ⟦t⟧Av dem var 3 200 + 800 = 4 000 kvinnor. Andelen är ⟦m⟧4 000 / 7 300 ≈ 0,55, ⟦s⟧alltså ca 55 procent. ⟦f:C⟧Ca 50 procent är kvinnornas andel av hela befolkningen (14 000 av 28 000). ⟦f:B⟧Ca 29 procent är andelen av kvinnorna som var 60 år och äldre (4 000 / 14 000), alltså en andel räknad åt fel håll. ⟦f:A⟧Ca 26 procent är andelen av alla invånare som var 60 år och äldre (7 300 / 28 000)."
+ },
+ "ovn-dtk-078": {
+  "fp": "bsitxl",
+  "text": "⟦m⟧Invånare 0–19 år: 3 400 + 3 600 = 7 000. ⟦m⟧Invånare 60 år och äldre: 3 200 + 2 900 + 800 + 400 = 7 300. ⟦t⟧Tillsammans 14 300. ⟦m⟧Invånare 20–59 år: 3 000 + 3 400 + 3 600 + 3 700 = 13 700. ⟦t⟧Per 100 invånare i åldern 20–59 år blir det ⟦s⟧14 300 / 13 700 · 100 ≈ 104. ⟦f:C⟧Ca 96 får man om man vänder på kvoten (13 700 / 14 300). ⟦f:B⟧Ca 53 får man om man bara räknar med dem som är 60 år och äldre (7 300 / 13 700). ⟦f:A⟧Ca 51 är de yngstas och de äldstas andel av hela befolkningen (14 300 / 28 000) – då delar man med alla invånare i stället för med dem som är 20–59 år."
+ },
+ "ovn-dtk-079": {
+  "fp": "14rv288",
+  "text": "⟦t⟧Intäkterna år 2023 var ⟦m⟧18 000 · 400 + 6 000 · 250 + 8 000 · 300 = 7 200 000 + 1 500 000 + 2 400 000 = 11 100 000 kronor för 32 000 biljetter, ⟦t⟧i genomsnitt 11 100 000 / 32 000 ≈ 347 kronor per biljett. ⟦t⟧År 2024 var intäkterna ⟦m⟧16 000 · 450 + 9 000 · 250 + 7 500 · 320 = 7 200 000 + 2 250 000 + 2 400 000 = 11 850 000 kronor för 32 500 biljetter, ⟦t⟧i genomsnitt ≈ 365 kronor. ⟦s⟧Skillnaden är ca 18 kronor. ⟦f:B⟧Ca 23 kronor får man om man jämför det enkla medelvärdet av de tre priserna (ca 317 och 340 kronor) utan att väga in hur många biljetter av varje slag som såldes – år 2024 såldes fler av de billiga studentbiljetterna, vilket drog ner genomsnittet. ⟦f:C,D⟧Ca 50 kronor är prisökningen för ordinarie biljetter och ca 70 kronor summan av de tre prisökningarna (50 + 0 + 20)."
+ },
+ "ovn-dtk-080": {
+  "fp": "19e1wgb",
+  "text": "⟦t⟧Studentbiljetterna gav 9 000 · 250 = 2 250 000 kronor år 2024, och de totala biljettintäkterna var ⟦m⟧16 000 · 450 + 9 000 · 250 + 7 500 · 320 = 11 850 000 kronor. ⟦t⟧Andelen är ⟦m⟧2 250 000 / 11 850 000 ≈ 0,19, ⟦s⟧alltså ca 19 procent. ⟦f:C⟧Ca 28 procent är studentbiljetternas andel av antalet sålda biljetter (9 000 / 32 500) – men studentbiljetterna är billigast, så deras andel av intäkterna blir lägre. ⟦f:A⟧Ca 14 procent får man med 2023 års uppgifter (1 500 000 / 11 100 000). ⟦f:D⟧Ca 31 procent får man om man jämför studentintäkterna med bara de ordinarie biljetternas intäkter (2 250 000 / 7 200 000) i stället för med alla intäkter."
+ },
+ "ovn-dtk-081": {
+  "fp": "1bxhm71",
+  "text": "⟦t⟧Folkmängden vid årets slut är folkmängden den 1 januari plus födelseöverskottet och flyttningsnettot. ⟦t⟧I Kommun D var födelseöverskottet 410 − 380 = 30 och flyttningsnettot 2 050 − 1 760 = 290, så folkmängden blev ⟦s⟧38 400 + 30 + 290 = 38 720. ⟦f:B,C⟧38 430 får man om man bara lägger till födelseöverskottet och 38 690 om man bara lägger till flyttningsnettot. ⟦f:A⟧38 080 får man om man drar av båda i stället för att lägga till dem (38 400 − 30 − 290)."
+ },
+ "ovn-dtk-082": {
+  "fp": "b8ri6m",
+  "text": "⟦t⟧Folkökningen är födelseöverskottet plus flyttningsnettot: ⟦m⟧Kommun A (260 − 310) + (1 450 − 1 280) = −50 + 170 = 120, Kommun B 180 − 280 = −100, Kommun C −80 + 210 = 130 och Kommun D 30 + 290 = 320. ⟦t⟧I förhållande till folkmängden den 1 januari blir det för ⟦m⟧Kommun A 120/24 500 ≈ 0,5 procent, för Kommun C 130/9 800 ≈ 1,3 procent och för Kommun D 320/38 400 ≈ 0,8 procent. ⟦s⟧Kommun C ökade alltså mest i förhållande till sin storlek. ⟦f:D⟧Kommun D hade den största ökningen i antal personer, men den är mindre i förhållande till folkmängden. ⟦f:B⟧Kommun B hade det största födelseöverskottet, men dess folkmängd minskade eftersom fler flyttade ut än in."
+ },
+ "ovn-dtk-083": {
+  "fp": "fg28l9",
+  "text": "⟦t⟧Flyttningsnettot var 170 i Kommun A, −280 i Kommun B, 210 i Kommun C och 290 i Kommun D, sammanlagt 390 personer. ⟦t⟧Födelseöverskottet var −50, 180, −80 och 30, sammanlagt 80 personer. ⟦t⟧Den sammanlagda ökningen var alltså 390 + 80 = 470 personer, och flyttningsnettots del av den är ⟦m⟧390/470 ≈ 0,83, ⟦s⟧dvs. ca 83 procent. ⟦f:A⟧Ca 17 procent (80/470) är födelseöverskottets del. ⟦f:B,D⟧Ca 92 procent får man om man räknar Kommun B:s flyttningsnetto som positivt (950/1 030), och ca 74 procent om man bortser från alla minustecken (950/1 290)."
+ },
+ "ovn-dtk-084": {
+  "fp": "zwlv02",
+  "text": "⟦t⟧År 2024 var 19,5 procent av arbetskraften 15–24 år arbetslösa, och arbetskraften i den åldern var 560 000 personer. ⟦m⟧0,195 · 560 000 = 109 200, ⟦s⟧alltså ca 109 000. ⟦f:B⟧Ca 101 000 får man med 2023 års andel (0,180 · 560 000 = 100 800), men arbetskraften i tabellen gäller 2024. ⟦f:A⟧Ca 34 000 får man om man läser av fel linje och använder andelen för 25–64 år (0,061 · 560 000 ≈ 34 200). ⟦f:D⟧Ca 451 000 är i stället de som inte var arbetslösa (0,805 · 560 000 = 450 800)."
+ },
+ "ovn-dtk-085": {
+  "fp": "1p0hk5p",
+  "text": "⟦t⟧Antalet arbetslösa 15–24 år var ⟦m⟧0,195 · 560 000 = 109 200 och antalet arbetslösa 25–64 år 0,061 · 4 400 000 = 268 400. ⟦t⟧Andelen 15–24 år blir ⟦m⟧109 200/(109 200 + 268 400) = 109 200/377 600 ≈ 0,29, ⟦s⟧dvs. ca 29 procent. ⟦f:D⟧Ca 76 procent får man om man bara jämför andelarna (19,5/(19,5 + 6,1)) och bortser från att arbetskraften 25–64 år är nästan åtta gånger så stor. ⟦f:B⟧Ca 41 procent får man om man delar med antalet arbetslösa 25–64 år i stället för med alla arbetslösa (109 200/268 400), ⟦f:C⟧och ca 71 procent är andelen som var 25–64 år."
+ },
+ "ovn-dtk-086": {
+  "fp": "ap2cnl",
+  "text": "⟦t⟧Andelen ökade från 5,3 till 7,2 procent, dvs. med 1,9 procentenheter. ⟦t⟧Den procentuella ökningen är ⟦m⟧1,9/5,3 ≈ 0,36, ⟦s⟧alltså ca 36 procent. ⟦f:A⟧Ca 2 procent blandar ihop procentenheter och procent. ⟦f:B⟧Ca 26 procent får man om man delar ökningen med värdet år 2020 i stället för år 2019 (1,9/7,2). ⟦f:D⟧Ca 38 procent är ökningen för åldersgruppen 15–24 år (från 16,4 till 22,6, dvs. 6,2/16,4)."
+ },
+ "ovn-dtk-087": {
+  "fp": "12xej3h",
+  "text": "⟦t⟧Skillnaden är kvinnornas värde minus männens: ⟦m⟧offentlig förvaltning 5,1 − 2,1 = 3,0, vård och omsorg 8,4 − 5,6 = 2,8, utbildning 6,2 − 4,1 = 2,1, handel 4,8 − 3,2 = 1,6 och industri 5,0 − 3,8 = 1,2 procentenheter. ⟦s⟧Skillnaden var alltså störst inom offentlig förvaltning. ⟦f:B⟧Vård och omsorg har den högsta sjukfrånvaron för både kvinnor och män, men frågan gäller skillnaden mellan könen och inte nivån. ⟦f:C⟧Utbildning har den näst högsta nivån men en klart mindre skillnad, ⟦f:D⟧och inom handeln är skillnaden bara 1,6 procentenheter. ⟦t⟧Antalet anställda i tabellen påverkar inte skillnaden i procentenheter."
+ },
+ "ovn-dtk-088": {
+  "fp": "xtz8yp",
+  "text": "⟦t⟧Andelarna ska vägas med antalet anställda. Inom industrin fanns 110 000 kvinnor med 5,0 procents frånvaro och 330 000 män med 3,8 procents frånvaro. ⟦t⟧Den sammanlagda frånvaron motsvarar ⟦m⟧0,050 · 110 000 + 0,038 · 330 000 = 5 500 + 12 540 = 18 040 anställdas hela arbetstid, ⟦t⟧och ⟦m⟧18 040/440 000 ≈ 0,041, ⟦s⟧dvs. ca 4,1 procent. ⟦f:B⟧Ca 4,4 procent är det ovägda medelvärdet (5,0 + 3,8)/2, som bortser från att männen är tre gånger så många. ⟦f:C⟧Ca 4,7 procent får man om man byter plats på vikterna (0,050 · 330 000 + 0,038 · 110 000 = 20 680, och 20 680/440 000 ≈ 0,047). ⟦f:D⟧Ca 5,0 procent gäller bara kvinnorna."
+ },
+ "ovn-dtk-089": {
+  "fp": "g4l55t",
+  "text": "⟦t⟧Eftersom alla har samma arbetstid kan frånvaron mätas som andel gånger antal anställda (i tusental). ⟦t⟧För kvinnorna blir det ⟦m⟧offentlig förvaltning 0,051 · 150 = 7,65, vård och omsorg 0,084 · 420 = 35,28, utbildning 0,062 · 280 = 17,36, handel 0,048 · 180 = 8,64 och industri 0,050 · 110 = 5,50, sammanlagt 74,43. ⟦t⟧Vård och omsorgs del är ⟦m⟧35,28/74,43 ≈ 0,47, ⟦s⟧dvs. ca 47 procent. ⟦f:A⟧Ca 28 procent får man om man bara jämför andelarna utan att väga med antalet anställda (8,4/29,5). ⟦f:B⟧Ca 37 procent är vård och omsorgs andel av de anställda kvinnorna (420/1 140), vilket bortser från att frånvaron där är högre än i de andra sektorerna. ⟦f:C⟧Ca 39 procent är vård och omsorgs andel av frånvaron bland kvinnor och män tillsammans."
+ },
+ "ovn-dtk-090": {
+  "fp": "1lbdufj",
+  "text": "⟦t⟧År 2014 gick ⟦m⟧0,30 · 105 000 = 31 500 elever på yrkesprogram och år 2024 0,29 · 120 000 = 34 800. ⟦s⟧Antalet ökade alltså med 34 800 − 31 500 = 3 300, trots att andelen minskade med en procentenhet. ⟦f:A,B⟧Att det minskade med 1 050 eller 1 200 får man om man räknar om minskningen på en procentenhet till elever med bara det ena årets elevantal (0,01 · 105 000 respektive 0,01 · 120 000) och bortser från att det totala antalet elever ökade. ⟦f:D⟧Ökningen 4 500 får man om man tar 30 procent av ökningen med 15 000 elever och bortser från att andelen sjönk till 29 procent."
+ },
+ "ovn-dtk-091": {
+  "fp": "1baluq1",
+  "text": "⟦t⟧Introduktionsprogrammen hade ⟦m⟧0,08 · 105 000 = 8 400 elever år 2014 och 0,07 · 120 000 = 8 400 elever år 2024, ⟦s⟧alltså lika många. ⟦f:C⟧Naturvetenskap hade samma andel båda åren (14 procent), men eftersom det totala antalet elever ökade steg antalet från 14 700 till 16 800. ⟦f:D⟧Yrkesprogrammen hade nästan samma andel men ökade från 31 500 till 34 800 elever, ⟦f:A⟧och ekonomi ökade från 18 900 till 25 200 elever."
+ },
+ "ovn-dtk-092": {
+  "fp": "pkzwqi",
+  "text": "⟦t⟧Teknik hade 0,08 · 105 000 = 8 400 elever år 2014 och 0,12 · 120 000 = 14 400 elever år 2024. ⟦t⟧Ökningen är 6 000 elever, och ⟦m⟧6 000/8 400 ≈ 0,71, ⟦s⟧dvs. ca 71 procent. ⟦f:C⟧Ca 50 procent är ökningen av andelen (från 8 till 12 procent), som bortser från att det totala antalet elever också ökade. ⟦f:A,B⟧Ca 4 procent blandar ihop ökningen i procentenheter med en ökning i procent, och ca 14 procent är ökningen av det totala antalet elever (15 000/105 000)."
+ },
+ "ovn-dtk-093": {
+  "fp": "1cboxw1",
+  "text": "⟦t⟧Kommun C ligger i klass 3, så andelen utpendlare var minst 30 och lägre än 45 procent av de 16 000 förvärvsarbetande. ⟦t⟧Antalet utpendlare var alltså minst 0,30 · 16 000 = 4 800 och färre än 0,45 · 16 000 = 7 200. ⟦s⟧Av alternativen ligger bara 5 200 i det intervallet. ⟦f:A⟧4 500 är för få (ca 28 procent, vilket hör till klass 2). ⟦f:C⟧7 200 är exakt 45 procent och hör därför till klass 4, ⟦f:D⟧och 7 800 är ännu fler."
+ },
+ "ovn-dtk-094": {
+  "fp": "1u80137",
+  "text": "⟦t⟧Kommun B ligger i klass 5 och hade alltså minst 0,60 · 6 000 = 3 600 och färre än 0,75 · 6 000 = 4 500 utpendlare. ⟦t⟧Kommun C (klass 3) hade minst 0,30 · 16 000 = 4 800 utpendlare, ⟦s⟧alltså säkert fler. ⟦f:C⟧Kommun D (klass 4) hade minst 0,45 · 9 000 = 4 050, vilket kan vara färre än Kommun B:s högsta möjliga antal. ⟦f:D⟧Kommun E (klass 2) hade minst 0,15 · 21 000 = 3 150, ⟦f:A⟧och Kommun A (klass 1) kan ha haft nästan inga utpendlare alls, trots att den har flest förvärvsarbetande. ⟦f:A,C,D⟧Ingen av dem hade alltså med säkerhet fler än Kommun B."
+ },
+ "ovn-dtk-095": {
+  "fp": "d2bbl7",
+  "text": "⟦t⟧Det minsta möjliga antalet får man med den lägsta andelen i varje kommuns klass: ⟦m⟧Kommun A 0 (klass 1 omfattar allt under 15 procent), Kommun B 0,60 · 6 000 = 3 600, Kommun C 0,30 · 16 000 = 4 800, Kommun D 0,45 · 9 000 = 4 050, Kommun E 0,15 · 21 000 = 3 150 och Kommun F 0,60 · 4 000 = 2 400. ⟦s⟧Summan är 18 000. ⟦f:D⟧33 600 är summan av klassernas övre gränser och alltså ett antal som de sex kommunerna inte når upp till. ⟦f:B,C⟧25 800 får man med mittvärdet i varje klass, och 25 200 om man räknar klass 1 som minst 15 procent (18 000 + 0,15 · 48 000)."
+ },
+ "ovn-dtk-096": {
+  "fp": "20fokc",
+  "text": "⟦t⟧Männens medellivslängd ökade från 72,8 år 1984 till 80,7 år 2024, alltså med 80,7 − 72,8 = 7,9 år. ⟦t⟧I procent av värdet år 1984 är det ⟦m⟧7,9/72,8 ≈ 0,109, ⟦s⟧dvs. ca 10,9 procent. ⟦f:C⟧Ca 9,8 procent får man om man delar ökningen med värdet år 2024 i stället för år 1984 (7,9/80,7). ⟦f:B⟧Ca 7,9 procent får man om man förväxlar ökningen på 7,9 år med en ökning i procent, ⟦f:A⟧och ca 6,4 procent är kvinnornas procentuella ökning (5,1/79,2)."
+ },
+ "ovn-dtk-097": {
+  "fp": "17o0vww",
+  "text": "⟦t⟧Skillnaden (kvinnor minus män) var 5,5 år 1999, 4,9 år 2004, 4,4 år 2009, 4,0 år 2014 och 3,8 år 2019. ⟦s⟧Den minskade alltså med 0,6 år 1999–2004, med 0,5 år 2004–2009, med 0,4 år 2009–2014 och med 0,2 år 2014–2019. ⟦t⟧Även de tidigare perioderna har mindre minskningar (0,3, 0,4 och 0,2 år). ⟦f:B⟧Under 2004–2009 ökade männens medellivslängd lika mycket som 1999–2004 (1,2 år), men kvinnornas ökade då mer (0,7 år mot 0,6 år), så skillnaden minskade mindre."
+ },
+ "ovn-dtk-098": {
+  "fp": "vfulba",
+  "text": "⟦t⟧År 2024 var skillnaden 84,3 − 80,7 = 3,6 år. ⟦t⟧Jämfört med männens medellivslängd är det ⟦m⟧3,6/80,7 ≈ 0,045, ⟦s⟧dvs. ca 4,5 procent. ⟦f:B⟧Ca 4,3 procent får man om man delar med kvinnornas medellivslängd i stället (3,6/84,3), vilket svarar på hur mycket kortare männens medellivslängd var. ⟦f:A⟧Ca 3,6 procent tar skillnaden i år som om den vore procent, ⟦f:D⟧och ca 8,8 procent gäller år 1984 (6,4/72,8)."
+ },
+ "ovn-dtk-099": {
+  "fp": "1vi0041",
+  "text": "⟦t⟧Antalet förstahandssökande per plats var för ⟦m⟧sjuksköterska 640/120 ≈ 5,3, ekonom 720/160 = 4,5, psykolog 610/140 ≈ 4,4, civilingenjör i datateknik 315/90 = 3,5 och grundlärare 270/150 = 1,8. ⟦s⟧Sjuksköterskeprogrammet hade alltså flest sökande per plats. ⟦f:B⟧Ekonomprogrammet hade flest förstahandssökande totalt, men också flest platser. ⟦f:C⟧Psykologprogrammet hade nästan lika många sökande som sjuksköterskeprogrammet men 20 platser fler."
+ },
+ "ovn-dtk-100": {
+  "fp": "1vf6ooc",
+  "text": "⟦t⟧Antalet män är andelen män gånger antalet antagna. ⟦t⟧Till ekonomprogrammet antogs 180 personer, varav 100 − 55 = 45 procent män, alltså ⟦m⟧0,45 · 180 = 81 män. ⟦f:A⟧Till civilingenjörsprogrammet var andelen män störst (75 procent), men där antogs bara 100 personer, alltså 75 män. ⟦f:C,D⟧Psykologprogrammet fick 0,25 · 160 = 40 män och grundlärarprogrammet 0,20 · 160 = 32 män (sjuksköterskeprogrammet 0,15 · 140 = 21)."
+ },
+ "ovn-dtk-101": {
+  "fp": "2qwjgo",
+  "text": "⟦t⟧Antalet antagna kvinnor var ⟦m⟧0,85 · 140 = 119 (sjuksköterska), 0,25 · 100 = 25 (civilingenjör), 0,80 · 160 = 128 (grundlärare), 0,75 · 160 = 120 (psykolog) och 0,55 · 180 = 99 (ekonom), sammanlagt 491. ⟦t⟧Det totala antalet antagna var 140 + 100 + 160 + 160 + 180 = 740, och ⟦m⟧491/740 ≈ 0,66, ⟦s⟧dvs. ca 66 procent. ⟦f:B⟧Ca 64 procent är det ovägda medelvärdet av de fem andelarna, som bortser från att programmen antog olika många. ⟦f:D⟧Ca 74 procent får man om man delar med antalet platser (660) i stället för antalet antagna, ⟦f:A⟧och ca 34 procent är andelen män."
+ },
+ "ovn-dtk-102": {
+  "fp": "13jt3vy",
+  "text": "⟦t⟧Kvinnornas medianlön i procent av männens var för ⟦m⟧undersköterskor 31 200/32 000 = 97,5 procent, elektriker 36 900/37 800 ≈ 97,6 procent, grundskollärare 39 500/40 800 ≈ 96,8 procent, mjukvaruutvecklare 48 600/53 800 ≈ 90,3 procent och läkare 68 000/74 500 ≈ 91,3 procent. ⟦s⟧Den var alltså lägst bland mjukvaruutvecklare. ⟦f:C⟧Bland läkare är skillnaden störst i kronor (6 500 kronor mot 5 200), men läkarnas löner är också mycket högre, så skillnaden blir mindre i förhållande till männens lön. ⟦f:A,B⟧Bland elektriker och grundskollärare är kvinnornas lön nästan lika hög som männens."
+ },
+ "ovn-dtk-103": {
+  "fp": "1u2mi4m",
+  "text": "⟦t⟧Skillnaden mellan männens och kvinnornas medianlön var 800 kronor för undersköterskor, 900 kronor för elektriker, 1 300 kronor för grundskollärare, 5 200 kronor för mjukvaruutvecklare och 6 500 kronor för läkare. ⟦s⟧Skillnaden var alltså mer än 1 000 kronor i tre yrken: grundskollärare, mjukvaruutvecklare och läkare. ⟦f:D⟧Undersköterskor och elektriker ligger under gränsen, även om staplarna för män är högre i alla fem yrkena."
+ },
+ "ovn-dtk-104": {
+  "fp": "ybe7yr",
+  "text": "⟦t⟧Den procentuella minskningen är minskningen i procentenheter delad med andelen år 2014: ⟦m⟧16–29 år (8 − 4)/8 = 50 procent, 30–44 år (12 − 7)/12 ≈ 42 procent, 45–64 år (15 − 10)/15 ≈ 33 procent och 65–84 år (10 − 8)/10 = 20 procent. ⟦s⟧Andelen minskade alltså procentuellt mest i åldersgruppen 16–29 år, där den halverades. ⟦f:B,C⟧I åldersgrupperna 30–44 år och 45–64 år var minskningen större i procentenheter (5 mot 4), men där var andelen också högre från början. ⟦f:D⟧I åldersgruppen 65–84 år minskade andelen minst, både i procentenheter och i procent."
+ },
+ "ovn-dtk-105": {
+  "fp": "1fes3qq",
+  "text": "⟦t⟧Andelen sjönk från 18 till 7 procent, alltså med 11 procentenheter. ⟦t⟧I procent av utgångsvärdet är det ⟦m⟧11/18 ≈ 0,61, ⟦s⟧dvs. ca 61 procent. ⟦f:A⟧Ca 11 procent blandar ihop procentenheter och procent. ⟦f:B⟧Ca 39 procent (7/18) är hur stor andelen år 2024 var i förhållande till år 2004, inte minskningen. ⟦f:C⟧Ca 42 procent är minskningen mellan 2014 och 2024 (5/12), alltså fel period."
+ },
+ "ovn-dtk-106": {
+  "fp": "2scedd",
+  "text": "⟦t⟧Antalet dagligrökare är andelen gånger befolkningen. ⟦t⟧I 16–29 år sjönk antalet från 0,08 · 1 500 000 = 120 000 till 0,04 · 1 400 000 = 56 000 (−64 000), i 30–44 år från 0,12 · 1 600 000 = 192 000 till 0,07 · 1 300 000 = 91 000 (−101 000), i 45–64 år från 0,15 · 1 900 000 = 285 000 till 0,10 · 2 000 000 = 200 000 (−85 000) och i 65–84 år ökade det från 120 000 till 128 000. ⟦s⟧Antalet minskade alltså mest i 30–44 år, där både andelen och befolkningen minskade. ⟦f:C⟧Andelen minskade lika mycket i 45–64 år, men där växte befolkningen. ⟦f:A⟧I 16–29 år halverades andelen, men gruppen hade färre rökare från början."
+ },
+ "ovn-dtk-107": {
+  "fp": "1j8ch5x",
+  "text": "⟦t⟧Antalet som väntat mer än 90 dagar är andelen gånger antalet väntande: ⟦m⟧Region A 0,35 · 4 200 = 1 470, Region B 0,50 · 1 800 = 900, Region C 0,20 · 6 300 = 1 260 och Region D 0,45 · 2 600 = 1 170. ⟦s⟧Region A hade alltså flest. ⟦f:C⟧Region C hade flest väntande totalt men den lägsta andelen som väntat länge, ⟦f:B⟧och Region B hade den högsta andelen men få väntande."
+ },
+ "ovn-dtk-108": {
+  "fp": "1jujhy2",
+  "text": "⟦t⟧Antalet väntande per 1 000 invånare blir för ⟦m⟧Region A 4 200/520 ≈ 8,1, Region B 1 800/210 ≈ 8,6, Region C 6 300/900 = 7,0 och Region D 2 600/330 ≈ 7,9. ⟦s⟧Region B hade alltså flest väntande i förhållande till folkmängden, trots att den hade minst antal väntande. ⟦f:C⟧Region C hade flest väntande men också flest invånare, ⟦f:A⟧och Region A ligger nära Region B men något lägre."
+ },
+ "ovn-dtk-109": {
+  "fp": "5trj0g",
+  "text": "⟦t⟧Antalet som väntat mer än 90 dagar var ⟦m⟧1 470 + 900 + 1 260 + 1 170 = 4 800, ⟦t⟧och det totala antalet väntande ⟦m⟧4 200 + 1 800 + 6 300 + 2 600 = 14 900. ⟦t⟧Andelen är ⟦m⟧4 800/14 900 ≈ 0,32, ⟦s⟧dvs. ca 32 procent. ⟦f:B⟧Ca 38 procent är det ovägda medelvärdet av de fyra andelarna ((35 + 50 + 20 + 45)/4 = 37,5), som bortser från att Region C med den lägsta andelen har flest väntande. ⟦f:C⟧Ca 48 procent får man om man delar med dem som väntat högst 90 dagar (4 800/10 100), ⟦f:D⟧och ca 68 procent är andelen som väntat högst 90 dagar."
+ },
+ "ovn-dtk-110": {
+  "fp": "cynrxw",
+  "text": "⟦t⟧Den procentuella ökningen är ökningen delad med antalet år 2014: ⟦m⟧byggverksamhet 55/310 ≈ 18 procent, information och kommunikation 95/190 = 50 procent, vård och omsorg 120/600 = 20 procent och utbildning 50/380 ≈ 13 procent. ⟦s⟧Information och kommunikation ökade alltså mest i procent. ⟦f:C⟧Vård och omsorg hade den största ökningen i antal (120 000), men utgick från en mycket högre nivå. ⟦f:A,D⟧Byggverksamhet och utbildning ökade mindre än information och kommunikation både i antal och i procent."
+ },
+ "ovn-dtk-111": {
+  "fp": "1uqmtjs",
+  "text": "⟦t⟧De sju näringsgrenarna hade sammanlagt 2 755 000 sysselsatta år 2014 och 3 030 000 år 2024. ⟦t⟧Tillverkningens andel var ⟦m⟧620/2 755 ≈ 22,5 procent år 2014 och 560/3 030 ≈ 18,5 procent år 2024, ⟦s⟧en minskning med ca 4 procentenheter. ⟦f:C⟧Ca 10 procentenheter är i stället den procentuella minskningen av antalet sysselsatta i tillverkningen (60/620 ≈ 9,7 procent). ⟦f:A⟧Ca 2 procentenheter får man om man delar minskningen med 60 000 med det totala antalet år 2024 (60/3 030), ⟦f:D⟧och 18 procent är andelen år 2024, inte förändringen."
+ },
+ "ovn-dtk-112": {
+  "fp": "lerrr4",
+  "text": "⟦t⟧Det sammanlagda antalet sysselsatta ökade från 2 755 000 till 3 030 000, alltså med 275 000. ⟦t⟧Vård och omsorg ökade med 720 000 − 600 000 = 120 000, och ⟦m⟧120/275 ≈ 0,44, ⟦s⟧dvs. ca 44 procent. ⟦f:C⟧Ca 34 procent får man om man bara räknar med de näringsgrenar som ökade (55 + 30 + 95 + 120 + 50 = 350, och 120/350 ≈ 0,34) och glömmer att jord- och skogsbruk och tillverkning minskade. ⟦f:B⟧Ca 24 procent är vård och omsorgs andel av alla sysselsatta år 2024 (720/3 030), ⟦f:A⟧och ca 20 procent är hur mycket vård och omsorg själv ökade (120/600)."
+ },
+ "ovn-dtk-113": {
+  "fp": "169pdst",
+  "text": "⟦t⟧Eftersom andelarna är kumulativa är det skillnaden mellan andelen inom 5 år och andelen inom 3 år som tog examen under det fjärde eller femte året: ⟦m⟧60 − 35 = 25 procent. ⟦t⟧Av 60 nybörjare blir det ⟦s⟧0,25 · 60 = 15 personer. ⟦f:D⟧36 (0,60 · 60) är alla som tog examen inom 5 år, inklusive dem som blev klara inom 3 år. ⟦f:C⟧30 (0,50 · 60) är alla som tog examen inom 4 år, ⟦f:B⟧och 21 (0,35 · 60) är de som tog examen inom 3 år."
+ },
+ "ovn-dtk-114": {
+  "fp": "13rbli7",
+  "text": "⟦t⟧Andelen utan examen inom 6 år är 100 minus andelen inom 6 år. ⟦t⟧Det ger ⟦m⟧0,20 · 80 = 16 (fysioterapeut), 0,35 · 60 = 21 (biomedicinsk analytiker), 0,25 · 40 = 10 (tandhygienist) och 0,25 · 120 = 30 (röntgensjuksköterska), ⟦s⟧sammanlagt 77. ⟦f:D⟧223 är i stället antalet som hade tagit examen (300 − 77). ⟦f:C⟧90 är antalet utan examen inom 5 år (20 + 24 + 10 + 36). ⟦f:B⟧79 får man ungefär om man tar medelvärdet av de fyra andelarna (26,25 procent) gånger alla 300 nybörjare, vilket bortser från att programmen har olika många nybörjare."
+ },
+ "ovn-dtk-115": {
+  "fp": "1a43k7r",
+  "text": "⟦t⟧Inom 3 år hade 45 procent tagit examen, så 55 procent av nybörjarna återstod. ⟦t⟧Under det fjärde året tog ytterligare 65 − 45 = 20 procent av nybörjarna examen. ⟦t⟧Av dem som återstod är det ⟦m⟧20/55 ≈ 0,36, ⟦s⟧dvs. ca 36 procent. ⟦f:A⟧Ca 20 procent är andelen av alla nybörjare, inte av dem som återstod. ⟦f:B,D⟧Ca 31 procent får man om man delar med andelen inom 4 år (20/65), och ca 44 procent om man delar med andelen inom 3 år (20/45)."
+ },
+ "ovn-dtk-116": {
+  "fp": "10rg2qx",
+  "text": "⟦t⟧År 2024 fanns 2 300 + 2 050 = 4 350 tusen personer som var 0–19 år eller 65 år och äldre, och 5 750 tusen personer 20–64 år. ⟦s⟧Försörjningskvoten blir 4 350/5 750 ≈ 0,76. ⟦f:A⟧0,36 får man om man glömmer gruppen 0–19 år (2 050/5 750). ⟦f:B⟧0,43 får man om man delar med hela befolkningen i stället för med gruppen 20–64 år (4 350/10 100), ⟦f:C⟧och 0,57 är andelen av befolkningen som var 20–64 år (5 750/10 100)."
+ },
+ "ovn-dtk-117": {
+  "fp": "1yqc8v1",
+  "text": "⟦t⟧Enligt prognosen blir befolkningen år 2044 sammanlagt 2 200 + 5 900 + 2 700 = 10 800 tusen, varav 2 700 tusen är 65 år och äldre. ⟦t⟧Andelen blir ⟦m⟧2 700/10 800 = 0,25, ⟦s⟧dvs. ca 25 procent. ⟦f:A⟧Ca 20 procent är andelen år 2024 (2 050/10 100). ⟦f:D⟧Ca 46 procent får man om man delar med gruppen 20–64 år i stället för hela befolkningen (2 700/5 900), ⟦f:C⟧och ca 32 procent är hur mycket gruppen 65 år och äldre växer mellan 2024 och 2044 (650/2 050)."
+ },
+ "ovn-dtk-118": {
+  "fp": "1rzdvav",
+  "text": "⟦t⟧År 2044 beräknas 2 200 + 2 700 = 4 900 tusen personer vara 0–19 år eller 65 år och äldre. ⟦t⟧För att kvoten ska bli densamma som år 2024 (4 350/5 750) behövs ⟦m⟧4 900 · 5 750/4 350 ≈ 6 477 tusen personer 20–64 år. ⟦t⟧Prognosen anger 5 900 tusen, så det behövs ca ⟦m⟧6 477 000 − 5 900 000 ≈ 577 000, ⟦s⟧alltså ca 580 000 fler. ⟦t⟧Räknar man med den avrundade kvoten 0,76 blir det 4 900/0,76 − 5 900 ≈ 547 000, vilket också ligger närmast ca 580 000. ⟦f:D⟧Ca 730 000 får man om man jämför med 2024 års 5 750 tusen i stället för med prognosen. ⟦f:B⟧Ca 440 000 får man om man multiplicerar kvotens ökning (från ca 0,757 till ca 0,831) med 5 900 tusen. ⟦f:A⟧Ca 150 000 är hur mycket gruppen 20–64 år ökar enligt prognosen (5 900 − 5 750 tusen), inte hur många fler som behövs."
+ },
+ "ovn-dtk-119": {
+  "fp": "hyvzt9",
+  "text": "⟦t⟧Andelarna i diagram 2 ska vägas med gruppernas storlek i diagram 1: ⟦m⟧0,15 · 54 + 0,43 · 70 + 0,42 · 80 = 8,1 + 30,1 + 33,6 = 71,8, ⟦s⟧dvs. ca 72 procent. ⟦f:C⟧Ca 68 procent är det ovägda medelvärdet (54 + 70 + 80)/3, som ger gruppen med förgymnasial utbildning lika stor vikt som de andra trots att den bara är 15 procent av befolkningen. ⟦f:A⟧Ca 28 procent är andelen som inte bedömde sin hälsa som bra eller mycket bra. ⟦f:B⟧Ca 34 procent är bara bidraget från dem med eftergymnasial utbildning (0,42 · 80 ≈ 33,6), utan de två andra grupperna."
+ },
+ "ovn-dtk-120": {
+  "fp": "hioapx",
+  "text": "⟦t⟧Andelen av befolkningen som har en viss utbildning och inte bedömer sin hälsa som bra eller mycket bra är ⟦m⟧förgymnasial 0,15 · 46 = 6,9 procent, gymnasial 0,43 · 30 = 12,9 procent och eftergymnasial 0,42 · 20 = 8,4 procent, sammanlagt 28,2 procent. ⟦t⟧De med förgymnasial utbildning utgör alltså ⟦m⟧6,9/28,2 ≈ 0,24, ⟦s⟧dvs. ca 24 procent av gruppen. ⟦f:D⟧Ca 46 procent är andelen av dem med förgymnasial utbildning som inte bedömde sin hälsa som bra, alltså fel bas. ⟦f:B⟧Ca 15 procent är den förgymnasiala gruppens andel av hela befolkningen, ⟦f:A⟧och ca 7 procent är andelen av hela befolkningen som både har förgymnasial utbildning och inte bedömde sin hälsa som bra (6,9 procent), där man har glömt att dela med 28,2."
+ },
+ "ovn-dtk-121": {
+  "fp": "bfmvfu",
+  "text": "⟦t⟧Handelsnettot år 2024 är exporten minus importen: ⟦m⟧Land P 112 − 104 = 8, Land Q 63 − 70 = −7, Land R 72 − 40 = 32, Land S 30 − 52 = −22 och Land T 48 − 36 = 12 miljarder kronor. ⟦s⟧Överskottet var alltså störst med Land R. ⟦f:A⟧Land P var den största exportmarknaden, men importen därifrån var nästan lika stor. ⟦f:D⟧Land T hade den största procentuella exportökningen, men överskottet blev bara 12 miljarder. ⟦f:C⟧Med Land S var handelsnettot näst störst till beloppet (22 miljarder), men det var ett underskott och inte ett överskott."
+ },
+ "ovn-dtk-122": {
+  "fp": "1e8bs5a",
+  "text": "⟦t⟧Den sammanlagda exporten var ⟦m⟧84 + 56 + 40 + 35 + 25 = 240 miljarder kronor år 2014 och 112 + 63 + 72 + 30 + 48 = 325 miljarder kronor år 2024. ⟦t⟧Ökningen är 85 miljarder, och ⟦m⟧85 / 240 ≈ 0,35, ⟦s⟧alltså ca 35 procent. ⟦f:D⟧Ca 41 procent är medelvärdet av de fem ländernas procentuella förändringar (ungefär 33, 13, 80, −14 och 92 procent), men ett sådant ovägt medelvärde bortser från att exporten till länderna är olika stor. ⟦f:A⟧Ca 26 procent får man om man delar ökningen med 2024 års export (85 / 325) i stället för med 2014 års. ⟦f:B⟧Ca 31 procent är ökningen av importen (från 231 till 302 miljarder kronor), inte av exporten."
+ },
+ "ovn-dtk-123": {
+  "fp": "a86vp0",
+  "text": "⟦t⟧Importen förändrades med: Land P 14 / 90 ≈ 16 procent, Land Q 22 / 48 ≈ 46 procent, Land R 18 / 22 ≈ 82 procent, Land S 11 / 41 ≈ 27 procent och Land T 6 / 30 = 20 procent. ⟦t⟧Exporten förändrades med: Land P 28 / 84 ≈ 33 procent, Land Q 7 / 56 = 12,5 procent, Land R 32 / 40 = 80 procent, Land S −5 / 35 ≈ −14 procent och Land T 23 / 25 = 92 procent. ⟦s⟧Importens förändring var alltså större för Land Q, Land R och Land S, vilket ger 3. ⟦f:C⟧Svaret 2 får man om man jämför förändringarna i miljarder kronor: för Land R ökade exporten mer i kronor (32 mot 18), men importen ökade mer i procent eftersom den utgick från en lägre nivå. ⟦f:B⟧Svaret 1 får man om man bara räknar Land S, där exporten minskade samtidigt som importen ökade. ⟦f:A⟧Svaret 0 får man om man bara ser till handeln totalt, där exporten ökade med ca 35 procent och importen med ca 31 procent."
+ },
+ "ovn-dtk-124": {
+  "fp": "1cngqcc",
+  "text": "⟦t⟧År 2024 var det totala transportarbetet 48 + 23 + 6 = 77 miljarder tonkilometer, och vägtransporterna stod för ⟦m⟧48 / 77 ≈ 0,62, ⟦s⟧alltså ca 62 procent. ⟦f:A⟧Ca 52 procent är vägtransporternas andel år 2000 (32 / 62). ⟦f:C⟧Ca 68 procent får man om man glömmer sjöfarten och bara räknar 48 / (48 + 23). ⟦f:D⟧Ca 78 procent är vägens andel av den transporterade godsmängden (400 / 512 miljoner ton), inte av transportarbetet."
+ },
+ "ovn-dtk-125": {
+  "fp": "177je7x",
+  "text": "⟦t⟧Enligt anmärkningen är transportarbetet godsets vikt i ton gånger sträckan i kilometer, så den genomsnittliga sträckan är transportarbetet delat med godsmängden. ⟦t⟧Sammanlagt var transportarbetet 77 miljarder, alltså 77 000 miljoner, tonkilometer och godsmängden 400 + 92 + 20 = 512 miljoner ton. ⟦m⟧77 000 / 512 ≈ 150, ⟦s⟧alltså ca 150 km. ⟦f:C⟧Ca 220 km är medelvärdet av de tre trafikslagens sträckor – väg 48 000 / 400 = 120 km, järnväg 23 000 / 92 = 250 km och sjöfart 6 000 / 20 = 300 km – men det ovägda medelvärdet bortser från att det mesta godset går på väg. ⟦f:A,D⟧Ca 120 km gäller bara vägtransporterna och ca 250 km bara järnvägen."
+ },
+ "ovn-dtk-126": {
+  "fp": "1nri8uc",
+  "text": "⟦t⟧Det totala transportarbetet var 62 (2000), 67 (2004), 72 (2008), 67 (2012), 71 (2016), 75 (2020) och 77 (2024) miljarder tonkilometer. ⟦s⟧Det minskade alltså bara mellan 2008 och 2012, under 1 period. ⟦f:B,C⟧Svaret 2 är antalet perioder då järnvägens transportarbete minskade (2008–2012 och 2020–2024), och 4 antalet perioder då sjöfartens minskade. ⟦f:D⟧Svaret 5 får man om man räknar alla perioder då minst ett av trafikslagen minskade – men utom mellan 2008 och 2012 vägdes minskningarna upp av ökningar för de andra trafikslagen."
+ },
+ "ovn-dtk-127": {
+  "fp": "pg3on2",
+  "text": "⟦t⟧Elanvändningen per kvartal var ⟦m⟧2 400 + 2 200 + 1 800 = 6 400, 1 300 + 900 + 600 = 2 800, 500 + 600 + 900 = 2 000 och 1 400 + 1 900 + 2 300 = 5 600 kWh, totalt 16 800 kWh. ⟦t⟧Kostnaden blev ⟦m⟧6 400 · 2,00 + 2 800 · 1,20 + 2 000 · 1,00 + 5 600 · 1,60 = 12 800 + 3 360 + 2 000 + 8 960 = 27 120 kronor. ⟦t⟧I genomsnitt betalade hushållet alltså ⟦m⟧27 120 / 16 800 ≈ 1,61 kronor per kWh, ⟦s⟧ca 161 öre. ⟦f:B⟧Ca 145 öre är medelvärdet av de fyra kvartalspriserna, men det tar inte hänsyn till att hushållet använde mest el under de dyra vinterkvartalen. ⟦f:A,D⟧Ca 181 öre gäller bara första och fjärde kvartalet (21 760 / 12 000) och ca 112 öre bara andra och tredje kvartalet (5 360 / 4 800)."
+ },
+ "ovn-dtk-128": {
+  "fp": "c819qr",
+  "text": "⟦t⟧I januari användes 2 400 kWh och i juli 500 kWh. ⟦t⟧Skillnaden är 1 900 kWh, och ⟦m⟧1 900 / 500 = 3,8, ⟦s⟧alltså 380 procent mer. ⟦f:C⟧480 procent får man om man tar kvoten 2 400 / 500 = 4,8 för den procentuella skillnaden – januari var 4,8 gånger så stor som juli, vilket betyder 380 procent större och inte 480 procent större. ⟦f:A⟧Ca 79 procent är hur mycket mindre juli var än januari (1 900 / 2 400), alltså räknat från fel bas. ⟦f:D⟧1 900 procent får man om man tar skillnaden i kWh som om den vore en procentsats."
+ },
+ "ovn-dtk-129": {
+  "fp": "eshvdk",
+  "text": "⟦t⟧Med det rörliga priset kostade elen ⟦m⟧6 400 · 2,00 + 2 800 · 1,20 + 2 000 · 1,00 + 5 600 · 1,60 = 27 120 kronor ⟦t⟧(kvartalens elanvändning är summan av månaderna). ⟦t⟧Med det fasta priset hade den kostat ⟦m⟧16 800 · 1,50 = 25 200 kronor, ⟦s⟧alltså 1 920 kronor mindre. ⟦f:D⟧1 920 kronor mer är samma belopp med fel tecken. ⟦f:B⟧840 kronor mer får man om man jämför med medelvärdet av kvartalspriserna, 145 öre: 16 800 · (1,50 − 1,45) = 840. ⟦f:C⟧1 840 kronor mer är bara merkostnaden under andra och tredje kvartalet (2 800 · 0,30 + 2 000 · 0,50) – då glömmer man besparingen under första och fjärde kvartalet (6 400 · 0,50 + 5 600 · 0,10 = 3 760 kronor)."
+ },
+ "ovn-dtk-130": {
+  "fp": "10dhjct",
+  "text": "⟦t⟧Det minsta möjliga antalet bostäder med fjärrvärme får man med klassernas nedre gränser: ⟦m⟧Kommun A 0,60 · 52 000 = 31 200, Kommun B 0, Kommun C 0,40 · 21 000 = 8 400, Kommun D 0,80 · 14 000 = 11 200, Kommun E 0,20 · 30 000 = 6 000 och Kommun F 0,60 · 11 000 = 6 600, sammanlagt 63 400. ⟦t⟧Kommunerna har 136 500 bostäder, och ⟦m⟧63 400 / 136 500 ≈ 0,46, ⟦s⟧alltså minst ca 46 procent. ⟦f:A⟧Ca 43 procent är medelvärdet av de sex nedre gränserna (60, 0, 40, 80, 20 och 60 procent), men det tar inte hänsyn till att kommunerna har olika många bostäder. ⟦f:C,D⟧Ca 56 procent får man om man räknar med klassernas mittvärden (77 050 / 136 500), och ca 53 procent om man tar ett ovägt medelvärde av mittvärdena – men mittvärdena ger bara en uppskattning och inte den minsta möjliga andelen."
+ },
+ "ovn-dtk-131": {
+  "fp": "tp2mqp",
+  "text": "⟦t⟧Kommun C ligger i klass 3 och hade minst 0,40 · 21 000 = 8 400 och färre än 0,60 · 21 000 = 12 600 bostäder med fjärrvärme. ⟦t⟧En annan kommun kan ha haft fler om dess största möjliga antal är större än 8 400. ⟦t⟧Kommun A har minst 31 200, Kommun D upp till 14 000, Kommun E nästan 0,40 · 30 000 = 12 000 och Kommun F nästan 0,80 · 11 000 = 8 800 – alla fyra kan alltså ha haft fler. ⟦t⟧Bara Kommun B, med färre än 0,20 · 8 500 = 1 700, kan inte det. ⟦f:C⟧Svaret 3 får man om man bara jämför klasserna (A, D och F ligger i högre klass än C), men Kommun E kan ha fler trots lägre klass. ⟦f:B⟧Svaret 2 får man om man räknar med klassernas mittvärden (C 10 500, men E 9 000 och F 7 700). ⟦f:A⟧Svaret 1 får man om man bara räknar den kommun som med säkerhet hade fler, Kommun A."
+ },
+ "ovn-dtk-132": {
+  "fp": "e94ktv",
+  "text": "⟦t⟧Kommun E ligger i klass 2 och har alltså minst 0,20 · 30 000 = 6 000 och färre än 0,40 · 30 000 = 12 000 bostäder med fjärrvärme. ⟦t⟧Klass 3 kräver minst 12 000. Om kommunen bara har 6 000 behövs 6 000 nya anslutningar, och har den fler räcker 6 000 med marginal. ⟦t⟧Antalet blir samtidigt lägre än 12 000 + 6 000 = 18 000, alltså under 60 procent, så kommunen hamnar inte i klass 4. ⟦s⟧Därför krävs minst 6 000. ⟦f:A⟧3 000 får man om man utgår från klassens mittvärde, 30 procent eller 9 000 bostäder, men det är inte säkert att kommunen har så många. ⟦f:C⟧12 000 är det antal som krävs totalt för klass 3 – då glömmer man de bostäder som redan har fjärrvärme. ⟦f:D⟧18 000 motsvarar 60 procent, som är gränsen till klass 4."
+ },
+ "ovn-dtk-133": {
+  "fp": "1u36tas",
+  "text": "⟦t⟧Minskningarna var: ⟦m⟧Flygplats Norr 500 / 2 400 ≈ 21 procent, Flygplats Syd 200 / 4 200 ≈ 5 procent, Flygplats Öst 300 / 1 500 = 20 procent och Flygplats Mitt 300 / 900 ≈ 33 procent. ⟦s⟧Flygplats Mitt minskade alltså mest i procent. ⟦f:A⟧Flygplats Norr hade den största minskningen i antal passagerare (500 000), men utgick från en högre nivå. ⟦f:C⟧Flygplats Öst tappade lika många passagerare som Mitt, men från en större nivå, ⟦f:B⟧och Flygplats Syd minskade bara lite."
+ },
+ "ovn-dtk-134": {
+  "fp": "u6ft7y",
+  "text": "⟦t⟧Inrikesandelen är 100 procent minus utrikesandelen. ⟦t⟧Inrikespassagerarna var ⟦m⟧Flygplats Norr 0,80 · 1 900 = 1 520, Väst 0,25 · 8 600 = 2 150, Syd 0,40 · 4 000 = 1 600, Öst 0,75 · 1 200 = 900 och Mitt 0,90 · 600 = 540 tusen, ⟦s⟧sammanlagt 6 710 tusen, alltså 6 710 000. ⟦f:C⟧9 590 000 är antalet utrikespassagerare (16 300 000 − 6 710 000). ⟦f:D⟧10 106 000 får man om man tar medelvärdet av de fem inrikesandelarna, 62 procent, gånger alla 16 300 000 passagerare – det ovägda medelvärdet bortser från att den största flygplatsen har den lägsta inrikesandelen. ⟦f:B⟧7 485 000 får man om man använder 2019 års passagerarantal i stället för 2024 års."
+ },
+ "ovn-dtk-135": {
+  "fp": "h9cn3u",
+  "text": "⟦t⟧Utrikespassagerarna var ⟦m⟧Flygplats Norr 0,20 · 1 900 = 380, Väst 0,75 · 8 600 = 6 450, Syd 0,60 · 4 000 = 2 400, Öst 0,25 · 1 200 = 300 och Mitt 0,10 · 600 = 60 tusen, sammanlagt 9 590 tusen. ⟦t⟧Flygplats Väst stod för ⟦m⟧6 450 / 9 590 ≈ 0,67, ⟦s⟧alltså ca 67 procent. ⟦f:D⟧Ca 75 procent är andelen utrikespassagerare bland Västs egna passagerare, vilket är något annat. ⟦f:B⟧Ca 53 procent är Västs andel av alla passagerare (8 600 / 16 300), ⟦f:A⟧och ca 40 procent får man om man delar Västs utrikespassagerare med alla passagerare (6 450 / 16 300) i stället för med alla utrikespassagerare."
+ },
+ "ovn-dtk-136": {
+  "fp": "mwsg8x",
+  "text": "⟦t⟧E-handelns försäljning år 2024 är branschens försäljning gånger e-handelns andel: ⟦m⟧kläder och skor 0,35 · 90 = 31,5, bygg och trädgård 0,20 · 70 = 14, hemelektronik 0,45 · 60 = 27 och övrigt 0,25 · 110 = 27,5 miljarder kronor (för dagligvaror 16 och för möbler och inredning 10). ⟦s⟧Kläder och skor hade alltså störst e-handel i kronor. ⟦f:C⟧Hemelektronik hade den högsta e-handelsandelen, men branschen är mindre. ⟦f:D⟧Övrigt har större försäljning totalt men en lägre andel, ⟦f:B⟧och bygg och trädgård ökade sin andel mest men har en liten e-handel i kronor."
+ },
+ "ovn-dtk-137": {
+  "fp": "magd2a",
+  "text": "⟦t⟧E-handeln år 2024 var ⟦m⟧0,05 · 320 + 0,35 · 90 + 0,20 · 70 + 0,45 · 60 + 0,20 · 50 + 0,25 · 110 = 16 + 31,5 + 14 + 27 + 10 + 27,5 = 126 miljarder kronor, ⟦t⟧och den sammanlagda försäljningen var ⟦m⟧320 + 90 + 70 + 60 + 50 + 110 = 700 miljarder kronor. ⟦t⟧Andelen är ⟦m⟧126 / 700 = 0,18, ⟦s⟧alltså ca 18 procent. ⟦f:D⟧Ca 25 procent är medelvärdet av de sex branschernas andelar, men det tar inte hänsyn till att dagligvaruhandeln, som har den lägsta andelen, är störst. ⟦f:B⟧Ca 15 procent får man om man tror att e-handeln kommer utöver försäljningen i diagrammet och delar med 700 + 126 = 826. ⟦f:A⟧Ca 11 procent är e-handelns andel år 2019 (69,75 / 635)."
+ },
+ "ovn-dtk-138": {
+  "fp": "g0yp2l",
+  "text": "⟦t⟧Försäljningen i butik är den del av försäljningen som inte sker via e-handel. ⟦m⟧Kläder och skor: 0,78 · 95 = 74,1 år 2019 och 0,65 · 90 = 58,5 år 2024. ⟦m⟧Bygg och trädgård: 0,94 · 60 = 56,4 och 0,80 · 70 = 56,0. ⟦m⟧Hemelektronik: 0,65 · 55 = 35,75 och 0,55 · 60 = 33,0. ⟦m⟧Möbler och inredning: 0,88 · 45 = 39,6 och 0,80 · 50 = 40,0 miljarder kronor. ⟦s⟧Bara möbler och inredning ökade alltså sin butiksförsäljning. ⟦f:B⟧Bygg och trädgård ökade sin totala försäljning mest av de fyra, men hela ökningen och lite till gick till e-handeln. ⟦f:C⟧Hemelektronik ökade också totalt men inte i butik, ⟦f:A⟧och för kläder och skor minskade både den totala försäljningen och butiksandelen."
+ },
+ "ovn-dtk-139": {
+  "fp": "10r0vq2",
+  "text": "⟦t⟧Kostnaden per resa är kostnaderna delat med antalet resor: ⟦m⟧Region A 6 000 / 150 = 40, Region B 2 160 / 36 = 60, Region C 1 200 / 15 = 80 och Region D 3 600 / 72 = 50 kronor. ⟦s⟧Region A hade alltså lägst kostnad per resa, trots att den hade de högsta kostnaderna totalt. ⟦f:D⟧Region D hade den högsta kostnadstäckningsgraden (50 procent), men den beror också på biljettintäkterna och inte bara på kostnaden per resa. ⟦f:C⟧Region C hade de lägsta kostnaderna totalt men också minst antal resor, ⟦f:B⟧och Region B hade 60 kronor per resa."
+ },
+ "ovn-dtk-140": {
+  "fp": "1cu22kl",
+  "text": "⟦t⟧Skattemedlen är kostnaderna minus biljettintäkterna: Region A 3 300, Region B 1 404, Region C 840 och Region D 1 800 miljoner kronor. ⟦t⟧Per invånare blir det ⟦m⟧Region A 3 300 miljoner / 1 200 000 = 2 750, Region B 1 404 miljoner / 450 000 = 3 120, Region C 840 miljoner / 300 000 = 2 800 och Region D 1 800 miljoner / 800 000 = 2 250 kronor. ⟦s⟧Region B hade alltså störst skattemedel per invånare. ⟦f:A⟧Region A betalade mest skattemedel totalt men har också flest invånare. ⟦f:C⟧Region C hade den lägsta kostnadstäckningsgraden och den högsta kostnaden per resa, men invånarna reser så lite att skattemedlen per invånare blir lägre än i Region B. ⟦f:D⟧Region D hade lägst skattemedel per invånare."
+ },
+ "ovn-dtk-141": {
+  "fp": "ucbztg",
+  "text": "⟦t⟧Region A har kostnadstäckningsgraden 2 700 / 6 000 = 45 procent och Region C 360 / 1 200 = 30 procent. ⟦t⟧För 45 procent behöver Region C biljettintäkter på 0,45 · 1 200 = 540 miljoner kronor, alltså en ökning med 180 miljoner. ⟦m⟧180 / 360 = 0,5, ⟦s⟧alltså 50 procent. ⟦f:A⟧15 är skillnaden mellan kostnadstäckningsgraderna, men den är 15 procentenheter och inte en procentuell ökning av intäkterna. ⟦f:B⟧Ca 33 procent får man om man delar ökningen med det nya beloppet (180 / 540). ⟦f:D⟧150 procent får man från kvoten 540 / 360 = 1,5 – de nya intäkterna blir 150 procent av de gamla, vilket är en ökning med 50 procent."
+ },
+ "ovn-dtk-142": {
+  "fp": "1ilhd74",
+  "text": "⟦t⟧Bolåneräntan steg 2017 (från 1,75 till 1,90), 2018 (till 2,10), 2019 (till 2,20), 2022 (från 1,80 till 4,10) och 2023 (till 5,40), ⟦s⟧alltså under 5 år. ⟦t⟧Den sjönk 2020, 2021 och 2024. ⟦f:C⟧Svaret 4 får man om man räknar åren då styrräntan steg (2017, 2018, 2022 och 2023) – styrräntan var oförändrad 2019, men bolåneräntan steg ändå. ⟦f:A,B⟧Svaret 3 är antalet år då bolåneräntan sjönk, och 2 antalet år då styrräntan sjönk (2020 och 2024)."
+ },
+ "ovn-dtk-143": {
+  "fp": "ggklm8",
+  "text": "⟦t⟧År 2020 var räntekostnaden ⟦m⟧1 900 000 · 0,019 = 36 100 kronor och år 2024 2 200 000 · 0,046 = 101 200 kronor. ⟦s⟧Skillnaden är 101 200 − 36 100 = 65 100 kronor. ⟦f:B⟧59 400 kronor får man om man räknar med 2024 års lånebelopp båda åren (2 200 000 · 0,027) och alltså glömmer att lånet också växte. ⟦f:A⟧56 500 kronor får man om man använder styrräntan i stället för bolåneräntan (2 200 000 · 0,030 − 1 900 000 · 0,005 = 66 000 − 9 500). ⟦f:D⟧101 200 kronor är hela räntekostnaden år 2024, inte ökningen."
+ },
+ "ovn-dtk-144": {
+  "fp": "vuzi83",
+  "text": "⟦t⟧Bolåneräntan steg från 1,80 till 5,40 procent, alltså med 3,60 procentenheter. ⟦t⟧Ökningen i procent är ⟦m⟧3,60 / 1,80 = 2, ⟦s⟧alltså 200 procent. ⟦f:A⟧3,6 procent förväxlar procentenheter med procent. ⟦f:D⟧300 procent får man från kvoten 5,40 / 1,80 = 3 – räntan blev tre gånger så hög, vilket är en ökning med 200 procent. ⟦f:B⟧Ca 67 procent får man om man delar ökningen med slutvärdet (3,60 / 5,40) i stället för med utgångsvärdet."
+ },
+ "ovn-dtk-145": {
+  "fp": "149k8nv",
+  "text": "⟦t⟧År 2020 fick man 1 / 8,00 = 0,125 enheter av Valuta B för en krona och år 2024 1 / 7,20 ≈ 0,139 enheter. ⟦t⟧Kvoten är ⟦m⟧8,00 / 7,20 ≈ 1,11, ⟦s⟧alltså en ökning med ca 11 procent – när Valuta B blir billigare i kronor får man mer av den för varje krona. ⟦f:B⟧Att Valuta B:s kurs sjönk med 10 procent (från 8,00 till 7,20) betyder inte att antalet enheter per krona ökade med 10 procent, eftersom den omvända förändringen räknas från en annan bas. ⟦f:C,D⟧De båda minskningarna läser förändringen åt fel håll: det är Valuta B som blev billigare, så kronan räcker till fler enheter."
+ },
+ "ovn-dtk-146": {
+  "fp": "1mt9i9o",
+  "text": "⟦t⟧Priset i kronor år 2024 var: ⟦m⟧A-området 2 200 · 11,50 = 25 300, B-området 3 000 · 7,20 = 21 600, C-området 16 000 · 1,50 = 24 000 och D-området 56 000 · 0,38 = 21 280 kronor. ⟦s⟧Maskinen från D-området var alltså billigast, trots att den har det högsta priset i egen valuta. ⟦f:B⟧Valuta B blev billigare, men tillverkaren i B-området höjde samtidigt sitt pris med drygt 15 procent. ⟦f:C⟧Tillverkaren i C-området höll priset oförändrat, men Valuta C blev 20 procent dyrare. ⟦f:A⟧Maskinen från A-området var dyrast."
+ },
+ "ovn-dtk-147": {
+  "fp": "4tkbz3",
+  "text": "⟦t⟧I kronor kostade maskinen ⟦m⟧2 600 · 8,00 = 20 800 kronor år 2020 och 3 000 · 7,20 = 21 600 kronor år 2024. ⟦t⟧Ökningen är ⟦m⟧800 / 20 800 ≈ 0,038, ⟦s⟧alltså ca 3,8 procent. ⟦f:C⟧Ca 15,4 procent är prisökningen i Valuta B (400 / 2 600) – den bortser från att Valuta B blev 10 procent billigare. ⟦f:B⟧Ca 5,4 procent får man om man drar av valutans minskning från prisökningen (15,4 − 10), men förändringarna ska multipliceras: 1,154 · 0,90 ≈ 1,038. ⟦f:D⟧Ca 25,4 procent får man om man lägger ihop förändringarna och behandlar valutans nedgång som en uppgång (15,4 + 10)."
+ },
+ "ovn-dtk-148": {
+  "fp": "15x40bv",
+  "text": "⟦t⟧Hamnarnas sammanlagda godsmängd var ⟦m⟧Hamn W 2,0 + 0,5 + 3,0 + 0,5 = 6,0, Hamn X 6,0 + 2,5 + 9,5 + 2,0 = 20,0, Hamn Y 1,5 + 4,0 + 0,5 + 1,0 = 7,0 och Hamn Z 3,0 + 1,0 + 4,5 + 1,5 = 10,0 miljoner ton. ⟦t⟧Per anlöp blir det ⟦m⟧W 6 000 000 / 1 600 = 3 750, X 20 000 000 / 5 000 = 4 000, Y 7 000 000 / 2 000 = 3 500 och Z 10 000 000 / 2 000 = 5 000 ton. ⟦s⟧Hamn Z hanterade alltså mest gods per anlöp. ⟦f:B⟧Hamn X hanterade mest gods totalt men hade också flest anlöp. ⟦f:C⟧Hamn Y hade lika många anlöp som Hamn Z men mindre gods, ⟦f:A⟧och Hamn W hade minst gods men också få anlöp."
+ },
+ "ovn-dtk-149": {
+  "fp": "t38zel",
+  "text": "⟦t⟧Den flytande bulken var sammanlagt 3,0 + 9,5 + 0,5 + 4,5 = 17,5 miljoner ton, varav 9,5 i Hamn X. ⟦t⟧Andelen är ⟦m⟧9,5 / 17,5 ≈ 0,54, ⟦s⟧alltså ca 54 procent. ⟦f:B⟧Ca 48 procent är den flytande bulkens andel av Hamn X:s eget gods (9,5 / 20). ⟦f:A⟧Ca 22 procent får man om man delar med allt gods i de fyra hamnarna (9,5 / 43). ⟦f:D⟧Ca 66 procent får man om man glömmer Hamn W och delar med 14,5."
+ },
+ "ovn-dtk-150": {
+  "fp": "1869bv2",
+  "text": "⟦t⟧Hus 1 använde ⟦m⟧0,55 · 20 000 = 11 000 kWh och Hus 2 0,30 · 10 000 = 3 000 kWh till uppvärmning. ⟦s⟧Skillnaden är 8 000 kWh. ⟦f:A,B⟧5 000 kWh får man om man räknar skillnaden i procentenheter (55 − 30 = 25) på Hus 1:s elanvändning, och 2 500 kWh om man räknar den på Hus 2:s – men andelarna gäller olika stora totaler och måste räknas om till kWh var för sig. ⟦f:D⟧10 000 kWh är skillnaden i total elanvändning mellan husen."
+ },
+ "ovn-dtk-151": {
+  "fp": "1ygq8ls",
+  "text": "⟦t⟧Hus 1 använde 11 000 kWh till uppvärmning, 3 000 till varmvatten, 5 000 till hushållsel och 1 000 till övrigt. ⟦t⟧Hus 2 använde 3 000, 1 500, 4 300 respektive 1 200 kWh. ⟦s⟧Bara för övrigt använde Hus 2 mer el (1 200 mot 1 000 kWh). ⟦f:C⟧Hushållselen är en mycket större andel i Hus 2 (43 mot 25 procent), men Hus 2 använde bara hälften så mycket el totalt, så det blir ändå färre kWh. ⟦f:B⟧För varmvatten är andelen densamma, 15 procent, vilket ger hälften så många kWh i Hus 2, ⟦f:A⟧och uppvärmningen är både en mindre andel och färre kWh."
+ },
+ "ovn-dtk-152": {
+  "fp": "udvd1",
+  "text": "⟦t⟧Hus 1 använde ⟦m⟧(0,55 + 0,15) · 20 000 = 14 000 kWh till uppvärmning och varmvatten, och Hus 2 (0,30 + 0,15) · 10 000 = 4 500 kWh. ⟦t⟧Andelen är ⟦m⟧4 500 / 14 000 ≈ 0,32, ⟦s⟧alltså ca 32 procent. ⟦f:D⟧Ca 64 procent får man om man jämför andelarna direkt (45 / 70) och glömmer att husen använde olika mycket el. ⟦f:C⟧Ca 45 procent är uppvärmningens och varmvattnets andel av Hus 2:s egen elanvändning. ⟦f:A⟧Ca 23 procent får man om man delar med hela Hus 1:s elanvändning (4 500 / 20 000 = 0,225) i stället för med den el som gick till uppvärmning och varmvatten."
+ },
+ "ovn-dtk-153": {
+  "fp": "v72f60",
+  "text": "⟦t⟧BNP per invånare är BNP delat med befolkningen: ⟦m⟧Land A 1 800 miljarder / 4,5 miljoner = 400 000, Land B 600 miljarder / 2,0 miljoner = 300 000, Land C 2 400 miljarder / 10,0 miljoner = 240 000 och Land D 450 miljarder / 0,9 miljoner = 500 000 kronor. ⟦s⟧Land D hade alltså högst BNP per invånare, trots att landet hade lägst BNP. ⟦f:C⟧Land C hade högst BNP men också klart flest invånare och därför lägst BNP per invånare av de fyra. ⟦f:A,B⟧Land A hade den näst högsta och Land B den näst lägsta."
+ },
+ "ovn-dtk-154": {
+  "fp": "1vabs9y",
+  "text": "⟦t⟧Den sammanlagda BNP:n var 1 800 + 600 + 2 400 + 450 + 900 = 6 150 miljarder kronor, och ⟦m⟧2 400 / 6 150 ≈ 0,39, ⟦s⟧alltså ca 39 procent. ⟦f:C⟧Ca 48 procent är Land C:s andel av de fem ländernas befolkning (10,0 / 21,0). ⟦f:D⟧64 procent får man om man jämför Land C med de fyra andra länderna sammanlagt (2 400 / 3 750) i stället för med alla fem. ⟦f:A⟧20 procent är vad varje land skulle ha haft om alla fem hade lika stor BNP."
+ },
+ "ovn-dtk-155": {
+  "fp": "5l848p",
+  "text": "⟦t⟧BNP år 2023 är BNP år 2024 delat med 1 plus tillväxten, och ökningen är skillnaden: ⟦m⟧Land A 1 800 − 1 800 / 1,015 ≈ 26,6, Land B 600 − 600 / 1,03 ≈ 17,5, Land C 2 400 − 2 400 / 1,005 ≈ 11,9 och Land E 900 − 900 / 1,025 ≈ 22,0 miljarder kronor. ⟦s⟧Land A ökade alltså mest i kronor. ⟦f:B⟧Land B hade den högsta tillväxten i procent men en liten BNP, ⟦f:C⟧och Land C har störst BNP men växte bara med 0,5 procent. ⟦f:D⟧Land E växte snabbare än Land A i procent, men har bara halva Land A:s BNP."
+ },
+ "ovn-dtk-156": {
+  "fp": "1q41slf",
+  "text": "⟦t⟧Antalet försenade avgångar är antalet avgångar gånger andelen som inte var i tid. ⟦m⟧Kvartal 1: 0,06 · 4 000 + 0,20 · 1 500 = 240 + 300 = 540. ⟦m⟧Kvartal 2: 0,10 · 4 000 + 0,12 · 2 000 = 400 + 240 = 640. ⟦m⟧Kvartal 3: 0,15 · 5 000 + 0,08 · 2 000 = 750 + 160 = 910. ⟦m⟧Kvartal 4: 0,28 · 3 000 + 0,05 · 1 000 = 840 + 50 = 890. ⟦s⟧Flest förseningar var det alltså under kvartal 3. ⟦f:D⟧Kvartal 4 hade den lägsta andelen i tid för Linje 1, men färre avgångar än kvartal 3. ⟦f:A⟧Kvartal 1 hade den lägsta andelen i tid för Linje 2, men Linje 2 har få avgångar, ⟦f:B⟧och kvartal 2 hade jämnt hög punktlighet på båda linjerna."
+ },
+ "ovn-dtk-157": {
+  "fp": "ssw3x1",
+  "text": "⟦t⟧Linje 1 hade 6, 10, 15 och 28 procent försenade avgångar av 4 000, 4 000, 5 000 respektive 3 000 avgångar, ⟦s⟧alltså 240 + 400 + 750 + 840 = 2 230 försenade avgångar. ⟦f:B⟧2 360 får man om man räknar med medelvärdet av kvartalens andelar i tid, 85,25 procent, på alla 16 000 avgångar – men kvartalen har olika många avgångar. ⟦f:C⟧2 980 är de försenade avgångarna för båda linjerna (2 230 + 750). ⟦f:D⟧4 480 får man om man räknar med fjärde kvartalets andel försenade, 28 procent, för hela året."
+ },
+ "ovn-dtk-158": {
+  "fp": "1tco9w3",
+  "text": "⟦t⟧För båda linjerna sammanlagt var andelen i tid: ⟦m⟧kvartal 1 (3 760 + 1 200) / 5 500 ≈ 90 procent, kvartal 2 (3 600 + 1 760) / 6 000 ≈ 89 procent, kvartal 3 (4 250 + 1 840) / 7 000 = 87 procent och kvartal 4 (2 160 + 950) / 4 000 ≈ 78 procent. ⟦s⟧Andelen var alltså lägst under kvartal 4, trots att Linje 2 då hade sin högsta andel – Linje 1 hade tre gånger så många avgångar och väger tyngst. ⟦f:C⟧Kvartal 3 hade flest försenade avgångar i antal, men också flest avgångar. ⟦f:A⟧Kvartal 1 hade Linje 2:s lägsta andel, ⟦f:B⟧och under kvartal 2 låg båda linjerna nära 90 procent."
+ },
+ "ovn-dtk-159": {
+  "fp": "1tm9el9",
+  "text": "⟦t⟧Ökningarna var: ⟦m⟧Alfa 60 / 120 = 50 procent, Beta 32 / 60 ≈ 53 procent, Gamma 50 / 200 = 25 procent och Delta 18 / 40 = 45 procent. ⟦s⟧Beta ökade alltså mest i procent. ⟦f:A⟧Alfa ökade mest i kronor (60 kronor), men från en dubbelt så hög kurs som Beta. ⟦f:C⟧Gamma hade den högsta kursen under hela perioden men den lägsta procentuella ökningen, ⟦f:D⟧och Delta ökade kraftigt det sista året men inte lika mycket som Beta över hela perioden."
+ },
+ "ovn-dtk-160": {
+  "fp": "wg4die",
+  "text": "⟦t⟧Betas kurs steg mellan 2018 och 2019 med 15 / 60 = 25 procent, mellan 2019 och 2020 med 13 / 75 ≈ 17 procent, mellan 2022 och 2023 med 12 / 64 ≈ 19 procent och mellan 2023 och 2024 med 16 / 76 ≈ 21 procent (mellan 2020 och 2022 sjönk kursen). ⟦s⟧Den största procentuella ökningen var alltså mellan 2018 och 2019. ⟦f:D⟧Mellan 2023 och 2024 steg kursen mest i kronor, men från en högre nivå. ⟦f:C⟧Ökningen mellan 2022 och 2023 räknas från en låg kurs, 64 kronor, men var bara 12 kronor, ⟦f:B⟧och ökningen mellan 2019 och 2020 räknas från en högre kurs än den mellan 2018 och 2019."
+ },
+ "ovn-dtk-161": {
+  "fp": "znj3lq",
+  "text": "⟦t⟧De totala utsläppen var 20 + 18 + 8 + 12 + 6 = 64 miljoner ton år 2005 och 14 + 15 + 7 + 4 + 4 = 44 miljoner ton år 2024. ⟦t⟧Industrins andel ökade från 18 / 64 ≈ 28,1 procent till 15 / 44 ≈ 34,1 procent, alltså med ca 6,0 procentenheter. ⟦f:B⟧Jordbrukets andel ökade från 8 / 64 = 12,5 procent till 7 / 44 ≈ 15,9 procent, alltså med ca 3,4 procentenheter. Jordbruket minskade visserligen minst i procent (med 12,5 procent mot industrins ca 17 procent), men eftersom industrin står för en mycket större del av utsläppen blir ökningen i procentenheter större där. ⟦f:A⟧Transporterna var den största sektorn år 2005, men deras andel ökade bara från 31,25 till ca 31,8 procent. ⟦f:C⟧Andelen för Övrigt minskade från ca 9,4 till ca 9,1 procent."
+ },
+ "ovn-dtk-162": {
+  "fp": "1ntsyf1",
+  "text": "⟦t⟧De totala utsläppen var 64 miljoner ton år 2005, så målet för 2030 är 0,5 · 64 = 32 miljoner ton. ⟦t⟧År 2024 var utsläppen 44 miljoner ton. Minskningen som återstår är 44 − 32 = 12 miljoner ton, och ⟦m⟧12 / 44 ≈ 0,27, ⟦s⟧alltså ca 27 procent. ⟦f:A⟧Ca 19 procent får man om man delar de 12 miljoner tonen med 2005 års utsläpp (12 / 64) i stället för med 2024 års. ⟦f:C⟧Ca 31 procent är hur mycket utsläppen redan har minskat mellan 2005 och 2024 (20 / 64 ≈ 0,31). ⟦f:D⟧Ca 38 procent får man om man delar med målnivån (12 / 32 = 0,375) i stället för med utgångsläget år 2024."
+ },
+ "ovn-dtk-163": {
+  "fp": "1bjl2xy",
+  "text": "⟦t⟧År 2015 var de totala utsläppen 18 + 16 + 8 + 8 + 5 = 55 miljoner ton, varav transporterna stod för 18 miljoner ton. ⟦t⟧Andelen är ⟦m⟧18 / 55 ≈ 0,33, ⟦s⟧alltså ca 33 procent. ⟦f:A⟧Ca 28 procent får man om man delar 2015 års transportutsläpp med 2005 års totala utsläpp (18 / 64). ⟦f:B⟧Ca 31 procent är transporternas andel år 2005 (20 / 64 ≈ 0,31). ⟦f:D⟧Ca 36 procent får man om man tar transporternas utsläpp år 2005 i stället för år 2015 (20 / 55 ≈ 0,36)."
+ },
+ "ovn-dtk-164": {
+  "fp": "1yvfaer",
+  "text": "⟦t⟧Totalskörden är arealen gånger hektarskörden. ⟦m⟧Vete: 480 · 6,5 = 3 120 tusen ton år 2014 och 450 · 8,0 = 3 600 tusen ton år 2024, ⟦s⟧alltså en ökning trots att arealen minskade. ⟦f:B⟧Korn: 350 · 4,8 = 1 680 och 280 · 5,0 = 1 400 tusen ton – hektarskörden ökade något, men arealen minskade med 20 procent. ⟦f:C⟧Havre: 200 · 4,5 = 900 och 210 · 4,0 = 840 tusen ton – arealen ökade, men hektarskörden minskade mer. ⟦f:D⟧Råg: 30 · 6,0 = 180 och 45 · 4,0 = 180 tusen ton – arealen ökade med hälften men hektarskörden minskade med en tredjedel, så totalskörden blev exakt lika stor och alltså inte större."
+ },
+ "ovn-dtk-165": {
+  "fp": "d42yay",
+  "text": "⟦t⟧Den genomsnittliga hektarskörden är den sammanlagda totalskörden delad med den sammanlagda arealen. ⟦t⟧År 2024 var totalskörden ⟦m⟧3 600 + 1 400 + 840 + 180 = 6 020 tusen ton och arealen 450 + 280 + 210 + 45 = 985 tusen hektar, ⟦s⟧vilket ger 6 020 / 985 ≈ 6,1 ton per hektar. ⟦f:A⟧Ca 5,3 ton per hektar är det ovägda medelvärdet av de fyra hektarskördarna, (8,0 + 5,0 + 4,0 + 4,0) / 4 = 5,25, som inte tar hänsyn till att vete odlades på mycket större areal än råg. ⟦f:B⟧Ca 5,5 ton per hektar är genomsnittet för år 2014 (5 880 / 1 060). ⟦f:C⟧Ca 5,7 ton per hektar får man om man delar 2024 års totalskörd med 2014 års areal (6 020 / 1 060)."
+ },
+ "ovn-dtk-166": {
+  "fp": "9u3jvq",
+  "text": "⟦t⟧Totalskörden av råg var ⟦m⟧30 · 6,0 = 180 tusen ton år 2014 och 45 · 4,0 = 180 tusen ton år 2024, ⟦s⟧alltså oförändrad. ⟦t⟧Arealen ökade med 50 procent (faktorn 1,5) och hektarskörden minskade med en tredjedel (faktorn 2/3), och 1,5 · 2/3 = 1. ⟦f:B⟧En ökning med ca 17 procent får man om man felaktigt adderar förändringarna i procent (50 − 33). ⟦f:C⟧En ökning med 50 procent gäller bara arealen, ⟦f:D⟧och en minskning med ca 33 procent gäller bara hektarskörden."
+ },
+ "ovn-dtk-167": {
+  "fp": "im7k96",
+  "text": "⟦t⟧Villkoret är uppfyllt när de utländska gästnätterna är minst hälften så många som de inhemska. ⟦t⟧Februari: 35 mot 70, exakt hälften. Juni: 70 mot 140, exakt hälften. Juli: 110 mot 190 (hälften är 95). Augusti: 80 mot 150 (hälften är 75). ⟦t⟧Alla andra månader ligger under hälften, till exempel december med 30 mot 65 (hälften är 32,5) och september med 35 mot 90. ⟦s⟧Det blir alltså 4 månader. ⟦f:A⟧Svaret 2 får man om man kräver mer än hälften och därmed utesluter februari och juni, där de utländska gästnätterna är exakt hälften så många som de inhemska. ⟦f:B⟧Svaret 3 får man om man bara ser till sommarmånaderna juni–augusti och missar februari. ⟦f:D⟧Svaret 5 får man om man också räknar med december, där de utländska gästnätterna ligger nära men under hälften."
+ },
+ "ovn-dtk-168": {
+  "fp": "1347xx0",
+  "text": "⟦t⟧Under juni–augusti var gästnätterna ⟦m⟧140 + 190 + 150 = 480 tusen för gäster bosatta i landet och 70 + 110 + 80 = 260 tusen för utländska gäster, totalt 740 tusen. ⟦t⟧Hela året var det 1 175 tusen inhemska och 490 tusen utländska gästnätter, totalt 1 665 tusen. Andelen är ⟦m⟧740 / 1 665 ≈ 0,44, ⟦s⟧alltså ca 44 procent. ⟦f:A,D⟧Ca 41 procent gäller bara gäster bosatta i landet (480 / 1 175) och ca 53 procent bara utländska gäster (260 / 490). ⟦f:C⟧Ca 47 procent är medelvärdet av de två andelarna, men ett sådant ovägt medelvärde ger de utländska gästerna för stor vikt eftersom de har betydligt färre gästnätter."
+ },
+ "ovn-dtk-169": {
+  "fp": "3h4cym",
+  "text": "⟦t⟧Det totala antalet gästnätter (tusental) var 80 i januari, 105 i februari, 100 i april, 125 i maj, 210 i juni och 300 i juli. ⟦t⟧Ökningarna jämfört med månaden före blir: ⟦m⟧februari 25 / 80 ≈ 31 procent, maj 25 / 100 = 25 procent, juni 85 / 125 = 68 procent och juli 90 / 210 ≈ 43 procent. ⟦s⟧Juni hade alltså störst procentuell ökning. ⟦f:D⟧Juli hade den största ökningen i antal (90 tusen mot 85 tusen i juni), men utgick från en högre nivå. ⟦f:A,B⟧Februari och maj hade lika stora ökningar i antal, men båda var betydligt mindre i procent än juni."
+ },
+ "ovn-dtk-170": {
+  "fp": "t8x9ub",
+  "text": "⟦t⟧År 2014 var antalet utlån av barn- och ungdomsböcker ⟦m⟧0,30 · 500 000 = 150 000 och år 2024 0,36 · 400 000 = 144 000. ⟦t⟧Antalet minskade alltså med 6 000, och ⟦m⟧6 000 / 150 000 = 0,04, ⟦s⟧det vill säga 4 procent. ⟦t⟧Att andelen ökade beror på att de totala utlånen minskade mer. ⟦f:B⟧En minskning med 20 procent gäller det totala antalet utlån (från 500 000 till 400 000). ⟦f:C⟧En ökning med 6 procent förväxlar procent med procentenheter: andelen ökade från 30 till 36 procent. ⟦f:D⟧En ökning med 20 procent är hur mycket andelen ökade relativt sett (36 / 30 = 1,2), men den säger inget om antalet när totalen har minskat."
+ },
+ "ovn-dtk-171": {
+  "fp": "14cx9wz",
+  "text": "⟦t⟧År 2014 var antalet utlån av e-böcker och e-ljudböcker ⟦m⟧0,04 · 500 000 = 20 000 och år 2024 0,15 · 400 000 = 60 000. ⟦s⟧Det var alltså 60 000 − 20 000 = 40 000 fler utlån år 2024. ⟦f:B,C⟧Svaret 44 000 får man om man multiplicerar ökningen i andel, 11 procentenheter, med 2024 års totala antal (0,11 · 400 000), och 55 000 om man multiplicerar den med 2014 års totala antal (0,11 · 500 000). Båda bortser från att totalen ändrades mellan åren. ⟦f:D⟧Svaret 60 000 är antalet utlån år 2024, inte ökningen."
+ },
+ "ovn-dtk-172": {
+  "fp": "1350l3h",
+  "text": "⟦t⟧Antalet utlån år 2014 respektive 2024 blir: skönlitteratur för vuxna 190 000 och 128 000 (en minskning med ca 33 procent), barn- och ungdomsböcker 150 000 och 144 000 (4 procent), facklitteratur 90 000 och 48 000 (ca 47 procent) samt övriga medier 50 000 och 20 000 (60 procent). ⟦s⟧Övriga medier minskade alltså mest i procent. ⟦f:A⟧Skönlitteratur för vuxna minskade mest i antal (62 000 utlån) och lika mycket i procentenheter som facklitteraturen (6 procentenheter), men från en högre nivå. ⟦f:B⟧Barn- och ungdomsböckernas andel ökade, men antalet utlån minskade ändå något eftersom de totala utlånen minskade."
+ },
+ "ovn-dtk-173": {
+  "fp": "16i3ogb",
+  "text": "⟦t⟧Den skyddade arealen ligger i följande intervall: Kommun A från 0,02 · 1 200 = 24 till under 0,05 · 1 200 = 60 km², Kommun B från 350 till under 700 km², Kommun C under 0,02 · 800 = 16 km², Kommun D minst 0,20 · 2 000 = 400 km², Kommun E från 75 till under 150 km² och Kommun F från 30 till under 60 km². ⟦s⟧Mindre än 100 km² är möjligt i A, C, E och F, alltså 4 kommuner. ⟦f:C⟧Svaret 3 får man om man bara räknar de kommuner där arealen med säkerhet är mindre än 100 km² och därmed utesluter E, som kan ha allt från 75 till nästan 150 km². ⟦f:B⟧Svaret 2 får man om man bara räknar kommunerna i de två lägsta klasserna (A och C) och glömmer att F är så liten att även klass 3 ger under 60 km². ⟦f:A⟧Svaret 1 får man om man bara räknar Kommun C i den lägsta klassen."
+ },
+ "ovn-dtk-174": {
+  "fp": "14y10k5",
+  "text": "⟦t⟧I Kommun A (klass 2) är den skyddade arealen från 0,02 · 1 200 = 24 till under 0,05 · 1 200 = 60 km². ⟦t⟧I Kommun E (klass 3) är den från 0,05 · 1 500 = 75 till under 0,10 · 1 500 = 150 km². ⟦s⟧Summan ligger alltså från 99 km² upp till strax under 210 km², och av alternativen är det bara 205 km² som ryms i det intervallet. ⟦f:A⟧95 km² är för lite; det blir möjligt bara om man byter plats på kommunernas landarealer (minst 0,02 · 1 500 + 0,05 · 1 200 = 90 km²). ⟦f:C⟧215 km² är mer än det största möjliga, eftersom båda kommunerna måste ligga under sina övre klassgränser. ⟦f:D⟧240 km² skulle kräva att Kommun E låg i klass 4."
+ },
+ "ovn-dtk-175": {
+  "fp": "18xaxml",
+  "text": "⟦t⟧Minst 10 procent skyddad natur har kommunerna i klass 4 och 5, alltså Kommun B och Kommun D med sammanlagt 3 500 + 2 000 = 5 500 km². ⟦t⟧De sex kommunernas sammanlagda landareal är 1 200 + 3 500 + 800 + 2 000 + 1 500 + 600 = 9 600 km². Andelen är ⟦m⟧5 500 / 9 600 ≈ 0,57, ⟦s⟧alltså ca 57 procent. ⟦f:A⟧Ca 21 procent får man om man bara räknar Kommun D i klass 5 (2 000 / 9 600). ⟦f:B⟧Ca 33 procent är andelen av kommunerna (2 av 6), som inte tar hänsyn till kommunernas olika storlek. ⟦f:D⟧Ca 79 procent får man om man även räknar med kommunerna i klass 3 (E och F), där andelen bara är minst 5 procent."
+ },
+ "ovn-dtk-176": {
+  "fp": "fwa1sr",
+  "text": "⟦t⟧Den ekologiskt odlade åkermarken är andelen gånger åkermarken: ⟦m⟧Nord 0,18 · 100 = 18, Väst 0,24 · 250 = 60, Mitt 0,16 · 400 = 64, Öst 0,10 · 550 = 55 och Syd 0,05 · 700 = 35 tusen hektar, totalt 232 tusen hektar. ⟦t⟧Region Syds andel är ⟦m⟧35 / 232 ≈ 0,15, ⟦s⟧alltså ca 15 procent. ⟦f:A⟧Ca 5 procent är andelen av Region Syds egen åkermark som odlas ekologiskt. ⟦f:B⟧Ca 7 procent får man om man delar Region Syds procentsats med summan av alla fem procentsatserna (5 / 73) och därmed bortser från att regionerna har olika mycket åkermark. ⟦f:D⟧Ca 35 procent är Region Syds andel av all åkermark (700 / 2 000), inte av den ekologiskt odlade."
+ },
+ "ovn-dtk-177": {
+  "fp": "1b1j8fd",
+  "text": "⟦t⟧Den ekologiskt odlade arealen är andelen gånger åkermarken: ⟦m⟧Region Mitt 0,16 · 400 = 64 tusen hektar, Region Väst 0,24 · 250 = 60 tusen hektar, Region Öst 0,10 · 550 = 55 tusen hektar och Region Syd 0,05 · 700 = 35 tusen hektar. ⟦s⟧Region Mitt hade alltså störst ekologiskt odlad areal. ⟦f:B⟧Region Väst hade den högsta andelen ekologisk odling, men mindre åkermark. ⟦f:D⟧Region Syd hade mest åkermark, men den lägsta andelen, ⟦f:C⟧och Region Öst kommer inte riktigt upp i Mitts nivå trots sin större åkermark."
+ },
+ "ovn-dtk-178": {
+  "fp": "qsdzyx",
+  "text": "⟦t⟧För att andelen i Region Syd ska bli 10 procent som i Region Öst krävs 0,10 · 700 000 = 70 000 hektar ekologiskt odlad åkermark. ⟦t⟧I dag odlas 0,05 · 700 000 = 35 000 hektar ekologiskt, ⟦s⟧så ytterligare 70 000 − 35 000 = 35 000 hektar behöver ställas om. ⟦f:A⟧20 000 hektar är skillnaden mellan Region Östs och Region Syds ekologiska arealer (55 000 − 35 000), vilket skulle göra arealerna lika stora men inte andelarna. ⟦f:B⟧27 500 hektar får man om man räknar skillnaden på 5 procentenheter på Region Östs åkermark (0,05 · 550 000) i stället för på Region Syds. ⟦f:D⟧70 000 hektar är hela den ekologiska areal som krävs, utan att den som redan finns har dragits av."
+ },
+ "ovn-dtk-179": {
+  "fp": "fmlodd",
+  "text": "⟦t⟧Ökningarna var: ⟦m⟧Konstmuseet 30 / 180 ≈ 17 procent, Historiska museet 12 / 240 = 5 procent, Tekniska museet 45 / 150 = 30 procent och Sjöfartsmuseet 36 / 90 = 40 procent. ⟦s⟧Sjöfartsmuseet ökade alltså mest i procent. ⟦f:C⟧Tekniska museet hade den största ökningen i antal (45 tusen besök mot Sjöfartsmuseets 36 tusen), men utgick från en högre nivå. ⟦f:A⟧Konstmuseet ökade med 30 tusen besök men från 180 tusen, ⟦f:B⟧och Historiska museet hade många besök men bara en liten ökning."
+ },
+ "ovn-dtk-180": {
+  "fp": "vbw8cn",
+  "text": "⟦t⟧Bidraget per besök är bidraget delat med antalet besök år 2024: ⟦m⟧Tekniska museet 39 000 000 / 195 000 = 200 kronor, Historiska museet 57 000 000 / 252 000 ≈ 226 kronor, Naturhistoriska museet 81 000 000 / 285 000 ≈ 284 kronor och Sjöfartsmuseet 27 000 000 / 126 000 ≈ 214 kronor. ⟦s⟧Tekniska museet fick alltså lägst bidrag per besök. ⟦f:D⟧Sjöfartsmuseet fick det lägsta bidraget totalt, men hade också minst antal besök. ⟦f:C⟧Naturhistoriska museet hade flest besök, men också det största bidraget. ⟦f:B⟧Historiska museet hade fler besök än Tekniska museet, men fick också betydligt mer i bidrag."
+ },
+ "ovn-dtk-181": {
+  "fp": "1num7e5",
+  "text": "⟦t⟧Det sammanlagda antalet besök var ⟦m⟧180 + 240 + 150 + 300 + 90 = 960 tusen år 2019 ⟦m⟧och 210 + 252 + 195 + 285 + 126 = 1 068 tusen år 2024. ⟦t⟧Ökningen är 108 tusen, och ⟦m⟧108 / 960 ≈ 0,11, ⟦s⟧alltså ca 11 procent. ⟦f:A⟧Ca 10 procent får man om man delar ökningen med 2024 års antal (108 / 1 068) i stället för med 2019 års. ⟦f:C⟧Ca 14 procent får man om man räknar Naturhistoriska museets minskning med 15 tusen besök som en ökning (138 / 960). ⟦f:D⟧Ca 17 procent är medelvärdet av de fem museernas procentuella förändringar (ca 17, 5, 30, −5 och 40 procent), ett ovägt medelvärde som ger de små museerna för stor vikt."
+ },
+ "ovn-dtk-182": {
+  "fp": "1obl6g",
+  "text": "⟦t⟧En tredjedel av Fjällbys antal är: 2015/16 ca 53,3, 2016/17 ca 49,3, 2017/18 ca 58,3, 2018/19 ca 50,7, 2019/20 ca 43,3, 2020/21 55, 2021/22 50, 2022/23 ca 46,7 och 2023/24 ca 56,7. ⟦t⟧Kustby låg över gränsen vintrarna 2015/16 (60), 2017/18 (85), 2020/21 (70) och 2023/24 (58), ⟦s⟧alltså 4 vintrar. ⟦f:B,C,D⟧Övriga svar får man om man också räknar vintrar där Kustby låg nära men under en tredjedel: 2018/19 (50 mot ca 50,7) ger 5, även 2022/23 (44 mot ca 46,7) ger 6 och även 2016/17 (42 mot ca 49,3) ger 7."
+ },
+ "ovn-dtk-183": {
+  "fp": "3hq84x",
+  "text": "⟦t⟧Ordnade efter storlek är Kustbys värden 5, 8, 42, 44, 50, 58, 60, 70 och 85. ⟦s⟧Medianen är det mittersta av de nio värdena, alltså det femte: 50 dagar. ⟦f:A⟧5 dagar är värdet för den mittersta vintern i tidsordning (2019/20), men värdena måste sorteras efter storlek. ⟦f:B⟧45 dagar är medelvärdet av det största och det minsta värdet, (85 + 5) / 2. ⟦f:C⟧Ca 47 dagar är medelvärdet, 422 / 9 ≈ 46,9, som dras ned av de två snöfattiga vintrarna."
+ },
+ "ovn-dtk-184": {
+  "fp": "bn77tm",
+  "text": "⟦t⟧Antalet som hade fiskat är andelen gånger befolkningen: ⟦m⟧16–29 år 0,10 · 1 200 = 120 tusen, 30–49 år 0,30 · 2 400 = 720 tusen, 50–64 år 0,25 · 1 800 = 450 tusen och 65–84 år 0,10 · 1 600 = 160 tusen, totalt 1 450 tusen. ⟦t⟧Andelen som var 30–49 år är ⟦m⟧720 / 1 450 ≈ 0,50, ⟦s⟧alltså ca 50 procent. ⟦f:A⟧Ca 30 procent är andelen av 30–49-åringarna som hade fiskat, vilket är något annat. ⟦f:B⟧Ca 34 procent är 30–49-åringarnas andel av hela befolkningen (2 400 / 7 000). ⟦f:C⟧Ca 40 procent får man om man delar 30 med summan av de fyra procentsatserna (30 / 75) och därmed bortser från att åldersgrupperna är olika stora."
+ },
+ "ovn-dtk-185": {
+  "fp": "ya1d9z",
+  "text": "⟦t⟧Antalet som hade besökt bibliotek är andelen gånger befolkningen: ⟦m⟧16–29 år 0,50 · 1 200 = 600 tusen, 30–49 år 0,40 · 2 400 = 960 tusen, 50–64 år 0,35 · 1 800 = 630 tusen och 65–84 år 0,45 · 1 600 = 720 tusen. ⟦s⟧Antalet var alltså störst bland 30–49-åringarna. ⟦f:A⟧16–29-åringarna hade den högsta andelen biblioteksbesökare, men är den minsta åldersgruppen. ⟦f:D⟧65–84-åringarna hade den näst högsta andelen men är betydligt färre än 30–49-åringarna, ⟦f:C⟧och 50–64-åringarna hade den lägsta andelen."
+ },
+ "ovn-dtk-186": {
+  "fp": "vf6mum",
+  "text": "⟦t⟧Bland 16–29-åringarna hade 60 procent gått på konsert och 20 procent på teater. ⟦t⟧Eftersom båda andelarna gäller samma åldersgrupp är antalen i samma proportion: ⟦m⟧0,60 · 1 200 = 720 tusen mot 0,20 · 1 200 = 240 tusen. ⟦t⟧Skillnaden är 480 tusen, och ⟦m⟧480 / 240 = 2, ⟦s⟧alltså 200 procent fler. ⟦f:A⟧40 procent är skillnaden i procentenheter (60 − 20), inte hur många procent fler. ⟦f:B⟧Ca 67 procent får man om man räknar skillnaden från konsertbesökarna (40 / 60) i stället för från teaterbesökarna, vilket svarar på hur många procent färre som hade gått på teater. ⟦f:D⟧300 procent förväxlar ”tre gånger så många” med ”300 procent fler”; tre gånger så många är 200 procent fler."
+ },
+ "ovn-dtk-187": {
+  "fp": "5fydgi",
+  "text": "⟦t⟧Det totala antalet företag var ⟦m⟧30 + 35 + 10 + 5 = 80 tusen år 2004 och 18 + 20 + 8 + 10 = 56 tusen år 2024. ⟦t⟧Minskningen är 24 tusen, och ⟦m⟧24 / 80 = 0,30, ⟦s⟧alltså 30 procent. ⟦f:A⟧24 procent förväxlar minskningen i antal (24 tusen företag) med en minskning i procent. ⟦f:C⟧Ca 43 procent får man om man delar minskningen med 2024 års antal (24 / 56) i stället för med 2004 års. ⟦f:D⟧70 procent är hur stor andel av företagen som fanns kvar (56 / 80 = 0,70), inte hur mycket antalet minskade."
+ },
+ "ovn-dtk-188": {
+  "fp": "1y1t10k",
+  "text": "⟦t⟧År 2024 fanns 56 tusen företag med sammanlagt 2,5 miljoner hektar åkermark. ⟦t⟧Genomsnittet är ⟦m⟧2 500 000 / 56 000 ≈ 44,6, ⟦s⟧alltså ca 45 hektar per företag. ⟦f:A⟧Ca 31 hektar får man om man delar 2024 års areal med 2004 års antal företag (2 500 000 / 80 000). ⟦f:B⟧Ca 35 hektar är genomsnittet år 2004 (2 800 000 / 80 000). ⟦f:C⟧Ca 37 hektar får man om man delar 2024 års areal med antalet företag år 2014 (2 500 000 / 68 000)."
+ },
+ "ovn-dtk-189": {
+  "fp": "bz7bcw",
+  "text": "⟦t⟧År 2004 hade 10 + 5 = 15 tusen av 80 tusen företag minst 50 hektar, vilket är 18,75 procent. ⟦t⟧År 2024 var det 8 + 10 = 18 tusen av 56 tusen, vilket är ca 32,1 procent. ⟦s⟧Andelen ökade alltså med ca 32,1 − 18,75 ≈ 13 procentenheter. ⟦f:B⟧Ca 20 procentenheter får man om man tar den procentuella ökningen av antalet sådana företag (från 15 till 18 tusen är 20 procent) och behandlar den som en förändring i procentenheter. ⟦f:C⟧Ca 32 procentenheter är andelen år 2024, inte ökningen. ⟦f:D⟧Ca 71 procentenheter förväxlar procentenheter med procent: andelen ökade med ca 71 procent (32,1 / 18,75 ≈ 1,71) men med ca 13 procentenheter."
+ },
+ "ovn-dtk-190": {
+  "fp": "y8doc1",
+  "text": "⟦t⟧Antalet åkdagar per öppetdag (tusental) var: ⟦m⟧2018/19 420 / 150 = 2,8, 2019/20 310 / 100 = 3,1, 2021/22 450 / 150 = 3,0 och 2022/23 400 / 125 = 3,2. ⟦s⟧Säsongen 2022/23 hade alltså flest åkdagar per öppetdag, trots att antalet åkdagar var lägre än säsongen före. ⟦f:B⟧2019/20 hade minst antal åkdagar, men också den kortaste säsongen, och kommer därför ganska högt. ⟦f:A,C⟧2021/22 och 2018/19 hade lika många öppetdagar, men 2021/22 hade fler åkdagar; ingen av dem når upp till 2022/23."
+ },
+ "ovn-dtk-191": {
+  "fp": "358t32",
+  "text": "⟦t⟧Prisökningarna jämfört med säsongen före var: ⟦m⟧2019/20 40 / 400 = 10 procent, 2020/21 30 / 440 ≈ 6,8 procent, 2021/22 40 / 470 ≈ 8,5 procent och 2022/23 45 / 510 ≈ 8,8 procent. ⟦s⟧Den största procentuella ökningen var alltså 2019/20. ⟦f:D⟧2022/23 hade den största ökningen i kronor (45 kronor), men från ett högre pris. ⟦f:C⟧2021/22 ökade lika många kronor som 2019/20, men från ett högre utgångspris och därmed mindre i procent."
+ },
+ "ovn-dtk-192": {
+  "fp": "qlvond",
+  "text": "⟦t⟧Intäkterna är antalet åkdagar gånger priset: ⟦m⟧2018/19 420 000 · 400 = 168 miljoner kronor och 2023/24 470 000 · 590 = 277,3 miljoner kronor. ⟦t⟧Kvoten är ⟦m⟧277,3 / 168 ≈ 1,65, ⟦s⟧alltså ca 65 procent större. ⟦f:A,B⟧Ca 12 procent är bara ökningen av antalet åkdagar (50 / 420) och ca 48 procent bara prisökningen (190 / 400 = 47,5 procent). ⟦f:C⟧Ca 59 procent får man om man adderar de två procentuella ökningarna; de ska i stället multipliceras (1,119 · 1,475 ≈ 1,65)."
+ },
+ "ovn-dtk-193": {
+  "fp": "1uwlqde",
+  "text": "⟦t⟧Biografbesöken minskade från 15 till 5 miljoner, alltså med 10 miljoner. ⟦t⟧År 2023 var de 12 miljoner, vilket är 7 miljoner mer än år 2020. ⟦s⟧Av minskningen hade alltså 7 / 10 = 70 procent återhämtats. ⟦f:A⟧30 procent är den del av minskningen som återstod (3 av 10 miljoner). ⟦f:C⟧80 procent är 2023 års besök i förhållande till 2019 års (12 / 15), vilket inte är samma sak som andelen av minskningen. ⟦f:D⟧140 procent är hur mycket besöken ökade från 2020 till 2023 (7 / 5)."
+ },
+ "ovn-dtk-194": {
+  "fp": "1bnfm0d",
+  "text": "⟦t⟧En fjärdedel av biografbesöken (miljoner) var: 2016 4,0, 2017 4,25, 2018 4,0, 2019 3,75, 2020 1,25, 2021 1,75, 2022 2,75, 2023 3,0 och 2024 3,25. ⟦t⟧Antalet teaterbesök var större än så 2019 (4,5), 2022 (3,6), 2023 (4,2) och 2024 (4,6), ⟦s⟧alltså under 4 år. ⟦f:C⟧Svaret 5 får man om man räknar med 2016, då antalet teaterbesök var exakt en fjärdedel (4,0) och alltså inte större. ⟦f:D⟧Svaret 6 får man om man dessutom räknar med 2017 eller 2018, då teaterbesöken låg strax under en fjärdedel. ⟦f:A⟧Svaret 3 får man om man missar 2019, då teaterbesöken var 4,5 miljoner mot en fjärdedel på 3,75."
+ },
+ "ovn-dtk-195": {
+  "fp": "s8mwy2",
+  "text": "⟦t⟧Sammanlagt var besöken ⟦m⟧15,0 + 4,5 = 19,5 miljoner år 2019 och 13,0 + 4,6 = 17,6 miljoner år 2024. ⟦t⟧Kvoten är ⟦m⟧17,6 / 19,5 ≈ 0,90, ⟦s⟧alltså ca 90 procent av 2019 års nivå. ⟦f:A,D⟧Ca 87 procent gäller bara biograferna (13 / 15) och ca 102 procent bara teatrarna (4,6 / 4,5). ⟦f:C⟧Ca 94 procent är medelvärdet av de två kvoterna, men ett sådant ovägt medelvärde ger teatrarna för stor vikt eftersom de har betydligt färre besök än biograferna."
+ },
+ "ovn-dtk-196": {
+  "fp": "1lv9u14",
+  "text": "⟦t⟧Återvinningsgraderna var: ⟦m⟧glas 186 / 200 = 93 procent (mål 90), papper och kartong 390 / 500 = 78 procent (mål 85), plast 80 / 300 ≈ 27 procent (mål 50) och metall 64 / 80 = 80 procent (mål 80). ⟦s⟧Målet nåddes alltså för glas och för metall, där återvinningsgraden var exakt lika med den lägsta godtagbara nivån – 2 material. ⟦f:B⟧Svaret 1 får man om man inte räknar metall, men målet anger den lägsta nivå som ska uppnås, och den nåddes. ⟦f:D⟧Svaret 3 får man om man jämför målet med den insamlade mängden i tusen ton i stället för med återvinningsgraden. ⟦f:A⟧Svaret 0 får man om man räknar varje materials insamlade mängd i procent av alla förpackningar på marknaden (1 080 tusen ton), till exempel 186 / 1 080 ≈ 17 procent för glas, i stället för i procent av samma materials mängd."
+ },
+ "ovn-dtk-197": {
+  "fp": "6ikb9d",
+  "text": "⟦t⟧Den mängd som inte samlades in är mängden på marknaden minus den insamlade: ⟦m⟧glas 200 − 186 = 14, papper och kartong 500 − 390 = 110, plast 300 − 80 = 220 och metall 80 − 64 = 16 tusen ton, totalt 360 tusen ton. ⟦t⟧Plastens andel är ⟦m⟧220 / 360 ≈ 0,61, ⟦s⟧alltså ca 61 procent. ⟦f:A⟧Ca 20 procent får man om man delar plastens 220 tusen ton med all förpackning på marknaden (1 080 tusen ton) i stället för med den del som inte samlades in. ⟦f:B⟧Ca 28 procent är plastens andel av alla förpackningar på marknaden (300 / 1 080). ⟦f:D⟧Ca 73 procent är den andel av plastförpackningarna som inte samlades in (220 / 300)."
+ },
+ "ovn-dtk-198": {
+  "fp": "jnzyl4",
+  "text": "⟦t⟧Fångstvärdet år 2024 (fångst i kilogram gånger kilopris) var: ⟦m⟧sill 45 000 000 · 7 = 315, skarpsill 70 000 000 · 3 = 210, torsk 3 000 000 · 40 = 120, nordhavsräka 1 500 000 · 100 = 150 och havskräfta 1 200 000 · 150 = 180 miljoner kronor, totalt 975 miljoner kronor. ⟦t⟧Räka och havskräfta stod för 150 + 180 = 330 miljoner kronor, och ⟦m⟧330 / 975 ≈ 0,34, ⟦s⟧alltså ca 34 procent. ⟦f:A⟧Ca 2 procent är deras andel av fångsten i ton (2 700 / 120 700), som inte tar hänsyn till det höga kilopriset. ⟦f:C⟧Ca 40 procent är andelen av arterna (2 av 5). ⟦f:D⟧Ca 83 procent får man om man delar deras kilopriser med summan av alla fem kilopriserna (250 / 300) och bortser från fångstmängderna."
+ },
+ "ovn-dtk-199": {
+  "fp": "sv2tt3",
+  "text": "⟦t⟧Det verkliga totala fångstvärdet år 2024 var ⟦m⟧315 + 210 + 120 + 150 + 180 = 975 miljoner kronor. ⟦t⟧Med 12 000 i stället för 3 000 ton torsk hade fångsten varit 9 000 ton större, vilket ger ⟦m⟧9 000 000 · 40 = 360 miljoner kronor mer. ⟦t⟧Ökningen blir ⟦m⟧360 / 975 ≈ 0,37, ⟦s⟧alltså ca 37 procent. ⟦f:A⟧Ca 7 procent är hur mycket den totala fångsten i ton hade ökat (9 000 / 120 700), men torsk är mycket dyrare än sill och skarpsill. ⟦f:B⟧Ca 27 procent får man om man delar ökningen med det nya totalvärdet (360 / 1 335) i stället för med det verkliga. ⟦f:D⟧Ca 300 procent är hur mycket själva torskfångsten hade ökat (från 3 000 till 12 000 ton), inte det totala fångstvärdet."
+ },
+ "ovn-dtk-200": {
+  "fp": "1bgj449",
+  "text": "⟦t⟧Det totala fångstvärdet år 2024 var 975 miljoner kronor och den totala fångsten 45 000 + 70 000 + 3 000 + 1 500 + 1 200 = 120 700 ton, alltså 120,7 miljoner kilogram. ⟦t⟧Genomsnittet är ⟦m⟧975 / 120,7 ≈ 8,1, ⟦s⟧alltså ca 8 kronor per kilogram. ⟦f:B⟧Ca 11 kronor får man om man väger kilopriserna med 2014 års fångster i stället för 2024 års (1 400 miljoner kronor / 125 miljoner kilogram). ⟦f:C,D⟧Ca 40 kronor är medianen av de fem kilopriserna och ca 60 kronor deras ovägda medelvärde (300 / 5); båda bortser från att de billiga arterna sill och skarpsill står för nästan hela fångsten."
+ }
+}

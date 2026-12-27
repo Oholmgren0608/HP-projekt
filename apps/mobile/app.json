@@ -1,0 +1,24 @@
+{
+  "expo": {
+    "name": "HP Topp",
+    "slug": "hp-topp",
+    "scheme": "hptopp",
+    "version": "0.1.0",
+    "orientation": "default",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "se.hptopp.app",
+      "infoPlist": { "CFBundleDevelopmentRegion": "sv", "ITSAppUsesNonExemptEncryption": false }
+    },
+    "experiments": { "tsconfigPaths": false },
+    "web": { "bundler": "metro", "output": "single" },
+    "plugins": [
+      "expo-router",
+      "expo-sqlite",
+      "expo-font",
+      ["expo-splash-screen", { "image": "./assets/icon.png", "imageWidth": 160, "backgroundColor": "#fffdf9", "dark": { "backgroundColor": "#141a2c" } }]
+    ]
+  }
+}

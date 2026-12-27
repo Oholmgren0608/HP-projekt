@@ -13,6 +13,14 @@ import type { ChoiceQuestion, PracticeKind } from "@/lib/practice-types";
 
 export class MemStorage {
   private readonly map = new Map<string, string>();
+  private limit = Infinity;
+  /** Som webbläsarens kvot: skrivningar som inte får plats kastar. */
+  limitTo(chars: number): void {
+    this.limit = chars;
+  }
+  size(): number {
+    return [...this.map].reduce((sum, [key, value]) => sum + key.length + value.length, 0);
+  }
   get length(): number {
     return this.map.size;
   }
@@ -23,6 +31,8 @@ export class MemStorage {
     return this.map.has(key) ? (this.map.get(key) as string) : null;
   }
   setItem(key: string, value: string): void {
+    const old = this.map.has(key) ? key.length + (this.map.get(key) as string).length : 0;
+    if (this.size() - old + key.length + value.length > this.limit) throw new Error("QuotaExceededError");
     this.map.set(key, String(value));
   }
   removeItem(key: string): void {

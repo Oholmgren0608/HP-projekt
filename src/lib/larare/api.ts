@@ -1,5 +1,6 @@
 "use client";
 
+import { apiUrl, streamingFetch } from "@/lib/platform";
 import { getSupabase } from "@/lib/supabase/client";
 import type { LarareEvent, LarareRequest } from "./types";
 
@@ -27,7 +28,7 @@ export async function askLarare(
   onEvent: (event: LarareEvent) => void,
   signal?: AbortSignal,
 ): Promise<void> {
-  const res = await fetch("/api/larare", {
+  const res = await streamingFetch(apiUrl("/api/larare"), {
     method: "POST",
     headers: { authorization: `Bearer ${await accessToken()}`, "content-type": "application/json" },
     body: JSON.stringify(request),

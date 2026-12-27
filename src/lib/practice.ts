@@ -7,7 +7,8 @@ import { loadMasteredQuestionIds } from "@/lib/question-mastery";
 import { loadJson, saveJson } from "@/lib/storage";
 import { hashSeed, shuffle } from "@/lib/random";
 import { SUBTESTS } from "@/lib/subtests";
-import { preferUhr } from "@/lib/uhr";
+import { INCLUDE_UHR } from "@/lib/content/bank-source";
+import { isUhrQuestionId, preferUhr } from "@/lib/uhr";
 import type {
   ChoiceQuestion,
   PracticeKind,
@@ -113,13 +114,16 @@ export function rememberShownQuestions(questions: ChoiceQuestion[]) {
   for (const q of questions) byKind.set(q.kind, [...(byKind.get(q.kind) ?? []), q.id]);
   for (const [kind, ids] of byKind) {
     const fresh = new Set(ids);
-    let list = [...(seen[kind] ?? []).filter((id) => !fresh.has(id)), ...fresh];
+    const previous = seen[kind] ?? [];
+    // Listan synkas: frågor som bara saknas här för att UHR är avstängt behålls.
+    const hidden = INCLUDE_UHR ? [] : previous.filter(isUhrQuestionId);
+    let list = [...previous.filter((id) => !fresh.has(id)), ...fresh];
     const bankIds = new Set(banks[kind].map((q) => q.id));
     list = list.filter((id) => bankIds.has(id));
     if (bankIds.size > 0 && list.length >= bankIds.size) {
       list = list.slice(list.length - Math.floor(bankIds.size / 2));
     }
-    seen[kind] = list;
+    seen[kind] = [...hidden, ...list];
   }
   saveJson(SEEN_QUESTIONS_KEY, seen);
 }

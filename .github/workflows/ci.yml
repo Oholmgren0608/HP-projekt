@@ -68,6 +68,41 @@ jobs:
       - name: Build (Cloudflare)
         run: npm run build:vinext
 
+  mobile:
+    name: iOS-appen
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    defaults:
+      run:
+        working-directory: apps/mobile
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: apps/mobile/package-lock.json
+
+      # Bara appens egna paket: den delade koden i src/lib ska fungera utan rotens.
+      - name: Installera beroenden
+        run: npm ci
+
+      - name: Lint
+        run: npm run lint
+
+      - name: Typkontroll
+        run: npm run typecheck
+
+      - name: Tester
+        run: npm test
+
+      # Paketerar appens kod som i en riktig version. Själva iPhone-bygget görs i Expos molntjänst.
+      - name: Paketera för iOS
+        run: npm run bundle:ios
+
   audit:
     name: npm audit
     runs-on: ubuntu-latest
