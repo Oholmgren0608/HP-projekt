@@ -1,6 +1,6 @@
 "use client";
 
-import { useId, type ReactNode } from "react";
+import { useEffect, useId, useRef } from "react";
 import { ArrowUp } from "lucide-react";
 
 /** Chattrutan: Enter skickar, Skift+Enter ger ny rad. */
@@ -12,7 +12,7 @@ export function Composer({
   label,
   sendLabel = "Skicka",
   maxLength,
-  children,
+  focus = false,
 }: {
   value: string;
   onChange: (value: string) => void;
@@ -22,10 +22,14 @@ export function Composer({
   label: string;
   sendLabel?: string;
   maxLength: number;
-  /** Val under textfältet. */
-  children?: ReactNode;
+  /** Fältet öppnades av eleven och ska få fokus. */
+  focus?: boolean;
 }) {
   const id = useId();
+  const field = useRef<HTMLTextAreaElement>(null);
+  useEffect(() => {
+    if (focus) field.current?.focus();
+  }, [focus]);
   return (
     <form
       onSubmit={(e) => {
@@ -39,6 +43,7 @@ export function Composer({
           {label}
         </label>
         <textarea
+          ref={field}
           id={id}
           value={value}
           onChange={(e) => onChange(e.target.value)}
@@ -62,7 +67,6 @@ export function Composer({
           <ArrowUp className="size-5" aria-hidden />
         </button>
       </div>
-      {children}
     </form>
   );
 }

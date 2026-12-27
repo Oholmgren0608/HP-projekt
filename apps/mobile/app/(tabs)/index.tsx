@@ -6,8 +6,9 @@ import { loadQuestions } from "@/lib/content/questions-provider";
 import { dueCards } from "@/lib/error-srs";
 import { getGamificationState, refreshToday, visibleStreak } from "@/lib/gamification/engine";
 import { formatNorm } from "@/lib/hp-scores";
-import { estimateNormFromPercent, loadHistory, prognosisFromExercises } from "@/lib/progress-history";
+import { estimateNormFromPercent, loadCountedHistory, prognosisFromExercises } from "@/lib/progress-history";
 import { Landscape } from "~/components/landscape";
+import { WelcomeBack } from "~/components/restart-results";
 import { SessionExpiredNotice } from "~/components/session-expired-notice";
 import { Card, Screen, Txt } from "~/components/ui";
 import { loadExam } from "~/lib/exam-store";
@@ -53,6 +54,7 @@ function Stat({ value, label }: { value: string; label: string }) {
 
 export default function Home() {
   const revision = useRevision();
+  const [restarted, setRestarted] = useState(0);
   // Felkorten räknas först när banken är laddad: innan dess vet vi inte vilka frågor som finns.
   const [bankReady, setBankReady] = useState(false);
   useEffect(() => {
@@ -67,22 +69,24 @@ export default function Home() {
 
   const data = useMemo(() => {
     void revision;
+    void restarted;
     refreshToday();
     const game = getGamificationState();
     const exam = loadExam();
     return {
       streak: visibleStreak(game.streak),
       today: game.today.questions,
-      prognosis: prognosisFromExercises(loadHistory()),
+      prognosis: prognosisFromExercises(loadCountedHistory()),
       due: bankReady ? dueCards().length : 0,
       exam: exam?.progress.phase === "quiz" ? exam : null,
     };
-  }, [revision, bankReady]);
+  }, [revision, restarted, bankReady]);
 
   return (
     <Screen>
       <Landscape />
       <SessionExpiredNotice onSignIn={() => router.navigate("/profil")} />
+      <WelcomeBack key={revision} onChange={() => setRestarted((n) => n + 1)} />
       <Card>
         <View style={{ flexDirection: "row", flexWrap: "wrap", gap: 12 }}>
           <Stat value={String(data.streak)} label={data.streak === 1 ? "dag i rad" : "dagar i rad"} />

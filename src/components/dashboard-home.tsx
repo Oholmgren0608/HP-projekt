@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { DailySrsReview } from "@/components/daily-srs-review";
+import { WelcomeBack } from "@/components/restart-results";
 import { useScores } from "@/components/scores-context";
 import { ProgressPanel } from "@/components/progress-panel";
 import { useHydrated } from "@/lib/use-hydrated";
@@ -69,6 +70,8 @@ export function DashboardHome() {
       <div className="relative z-[3] mx-auto -mt-14 max-w-[1080px] space-y-5 px-4 sm:px-8 lg:space-y-6">
         {loaded ? (
           <>
+            <WelcomeBack />
+
             {/* ---- Uppdrag + streak ---------------------------------------- */}
             <section className="kort grid overflow-hidden lg:grid-cols-[1.25fr_1fr]">
               <DailyQuests className="rounded-none border-0 sm:p-7" />

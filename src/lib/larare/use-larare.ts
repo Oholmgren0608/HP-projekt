@@ -1,16 +1,19 @@
 import { useEffect, useRef, useState } from "react";
 import { loadQuestions } from "@/lib/content/questions-provider";
-import { loadSrs } from "@/lib/error-srs";
+import { loadCountedSrs } from "@/lib/error-srs";
 import { todayKey } from "@/lib/exam-date";
 import type { ScoreInput } from "@/lib/hp-scores";
-import { loadHistory } from "@/lib/progress-history";
+import { loadCountedHistory } from "@/lib/progress-history";
+import { restartText } from "@/lib/restart";
+import { loadRestart } from "@/lib/restart-store";
 import type { ScoreProfile } from "@/lib/score-profile";
 import { SUBTEST_BY_ID } from "@/lib/subtests";
 import { buildLearnerContext } from "./context";
-import { loadKnowledge } from "./knowledge";
+import { loadCountedKnowledge } from "./knowledge";
 import { deleteLesson, loadLessons, saveLesson, type Lesson } from "./lessons";
 import { calendarText, createPlan, keepPlan, lessonFinishesPass, setPass, summarizePlan, type PlanPass } from "./plan";
 import { loadPlan, planBasis, savePlan, updatePlan } from "./plan-store";
+import { suggestNext, type Suggestion } from "./suggestion";
 import type { LarareDelprov, LarareMode, StudieplanInput } from "./types";
 
 function newId() {
@@ -50,7 +53,8 @@ export function useLarare({ profile, scores }: { profile: ScoreProfile | null; s
    * vy i sidan tappar den sin rullning.
    */
   const [opened, setOpened] = useState<string[]>([]);
-  const [mode, setMode] = useState<LarareMode>("lektion");
+  /** Det eleven har valt på startsidan, eller null innan hen har valt. */
+  const [mode, setMode] = useState<LarareMode | null>(null);
   const [plan, setPlan] = useState(loadPlan);
   const [planOpen, setPlanOpen] = useState(false);
   const [listOpen, setListOpen] = useState(false);
@@ -107,7 +111,7 @@ export function useLarare({ profile, scores }: { profile: ScoreProfile | null; s
     const at = new Date();
     setPlan(
       savePlan(
-        createPlan(input, loadPlan(), planBasis(profile, loadHistory()), { id: newId(), today: todayKey(at), now: at.toISOString() }),
+        createPlan(input, loadPlan(), planBasis(profile, loadCountedHistory()), { id: newId(), today: todayKey(at), now: at.toISOString() }),
       ),
     );
   }
@@ -135,7 +139,7 @@ export function useLarare({ profile, scores }: { profile: ScoreProfile | null; s
     setPlan(updatePlan((p) => setPass(p, pass.id, { klar: pass.klar ? null : todayKey() }, new Date().toISOString())));
   }
 
-  function startNew(nextMode: LarareMode) {
+  function startNew(nextMode: LarareMode | null) {
     setMode(nextMode);
     setActiveId(null);
     setPlanOpen(false);
@@ -151,12 +155,13 @@ export function useLarare({ profile, scores }: { profile: ScoreProfile | null; s
     const saved = loadPlan();
     const context = buildLearnerContext({
       profile,
-      history: loadHistory(),
-      srs: loadSrs(),
-      knowledge: loadKnowledge(),
+      history: loadCountedHistory(),
+      srs: loadCountedSrs(),
+      knowledge: loadCountedKnowledge(),
       focus: delprov,
       topic,
       plan: saved && summarizePlan(saved),
+      restart: restartText(loadRestart()),
       calendar: mode === "planering" ? calendarText(todayKey(), scores?.examDate ?? null) : undefined,
     });
     const at = new Date().toISOString();
@@ -179,8 +184,26 @@ export function useLarare({ profile, scores }: { profile: ScoreProfile | null; s
     return lesson.id;
   }
 
+  function suggestion(): Suggestion {
+    return suggestNext({
+      lessons,
+      plan,
+      knowledge: loadCountedKnowledge(),
+      history: loadCountedHistory(),
+      profile,
+      today: todayKey(new Date(now)),
+      now,
+    });
+  }
+
+  function follow(s: Suggestion) {
+    if (s.typ === "fortsatt") open(s.lessonId);
+    else if (s.typ === "pass") startPass(s.pass);
+    else start(s.mode, s.delprov, s.topic, { title: s.titel });
+  }
+
   function keep() {
-    setPlan(updatePlan((p) => keepPlan(p, planBasis(profile, loadHistory()), todayKey(), new Date().toISOString())));
+    setPlan(updatePlan((p) => keepPlan(p, planBasis(profile, loadCountedHistory()), todayKey(), new Date().toISOString())));
   }
 
   return {
@@ -207,9 +230,11 @@ export function useLarare({ profile, scores }: { profile: ScoreProfile | null; s
     togglePass,
     startNew,
     start,
+    suggestion,
+    follow,
     keep,
     /** Elevens resultat just nu, att jämföra planen med. */
-    basis: () => planBasis(profile, loadHistory()),
+    basis: () => planBasis(profile, loadCountedHistory()),
     canResume: (pass: PlanPass) => Boolean(pass.lektionId && lessons.some((l) => l.id === pass.lektionId)),
   };
 }

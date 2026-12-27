@@ -2,6 +2,8 @@ import { isBankFromDatabase } from "@/lib/content/questions-provider";
 import { todayKey } from "@/lib/exam-date";
 import { findQuestionById, type ChoiceQuestion } from "@/lib/practice";
 import { isCorrect } from "@/lib/quiz";
+import { withoutIds } from "@/lib/restart";
+import { countAgain, loadRestart } from "@/lib/restart-store";
 import { storageSet } from "@/lib/sync/storage-sync";
 import { emitEvent, loadJson } from "@/lib/storage";
 import { isAllowedUhrQuestion, isUhrQuestionId } from "@/lib/uhr";
@@ -124,7 +126,12 @@ function isShowable(card: SrsCard): boolean {
   return !isBankFromDatabase() || findQuestionById(card.id) !== undefined;
 }
 
-export function dueCards(map = loadSrs()): SrsCard[] {
+/** Felkorten utan dem som eleven tog bort när mätningen började om. */
+export function loadCountedSrs(): Record<string, SrsCard> {
+  return withoutIds(loadSrs(), loadRestart().kort);
+}
+
+export function dueCards(map = loadCountedSrs()): SrsCard[] {
   const today = todayKey();
   return Object.values(map)
     .filter((c) => isShowable(c) && toLocalDateKey(c.due) <= today)
@@ -134,9 +141,12 @@ export function dueCards(map = loadSrs()): SrsCard[] {
 export function recordMissedQuestions(questions: ChoiceQuestion[], answers: Record<string, number>) {
   const map = loadSrs();
   const today = todayKey();
+  const restarted = new Set(loadRestart().kort);
+  const missed: string[] = [];
   for (const q of questions) {
     if (isCorrect(q, answers)) continue;
-    const existing = map[q.id];
+    missed.push(q.id);
+    const existing = restarted.has(q.id) ? undefined : map[q.id];
     map[q.id] = {
       id: q.id,
       front: q.prompt,
@@ -152,6 +162,7 @@ export function recordMissedQuestions(questions: ChoiceQuestion[], answers: Reco
       lapses: (existing?.lapses ?? 0) + 1,
     };
   }
+  if (restarted.size > 0) countAgain("kort", missed);
   saveSrs(map);
 }
 

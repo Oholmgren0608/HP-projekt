@@ -2,13 +2,9 @@ import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import { describe, expect, it } from "vitest";
 import { LessonsPanel } from "@/components/larare/lessons-panel";
-import { PracticeCard } from "@/components/larare/practice-card";
-import { QuestionDock } from "@/components/larare/question-dock";
-import type { ChoiceQuestion } from "@/lib/practice";
 import { answerText } from "./conversation";
 import { filterLessons, lessonAge, openQuestions } from "./lesson-list";
 import type { Lesson } from "./lessons";
-import { practiceResult } from "./practice-pick";
 import type { ContentBlock, StallFragaInput } from "./types";
 
 const fraga: StallFragaInput = {
@@ -84,25 +80,5 @@ describe("svaret från frågerutan", () => {
     expect(unsure).toContain("vet inte");
     expect(unsure).toContain("minns inte regeln");
     expect(answerText(fraga, { text: "4", index: 1, sakerhet: 80 })).not.toContain("tänkte");
-  });
-
-  it("frågerutan röjer inte rätt svar, och bankens förklaring syns inte före svaret", () => {
-    const question = {
-      id: "kva-1",
-      kind: "kva",
-      prompt: "Vilken kvantitet är störst?",
-      options: ["I", "II"],
-      correctIndex: 1,
-      explain: "HEMLIG FÖRKLARING",
-      passage: "Text",
-    } as unknown as ChoiceQuestion;
-    const card = renderToStaticMarkup(createElement(PracticeCard, { question, anledning: "", answer: undefined }));
-    const dockProps = { id: "q", label: "KVA", options: question.options, onAnswer: () => {}, children: null };
-    const dock = renderToStaticMarkup(
-      createElement(QuestionDock, dockProps, question.prompt),
-    );
-    expect(card + dock).not.toMatch(/HEMLIG|success-ink/);
-    expect(dock).toContain("Vet inte");
-    expect(practiceResult(question, { index: 0, sakerhet: 50, tanke: "I är störst" }).content).toContain("Så tänkte eleven: I är störst");
   });
 });

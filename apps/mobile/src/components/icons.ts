@@ -8,13 +8,13 @@ export { default as ChevronRight } from "lucide-react-native/icons/chevron-right
 export { default as ChevronUp } from "lucide-react-native/icons/chevron-up";
 export { default as House } from "lucide-react-native/icons/house";
 export { default as LayoutGrid } from "lucide-react-native/icons/layout-grid";
+export { default as Lightbulb } from "lucide-react-native/icons/lightbulb";
 export { default as Maximize2 } from "lucide-react-native/icons/maximize-2";
 export { default as Minus } from "lucide-react-native/icons/minus";
 export { default as MountainSnow } from "lucide-react-native/icons/mountain-snow";
 export { default as PanelLeft } from "lucide-react-native/icons/panel-left";
 export { default as Plus } from "lucide-react-native/icons/plus";
 export { default as Repeat } from "lucide-react-native/icons/repeat";
-export { default as Route } from "lucide-react-native/icons/route";
 export { default as Search } from "lucide-react-native/icons/search";
 export { default as Target } from "lucide-react-native/icons/target";
 export { default as Timer } from "lucide-react-native/icons/timer";

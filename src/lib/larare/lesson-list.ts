@@ -16,6 +16,22 @@ export function openQuestions(lesson: Pick<Lesson, "messages" | "pending">): Too
   return lastCalls(lesson).filter((c): c is ToolCall => !isInvalid(c) && isInteractive(c) && !lesson.pending[c.id]);
 }
 
+/** Frågan som eleven fick en ledtråd till och ännu inte har svarat på, om Sherpan inte har gått vidare. */
+export function helpedQuestion(lesson: Pick<Lesson, "messages" | "answers" | "hjalp">): ToolCall | null {
+  for (let i = lesson.messages.length - 1; i >= 0; i--) {
+    const { role, content } = lesson.messages[i];
+    if (role !== "assistant" || typeof content === "string") continue;
+    const questions = toolCallsOf(content).filter((c): c is ToolCall => !isInvalid(c) && isInteractive(c));
+    if (questions.length > 0) return questions.find((c) => lesson.hjalp?.[c.id] && !lesson.answers[c.id]) ?? null;
+  }
+  return null;
+}
+
+/** Lektionen står stilla tills eleven svarar. */
+export function awaitsAnswer(lesson: Pick<Lesson, "messages" | "pending" | "answers" | "hjalp">): boolean {
+  return openQuestions(lesson).length > 0 || helpedQuestion(lesson) !== null;
+}
+
 const fold = (s: string) => s.toLocaleLowerCase("sv-SE").trim();
 
 export function filterLessons(lessons: Lesson[], filter: LessonFilter, search: string): Lesson[] {

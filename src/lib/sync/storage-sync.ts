@@ -76,6 +76,7 @@ export const SYNCED_KEYS = [
   "hp-lift-reported-duels-v1",
   "hp-lift-larare-karta-v1",
   "hp-lift-larare-plan-v1",
+  "hp-lift-omstart-v1",
 ] as const;
 
 const SYNCED = new Set<string>(SYNCED_KEYS);

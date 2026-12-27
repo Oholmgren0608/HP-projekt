@@ -5,6 +5,7 @@ import { Disclosure } from "@/components/disclosure";
 import { ScoreBar } from "@/components/plan-badges";
 import { useScores } from "@/components/scores-context";
 import { ProgressPanel } from "@/components/progress-panel";
+import { RestartCard } from "@/components/restart-results";
 import { ScoreForm } from "@/components/score-form";
 import { StudyTimeNotice } from "@/components/study-time-notice";
 import { pct } from "@/lib/format";
@@ -44,6 +45,8 @@ export function ResultsView() {
       {plan ? <PlanBreakdown plan={plan} /> : null}
 
       <ProgressPanel />
+
+      <RestartCard />
     </div>
   );
 }

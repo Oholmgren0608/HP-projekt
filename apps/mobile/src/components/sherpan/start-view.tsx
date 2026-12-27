@@ -1,56 +1,87 @@
 import { useState } from "react";
-import { ScrollView, View } from "react-native";
+import { Pressable, ScrollView, View } from "react-native";
+import type { Suggestion } from "@/lib/larare/suggestion";
 import { LARARE_DELPROV, type LarareDelprov, type LarareMode } from "@/lib/larare/types";
 import { SUBTEST_BY_ID } from "@/lib/subtests";
-import { Chip, Chips, styles, Txt } from "../ui";
+import { useTheme } from "~/theme/theme";
+import { CalendarDays, Lightbulb, Target } from "../icons";
+import { Button, Card, styles, Txt } from "../ui";
 import { Composer } from "./composer";
 
-const MODES: { id: LarareMode; label: string }[] = [
-  { id: "lektion", label: "Lära" },
-  { id: "ovning", label: "Öva" },
-  { id: "planering", label: "Planera" },
-];
+const CHOICES = [
+  { mode: "lektion", icon: Lightbulb, title: "Lär mig något", text: "Genomgång ett steg i taget" },
+  { mode: "ovning", icon: Target, title: "Öva med hjälp", text: "Uppgifter med ledtrådar" },
+  { mode: "planering", icon: CalendarDays, title: "Planera", text: "En studieplan för två veckor" },
+] as const satisfies readonly { mode: LarareMode; icon: unknown; title: string; text: string }[];
 
-const TEXTS: Record<LarareMode, { title: string; example: string }> = {
-  lektion: { title: "Vad vill du lära dig?", example: "Till exempel: räta linjens ekvation" },
-  ovning: { title: "Vad vill du öva på?", example: "Till exempel: bara procentuppgifter" },
-  planering: { title: "Hur vill du plugga?", example: "Till exempel: tre dagar i veckan" },
+const PLACEHOLDER: Record<LarareMode, string> = {
+  lektion: "Till exempel: räta linjens ekvation",
+  ovning: "Till exempel: bara procentuppgifter",
+  planering: "Till exempel: tre dagar i veckan",
 };
 
-/** Ny lektion: välj Lära, Öva eller Planera, eventuellt delprov, och skriv. */
-export function StartView({ mode, onMode, ready, onStart }: {
-  mode: LarareMode;
-  onMode: (mode: LarareMode) => void;
+/** Startsidan: ett förslag, tre val och ett fält för den som vet vad hen vill. */
+export function StartView({ suggestion, onFollow, mode, onMode, ready, onStart }: {
+  suggestion: Suggestion;
+  onFollow: (suggestion: Suggestion) => void;
+  mode: LarareMode | null;
+  onMode: (mode: LarareMode | null) => void;
   ready: boolean;
   onStart: (mode: LarareMode, delprov: LarareDelprov | null, topic: string) => void;
 }) {
-  const [delprov, setDelprov] = useState<LarareDelprov | null>(null);
+  const { c } = useTheme();
   const [topic, setTopic] = useState("");
+  const start = (delprov: LarareDelprov | null) => onStart(mode ?? "lektion", delprov, topic.trim());
   return (
     <View style={{ flex: 1 }}>
-      <ScrollView keyboardShouldPersistTaps="handled" contentContainerStyle={{ flexGrow: 1, justifyContent: "center", padding: 16 }}>
+      <ScrollView keyboardShouldPersistTaps="handled" contentContainerStyle={{ padding: 16 }}>
         <View style={styles.column}>
-          <Txt variant="title">{TEXTS[mode].title}</Txt>
-          <Txt tone="inkSoft">
-            {mode === "planering"
-              ? "Sherpan, din AI-lärare, gör en studieplan utifrån dina resultat och den tid du har. Du godkänner planen innan den sparas."
-              : "Sherpan är din AI-lärare. Skriv vad du vill, eller skicka tomt så föreslår Sherpan något."}
-          </Txt>
-          <Chips label="Lära, öva eller planera">
-            {MODES.map((m) => (
-              <Chip key={m.id} label={m.label} selected={mode === m.id} onPress={() => onMode(m.id)} />
-            ))}
-          </Chips>
-          {mode === "planering" ? null : (
-            <View style={{ gap: 8 }}>
-              <Txt variant="smallBold">Delprov (valfritt)</Txt>
-              <Chips label="Delprov, valfritt">
-                {LARARE_DELPROV.map((id) => (
-                  <Chip key={id} label={SUBTEST_BY_ID[id].short} selected={delprov === id} onPress={() => setDelprov(delprov === id ? null : id)} />
-                ))}
-              </Chips>
+          <View style={{ gap: 4 }}>
+            <Txt variant="title">Vad gör vi i dag?</Txt>
+            <Txt tone="inkSoft">Sherpan är din AI-lärare. Den går ett steg i taget och kan ha fel ibland.</Txt>
+          </View>
+          <Card style={{ borderColor: c.brand }}>
+            <View style={{ gap: 2 }}>
+              <Txt variant="smallBold" tone="inkMuted">
+                Sherpan föreslår
+              </Txt>
+              <Txt variant="heading">{suggestion.titel}</Txt>
+              <Txt tone="inkSoft">{suggestion.varfor}</Txt>
             </View>
-          )}
+            <Button kind="primary" label={suggestion.typ === "fortsatt" ? "Fortsätt" : "Börja"} disabled={!ready} onPress={() => onFollow(suggestion)} />
+          </Card>
+          <Txt variant="heading">Eller välj själv</Txt>
+          {CHOICES.map(({ mode: id, icon: Icon, title, text }) => (
+            <View key={id} style={{ gap: 12 }}>
+              <Pressable role="button" aria-expanded={mode === id} aria-label={`${title}. ${text}`} onPress={() => onMode(mode === id ? null : id)}>
+                <Card style={{ flexDirection: "row", alignItems: "center", padding: 14, ...(mode === id ? { borderColor: c.brand, backgroundColor: c.accentSoft } : {}) }}>
+                  <Icon size={24} color={c.brand} />
+                  <View style={{ flex: 1 }}>
+                    <Txt variant="bold">{title}</Txt>
+                    <Txt variant="small" tone="inkSoft">
+                      {text}
+                    </Txt>
+                  </View>
+                </Card>
+              </Pressable>
+              {mode === id && id !== "planering" ? (
+                <View style={{ gap: 8 }}>
+                  <Txt variant="smallBold">Vilket delprov?</Txt>
+                  <View style={{ flexDirection: "row", flexWrap: "wrap", gap: 8 }}>
+                    {LARARE_DELPROV.map((d) => (
+                      <Button key={d} label={SUBTEST_BY_ID[d].short} disabled={!ready} onPress={() => start(d)} style={{ flexGrow: 1, flexBasis: 72, paddingHorizontal: 8 }} />
+                    ))}
+                  </View>
+                  <Button kind="plain" label="Låt Sherpan välja" disabled={!ready} onPress={() => start(null)} style={{ alignSelf: "flex-start" }} />
+                </View>
+              ) : null}
+              {mode === id && id === "planering" ? (
+                <Txt variant="small" tone="inkMuted">
+                  Skriv vilka dagar du kan, eller skicka tomt så frågar Sherpan. Du godkänner planen innan den sparas.
+                </Txt>
+              ) : null}
+            </View>
+          ))}
         </View>
       </ScrollView>
       <View style={{ paddingHorizontal: 12, paddingBottom: 10 }}>
@@ -58,9 +89,9 @@ export function StartView({ mode, onMode, ready, onStart }: {
           <Composer
             value={topic}
             onChange={setTopic}
-            onSend={() => onStart(mode, mode === "planering" ? null : delprov, topic.trim())}
-            canSend={ready}
-            label={TEXTS[mode].example}
+            onSend={() => start(null)}
+            canSend={ready && (topic.trim().length > 0 || mode === "planering")}
+            label={mode ? PLACEHOLDER[mode] : "Eller skriv vad du vill ha hjälp med"}
             sendLabel={ready ? "Starta" : "Laddar frågebanken"}
             maxLength={500}
           />

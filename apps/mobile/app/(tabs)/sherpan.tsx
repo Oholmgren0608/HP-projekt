@@ -112,10 +112,10 @@ function Sherpan({ userId }: { userId: string }) {
             canResume={larare.canResume}
           />
         ) : null}
-        {activeId === null && !planOpen ? <StartView mode={larare.mode} onMode={larare.setMode} ready={bankReady} onStart={larare.start} /> : null}
+        {activeId === null && !planOpen ? <StartView suggestion={larare.suggestion()} onFollow={larare.follow} mode={larare.mode} onMode={larare.setMode} ready={bankReady} onStart={larare.start} /> : null}
       </View>
       <Sheet open={listOpen} onClose={() => setListOpen(false)} title="Lektioner">
-        <LessonsPanel lessons={lessons} activeId={activeId} now={now} onNew={larare.startNew} onPlan={larare.openPlan} onOpen={larare.open} onDelete={remove} />
+        <LessonsPanel lessons={lessons} activeId={activeId} now={now} onNew={() => larare.startNew(null)} onPlan={larare.openPlan} onOpen={larare.open} onDelete={remove} />
       </Sheet>
     </KeyboardAvoidingView>
   );

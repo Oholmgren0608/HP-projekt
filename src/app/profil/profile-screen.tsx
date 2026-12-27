@@ -17,6 +17,8 @@ import {
 } from "@/lib/question-mastery";
 import { isBlockedUhrCard } from "@/lib/error-srs";
 import { todayKey } from "@/lib/exam-date";
+import { parseHistory } from "@/lib/progress-history";
+import { countedHistory, parseRestart, RESTART_KEY, withoutIds } from "@/lib/restart";
 import { formatNorm } from "@/lib/hp-scores";
 import { REQUEST_CHANNELS } from "@/lib/feedback/feature-request";
 import { deleteAccount } from "./actions";
@@ -73,6 +75,7 @@ async function loadTrainingStats(userId: string): Promise<TrainingStats> {
     MASTERY_STORAGE_KEY,
     "hp-flashcards-progress-v1",
     "hp-lift-scores-v1",
+    RESTART_KEY,
   ];
   const values: Record<string, string> = {};
 
@@ -103,15 +106,11 @@ async function loadTrainingStats(userId: string): Promise<TrainingStats> {
 
   let answered = 0;
   let correct = 0;
-  const history = parseJson<unknown[]>(values["hp-lift-history-v1"]);
-  if (Array.isArray(history)) {
-    for (const e of history) {
-      const ev = e as { type?: string; total?: number; correct?: number };
-      if (ev && ev.type === "quiz" && typeof ev.total === "number") {
-        answered += ev.total;
-        correct += typeof ev.correct === "number" ? ev.correct : 0;
-      }
-    }
+  const restart = parseRestart(parseJson(values[RESTART_KEY] ?? null));
+  for (const e of countedHistory(parseHistory(parseJson(values["hp-lift-history-v1"] ?? null)), restart)) {
+    if (e.type !== "quiz") continue;
+    answered += e.total;
+    correct += e.correct;
   }
 
   let srsCount = 0;
@@ -119,7 +118,7 @@ async function loadTrainingStats(userId: string): Promise<TrainingStats> {
   const srs = parseJson<Record<string, unknown>>(values["hp-lift-srs-v1"]);
   if (srs && typeof srs === "object" && !Array.isArray(srs)) {
     const today = todayKey();
-    for (const [id, card] of Object.entries(srs)) {
+    for (const [id, card] of Object.entries(withoutIds(srs, restart.kort))) {
       const c = card as { due?: string; kind?: unknown };
       if (c && typeof c === "object" && !isBlockedUhrCard(id, c)) {
         srsCount += 1;
@@ -129,7 +128,7 @@ async function loadTrainingStats(userId: string): Promise<TrainingStats> {
   }
 
   const masteredCount = countMastered(
-    parseMasteryStreaks(parseJson<unknown>(values[MASTERY_STORAGE_KEY])),
+    withoutIds(parseMasteryStreaks(parseJson<unknown>(values[MASTERY_STORAGE_KEY])), restart.fragor),
   );
 
   const flashcards = parseJson<Record<string, unknown>>(
@@ -150,7 +149,7 @@ async function loadTrainingStats(userId: string): Promise<TrainingStats> {
     scores && typeof scores.verbalNorm === "number" ? scores.verbalNorm : null;
 
   return {
-    answered,
+    answered: Math.round(answered),
     accuracy: answered > 0 ? Math.round((correct / answered) * 100) : null,
     srsCount,
     srsDue,

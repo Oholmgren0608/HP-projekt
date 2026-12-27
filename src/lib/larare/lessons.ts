@@ -20,6 +20,8 @@ export type Lesson = {
   passId?: string;
   /** Elevens svar på frågekort, per verktygsanrop (för att visa korten som besvarade). */
   answers: Record<string, CardAnswer>;
+  /** Frågor där eleven bad om en ledtråd. De går att svara på efteråt. */
+  hjalp?: Record<string, true>;
   /** Vilken bankfråga varje ovningsfraga visade. */
   picked: Record<string, string>;
   /** Resultat som väntar på att skickas tillsammans med elevens svar. */

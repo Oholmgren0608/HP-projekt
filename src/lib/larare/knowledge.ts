@@ -1,4 +1,6 @@
 import { emitEvent, loadJson, saveJson } from "@/lib/storage";
+import { countedKnowledge } from "@/lib/restart";
+import { loadRestart } from "@/lib/restart-store";
 import type { SparaKunskapInput } from "./types";
 
 /**
@@ -78,6 +80,11 @@ export function mergeKnowledge(local: KnowledgeMap, remote: KnowledgeMap): Knowl
 
 export function loadKnowledge(): KnowledgeMap {
   return parseKnowledge(loadJson<unknown>(KNOWLEDGE_KEY, {}));
+}
+
+/** Kartan utan det som sågs innan eleven började om mätningen. */
+export function loadCountedKnowledge(): KnowledgeMap {
+  return countedKnowledge(loadKnowledge(), loadRestart());
 }
 
 export function recordKnowledge(input: SparaKunskapInput): void {

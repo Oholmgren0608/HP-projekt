@@ -23,6 +23,7 @@
 import { isAllowedUhrQuestion, isUhrQuestionId } from "@/lib/uhr";
 import { KNOWLEDGE_KEY, mergeKnowledge, parseKnowledge } from "@/lib/larare/knowledge";
 import { mergePlans, parsePlan, PLAN_KEY } from "@/lib/larare/plan";
+import { mergeRestart, parseRestart, RESTART_KEY } from "@/lib/restart";
 
 /** Reserverad markör för en raderad nyckel (samma som i storage-sync). */
 export const TOMBSTONE = "__hp_lift_deleted__";
@@ -385,6 +386,11 @@ function mergeStudyPlan(_base: Base, local: string, remote: string): string {
   return JSON.stringify(mergePlans(parsePlan(parse(local)), parsePlan(parse(remote))));
 }
 
+/** Omstarten av mätningen: den senaste vinner. */
+function mergeRestarts(_base: Base, local: string, remote: string): string {
+  return JSON.stringify(mergeRestart(parseRestart(parse(local)), parseRestart(parse(remote))));
+}
+
 const MERGERS: Record<string, Merger> = {
   "hp-lift-history-v1": mergeHistory,
   "hp-lift-seen-questions-v1": mergeSeen,
@@ -396,6 +402,7 @@ const MERGERS: Record<string, Merger> = {
   "hp-lift-reported-duels-v1": mergeUnionSet,
   [KNOWLEDGE_KEY]: mergeLarareKnowledge,
   [PLAN_KEY]: mergeStudyPlan,
+  [RESTART_KEY]: mergeRestarts,
 };
 
 /** Nycklar vars regel behöver värdet vid förra synken (basen). */

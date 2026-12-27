@@ -49,7 +49,7 @@ export function LarareApp() {
       lessons={lessons}
       activeId={activeId}
       now={now}
-      onNew={larare.startNew}
+      onNew={() => larare.startNew(null)}
       planOpen={activeId === null && planOpen}
       onPlan={larare.openPlan}
       onOpen={larare.open}
@@ -112,7 +112,14 @@ export function LarareApp() {
         {activeId === null && !planOpen ? (
           <>
             <div className="px-2 pt-1 lg:hidden">{listButton}</div>
-            <StartView mode={mode} onMode={setMode} ready={bankReady} onStart={larare.start} />
+            <StartView
+              suggestion={larare.suggestion()}
+              onFollow={larare.follow}
+              mode={mode}
+              onMode={setMode}
+              ready={bankReady}
+              onStart={larare.start}
+            />
           </>
         ) : null}
       </div>

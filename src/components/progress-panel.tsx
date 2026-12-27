@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import { Disclosure } from "@/components/disclosure";
 import { ProgressChart } from "@/components/progress-chart";
+import { restartLine, useRestart } from "@/components/restart-results";
 import { useScores } from "@/components/scores-context";
 import { useHydrated } from "@/lib/use-hydrated";
 import { formatNorm } from "@/lib/hp-scores";
@@ -13,7 +14,7 @@ import {
   PROGNOSIS_MIN_KIND_QUESTIONS,
   chartPoints,
   estimateNormFromPercent,
-  loadHistory,
+  loadCountedHistory,
   prognosisFromExercises,
   rollingPace,
   rollingQuizPercent,
@@ -26,13 +27,14 @@ import { capForKinds, MIXED_SEC_PER_QUESTION_CAP,
 } from "@/lib/practice-pace";
 
 function load(): HistoryEvent[] {
-  return loadHistory();
+  return loadCountedHistory();
 }
 
 export function ProgressPanel({ compact = false }: { compact?: boolean }) {
   const { profile: scoreProfile } = useScores();
   const [events, setEvents] = useState<HistoryEvent[]>(load);
   const mounted = useHydrated();
+  const restarted = restartLine(useRestart());
 
   useEffect(() => {
     const refresh = () => setEvents(load());
@@ -133,6 +135,7 @@ export function ProgressPanel({ compact = false }: { compact?: boolean }) {
           ? "Inga övningar loggade än."
           : `${quizCount} övningspass · verbal ${verbal ? `${verbal.percent} %` : "—"} · kvant ${quant ? `${quant.percent} %` : "—"}`}
       </p>
+      {restarted ? <p className="mt-1 text-sm text-[var(--ink-muted)]">{restarted}</p> : null}
       {paceLine}
     </div>
   );

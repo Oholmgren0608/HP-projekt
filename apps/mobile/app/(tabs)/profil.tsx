@@ -4,6 +4,7 @@ import { Linking, View } from "react-native";
 import { siteOrigin } from "@/lib/platform";
 import { useAuth } from "@/lib/supabase/auth-context";
 import { AuthForm } from "~/components/auth-form";
+import { RestartCard } from "~/components/restart-results";
 import { SessionExpiredNotice } from "~/components/session-expired-notice";
 import { Button, Card, Chip, Chips, Loading, Screen, Txt } from "~/components/ui";
 import { confirmAction } from "~/lib/confirm";
@@ -59,6 +60,7 @@ export default function Profile() {
           <AuthForm />
         </>
       )}
+      <RestartCard />
       <Card>
         <Txt variant="heading">Utseende</Txt>
         <Chips label="Utseende">

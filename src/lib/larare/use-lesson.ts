@@ -5,18 +5,21 @@ import { askLarare, LarareApiError } from "./api";
 import {
   allAnswered,
   answerText,
+  cardAnswerText,
+  helpText,
   isDrawing,
   isInvalid,
   textMessage,
   toolCallsOf,
   toolResultMessage,
   type PendingResults,
+  type ToolCall,
 } from "./conversation";
 import { recordKnowledge } from "./knowledge";
-import { lastCalls, openQuestions } from "./lesson-list";
-import type { CardAnswer, Lesson } from "./lessons";
+import { helpedQuestion, lastCalls, openQuestions } from "./lesson-list";
+import { MAX_THOUGHT_CHARS, type CardAnswer, type Lesson } from "./lessons";
 import { planDateError } from "./plan";
-import { pickPracticeQuestion, practiceResult, recordPracticeAnswer } from "./practice-pick";
+import { lateAnswerText, pickPracticeQuestion, practiceHelp, practiceResult, recordPracticeAnswer } from "./practice-pick";
 import { MAX_USER_TEXT_CHARS } from "./request";
 import type { ContentBlock, StudieplanInput } from "./types";
 
@@ -130,8 +133,63 @@ export function useLesson({
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
+  /** Skickar elevens text, och resultaten som det senaste svaret väntar på. */
+  function say(current: Lesson, text: string) {
+    const message = textMessage(text.slice(0, MAX_USER_TEXT_CHARS), lastCalls(current), current.pending);
+    const next: Lesson = { ...current, messages: [...current.messages, message], pending: {}, updatedAt: now() };
+    onChange(next);
+    void run(next);
+  }
+
+  /** Svaret på en fråga som eleven först fick en ledtråd till. */
+  function answerAfterHelp(current: Lesson, call: ToolCall, answer: CardAnswer) {
+    let text: string;
+    if (call.name === "stall_fraga") {
+      text = answerText(call.input, answer);
+    } else {
+      const question = findQuestionById(current.picked[call.id] ?? "");
+      if (!question) return;
+      recordPracticeAnswer(question, answer.index, true);
+      text = lateAnswerText(question, answer);
+    }
+    say({ ...current, answers: { ...current.answers, [call.id]: answer } }, cardAnswerText(call.id, text));
+  }
+
+  /** Eleven vill ha en ledtråd, eller frågar något om uppgiften. Frågan går att svara på efteråt. */
+  function askHelp(callId: string, question = "") {
+    const current = lessonRef.current;
+    const calls = lastCalls(current);
+    const call = calls.find((c) => c.id === callId);
+    if (!call || isInvalid(call) || busy) return;
+    const text = question.trim().slice(0, MAX_THOUGHT_CHARS);
+    let result: PendingResults[string];
+    if (call.name === "stall_fraga") {
+      result = { content: helpText(text) };
+    } else if (call.name === "ovningsfraga") {
+      const picked = findQuestionById(current.picked[callId] ?? "");
+      if (!picked) return;
+      result = practiceHelp(picked, text);
+    } else {
+      return;
+    }
+    const pending: PendingResults = { ...current.pending, [callId]: result };
+    for (const c of calls) pending[c.id] ??= { content: "Eleven har inte sett den här frågan än. Ställ den igen senare om den behövs." };
+    const sent: Lesson = {
+      ...current,
+      hjalp: { ...current.hjalp, [callId]: true },
+      messages: [...current.messages, toolResultMessage(calls, pending)],
+      pending: {},
+      updatedAt: now(),
+    };
+    setDraft("");
+    onChange(sent);
+    void run(sent);
+  }
+
   function answerCard(callId: string, answer: CardAnswer) {
     const current = lessonRef.current;
+    const late = helpedQuestion(current);
+    if (late?.id === callId && !busy) return answerAfterHelp(current, late, answer);
     const calls = lastCalls(current);
     const call = calls.find((c) => c.id === callId);
     if (!call || isInvalid(call) || busy) return;
@@ -169,17 +227,17 @@ export function useLesson({
 
   const questions = openQuestions(lesson);
   const waiting = !busy && questions.length > 0;
+  /** Frågan på skärmen: den som väntar, annars den som eleven fick en ledtråd till. */
+  const helped = busy || waiting ? null : helpedQuestion(lesson);
+  const open = waiting ? questions[0] : helped;
   const lastIsUser = lesson.messages[lesson.messages.length - 1]?.role === "user";
 
-  function sendText() {
-    const text = draft.trim();
+  function sendText(quick?: string) {
+    const text = (quick ?? draft).trim();
     if (!text || busy || waiting) return;
-    const message = textMessage(text.slice(0, MAX_USER_TEXT_CHARS), lastCalls(lesson), lesson.pending);
-    const next: Lesson = { ...lesson, messages: [...lesson.messages, message], pending: {}, updatedAt: now() };
-    setDraft("");
-    onChange(next);
-    void run(next);
+    if (quick === undefined) setDraft("");
+    say(lesson, text);
   }
 
-  return { busy, streaming, error, draft, setDraft, questions, waiting, lastIsUser, retry: () => void run(lesson), answerCard, sendText };
+  return { busy, streaming, error, draft, setDraft, questions, waiting, open, helped: helped !== null, lastIsUser, retry: () => void run(lesson), answerCard, askHelp, sendText };
 }

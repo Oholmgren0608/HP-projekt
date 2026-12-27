@@ -1,29 +1,30 @@
-import { useRef, useState, type RefObject } from "react";
-import { ScrollView, View, type ScrollViewInstance } from "react-native";
-import { isDrawing, isInvalid, textOf, toolCallsOf, type ToolCall } from "@/lib/larare/conversation";
+import { useEffect, useRef, useState } from "react";
+import { Pressable, ScrollView, View, type ScrollViewInstance } from "react-native";
+import { cardAnswerId, isDrawing, isInvalid, textOf, toolCallsOf, type ToolCall } from "@/lib/larare/conversation";
 import { openQuestions } from "@/lib/larare/lesson-list";
-import type { CardAnswer, Lesson } from "@/lib/larare/lessons";
+import type { Lesson } from "@/lib/larare/lessons";
 import { MAX_USER_TEXT_CHARS } from "@/lib/larare/request";
-import type { LarareMessage, StallFragaInput, StudieplanInput } from "@/lib/larare/types";
+import { lessonSteps } from "@/lib/larare/steps";
+import type { LarareMessage, LektionsplanInput, StudieplanInput } from "@/lib/larare/types";
 import { useLesson } from "@/lib/larare/use-lesson";
-import { dtkFigureFor } from "@/lib/content/dtk-figures";
-import { findQuestionById } from "@/lib/practice";
 import { useTheme } from "~/theme/theme";
 import { DrawingCard } from "../drawing-card";
-import { Route } from "../icons";
+import { ChevronDown, ChevronUp } from "../icons";
 import { Markdown } from "../markdown";
-import { Options, Passage } from "../question";
-import { Button, Card, Notice, styles, Txt } from "../ui";
+import { Button, Notice, styles, Txt } from "../ui";
+import { AnsweredQuestion, AnswerStrip } from "./answered-question";
 import { Composer } from "./composer";
+import { OpenQuestion } from "./open-question";
 import { PlanDock, PlanMap, PlanProposal } from "./plan-parts";
-import { QuestionDock } from "./question-dock";
 import { Sheet } from "./sheet";
 
-const SYFTE: Record<StallFragaInput["syfte"], string> = { gissa: "Gissa först", kontroll: "Kontrollfråga", kartlaggning: "Var står du?" };
+const QUICK = ["Fortsätt", "Förklara enklare"];
 
-type OpenCard = RefObject<React.ComponentRef<typeof View> | null>;
+function callsIn(messages: readonly LarareMessage[]): ToolCall[] {
+  return messages.flatMap((m) => (typeof m.content === "string" ? [] : toolCallsOf(m.content))).filter((c): c is ToolCall => !isInvalid(c));
+}
 
-/** En lektion. Dolda lektioner ligger kvar så att ett pågående svar inte avbryts. */
+/** En lektion, ett steg i taget. Dolda lektioner ligger kvar så att ett pågående svar inte avbryts. */
 export function LessonView({ lesson, visible, bankReady, onChange, kvar, onKvar, hasPlan, onSavePlan, onOpenPlan, maySend }: {
   lesson: Lesson;
   visible: boolean;
@@ -38,33 +39,34 @@ export function LessonView({ lesson, visible, bankReady, onChange, kvar, onKvar,
   maySend: () => boolean;
 }) {
   const conversation = useLesson({ lesson, onChange, onKvar, onSavePlan, maySend });
-  const { busy, streaming, error, draft, setDraft, questions, waiting, lastIsUser, retry } = conversation;
+  const { busy, streaming, error, draft, setDraft, questions, waiting, open, helped, lastIsUser, retry } = conversation;
   const [planOpen, setPlanOpen] = useState(false);
+  /** Steget som de tidigare stegen öppnades från; ett nytt steg stänger dem. */
+  const [historyAt, setHistoryAt] = useState<number | null>(null);
+  /** Frågan som eleven skriver till Sherpan om i stället för att svara. */
+  const [askingAbout, setAskingAbout] = useState<string | null>(null);
   const scroll = useRef<ScrollViewInstance>(null);
-  const content = useRef<React.ComponentRef<typeof View>>(null);
-  const openCard: OpenCard = useRef(null);
-  const height = useRef(0);
-  /** Följ med nedåt så länge eleven inte har rullat upp för att läsa. */
-  const follow = useRef(true);
 
-  function keepUp() {
-    if (!follow.current) return;
-    const card = openCard.current;
-    if (!card || !content.current) return scroll.current?.scrollToEnd({ animated: false });
-    // En uppgift med lång text läses uppifrån; annars följer vi med längst ner.
-    card.measureLayout(content.current, (_x, y, _w, h) => {
-      if (h > height.current) scroll.current?.scrollTo({ y: y + 4, animated: false });
-      else scroll.current?.scrollToEnd({ animated: false });
-    });
-  }
+  const steps = lessonSteps(lesson);
+  const step = steps[steps.length - 1] ?? { start: 0, svar: [] };
+  const showHistory = historyAt === step.start && step.start > 0;
+  const question = open?.name === "stall_fraga" || open?.name === "ovningsfraga" ? open : null;
+  const asking = waiting && question !== null && askingAbout === question.id;
+  const answered = callsIn(lesson.messages.slice(0, step.start)).filter((c) => step.svar.includes(c.id));
+
+  // Ett nytt steg läses uppifrån.
+  useEffect(() => {
+    scroll.current?.scrollTo({ y: 0, animated: false });
+  }, [step.start]);
+
+  const messages = (from: number, to?: number) =>
+    lesson.messages.slice(from, to).map((message, i) => <Message key={from + i} message={message} lesson={lesson} onOpenPlan={onOpenPlan} />);
 
   return (
     <View style={{ flex: 1, display: visible ? "flex" : "none" }}>
       {lesson.plan ? (
         <>
-          <View style={{ alignItems: "flex-end", paddingHorizontal: 12 }}>
-            <Button kind="plain" label="Lektionens plan" icon={Route} onPress={() => setPlanOpen(true)} />
-          </View>
+          <LessonProgress plan={lesson.plan} onOpen={() => setPlanOpen(true)} />
           <Sheet open={planOpen} onClose={() => setPlanOpen(false)} title="Lektionens plan">
             <ScrollView contentContainerStyle={{ padding: 16 }}>
               <PlanMap plan={lesson.plan} />
@@ -72,29 +74,25 @@ export function LessonView({ lesson, visible, bankReady, onChange, kvar, onKvar,
           </Sheet>
         </>
       ) : null}
-      <ScrollView
-        ref={scroll}
-        style={{ flex: 1 }}
-        keyboardDismissMode="interactive"
-        keyboardShouldPersistTaps="handled"
-        scrollEventThrottle={32}
-        onLayout={(e) => {
-          height.current = e.nativeEvent.layout.height;
-          keepUp();
-        }}
-        onContentSizeChange={keepUp}
-        onScrollBeginDrag={() => {
-          follow.current = false;
-        }}
-        onScroll={({ nativeEvent: n }) => {
-          if (n.contentSize.height - n.contentOffset.y - n.layoutMeasurement.height < 80) follow.current = true;
-        }}
-        contentContainerStyle={{ padding: 16 }}
-      >
-        <View ref={content} collapsable={false} style={[styles.column, { gap: 20 }]}>
-          {lesson.messages.map((message, i) => (
-            <Message key={i} message={message} lesson={lesson} openCard={openCard} onOpenPlan={onOpenPlan} />
-          ))}
+      <ScrollView ref={scroll} style={{ flex: 1 }} keyboardDismissMode="interactive" keyboardShouldPersistTaps="handled" contentContainerStyle={{ padding: 16 }}>
+        <View style={[styles.column, { gap: 18 }]}>
+          {step.start > 0 ? (
+            <Button
+              kind="plain"
+              label={showHistory ? "Dölj tidigare steg" : "Visa tidigare steg"}
+              icon={showHistory ? ChevronDown : ChevronUp}
+              onPress={() => setHistoryAt(showHistory ? null : step.start)}
+              style={{ alignSelf: "flex-start" }}
+            />
+          ) : null}
+          {showHistory
+            ? messages(0, step.start)
+            : answered.map((call) =>
+                call.name === "stall_fraga" || call.name === "ovningsfraga" ? (
+                  <AnswerStrip key={call.id} call={call} pickedId={lesson.picked[call.id]} answer={lesson.answers[call.id]} />
+                ) : null,
+              )}
+          {messages(step.start)}
           {busy ? (
             streaming ? (
               <Markdown text={streaming} />
@@ -110,36 +108,51 @@ export function LessonView({ lesson, visible, bankReady, onChange, kvar, onKvar,
               {lastIsUser && !busy ? <Button label="Försök igen" onPress={retry} /> : null}
             </Notice>
           ) : null}
+          {question ? (
+            <OpenQuestion
+              key={question.id}
+              call={question}
+              pickedId={lesson.picked[question.id]}
+              left={Math.max(1, questions.length)}
+              bankReady={bankReady}
+              helped={helped}
+              onAnswer={(answer) => conversation.answerCard(question.id, answer)}
+              onHelp={() => conversation.askHelp(question.id)}
+            />
+          ) : null}
         </View>
       </ScrollView>
       <View style={{ flexShrink: 1, paddingHorizontal: 12, paddingBottom: 8 }}>
         <View style={[styles.column, { flexShrink: 1, gap: 6 }]}>
-          {waiting ? (
-            <Pending
-              key={questions[0].id}
-              call={questions[0]}
-              lesson={lesson}
-              left={questions.length}
-              bankReady={bankReady}
-              hasPlan={hasPlan}
-              onAnswer={(id, answer) => {
-                follow.current = true;
-                conversation.answerCard(id, answer);
-              }}
-            />
-          ) : (
-            <Composer
-              value={draft}
-              onChange={setDraft}
-              onSend={() => {
-                follow.current = true;
-                conversation.sendText();
-              }}
-              canSend={!busy && draft.trim().length > 0}
-              label="Skriv till Sherpan"
-              maxLength={MAX_USER_TEXT_CHARS}
-            />
+          {open?.name === "studieplan" ? (
+            <PlanDock replaces={hasPlan} onAnswer={(answer) => conversation.answerCard(open.id, answer)} />
+          ) : question && waiting && !asking ? null : (
+            <>
+              {!busy && !waiting && !helped && !lastIsUser && lesson.mode !== "planering" ? (
+                <View style={{ flexDirection: "row", flexWrap: "wrap", gap: 8 }}>
+                  {QUICK.map((text) => (
+                    <Button key={text} label={text} onPress={() => conversation.sendText(text)} />
+                  ))}
+                </View>
+              ) : null}
+              <Composer
+                value={draft}
+                onChange={setDraft}
+                onSend={() => (asking ? conversation.askHelp(question.id, draft) : conversation.sendText())}
+                canSend={!busy && draft.trim().length > 0}
+                label={asking ? "Vad undrar du om uppgiften?" : "Skriv till Sherpan"}
+                maxLength={MAX_USER_TEXT_CHARS}
+              />
+            </>
           )}
+          {question && waiting ? (
+            <Button
+              kind="plain"
+              label={asking ? "Tillbaka till frågan" : "Fråga Sherpan om uppgiften"}
+              onPress={() => setAskingAbout(asking ? null : question.id)}
+              style={{ alignSelf: "center" }}
+            />
+          ) : null}
           <Txt variant="small" tone="inkMuted" style={{ textAlign: "center" }}>
             AI-lärare, kan ha fel.{kvar !== null ? ` ${kvar} svar kvar i dag.` : ""}
           </Txt>
@@ -149,59 +162,35 @@ export function LessonView({ lesson, visible, bankReady, onChange, kvar, onKvar,
   );
 }
 
-/** Frågan som väntar, i chattrutans plats. */
-function Pending({ call, lesson, left, bankReady, hasPlan, onAnswer }: {
-  call: ToolCall;
-  lesson: Lesson;
-  left: number;
-  bankReady: boolean;
-  hasPlan: boolean;
-  onAnswer: (callId: string, answer: CardAnswer) => void;
-}) {
-  const more = left > 1 ? ` · ${left - 1} till efter den här` : "";
-  if (call.name === "stall_fraga") {
-    return (
-      <QuestionDock label={SYFTE[call.input.syfte] + more} options={call.input.typ === "flerval" ? call.input.alternativ : null} onAnswer={(a) => onAnswer(call.id, a)}>
-        <Markdown text={call.input.fraga} bold />
-      </QuestionDock>
-    );
-  }
-  if (call.name === "studieplan") return <PlanDock replaces={hasPlan} onAnswer={(a) => onAnswer(call.id, a)} />;
-  const question = call.name === "ovningsfraga" ? findQuestionById(lesson.picked[call.id] ?? "") : null;
-  if (!question) {
-    return (
-      <Notice tone="plain">
-        <Txt>{bankReady ? "Frågan finns inte längre i frågebanken." : "Laddar frågan …"}</Txt>
-        {bankReady ? <Button label="Fortsätt utan den" onPress={() => onAnswer(call.id, { index: null, text: "", sakerhet: null })} /> : null}
-      </Notice>
-    );
-  }
+/** Var i lektionen eleven är. Ett tryck visar hela planen. */
+function LessonProgress({ plan, onOpen }: { plan: LektionsplanInput; onOpen: () => void }) {
+  const { c } = useTheme();
+  const { steg, aktuellt_steg } = plan;
+  const text = aktuellt_steg >= steg.length ? "Alla steg klara" : `Steg ${aktuellt_steg + 1} av ${steg.length}: ${steg[aktuellt_steg]}`;
   return (
-    <QuestionDock
-      label={`Övningsfråga · ${question.kind.toUpperCase()}${more}`}
-      options={question.options}
-      readFirst={(question.passage?.length ?? 0) > 150 || dtkFigureFor(question.passage ?? "") !== null}
-      onAnswer={(a) => onAnswer(call.id, a)}
-    >
-      <Txt variant="bold">{question.prompt}</Txt>
-    </QuestionDock>
+    <Pressable role="button" aria-label={`${text}. Visa planen`} onPress={onOpen} style={{ minHeight: 48, justifyContent: "center", gap: 6, paddingHorizontal: 16, paddingVertical: 8 }}>
+      <View style={{ flexDirection: "row", gap: 6 }}>
+        {steg.map((s, i) => (
+          <View key={`${i}-${s}`} style={{ flex: 1, height: 8, borderRadius: 4, backgroundColor: i <= aktuellt_steg ? c.gold : c.line, opacity: i === aktuellt_steg ? 0.45 : 1 }} />
+        ))}
+      </View>
+      <View style={{ flexDirection: "row", gap: 12 }}>
+        <Txt variant="small" tone="inkSoft" numberOfLines={1} style={{ flex: 1 }}>
+          {text}
+        </Txt>
+        <Txt variant="smallBold" tone="brand">
+          Visa planen
+        </Txt>
+      </View>
+    </Pressable>
   );
 }
 
-function AnswerNote({ answer }: { answer: CardAnswer }) {
-  return (
-    <Txt variant="small" tone="inkMuted">
-      {answer.sakerhet === null ? 'Du valde "vet inte".' : `Din säkerhet: ${answer.sakerhet} %`}
-      {answer.tanke ? `\nSå tänkte du: ${answer.tanke}` : ""}
-    </Txt>
-  );
-}
-
-function Message({ message, lesson, openCard, onOpenPlan }: { message: LarareMessage; lesson: Lesson; openCard: OpenCard; onOpenPlan: () => void }) {
+function Message({ message, lesson, onOpenPlan }: { message: LarareMessage; lesson: Lesson; onOpenPlan: () => void }) {
   const { c } = useTheme();
   if (message.role === "user") {
     const text = textOf(message);
-    if (!text) return null; // bara verktygssvar
+    if (!text || cardAnswerId(message)) return null; // verktygssvar och svar på kort
     return (
       <View style={{ alignSelf: "flex-end", maxWidth: "88%", borderRadius: 18, backgroundColor: c.accentSoft, paddingHorizontal: 16, paddingVertical: 10 }}>
         <Txt selectable>{text}</Txt>
@@ -218,59 +207,12 @@ function Message({ message, lesson, openCard, onOpenPlan }: { message: LarareMes
     const answer = lesson.answers[call.id];
     switch (call.name) {
       case "stall_fraga":
-        return answer ? (
-          <Card key={call.id}>
-            <Txt variant="smallBold" tone="inkMuted">
-              {SYFTE[call.input.syfte]}
-            </Txt>
-            <Markdown text={call.input.fraga} bold />
-            {call.input.typ === "flerval" ? (
-              <Options options={call.input.alternativ} selected={answer.index} correctIndex={call.input.ratt_index ?? -1} />
-            ) : (
-              <Txt>{answer.text || "–"}</Txt>
-            )}
-            <AnswerNote answer={answer} />
-            {call.input.forklaring ? (
-              <View style={{ borderRadius: 14, padding: 12, backgroundColor: c.mist }}>
-                <Markdown text={call.input.forklaring} />
-              </View>
-            ) : null}
-          </Card>
-        ) : null;
-      case "ovningsfraga": {
-        const question = findQuestionById(lesson.picked[call.id] ?? "");
-        if (!question) return null;
-        return (
-          <View key={call.id} ref={answer ? undefined : openCard} collapsable={false}>
-            <Card>
-              <Txt variant="smallBold" tone="inkMuted">
-                Övningsfråga · {question.kind.toUpperCase()}
-              </Txt>
-              {call.input.anledning ? (
-                <Txt variant="small" tone="inkMuted">
-                  {call.input.anledning}
-                </Txt>
-              ) : null}
-              <Passage passage={question.passage} />
-              {answer ? (
-                <>
-                  <Txt variant="bold">{question.prompt}</Txt>
-                  <Options options={question.options} selected={answer.index} correctIndex={question.correctIndex} />
-                  <AnswerNote answer={answer} />
-                </>
-              ) : null}
-            </Card>
-          </View>
-        );
-      }
+      case "ovningsfraga":
+        return answer ? <AnsweredQuestion key={call.id} call={call} pickedId={lesson.picked[call.id]} answer={answer} /> : null;
       case "studieplan":
         // Ett förslag med omöjliga datum gick tillbaka till Sherpan och visas inte.
         if (!answer && !openQuestions(lesson).some((q) => q.id === call.id)) return null;
-        return (
-          <View key={call.id} ref={answer ? undefined : openCard} collapsable={false}>
-            <PlanProposal plan={call.input} answer={answer} onOpenPlan={onOpenPlan} />
-          </View>
-        );
+        return <PlanProposal key={call.id} plan={call.input} answer={answer} onOpenPlan={onOpenPlan} />;
       case "spara_kunskap":
         return (
           <Txt key={call.id} variant="small" tone="inkMuted">

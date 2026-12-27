@@ -1,6 +1,8 @@
 import { clampNorm, type ScoreInput } from "@/lib/hp-scores";
 import type { ChoiceQuestion, PracticeKind } from "@/lib/practice";
 import { tallyByKind, type KindTally } from "@/lib/quiz";
+import { countedHistory } from "@/lib/restart";
+import { loadRestart } from "@/lib/restart-store";
 import { storageSet } from "@/lib/sync/storage-sync";
 import { SUBTESTS } from "@/lib/subtests";
 import { emitEvent, loadJson } from "@/lib/storage";
@@ -119,10 +121,8 @@ function normalizeHistoryEvent(raw: unknown): HistoryEvent | null {
   return null;
 }
 
-export function loadHistory(): HistoryEvent[] {
-  // loadJson sköter SSR-guard, saknad nyckel och JSON-fel; därefter
-  // normaliseras varje händelse så att korrupta/legacy-värden aldrig når vyerna.
-  const parsed = loadJson<unknown>(HISTORY_STORAGE_KEY, []);
+/** Normaliserar varje händelse så att korrupta/legacy-värden aldrig når vyerna. */
+export function parseHistory(parsed: unknown): HistoryEvent[] {
   if (!Array.isArray(parsed)) return [];
   const events: HistoryEvent[] = [];
   for (const item of parsed) {
@@ -130,6 +130,15 @@ export function loadHistory(): HistoryEvent[] {
     if (normalized) events.push(normalized);
   }
   return events;
+}
+
+export function loadHistory(): HistoryEvent[] {
+  return parseHistory(loadJson<unknown>(HISTORY_STORAGE_KEY, []));
+}
+
+/** Historiken utan det som eleven har börjat om från (restart.ts). Prognosen och Sherpan räknar på den. */
+export function loadCountedHistory(): HistoryEvent[] {
+  return countedHistory(loadHistory(), loadRestart());
 }
 
 function saveHistory(events: HistoryEvent[]) {

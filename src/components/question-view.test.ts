@@ -5,7 +5,9 @@ import bank from "@/lib/content/fallback-bank.json";
 import { AnswerFeedback, type ExplainedQuestion } from "./answer-feedback";
 import { ResultScene } from "./fjall/result-scene";
 import { MathText } from "./math-text";
+import { plainOptions } from "@/lib/question-layout";
 import { QuestionView, type ViewedQuestion } from "./question-view";
+import { QuizOptions } from "./quiz/quiz-options";
 
 type Question = ViewedQuestion & ExplainedQuestion;
 const questions = bank.questions as Question[];
@@ -24,6 +26,18 @@ describe("frågans uppställning", () => {
     const at = order(view(first("nog")), [">(1)<", ">(2)<", "Tillräcklig information för lösningen erhålls", "SVARSALTERNATIV"]);
     expect(at).not.toContain(-1);
     expect(at).toEqual([...at].sort((a, b) => a - b));
+  });
+
+  it("NOG: varje enkelt svar har provets egen formulering under sig", () => {
+    const nog = questions.filter((q) => q.kind === "nog");
+    for (const q of nog) expect(plainOptions("nog", q.options), q.id).toHaveLength(5);
+    const plain = plainOptions("nog", nog[0].options);
+    for (const correctIndex of [undefined, 0]) {
+      const html = renderToStaticMarkup(createElement(QuizOptions, { questionId: "q", options: nog[0].options, plain, selected: null, correctIndex }));
+      nog[0].options.forEach((option, i) => expect(html).toContain(`>${plain![i]}</span><span class="block text-sm text-[var(--ink-muted)]">${option}<`));
+    }
+    expect(plainOptions("kva", first("kva").options)).toBeNull();
+    expect(plainOptions("nog", ["något annat", "i (1) men ej i (2)"])).toBeNull();
   });
 
   it("DTK: frågan står före diagrammet", () => {

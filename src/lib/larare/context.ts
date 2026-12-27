@@ -25,6 +25,8 @@ export function buildLearnerContext(input: {
   plan?: string | null;
   /** Dagens datum och provdatum (calendarText), bara när eleven planerar. */
   calendar?: string;
+  /** När eleven började om mätningen (restartText), om det har hänt. */
+  restart?: string | null;
 }): string {
   const parts: string[] = [];
 
@@ -37,6 +39,8 @@ export function buildLearnerContext(input: {
 
   if (input.calendar) parts.push(`## Datum\n${input.calendar}`);
   if (input.plan) parts.push(`## Studieplan (godkänd av eleven)\n${input.plan}`);
+
+  if (input.restart) parts.push(`## Omstart\n${input.restart}`);
 
   if (input.profile) {
     const p = input.profile;

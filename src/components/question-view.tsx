@@ -47,11 +47,14 @@ function Text({ children, className }: { children: string; className?: string })
 export function QuestionView({
   question,
   position,
+  stacked = false,
   children,
 }: {
   question: ViewedQuestion;
   /** 1-baserad plats i passet, för bildens alt-text. */
   position?: number;
+  /** Texten alltid ovanför frågan, där två spalter inte får plats (Sherpans lektion). */
+  stacked?: boolean;
   children?: ReactNode;
 }) {
   const { id, kind, prompt, passage } = question;
@@ -121,11 +124,17 @@ export function QuestionView({
 
   if ((kind === "las" || kind === "elf") && passage) {
     return (
-      <div className="grid gap-6 xl:grid-cols-[minmax(0,1fr)_minmax(0,24rem)] xl:gap-8">
+      <div className={cn("grid gap-6", !stacked && "xl:grid-cols-[minmax(0,1fr)_minmax(0,24rem)] xl:gap-8")}>
         <div lang={kind === "elf" ? "en" : undefined} className={cn("max-w-[68ch] whitespace-pre-wrap", READING)}>
           {passage}
         </div>
-        <div className="space-y-4 xl:sticky xl:top-6 xl:max-h-[calc(100dvh-3rem)] xl:self-start xl:overflow-y-auto xl:border-l-2 xl:border-[var(--line)] xl:pb-1 xl:pl-8 xl:pr-1">
+        <div
+          className={cn(
+            "space-y-4",
+            !stacked &&
+              "xl:sticky xl:top-6 xl:max-h-[calc(100dvh-3rem)] xl:self-start xl:overflow-y-auto xl:border-l-2 xl:border-[var(--line)] xl:pb-1 xl:pl-8 xl:pr-1",
+          )}
+        >
           <Prompt>{prompt}</Prompt>
           {children}
         </div>

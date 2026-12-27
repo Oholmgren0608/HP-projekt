@@ -9,7 +9,7 @@ import { useTheme } from "~/theme/theme";
 import { Check } from "../icons";
 import { TextField } from "../text-field";
 import { Button, Card, Txt } from "../ui";
-import { Dock } from "./question-dock";
+import { Dock } from "./dock";
 
 export function passMeta(p: Pick<StudieplanPass, "delprov" | "typ" | "minuter">): string {
   return `${SUBTEST_BY_ID[p.delprov].short} · ${p.typ === "lektion" ? "Lektion" : "Övning"} · ${p.minuter} min`;

@@ -1,5 +1,6 @@
 import { Pressable, useWindowDimensions, View } from "react-native";
 import { dtkFigureFor } from "@/lib/content/dtk-figures";
+import { questionLayout } from "@/lib/question-layout";
 import { useTheme } from "~/theme/theme";
 import { DtkFigure } from "./dtk-figure";
 import { Check, X } from "./icons";
@@ -22,14 +23,65 @@ export function Passage({ passage }: { passage?: string | null }) {
   );
 }
 
+const box = (c: ReturnType<typeof useTheme>["c"]) => ({ borderWidth: 2, borderColor: c.line, borderRadius: 16, backgroundColor: c.paper, padding: 14, gap: 4 });
+
+/** Frågan och underlaget i den ordning som passar delprovet. Orden är alltid bankens. */
+export function QuestionBody({ question: { kind, passage, prompt } }: { question: { kind: string; passage?: string | null; prompt: string } }) {
+  const { c } = useTheme();
+  const layout = questionLayout(kind, passage);
+  if (layout?.kind === "kva") {
+    return (
+      <>
+        <Txt variant="smallBold" tone="inkMuted">
+          {prompt}
+        </Txt>
+        {layout.given ? <Txt variant="question">{layout.given}</Txt> : null}
+        {layout.quantities.map((quantity, i) => (
+          <View key={i} style={box(c)}>
+            <Txt variant="smallBold" tone="inkMuted">
+              Kvantitet {i === 0 ? "I" : "II"}
+            </Txt>
+            <Txt variant="question">{quantity}</Txt>
+          </View>
+        ))}
+      </>
+    );
+  }
+  if (layout?.kind === "nog") {
+    return (
+      <>
+        <Txt variant="question">{layout.question}</Txt>
+        {layout.statements.map((statement, i) => (
+          <View key={i} style={[box(c), { flexDirection: "row", gap: 10 }]}>
+            <Txt variant="bold" tone="inkMuted">
+              ({i + 1})
+            </Txt>
+            <Txt style={{ flex: 1 }}>{statement}</Txt>
+          </View>
+        ))}
+        <Txt variant="bold">{prompt}</Txt>
+      </>
+    );
+  }
+  return (
+    <>
+      <Passage passage={passage} />
+      <Txt variant="question">{prompt}</Txt>
+    </>
+  );
+}
+
 /** Svarsalternativen. Med `correctIndex` visas rättningen och inget går att välja. */
 export function Options({
   options,
+  plain,
   selected,
   onSelect,
   correctIndex,
 }: {
   options: string[];
+  /** En enklare rubrik per alternativ (plainOptions). Alternativets egen text står alltid under. */
+  plain?: readonly string[] | null;
   selected: number | null | undefined;
   onSelect?: (index: number) => void;
   correctIndex?: number;
@@ -77,7 +129,12 @@ export function Options({
               </Txt>
             </View>
             <View style={{ flex: 1, flexDirection: stacked ? "column" : "row", alignItems: stacked ? "flex-start" : "center", gap: stacked ? 2 : 10 }}>
-              <Txt style={stacked ? undefined : { flex: 1 }}>{option}</Txt>
+              <View style={stacked ? undefined : { flex: 1 }}>
+                {plain ? <Txt variant="bold">{plain[i]}</Txt> : null}
+                <Txt variant={plain ? "small" : "body"} tone={plain ? "inkMuted" : "ink"}>
+                  {option}
+                </Txt>
+              </View>
               {status ? (
                 <View style={{ flexDirection: "row", alignItems: "center", gap: 4 }}>
                   <Mark size={16} strokeWidth={3} color={mark ?? c.ink} />
@@ -90,11 +147,11 @@ export function Options({
           </>
         );
         return review ? (
-          <View key={i} accessible role="listitem" aria-label={`${letter}: ${option}${status ? `. ${status}` : ""}`} style={box}>
+          <View key={i} accessible role="listitem" aria-label={`${letter}: ${plain ? `${plain[i]}, ` : ""}${option}${status ? `. ${status}` : ""}`} style={box}>
             {content}
           </View>
         ) : (
-          <Pressable key={i} role="radio" aria-checked={chosen} aria-label={`${letter}: ${option}`} onPress={() => onSelect?.(i)} style={box}>
+          <Pressable key={i} role="radio" aria-checked={chosen} aria-label={`${letter}: ${plain ? `${plain[i]}, ` : ""}${option}`} onPress={() => onSelect?.(i)} style={box}>
             {content}
           </Pressable>
         );

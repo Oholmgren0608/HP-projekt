@@ -22,14 +22,24 @@ export type QuizOptionsProps = {
    */
   correctIndex?: number;
   ariaLabel?: string;
-  /** Tätare rader, och korta svar i två kolumner (Sherpans chattruta). */
-  compact?: boolean;
+  /** En enklare rubrik per alternativ (plainOptions). Alternativets egen text står alltid under. */
+  plain?: readonly string[] | null;
   /** Text till höger på raden, t.ex. hur många som svarade så. */
   trailing?: (index: number) => ReactNode;
 };
 
 const ROW = "flex w-full items-start gap-3 rounded-lg border-2 px-3 text-left sm:px-4";
 const LETTER = "mt-0.5 flex size-6 shrink-0 items-center justify-center rounded-full border text-xs font-semibold";
+
+function OptionText({ plain, children }: { plain: string | undefined; children: string }) {
+  if (!plain) return <MathText>{children}</MathText>;
+  return (
+    <>
+      <span className="block font-semibold">{plain}</span>
+      <span className="block text-sm text-[var(--ink-muted)]">{children}</span>
+    </>
+  );
+}
 
 /**
  * Svarsalternativen till en fråga. I quiz-läge är de klickbara radio-knappar; i
@@ -43,13 +53,11 @@ export function QuizOptions({
   disabled,
   correctIndex,
   ariaLabel = "Svarsalternativ",
-  compact = false,
+  plain,
   trailing,
 }: QuizOptionsProps) {
-  const longest = Math.max(0, ...options.map((o) => o.length));
-  const columns = longest <= 12 ? "grid-cols-2" : longest <= 28 ? "sm:grid-cols-2" : "";
-  const list = compact ? `grid gap-2 ${columns}` : "space-y-2.5";
-  const padding = compact ? "min-h-11 py-2" : "min-h-12 py-2.5";
+  const list = "space-y-2.5";
+  const padding = "min-h-12 py-2.5";
 
   if (correctIndex !== undefined) {
     return (
@@ -84,7 +92,7 @@ export function QuizOptions({
                 {String.fromCharCode(65 + i)}
               </span>
               <span className="min-w-0 flex-1 text-[var(--ink)]">
-                <MathText>{opt}</MathText>
+                <OptionText plain={plain?.[i]}>{opt}</OptionText>
               </span>
               {trailing?.(i)}
               {isCorrect || isChosen ? (
@@ -95,7 +103,7 @@ export function QuizOptions({
                   )}
                 >
                   <Icon className="size-4" strokeWidth={3} aria-hidden />
-                  <span className={cn(compact && "sr-only")}>{isChosen ? "Ditt svar" : "Rätt svar"}</span>
+                  <span>{isChosen ? "Ditt svar" : "Rätt svar"}</span>
                   {isChosen ? <span className="sr-only">{isCorrect ? ", rätt" : ", fel"}</span> : null}
                 </span>
               ) : null}
@@ -138,7 +146,7 @@ export function QuizOptions({
               {String.fromCharCode(65 + i)}
             </span>
             <span className="min-w-0 flex-1 text-[var(--ink)]">
-              <MathText>{opt}</MathText>
+              <OptionText plain={plain?.[i]}>{opt}</OptionText>
             </span>
             {trailing?.(i)}
           </button>

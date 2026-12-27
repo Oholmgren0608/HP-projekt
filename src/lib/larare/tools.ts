@@ -18,7 +18,7 @@ export const LARARE_TOOLS = [
   {
     name: "stall_fraga",
     description:
-      "Ställ en egen fråga till eleven och vänta på svaret. Svaret kommer tillbaka med elevens säkerhet (0–100) eller \"vet inte\", och för flerval om svaret var rätt.",
+      "Ställ en egen fråga till eleven och vänta på svaret. Svaret kommer tillbaka med elevens säkerhet (0–100) eller \"vet inte\", och för flerval om svaret var rätt. Eleven kan också be om en ledtråd.",
     strict: true,
     input_schema: {
       type: "object",
@@ -30,12 +30,12 @@ export const LARARE_TOOLS = [
           enum: ["gissa", "kontroll", "kartlaggning"],
           description: "gissa: före ett nytt steg. kontroll: efter ett steg. kartlaggning: i lektionens början.",
         },
-        fraga: { type: "string", description: "Frågan, kort och tydlig." },
+        fraga: { type: "string", description: "Själva frågan i en eller två korta meningar, om en enda sak. Bakgrunden skrivs i texten före." },
         typ: { type: "string", enum: ["flerval", "fritext"] },
         alternativ: {
           type: "array",
           items: { type: "string" },
-          description: "2–5 alternativ vid flerval, tom lista vid fritext.",
+          description: "3–4 korta alternativ vid flerval (tal, uttryck eller några få ord, utan bokstäver framför), tom lista vid fritext.",
         },
         ratt_index: {
           type: ["integer", "null"],

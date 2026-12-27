@@ -37,7 +37,7 @@ export function PlanProposal({
   onOpenPlan: () => void;
 }) {
   return (
-    <section aria-label="Förslag på studieplan" data-open-question={answer ? undefined : ""} className="kort p-4 sm:p-5">
+    <section aria-label="Förslag på studieplan" className="kort p-4 sm:p-5">
       <p className="text-[13px] font-medium text-[var(--ink-muted)]">Förslag på studieplan</p>
       <p className="mt-1 font-semibold text-[var(--ink)]">{plan.mal}</p>
       <p className="mt-1 text-sm text-[var(--ink-muted)]">

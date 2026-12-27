@@ -1,10 +1,9 @@
 import { useState } from "react";
 import { Pressable, ScrollView, View } from "react-native";
-import { filterLessons, lessonAge, openQuestions, type LessonFilter } from "@/lib/larare/lesson-list";
+import { awaitsAnswer, filterLessons, lessonAge, type LessonFilter } from "@/lib/larare/lesson-list";
 import type { Lesson } from "@/lib/larare/lessons";
-import type { LarareMode } from "@/lib/larare/types";
 import { useTheme } from "~/theme/theme";
-import { CalendarDays, Plus, Target, Trash2 } from "../icons";
+import { CalendarDays, Plus, Trash2 } from "../icons";
 import { TextField } from "../text-field";
 import { Button, Chip, Chips, Txt } from "../ui";
 
@@ -19,7 +18,7 @@ export function LessonsPanel({ lessons, activeId, now, onNew, onPlan, onOpen, on
   lessons: Lesson[];
   activeId: string | null;
   now: number;
-  onNew: (mode: LarareMode) => void;
+  onNew: () => void;
   onPlan: () => void;
   onOpen: (id: string) => void;
   onDelete: (id: string) => void;
@@ -30,8 +29,7 @@ export function LessonsPanel({ lessons, activeId, now, onNew, onPlan, onOpen, on
   const shown = filterLessons(lessons, filter, search);
   return (
     <ScrollView keyboardShouldPersistTaps="handled" contentContainerStyle={{ padding: 16, gap: 12 }}>
-      <Button label="Ny lektion" icon={Plus} onPress={() => onNew("lektion")} />
-      <Button label="Ny övning" icon={Target} onPress={() => onNew("ovning")} />
+      <Button label="Ny lektion eller övning" icon={Plus} onPress={onNew} />
       <Button label="Min plan" icon={CalendarDays} onPress={onPlan} />
       {lessons.length > 0 ? (
         <>
@@ -55,7 +53,7 @@ export function LessonsPanel({ lessons, activeId, now, onNew, onPlan, onOpen, on
               {l.title}
             </Txt>
             <Txt variant="small" tone="inkMuted" numberOfLines={1}>
-              {openQuestions(l).length > 0 ? "Väntar på ditt svar · " : ""}
+              {awaitsAnswer(l) ? "Väntar på ditt svar · " : ""}
               {lessonAge(l.updatedAt, now)}
             </Txt>
           </Pressable>

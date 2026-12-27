@@ -1,10 +1,9 @@
 "use client";
 
 import { useId, useState } from "react";
-import { CalendarDays, Plus, Search, Target, Trash2 } from "lucide-react";
-import { filterLessons, lessonAge, openQuestions, type LessonFilter } from "@/lib/larare/lesson-list";
+import { CalendarDays, Plus, Search, Trash2 } from "lucide-react";
+import { awaitsAnswer, filterLessons, lessonAge, type LessonFilter } from "@/lib/larare/lesson-list";
 import type { Lesson } from "@/lib/larare/lessons";
-import type { LarareMode } from "@/lib/larare/types";
 import { cn } from "@/lib/utils";
 
 const FILTERS: { id: LessonFilter; label: string }[] = [
@@ -27,7 +26,7 @@ export function LessonsPanel({
   lessons: Lesson[];
   activeId: string | null;
   now: number;
-  onNew: (mode: LarareMode) => void;
+  onNew: () => void;
   /** "Min plan" visas just nu. */
   planOpen: boolean;
   onPlan: () => void;
@@ -45,13 +44,9 @@ export function LessonsPanel({
     <div className="flex h-full min-h-0 flex-col">
       <div className="space-y-2 p-3">
         <div>
-          <button type="button" className={newClass} onClick={() => onNew("lektion")}>
+          <button type="button" className={newClass} onClick={onNew}>
             <Plus className="size-4 text-[var(--brand)]" aria-hidden />
-            Ny lektion
-          </button>
-          <button type="button" className={newClass} onClick={() => onNew("ovning")}>
-            <Target className="size-4 text-[var(--brand)]" aria-hidden />
-            Ny övning
+            Ny lektion eller övning
           </button>
           <button
             type="button"
@@ -113,7 +108,7 @@ export function LessonsPanel({
                 >
                   <span className="block truncate text-sm font-medium text-[var(--ink)]">{l.title}</span>
                   <span className="block truncate text-xs text-[var(--ink-muted)]">
-                    {openQuestions(l).length > 0 ? "Väntar på ditt svar · " : ""}
+                    {awaitsAnswer(l) ? "Väntar på ditt svar · " : ""}
                     {lessonAge(l.updatedAt, now)}
                   </span>
                 </button>

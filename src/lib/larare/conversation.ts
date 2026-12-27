@@ -146,6 +146,33 @@ export function textOf(message: LarareMessage): string {
     .join("\n\n");
 }
 
+/**
+ * Ett svar på en fråga där eleven först bad om hjälp. Verktygsanropet är då redan
+ * besvarat (med hjälpfrågan), så svaret skickas som text och visas på kortet i
+ * stället för som en bubbla i samtalet.
+ */
+const CARD_ANSWER = /^\[Svar på fråga ([^\]\s]+)\]/;
+
+export function cardAnswerText(callId: string, answer: string): string {
+  return `[Svar på fråga ${callId}]\n${answer}`;
+}
+
+/** Id:t på frågan som meddelandet svarar på, eller null för elevens egna ord. */
+export function cardAnswerId(message: LarareMessage): string | null {
+  return message.role === "user" ? (CARD_ANSWER.exec(textOf(message))?.[1] ?? null) : null;
+}
+
+/** Resultatet när eleven ber om hjälp i stället för att svara. `underlag` är bankens facit. */
+export function helpText(question: string, underlag?: string): string {
+  return [
+    underlag,
+    question ? `Eleven har inte svarat än utan frågar: ${question}` : "Eleven har inte svarat än utan vill ha hjälp att komma igång.",
+    "Ge en liten ledtråd i högst tre meningar och avslöja inte svaret. Frågan ligger kvar på skärmen och eleven svarar på den efteråt, så ställ ingen ny fråga och anropa inget verktyg som väntar på svar.",
+  ]
+    .filter(Boolean)
+    .join("\n");
+}
+
 /** Sista lektionsplanen i samtalet, om läraren har visat någon. */
 export function latestPlan(messages: LarareMessage[]): LektionsplanInput | null {
   for (let m = messages.length - 1; m >= 0; m--) {
