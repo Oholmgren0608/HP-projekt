@@ -88,6 +88,22 @@ describe("indelade förklaringar", () => {
       "400/(200 − w) + 400/(200 + w)",
       "= 160 000/(40 000 − w²)",
     ]);
-    expect(calcLines("2a² + 4a + 4 = 100 och a² + 2a − 48 = 0")).toHaveLength(1);
+    expect(calcLines("2a² + 4a + 4 = 100 och a² + 2a − 48 = 0")).toEqual(["2a² + 4a + 4 = 100", "och a² + 2a − 48 = 0"]);
   });
+});
+
+it("NOG: ett påstående som börjar med en uträkning får inte rubriken en gång till", () => {
+  const part = (role: "text" | "calc", text: string) => ({ role, text, options: [] });
+  const sections = solutionSections("nog", [part("text", "(1)"), part("calc", "2x = 6 ger x = 3."), part("text", "(1) räcker.")]);
+  expect(sections.map((s) => [s.title, s.enough, s.parts.map((p) => p.text)])).toEqual([
+    ["Påstående (1)", true, ["2x = 6 ger x = 3.", "(1) räcker."]],
+  ]);
+});
+
+it("en uppräkning av uträkningar får en rad var", () => {
+  expect(calcLines("Region A 80,1 − 78,5 = 1,6, vård och omsorg 8,4 − 5,6 = 2,8 och Region D 8 − 5 = 3 enheter, totalt 7,4.")).toEqual([
+    "Region A 80,1 − 78,5 = 1,6,",
+    "vård och omsorg 8,4 − 5,6 = 2,8",
+    "och Region D 8 − 5 = 3 enheter, totalt 7,4",
+  ]);
 });

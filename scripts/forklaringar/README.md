@@ -33,4 +33,13 @@ En markering inleder en del som räcker till nästa markering. Texten ska börja
 NOG: varje rad som börjar (1), (2), Tillsammans eller Kontroll börjar med en ny markering. Radbrytningarna ska vara kvar.
 Går en text inte att dela säkert: hela texten som ett enda `⟦t⟧`. Tvinga inget.
 
+Tveksamma fall, avgjorda i provet på 80 frågor:
+
+- Säger en mening att fallet där I är lika med, större eller mindre än II är uteslutet, och finns bara för att utesluta alternativ:
+  `⟦f:…⟧` med de alternativen. "Det finns inga okända, så informationen räcker" är `⟦f:D⟧`. Behövs meningen för att nå rätt svar: `⟦t⟧`.
+- Säger slutsatsen också att flera alternativ faller ("jämförelsen kan gå åt båda hållen"): `⟦s⟧`.
+- En kort sista uträkning som är själva svaret: `⟦s⟧`. En lång uträkning på slutet: `⟦m⟧`.
+- En sammanfattande mening ("Därför …", "alltså …", "therefore …") som slår fast det rätta svaret: `⟦s⟧`.
+- Nämner texten två fel ord i samma mening och de inte går att skilja åt: en gemensam `⟦f:B,D⟧`, inte två.
+
 Utdata: JSON, ett objekt { "id": "markerad text", … } med alla frågor.

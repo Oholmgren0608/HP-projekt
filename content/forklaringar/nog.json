@@ -1,23 +1,539 @@
 {
+ "ovn-nog-001": {
+  "fp": "1nogn5i",
+  "text": "⟦t⟧Låt en kopp kaffe kosta k kronor och en bulle b kronor.\n⟦t⟧(1) ger ⟦m⟧2k + 3b = 85. ⟦t⟧En ekvation med två obekanta har flera lösningar, till exempel b = 15 och k = 20 eller b = 13 och k = 23. (1) räcker inte.\n⟦t⟧(2) ger k = b + 10, alltså bara skillnaden mellan priserna. (2) räcker inte.\n⟦t⟧Tillsammans: ⟦m⟧2(b + 10) + 3b = 85 ⟦t⟧ger 5b = 65, alltså b = 13. ⟦s⟧En bulle kostar 13 kronor, så tillräcklig information erhålls i (1) tillsammans med (2)."
+ },
+ "ovn-nog-002": {
+  "fp": "x6wkyh",
+  "text": "⟦t⟧Antalet kvinnor och antalet män kan skrivas 5k och 3k, där k är ett positivt heltal.\n⟦t⟧(1) Skillnaden är ⟦m⟧5k − 3k = 2k = 12, ⟦t⟧så k = 6 och kören har 5 · 6 = 30 kvinnor. (1) räcker.\n⟦t⟧(2) Villkoret 3k > 15 uppfylls av k = 6, 7, 8 och så vidare, så kören kan ha till exempel 30 eller 35 kvinnor. (2) räcker inte.\n⟦s⟧Tillräcklig information erhålls alltså i (1) men ej i (2)."
+ },
+ "ovn-nog-003": {
+  "fp": "12z84j3",
+  "text": "⟦t⟧Låt Jonas vara j år. Då är Lisa j + 4 år.\n⟦t⟧(1) Om 5 år är summan ⟦m⟧(j + 9) + (j + 5) = 2j + 14 = 40, ⟦t⟧vilket ger j = 13. Lisa är 17 år, så (1) räcker.\n⟦t⟧(2) För 9 år sedan var Lisa j − 5 år och Jonas j − 9 år. ⟦t⟧Ekvationen ⟦m⟧j − 5 = 2(j − 9) ⟦t⟧ger j = 13, så Lisa är 17 år. (2) räcker också.\n⟦s⟧Vart och ett av påståendena ger ensamt Lisas ålder, så tillräcklig information erhålls i (1) och (2) var för sig."
+ },
+ "ovn-nog-004": {
+  "fp": "1bwf3w6",
+  "text": "⟦t⟧Med n deltagare skakar var och en hand med de n − 1 andra. ⟦t⟧Varje handslag involverar två personer, så antalet handslag är n(n − 1)/2.\n⟦t⟧(1) n(n − 1)/2 = 45 ger ⟦m⟧n(n − 1) = 90 = 10 · 9, ⟦t⟧alltså n = 10. ⟦t⟧Antalet handslag ökar när n ökar, så det finns ingen annan lösning. (1) räcker.\n⟦t⟧(2) Varje deltagare skakade hand med alla de andra deltagarna, så n − 1 = 9 och n = 10. (2) räcker.\n⟦s⟧Tillräcklig information erhålls i (1) och (2) var för sig."
+ },
+ "ovn-nog-005": {
+  "fp": "20q5ua",
+  "text": "⟦t⟧Vinkelsumman i en triangel är 180°, så ⟦m⟧u + v + w = 180°.\n⟦t⟧(1) Villkoret u = 2v uppfylls både av u = 60°, v = 30°, w = 90° och av u = 80°, v = 40°, w = 60°. (1) räcker inte.\n⟦t⟧(2) Om u + v = 3w blir ⟦m⟧3w + w = 180°, ⟦t⟧alltså 4w = 180° och w = 45°. (2) räcker.\n⟦s⟧Tillräcklig information erhålls i (2) men ej i (1)."
+ },
+ "ovn-nog-006": {
+  "fp": "139cfzg",
+  "text": "⟦t⟧(1) Påsen kan innehålla till exempel 3 röda och 5 blå kulor eller 6 röda och 10 blå kulor. (1) räcker inte.\n⟦t⟧(2) 37,5 procent är 3/8. Påsen kan alltså innehålla till exempel 3 röda kulor av 8 eller 6 röda kulor av 16. (2) räcker inte.\n⟦t⟧Tillsammans: om 3/8 av kulorna är röda är 5/8 blå, och då är förhållandet mellan röda och blå kulor 3:5. ⟦t⟧Påståendena ger samma information, och antalet kulor är fortfarande okänt. ⟦s⟧Tillräcklig information erhålls ej genom de båda påståendena."
+ },
+ "ovn-nog-007": {
+  "fp": "1trc4f9",
+  "text": "⟦t⟧Medelhastigheten är hela sträckan delad med hela tiden. Kalla avståndet mellan A och B för s km.\n⟦t⟧(1) Resan är 2s km lång och tar ⟦m⟧s/12 + s/18 = 5s/36 timmar. ⟦t⟧Medelhastigheten blir ⟦m⟧2s/(5s/36) = 72/5 = 14,4 km/h. ⟦t⟧Avståndet s förkortas bort, så svaret blir detsamma vilket avståndet än är. (1) räcker.\n⟦t⟧(2) ger bara sträckan. Utan uppgifter om tid eller hastighet går medelhastigheten inte att bestämma. (2) räcker inte.\n⟦s⟧Tillräcklig information erhålls alltså i (1) men ej i (2)."
+ },
+ "ovn-nog-008": {
+  "fp": "5j2xdv",
+  "text": "⟦t⟧Låt saften vara V liter, varav k liter koncentrat.\n⟦t⟧(1) ger k = 0,2V, men V är okänd. (1) räcker inte.\n⟦t⟧(2) ger ⟦m⟧k = 0,16(V + 2). ⟦t⟧Det uppfylls till exempel både av V = 8 och k = 1,6 och av V = 3 och k = 0,8. (2) räcker inte.\n⟦t⟧Tillsammans: ⟦m⟧0,2V = 0,16(V + 2) ⟦t⟧ger 0,04V = 0,32, alltså V = 8 och k = 0,2 · 8 = 1,6. ⟦s⟧Saften innehåller 1,6 liter koncentrat, så tillräcklig information erhålls i (1) tillsammans med (2)."
+ },
+ "ovn-nog-009": {
+  "fp": "bwrmus",
+  "text": "⟦t⟧Kalla priset före sänkningarna P kronor. Efter den första sänkningen är priset 0,8P och efter den andra ⟦m⟧0,9 · 0,8P = 0,72P.\n⟦t⟧(1) Att priset blev 28 procent lägre följer redan av uppgiften, eftersom 0,72P alltid är 28 procent lägre än P. (1) säger ingenting om P och räcker inte.\n⟦t⟧(2) Den andra sänkningen var 10 procent av 0,8P, alltså 0,08P. Av ⟦m⟧0,08P = 80 ⟦t⟧följer P = 1 000. (2) räcker.\n⟦s⟧Tillräcklig information erhålls i (2) men ej i (1)."
+ },
+ "ovn-nog-010": {
+  "fp": "1ql1h1h",
+  "text": "⟦t⟧Låt det stå x böcker på det översta, y på det mittersta och z på det nedersta hyllplanet.\n⟦t⟧(1) ger ⟦m⟧x + y + z = 45, ⟦t⟧en ekvation med tre obekanta. (1) räcker inte.\n⟦t⟧(2) ger y = z + 6 men säger inget om hur många böcker det är. (2) räcker inte.\n⟦t⟧Tillsammans: ⟦m⟧x + (z + 6) + z = 45, ⟦t⟧alltså x + 2z = 39. Det uppfylls till exempel både av z = 10, x = 19 och av z = 15, x = 9. ⟦s⟧Det nedersta hyllplanet kan alltså ha både 10 och 15 böcker, så tillräcklig information erhålls ej genom de båda påståendena."
+ },
+ "ovn-nog-011": {
+  "fp": "5yq4zq",
+  "text": "⟦t⟧(1) Antalet elever ger resten 3 vid division med 4. Klassen kan till exempel ha 11 eller 15 elever. (1) räcker inte.\n⟦t⟧(2) Antalet elever ger resten 5 vid division med 6. Klassen kan till exempel ha 11 eller 17 elever. (2) räcker inte.\n⟦t⟧Tillsammans: det minsta antal som uppfyller båda villkoren är 11. Nästa är ⟦m⟧11 + 12 = 23, ⟦t⟧eftersom 12 är det minsta tal som är delbart med både 4 och 6. ⟦t⟧Både 11 och 23 är mindre än 30, så klassen kan ha 11 eller 23 elever. ⟦s⟧Tillräcklig information erhålls ej genom de båda påståendena."
+ },
+ "ovn-nog-012": {
+  "fp": "n7299n",
+  "text": "⟦t⟧Talens summa är ⟦m⟧5 · 4 = 20.\n⟦t⟧(1) De fyra övriga talen är olika heltal som alla är större än 2. Deras summa är därför minst ⟦m⟧3 + 4 + 5 + 6 = 18, ⟦t⟧och med talet 2 blir summan minst 20. ⟦t⟧Eftersom summan är exakt 20 måste talen vara 2, 3, 4, 5 och 6. Det största talet är 6, så (1) räcker.\n⟦t⟧(2) Både 2, 3, 4, 5, 6 och 1, 2, 4, 5, 8 är fem olika positiva heltal med summan 20 och medianen 4, men det största talet är 6 respektive 8. (2) räcker inte.\n⟦s⟧Tillräcklig information erhålls alltså i (1) men ej i (2)."
+ },
+ "ovn-nog-013": {
+  "fp": "wrcved",
+  "text": "⟦t⟧Låt tomtens sidor vara a och b meter. Arean är ab.\n⟦t⟧(1) ger ⟦m⟧a² + b² = 65² = 4 225 ⟦t⟧(Pythagoras sats). ⟦t⟧Både sidorna 25 och 60 meter (area 1 500 m²) och sidorna 39 och 52 meter (area 2 028 m²) ger denna diagonal. (1) räcker inte.\n⟦t⟧(2) ger ⟦m⟧2(a + b) = 170, ⟦t⟧alltså a + b = 85. ⟦t⟧Både sidorna 25 och 60 meter (area 1 500 m²) och sidorna 40 och 45 meter (area 1 800 m²) ger denna omkrets. (2) räcker inte.\n⟦t⟧Tillsammans: ⟦m⟧(a + b)² = a² + b² + 2ab ⟦t⟧ger ⟦m⟧85² = 4 225 + 2ab, ⟦t⟧alltså 7 225 = 4 225 + 2ab och ab = 1 500. ⟦s⟧Arean är 1 500 m², så tillräcklig information erhålls i (1) tillsammans med (2)."
+ },
+ "ovn-nog-014": {
+  "fp": "15fcpg0",
+  "text": "⟦t⟧Arean av en cirkel med radien r är πr², så det räcker att bestämma radien.\n⟦t⟧(1) ⟦m⟧2πr = 10π ⟦t⟧ger r = 5 cm och arean 25π cm². (1) räcker.\n⟦t⟧(2) Om alla hörn i en rätvinklig triangel ligger på en cirkel är hypotenusan en diameter i cirkeln (Thales sats). ⟦t⟧Hypotenusan är ⟦m⟧√(6² + 8²) = 10 cm, ⟦t⟧så r = 5 cm och arean 25π cm². (2) räcker.\n⟦s⟧Tillräcklig information erhålls i (1) och (2) var för sig."
+ },
+ "ovn-nog-015": {
+  "fp": "85yu3q",
+  "text": "⟦t⟧Låt Kalle skotta andelen k och Lisa andelen l av uppfarten per timme. Tillsammans skottar de k + l per timme.\n⟦t⟧(1) säger bara att k = 2l, inte hur stora takterna är. ⟦t⟧Om Kalle ensam behöver 2 timmar och Lisa 4 timmar tar arbetet 1 timme och 20 minuter tillsammans, men om Kalle behöver 3 timmar och Lisa 6 timmar tar det 2 timmar. (1) räcker inte.\n⟦t⟧(2) En timme var för sig ger lika mycket skottat som en timme tillsammans, så ⟦m⟧k + l = 3/4 per timme. ⟦t⟧Hela uppfarten tar då ⟦m⟧1/(3/4) = 4/3 timme, ⟦t⟧alltså 1 timme och 20 minuter. (2) räcker.\n⟦s⟧Tillräcklig information erhålls i (2) men ej i (1)."
+ },
+ "ovn-nog-016": {
+  "fp": "1o3bf50",
+  "text": "⟦t⟧(1) Talen 4 och 8 ger resterna 1 och 2 vid division med 3. Därför får p, p + 4 och p + 8 de tre olika resterna 0, 1 och 2, och ett av talen är delbart med 3. ⟦t⟧Ett primtal som är delbart med 3 måste vara 3 självt, och eftersom p + 4 och p + 8 är större än 3 måste p = 3. ⟦t⟧Kontroll: 3, 7 och 11 är alla primtal. (1) räcker.\n⟦t⟧(2) Villkoret uppfylls till exempel av p = 3 (5 är primtal), p = 5 (7 är primtal) och p = 11 (13 är primtal). (2) räcker inte.\n⟦s⟧Tillräcklig information erhålls alltså i (1) men ej i (2)."
+ },
+ "ovn-nog-017": {
+  "fp": "oe39nc",
+  "text": "⟦t⟧(1) Det framgår inte vilka två vinklar som är lika stora. ⟦t⟧Om A = B är A = 40°, om A = C är A = (180° − 40°)/2 = 70° och om B = C är A = 180° − 80° = 100°. (1) räcker inte.\n⟦t⟧(2) säger ingenting om hur stora vinklarna är. (2) räcker inte.\n⟦t⟧Tillsammans: villkoret A > 40° utesluter bara fallet A = 40°. ⟦s⟧Både A = 70° (vinklarna 70°, 40° och 70°) och A = 100° (vinklarna 100°, 40° och 40°) är fortfarande möjliga, så tillräcklig information erhålls ej genom de båda påståendena."
+ },
+ "ovn-nog-018": {
+  "fp": "jtz5z9",
+  "text": "⟦t⟧Talet m² är udda precis när m är udda. Därför är m² + n udda precis när m + n är udda.\n⟦t⟧(1) Med m = 2 och n = 2 är mn jämnt och m² + n = 6 jämnt, men med m = 2 och n = 1 är mn jämnt och m² + n = 5 udda. (1) räcker inte.\n⟦t⟧(2) Om m − n är udda är det ena talet udda och det andra jämnt. ⟦t⟧Då är m + n udda, och därmed också m² + n. ⟦t⟧Svaret är ja, så (2) räcker.\n⟦s⟧Tillräcklig information erhålls i (2) men ej i (1)."
+ },
+ "ovn-nog-019": {
+  "fp": "13c6dhx",
+  "text": "⟦t⟧(1) Med a = 2 och b = 1 gäller 1/2 < 1 och a > b, men med a = −1 och b = 1 gäller −1 < 1 och a < b. (1) räcker inte.\n⟦t⟧(2) säger bara att a och b har samma tecken. Det gäller både för a = 2, b = 1 och för a = 1, b = 2. (2) räcker inte.\n⟦t⟧Tillsammans: eftersom ab är positivt kan båda leden i 1/a < 1/b multipliceras med ab utan att olikheten vänds. Det ger b < a, så svaret är ja. ⟦s⟧Tillräcklig information erhålls i (1) tillsammans med (2)."
+ },
+ "ovn-nog-020": {
+  "fp": "1x0z00h",
+  "text": "⟦t⟧Låt Ola ha köpt x vykort för 5 kronor och y vykort för 8 kronor. Då är ⟦m⟧5x + 8y = 53, ⟦t⟧där x och y är heltal som inte är negativa. ⟦t⟧Eftersom 8 · 7 = 56 är mer än 53 är y högst 6. Av talen 53 − 8y för y = 0, 1, 2, 3, 4, 5 och 6, alltså 53, 45, 37, 29, 21, 13 och 5, är bara 45 och 5 delbara med 5. ⟦t⟧Det finns alltså två möjligheter: x = 9 och y = 1, eller x = 1 och y = 6.\n⟦t⟧(1) Bara fallet x = 9, y = 1 har fler vykort för 5 kronor, så y = 1. (1) räcker.\n⟦t⟧(2) Bara fallet x = 9, y = 1 ger 10 vykort (det andra fallet ger 7), så y = 1. (2) räcker.\n⟦s⟧Tillräcklig information erhålls i (1) och (2) var för sig."
+ },
+ "ovn-nog-021": {
+  "fp": "f91h9h",
+  "text": "⟦t⟧De tvåsiffriga talen med siffersumman 12 är 39, 48, 57, 66, 75, 84 och 93.\n⟦t⟧(1) Av dessa tal är 48 och 84 delbara med 4, eftersom 48 = 4 · 12 och 84 = 4 · 21. (1) räcker inte.\n⟦t⟧(2) Om entalssiffran är x är tiotalssiffran 2x. Siffersumman blir ⟦m⟧x + 2x = 3x = 12, ⟦t⟧så x = 4 och talet är 84. (2) räcker.\n⟦s⟧Tillräcklig information erhålls i (2) men ej i (1)."
+ },
+ "ovn-nog-022": {
+  "fp": "qpspa2",
+  "text": "⟦t⟧Omkretsen 20 cm betyder att två sidor som möts i ett hörn tillsammans är 10 cm långa. ⟦t⟧Kalla den ena sidan x cm. Då är den andra 10 − x cm och arean x(10 − x) cm².\n⟦t⟧(1) Om båda sidorna är längre än 3 cm ligger x mellan 3 och 7. ⟦t⟧Arean kan skrivas ⟦m⟧x(10 − x) = 21 + (x − 3)(7 − x), ⟦t⟧och när x ligger mellan 3 och 7 är (x − 3)(7 − x) positivt. ⟦t⟧Arean är alltså större än 21 cm² och därmed större än 20 cm². ⟦t⟧Svaret är ja, så (1) räcker.\n⟦t⟧(2) Sidorna 2,5 cm och 7,5 cm är båda kortare än 8 cm och ger arean 18,75 cm², som är mindre än 20 cm². ⟦t⟧Sidorna 4 cm och 6 cm är också kortare än 8 cm men ger arean 24 cm². (2) räcker inte.\n⟦s⟧Tillräcklig information erhålls i (1) men ej i (2)."
+ },
+ "ovn-nog-023": {
+  "fp": "i9egm3",
+  "text": "⟦t⟧Eftersom alla talar minst ett av språken talar ⟦m⟧70 + 80 − 100 = 50 procent av deltagarna båda språken. ⟦t⟧Det som behövs är alltså antalet deltagare.\n⟦t⟧(1) De som talar engelska men inte svenska är precis de som inte talar svenska, och de utgör ⟦m⟧100 − 70 = 30 procent av deltagarna. ⟦t⟧Om 30 procent är 36 personer är 10 procent 12 personer, så konferensen har 120 deltagare. ⟦t⟧Av dem talar 50 procent, alltså 60 personer, båda språken. (1) räcker.\n⟦t⟧(2) De som talar svenska men inte engelska är precis de som inte talar engelska, och de utgör ⟦m⟧100 − 80 = 20 procent av deltagarna. ⟦t⟧Om 20 procent är 24 personer har konferensen 120 deltagare, och 60 av dem talar båda språken. (2) räcker.\n⟦s⟧Tillräcklig information erhålls i (1) och (2) var för sig."
+ },
+ "ovn-nog-024": {
+  "fp": "1cnsufj",
+  "text": "⟦t⟧Kalla antalet vinstlotter v och antalet nitlotter n. Sannolikheten att dra en vinstlott är v/(v + n), och den är större än 1/2 precis när v är större än n.\n⟦t⟧(1) ger v = 6 men säger ingenting om n. (1) räcker inte.\n⟦t⟧(2) ger v + 2 > n. ⟦t⟧Det gäller både för v = 5, n = 2, där sannolikheten är 5/7 och alltså större än 1/2, och för v = 3, n = 4, där sannolikheten är 3/7 och alltså mindre än 1/2. (2) räcker inte.\n⟦t⟧Tillsammans: 6 + 2 > n, så det finns högst 7 nitlotter. ⟦t⟧Med 5 nitlotter är sannolikheten 6/11, som är större än 1/2, men med 7 nitlotter är den 6/13, som är mindre än 1/2. ⟦s⟧Tillräcklig information erhålls ej genom de båda påståendena."
+ },
+ "ovn-nog-025": {
+  "fp": "5jhp2q",
+  "text": "⟦t⟧(1) ger hur fort klockan drar sig före: 1 minut på 8 timmar är 3 minuter per dygn. Det framgår inte när klockan senast visade rätt tid. (1) räcker inte.\n⟦t⟧(2) säger när klockan visade rätt tid men inte hur fort den drar sig före. (2) räcker inte.\n⟦t⟧Tillsammans: på 12 dygn har klockan dragit sig före ⟦m⟧12 · 3 = 36 minuter. ⟦s⟧Klockan går 36 minuter före, så tillräcklig information erhålls i (1) tillsammans med (2)."
+ },
+ "ovn-nog-027": {
+  "fp": "aa3l2q",
+  "text": "⟦t⟧Kalla det första talet a och talet som adderas varje gång d. Då är det femte talet ⟦m⟧a + 4d = 20.\n⟦t⟧(1) Från det femte till det tionde talet har d adderats fem gånger, så ⟦m⟧5d = 35 − 20 = 15 ⟦t⟧och d = 3. ⟦t⟧Det ger ⟦m⟧a = 20 − 4 · 3 = 8. ⟦t⟧(1) räcker.\n⟦t⟧(2) Summan av de nio första talen är ⟦m⟧a + (a + d) + … + (a + 8d) = 9a + 36d = 9(a + 4d) = 9 · 20 = 180. ⟦t⟧Summan är alltså 180 vilka a och d än är, så (2) ger ingen ny information. ⟦t⟧Till exempel har både talföljden 8, 11, 14, … och talföljden 12, 14, 16, … det femte talet 20. (2) räcker inte.\n⟦s⟧Tillräcklig information erhålls i (1) men ej i (2)."
+ },
+ "ovn-nog-028": {
+  "fp": "s80xdy",
+  "text": "⟦t⟧Veckodagarna upprepas var sjunde dag. Hur många veckodagar två datum skiljer sig åt avgörs därför av resten när antalet dagar mellan dem delas med 7.\n⟦t⟧(1) Den 30 juni kommer 29 dagar efter den 1 juni. Eftersom ⟦m⟧29 = 4 · 7 + 1 ⟦t⟧är den 30 juni en veckodag efter tisdag, alltså en onsdag. (1) räcker.\n⟦t⟧(2) Den 31 juli kommer 31 dagar efter den 30 juni. Eftersom ⟦m⟧31 = 4 · 7 + 3 ⟦t⟧är den 30 juni tre veckodagar före lördag, alltså en onsdag. (2) räcker.\n⟦s⟧Tillräcklig information erhålls i (1) och (2) var för sig."
+ },
+ "ovn-nog-029": {
+  "fp": "7ghetd",
+  "text": "⟦t⟧Låt m vara antalet pilar som träffade mitten, u antalet som träffade tavlan utanför mitten och b antalet som missade tavlan. ⟦t⟧Då är m + u + b = 12 och 3m + u = 20. ⟦t⟧Det ger u = 20 − 3m och b = 12 − m − u = 2m − 8. ⟦t⟧Eftersom varken u eller b kan vara negativt måste m vara 4, 5 eller 6. ⟦t⟧Det finns alltså tre möjligheter: m = 4, u = 8, b = 0, eller m = 5, u = 5, b = 2, eller m = 6, u = 2, b = 4.\n⟦t⟧(1) utesluter bara möjligheten b = 0. Både m = 5 och m = 6 är kvar. (1) räcker inte.\n⟦t⟧(2) utesluter bara möjligheten m = 6, där u = 2 och b = 4. Både m = 4 och m = 5 är kvar. (2) räcker inte.\n⟦t⟧Tillsammans: bara m = 5, u = 5, b = 2 uppfyller båda påståendena. ⟦s⟧Fem pilar träffade mitten, så tillräcklig information erhålls i (1) tillsammans med (2)."
+ },
+ "ovn-nog-030": {
+  "fp": "1kx7btw",
+  "text": "⟦t⟧Kalla tiotalssiffran a. Ett tal är delbart med 3 om siffersumman är delbar med 3, och delbart med 4 om talet som bildas av de två sista siffrorna är delbart med 4.\n⟦t⟧(1) Siffersumman 5 + a + 8 = 13 + a är delbar med 3 när a är 2, 5 eller 8. (1) räcker inte.\n⟦t⟧(2) De två sista siffrorna bildar talet 10a + 8. Det är delbart med 4 när a är 0, 2, 4, 6 eller 8 (08, 28, 48, 68 och 88 är alla delbara med 4) men inte när a är udda. (2) räcker inte.\n⟦t⟧Tillsammans: både a = 2 och a = 8 uppfyller båda villkoren. ⟦s⟧Talen 528 och 588 är båda delbara med 3 och med 4, så tillräcklig information erhålls ej genom de båda påståendena."
+ },
+ "ovn-nog-031": {
+  "fp": "1utgieb",
+  "text": "⟦t⟧I ett viktat medelvärde multipliceras varje betyg med sin vikt, och summan delas med summan av vikterna.\n⟦t⟧(1) Om vikterna är a, b och c blir totalbetyget ⟦m⟧(4a + 4b + 4c)/(a + b + c) = 4(a + b + c)/(a + b + c) = 4. ⟦t⟧Totalbetyget är 4 vilka vikterna än är. (1) räcker.\n⟦t⟧(2) ger bara hur mycket de tre betygen väger, inte vilka betyg Kajen fick. (2) räcker inte.\n⟦s⟧Tillräcklig information erhålls i (1) men ej i (2)."
+ },
+ "ovn-nog-032": {
+  "fp": "ao18ro",
+  "text": "⟦t⟧Om L skär x-axeln i punkten (p, 0) och y-axeln i punkten (0, q) är triangelns area pq/2.\n⟦t⟧(1) Både linjen y = −2x + 2, som skär axlarna i (1, 0) och (0, 2), och linjen y = −2x + 6, som skär axlarna i (3, 0) och (0, 6), har lutningen −2. ⟦t⟧Areorna blir 1 respektive 9 areaenheter. (1) räcker inte.\n⟦t⟧(2) Både linjen y = −x + 5, som skär axlarna i (5, 0) och (0, 5), och linjen y = −4x + 8, som skär axlarna i (2, 0) och (0, 8), går genom (1, 4). ⟦t⟧Areorna blir 12,5 respektive 8 areaenheter. (2) räcker inte.\n⟦t⟧Tillsammans: L kan skrivas y = −2x + m. ⟦t⟧Eftersom punkten (1, 4) ligger på L är ⟦m⟧4 = −2 + m, ⟦t⟧så m = 6. ⟦t⟧L skär axlarna i (3, 0) och (0, 6), och triangelns area är ⟦m⟧3 · 6/2 = 9 areaenheter. ⟦s⟧Tillräcklig information erhålls i (1) tillsammans med (2)."
+ },
+ "ovn-nog-033": {
+  "fp": "13vq83h",
+  "text": "⟦t⟧(1) Mellan 08.10 och 09.25 är det 75 minuter. Tiden mellan två avgångar måste gå jämnt upp i 75 minuter, men den kan till exempel vara 5, 15 eller 25 minuter. (1) räcker inte.\n⟦t⟧(2) Om bussarna avgår med jämna mellanrum och det avgår fyra bussar i timmen är det ⟦m⟧60/4 = 15 minuter mellan avgångarna. ⟦t⟧(2) räcker.\n⟦s⟧Tillräcklig information erhålls i (2) men ej i (1)."
+ },
+ "ovn-nog-034": {
+  "fp": "g4ydz9",
+  "text": "⟦t⟧Om 1 cm på kartan motsvarar s meter i verkligheten motsvarar 1 cm² på kartan en kvadrat med sidan s meter, alltså s · s m². ⟦t⟧Det räcker därför att känna kartans skala.\n⟦t⟧(1) Med skalan 1:20 000 motsvarar 1 cm på kartan ⟦m⟧20 000 cm = 200 m. ⟦t⟧Då motsvarar 1 cm² på kartan 200 · 200 = 40 000 m², och sjöns verkliga area är ⟦m⟧3 · 40 000 = 120 000 m². ⟦t⟧(1) räcker.\n⟦t⟧(2) 5 cm på kartan motsvarar 1 000 m, så 1 cm motsvarar 200 m. ⟦t⟧Det är samma skala som i (1), och sjöns area är 120 000 m². (2) räcker.\n⟦s⟧Tillräcklig information erhålls i (1) och (2) var för sig."
+ },
+ "ovn-nog-035": {
+  "fp": "mh0508",
+  "text": "⟦t⟧Låt tentamen utgöra andelen p av slutpoängen och laborationen andelen 1 − p. Eftersom tentamen väger mer än laborationen är p större än 0,5.\n⟦t⟧(1) säger ingenting om laborationen. ⟦t⟧Om Ali och Bea fick lika många poäng på laborationen fick Ali högst slutpoäng, men om Bea fick betydligt fler poäng än Ali på laborationen kan Bea ha fått högst. (1) räcker inte.\n⟦t⟧(2) säger ingenting om tentamen. ⟦t⟧Om Ali och Bea fick lika många poäng på tentamen fick Bea högst slutpoäng, men om Ali fick betydligt fler poäng än Bea på tentamen kan Ali ha fått högst. (2) räcker inte.\n⟦t⟧Tillsammans: Alis slutpoäng minus Beas slutpoäng är ⟦m⟧10p − 15(1 − p). ⟦t⟧Med p = 0,8 blir skillnaden 8 − 3 = 5 poäng till Alis fördel, men med p = 0,52 blir den 5,2 − 7,2 = −2, alltså 2 poäng till Beas fördel. ⟦s⟧Tentamen väger mer än laborationen i båda fallen, så tillräcklig information erhålls ej genom de båda påståendena."
+ },
+ "ovn-nog-036": {
+  "fp": "mr683i",
+  "text": "⟦t⟧Linjen kan skrivas ⟦m⟧y = 2 + k(x − 3). ⟦t⟧Den skär y-axeln där x = 0, alltså i punkten (0, 2 − 3k).\n⟦t⟧(1) Linjen med k = −1 skär x-axeln i (5, 0) och y-axeln i (0, 5), ovanför x-axeln. ⟦t⟧Linjen med k = 1 skär x-axeln i (1, 0) och y-axeln i (0, −1), nedanför x-axeln. ⟦t⟧Båda linjerna skär x-axeln i en punkt med positiv x-koordinat. (1) räcker inte.\n⟦t⟧(2) Om k < 0 är −3k positivt, så 2 − 3k är större än 2. L skär alltså y-axeln ovanför x-axeln, och svaret är ja. (2) räcker.\n⟦s⟧Tillräcklig information erhålls i (2) men ej i (1)."
+ },
+ "ovn-nog-037": {
+  "fp": "1ut27xt",
+  "text": "⟦t⟧Kalla antalet inköpta jackor i och antalet sålda jackor s. När månaden var slut fanns 120 + i − s jackor i lager.\n⟦t⟧(1) ⟦m⟧120 + i − s = 90 ⟦t⟧ger s − i = 30. ⟦t⟧Butiken kan till exempel ha köpt in 10 jackor och sålt 40 eller köpt in 20 och sålt 50. (1) räcker inte.\n⟦t⟧(2) ger i = s/2 men säger ingenting om hur många jackor det är. (2) räcker inte.\n⟦t⟧Tillsammans: ⟦m⟧s − s/2 = 30 ⟦t⟧ger s/2 = 30, alltså s = 60. ⟦s⟧Butiken sålde 60 jackor och köpte in 30, så tillräcklig information erhålls i (1) tillsammans med (2)."
+ },
+ "ovn-nog-038": {
+  "fp": "sp1krw",
+  "text": "⟦t⟧Eftersom talen följer på varandra är y = x + 1 och z = x + 2.\n⟦t⟧(1) ⟦m⟧x + (x + 1) + (x + 2) = 3x + 3 = 48 ⟦t⟧ger x = 15, så z = 17. (1) räcker.\n⟦t⟧(2) Talet y ligger mitt emellan x och z, så ⟦m⟧xz = (y − 1)(y + 1) = y² − 1. ⟦t⟧Av y² − 1 = 255 följer y² = 256, alltså y = 16 eller y = −16. ⟦t⟧Både talen 15, 16, 17 och talen −17, −16, −15 uppfyller villkoret, eftersom 15 · 17 = 255 och (−17) · (−15) = 255. ⟦t⟧z kan alltså vara 17 eller −15. (2) räcker inte.\n⟦s⟧Tillräcklig information erhålls i (1) men ej i (2)."
+ },
+ "ovn-nog-039": {
+  "fp": "1qr5dro",
+  "text": "⟦t⟧Om kubens kanter är s dm långa är volymen s³ dm³, så det räcker att bestämma s.\n⟦t⟧(1) Varje sida är en kvadrat med arean s², så ⟦m⟧6s² = 54. ⟦t⟧Det ger s² = 9 och s = 3. ⟦t⟧Volymen är 3³ = 27 dm³. (1) räcker.\n⟦t⟧(2) 12s = 36 ger s = 3, och volymen är 27 dm³. (2) räcker.\n⟦s⟧Tillräcklig information erhålls i (1) och (2) var för sig."
+ },
+ "ovn-nog-040": {
+  "fp": "1phd9v4",
+  "text": "⟦t⟧Om det första talet är a är talföljden a, ak, ak², ak³, …\n⟦t⟧(1) Av ⟦m⟧2k² = 18 ⟦t⟧följer k² = 9, alltså k = 3 eller k = −3. ⟦t⟧Med k = 3 blir talföljden 2, 6, 18, 54, … och med k = −3 blir den 2, −6, 18, −54, … ⟦t⟧Det fjärde talet kan alltså vara 54 eller −54. (1) räcker inte.\n⟦t⟧(2) säger ingenting om hur stora talen är. Både 1, 2, 4, 8, … och 1, 3, 9, 27, … uppfyller villkoret. (2) räcker inte.\n⟦t⟧Tillsammans: i båda talföljderna från (1) är det tredje talet, 18, större än det andra, som är 6 respektive −6. ⟦t⟧Påstående (2) utesluter alltså ingen av dem, och det fjärde talet kan fortfarande vara 54 eller −54. ⟦s⟧Tillräcklig information erhålls ej genom de båda påståendena."
+ },
+ "ovn-nog-041": {
+  "fp": "trehrz",
+  "text": "⟦t⟧Låt v vara antalet vuxenbiljetter och b antalet barnbiljetter. Då är ⟦m⟧120v + 80b = 9 600, ⟦t⟧vilket kan förenklas till 3v + 2b = 240. ⟦t⟧Den ekvationen har ensam flera lösningar, till exempel v = 40 och b = 60 eller v = 60 och b = 30.\n⟦t⟧(1) v + b = 90 ger v = 90 − b. Insättning ger ⟦m⟧3(90 − b) + 2b = 240, ⟦t⟧alltså 270 − b = 240 och b = 30. (1) räcker.\n⟦t⟧(2) v = 2b ger ⟦m⟧6b + 2b = 240, ⟦t⟧alltså 8b = 240 och b = 30. (2) räcker också.\n⟦s⟧Vart och ett av påståendena ger ensamt antalet barnbiljetter, så tillräcklig information erhålls i (1) och (2) var för sig."
+ },
+ "ovn-nog-042": {
+  "fp": "59wl1m",
+  "text": "⟦t⟧Låt sonen vara s år. Då är mamman s + 28 år.\n⟦t⟧(1) Om 4 år är mamman s + 32 år och sonen s + 4 år. ⟦t⟧Ekvationen ⟦m⟧s + 32 = 3(s + 4) ⟦t⟧ger 2s = 20, alltså s = 10. Sonen är 10 år. (1) räcker.\n⟦t⟧(2) För 2 år sedan var mamman s + 26 år och sonen s − 2 år. ⟦t⟧Olikheten ⟦m⟧s + 26 > 4(s − 2) ⟦t⟧ger 34 > 3s, alltså s < 34/3 ≈ 11,3. ⟦t⟧Sonen kan till exempel vara 8 år (34 > 24) eller 10 år (36 > 32). Olikheten ger bara en övre gräns. (2) räcker inte.\n⟦s⟧Tillräcklig information erhålls alltså i (1) men ej i (2)."
+ },
+ "ovn-nog-043": {
+  "fp": "1l1hob8",
+  "text": "⟦t⟧Med radierna R (den större) och r (den mindre) är arean mellan cirklarna ⟦m⟧πR² − πr² = π(R² − r²) = π(R − r)(R + r).\n⟦t⟧(1) R − r = 3, men arean beror också på R + r. ⟦t⟧Med r = 1 och R = 4 är arean π(16 − 1) = 15π cm², och med r = 2 och R = 5 är den π(25 − 4) = 21π cm². (1) räcker inte.\n⟦t⟧(2) R + r = 7, men R − r är okänd. ⟦t⟧Med r = 3 och R = 4 är arean π(16 − 9) = 7π cm², och med r = 2 och R = 5 är den 21π cm². (2) räcker inte.\n⟦t⟧Tillsammans: arean är ⟦m⟧π · 3 · 7 = 21π cm². ⟦s⟧Tillräcklig information erhålls i (1) tillsammans med (2)."
+ },
+ "ovn-nog-044": {
+  "fp": "kowj9a",
+  "text": "⟦t⟧(1) n = 12 är delbart med både 4 och 6, men n = 8 är delbart med 4 och inte med 6. (1) räcker inte.\n⟦t⟧(2) Tre på varandra följande jämna tal kan skrivas 2k, 2k + 2 och 2k + 4, där k är ett positivt heltal. Summan är ⟦m⟧6k + 6 = 6(k + 1), ⟦t⟧som alltid är delbar med 6. ⟦t⟧Till exempel är 2 + 4 + 6 = 12 och 4 + 6 + 8 = 18. Svaret är ja. (2) räcker.\n⟦s⟧Tillräcklig information erhålls i (2) men ej i (1)."
+ },
+ "ovn-nog-045": {
+  "fp": "jpidh0",
+  "text": "⟦t⟧Medianen är det mittersta värdet när de fem värdena ordnas efter storlek.\n⟦t⟧(1) Med x = 8 blir ordningen 4, 7, 8, 9, 12 och medianen 8. ⟦t⟧Med x = 10 blir ordningen 4, 7, 9, 10, 12 och medianen 9. (1) räcker inte.\n⟦t⟧(2) Med x = 1 blir ordningen 1, 4, 7, 9, 12 och medianen 7. ⟦t⟧Med x = 10 blir medianen 9. (2) räcker inte.\n⟦t⟧Tillsammans: både x = 8 och x = 10 uppfyller 7 < x < 12, men de ger medianerna 8 och 9. ⟦s⟧Tillräcklig information erhålls ej genom de båda påståendena."
+ },
+ "ovn-nog-046": {
+  "fp": "uiigmz",
+  "text": "⟦t⟧Om priset före höjningen var P blir priset efter båda ändringarna ⟦m⟧1,25 · (1 − x/100) · P. ⟦t⟧Priset blir lägre än P bara om ⟦m⟧1,25 · (1 − x/100) < 1, ⟦t⟧alltså om 1 − x/100 < 0,8, vilket betyder x > 20. ⟦t⟧Gränsfallet är x = 20. Då blir priset exakt detsamma som från början.\n⟦t⟧(1) x = 20 är just gränsfallet: ⟦m⟧1,25 · 0,80 = 1,00, ⟦t⟧så priset efter sänkningen är lika med priset före höjningen. ⟦t⟧Priset blev alltså inte lägre, och svaret är ett entydigt nej. ⟦t⟧Ett entydigt nej räcker lika bra som ett ja, så (1) räcker.\n⟦t⟧(2) x > 15 omfattar värden på båda sidor om gränsen 20. ⟦t⟧x = 16 ger 1,25 · 0,84 = 1,05, alltså ett högre pris än från början. ⟦t⟧x = 30 ger 1,25 · 0,70 = 0,875, alltså ett lägre pris. (2) räcker inte.\n⟦s⟧Tillräcklig information erhålls alltså i (1) men ej i (2)."
+ },
+ "ovn-nog-047": {
+  "fp": "1q9kyr1",
+  "text": "⟦t⟧Gruppen har 30 personer. Låt m vara antalet män. Då är antalet kvinnor 30 − m.\n⟦t⟧(1) Åldrarna är sammanlagt ⟦m⟧30 · 44 = 1 320 år. ⟦t⟧Kvinnornas åldrar är sammanlagt 40(30 − m) år och männens 50m år, så ⟦m⟧1 200 + 10m = 1 320, ⟦t⟧alltså m = 12. (1) räcker.\n⟦t⟧(2) Männens medelålder är 50 år, så antalet män är ⟦m⟧600/50 = 12. ⟦t⟧(2) räcker också.\n⟦s⟧Vart och ett av påståendena ger ensamt antalet män, så tillräcklig information erhålls i (1) och (2) var för sig."
+ },
+ "ovn-nog-048": {
+  "fp": "kc98y4",
+  "text": "⟦t⟧Blandningen innehåller 0,1x + 0,4y liter syra av sammanlagt x + y liter.\n⟦t⟧(1) Halten beror på hur de 6 litrarna fördelas. ⟦t⟧Med x = 3 och y = 3 blir halten (0,3 + 1,2)/6 = 0,25, alltså 25 procent. ⟦t⟧Med x = 4 och y = 2 blir den (0,4 + 0,8)/6 = 0,2, alltså 20 procent. (1) räcker inte.\n⟦t⟧(2) Insättning av x = 2y ger halten ⟦m⟧(0,2y + 0,4y)/(2y + y) = 0,6y/(3y) = 0,2, ⟦t⟧alltså 20 procent, oavsett hur mycket som blandas. (2) räcker.\n⟦s⟧Tillräcklig information erhålls i (2) men ej i (1)."
+ },
+ "ovn-nog-049": {
+  "fp": "a1ijzh",
+  "text": "⟦t⟧(1) a = 2 och b = 4 ger den jämna summan 6 och a är jämnt, men a = 3 och b = 5 ger den jämna summan 8 och a är udda. (1) räcker inte.\n⟦t⟧(2) a = 2 och b = 3 ger den jämna produkten 6 och a är jämnt, men a = 3 och b = 2 ger också produkten 6 och a är udda. (2) räcker inte.\n⟦t⟧Tillsammans: enligt (1) är a och b antingen båda jämna eller båda udda. ⟦t⟧Om båda vore udda skulle ab vara udda, vilket strider mot (2). ⟦s⟧Alltså är båda jämna, och svaret är ja. Tillräcklig information erhålls i (1) tillsammans med (2)."
+ },
+ "ovn-nog-050": {
+  "fp": "1jwsczb",
+  "text": "⟦t⟧Det enda jämna primtalet är 2. Alla andra primtal är udda.\n⟦t⟧(1) p är udda. Med q = 3 blir p + q jämnt, men med q = 2 blir p + q udda. (1) räcker inte.\n⟦t⟧(2) p = 5 och q = 3 ger pq = 15 och den jämna summan 8. ⟦t⟧p = 7 och q = 2 ger pq = 14 och den udda summan 9. (2) räcker inte.\n⟦t⟧Tillsammans: båda exemplen i (2) har p > 2, så p + q kan fortfarande vara både jämnt och udda. ⟦s⟧Tillräcklig information erhålls ej genom de båda påståendena."
+ },
  "ovn-nog-051": {
   "fp": "1m7suen",
   "text": "⟦t⟧Kvadratens diagonaler är diametrar i cirkeln.\n⟦t⟧(1) Kvadratens sida är längre än 5 cm, men mer än så vet man inte. Arean kan till exempel vara 36 cm² eller 49 cm². (1) räcker inte.\n⟦t⟧(2) πr² = 18π ger r² = 18. ⟦t⟧Diagonalen d i kvadraten är 2r, och en kvadrats area är d²/2. Arean blir ⟦m⟧(2r)²/2 = 2r² = 36 cm². ⟦t⟧(2) räcker.\n⟦s⟧Tillräcklig information erhålls i (2) men ej i (1)."
+ },
+ "ovn-nog-052": {
+  "fp": "oyxjb4",
+  "text": "⟦t⟧Låt Ada ha a kronor, Bo b kronor och Cia c kronor. Då är ⟦m⟧a + b + c = 600.\n⟦t⟧(1) a + b = 2c ger ⟦m⟧2c + c = 600, ⟦t⟧alltså 3c = 600 och c = 200. ⟦t⟧Cia har 200 kronor. Hur pengarna fördelas mellan Ada och Bo behövs inte. (1) räcker.\n⟦t⟧(2) a = b + 100 ger ⟦m⟧2b + 100 + c = 600, ⟦t⟧alltså c = 500 − 2b. ⟦t⟧Till exempel ger b = 100 att c = 300 och b = 150 att c = 200. (2) räcker inte.\n⟦s⟧Tillräcklig information erhålls alltså i (1) men ej i (2)."
+ },
+ "ovn-nog-053": {
+  "fp": "qa0e8c",
+  "text": "⟦t⟧En månghörning med n hörn har vinkelsumman (n − 2) · 180°.\n⟦t⟧(1) Månghörningen har n vinklar på 140°, så vinkelsumman är också 140n°. ⟦t⟧Ekvationen ⟦m⟧(n − 2) · 180 = 140n ⟦t⟧ger 180n − 360 = 140n, alltså 40n = 360 och n = 9. (1) räcker.\n⟦t⟧(2) ⟦m⟧(n − 2) · 180 = 1 260 ⟦t⟧ger n − 2 = 7, alltså n = 9. (2) räcker också.\n⟦s⟧Vart och ett av påståendena ger ensamt att månghörningen har 9 hörn, så tillräcklig information erhålls i (1) och (2) var för sig."
+ },
+ "ovn-nog-054": {
+  "fp": "1imvkpj",
+  "text": "⟦t⟧(1) x = 5 och y = 1 uppfyller 5 > 4 och ger x > 2y = 2. ⟦t⟧Men x = 10 och y = 6 uppfyller 10 > 9 och ger x < 2y = 12. (1) räcker inte.\n⟦t⟧(2) säger ingenting om x. (2) räcker inte.\n⟦t⟧Tillsammans: x = 6 och y = 2,5 uppfyller båda påståendena (6 > 5,5 och 2,5 > 2) och ger x > 2y = 5. ⟦t⟧Men x = 10 och y = 6 uppfyller också båda och ger x < 2y = 12. ⟦s⟧Tillräcklig information erhålls ej genom de båda påståendena."
+ },
+ "ovn-nog-055": {
+  "fp": "uwu6u1",
+  "text": "⟦t⟧Låt blandningen innehålla s kg svart te och g kg grönt te.\n⟦t⟧(1) s + g = 12 säger inget om hur blandningen är fördelad. Den kan till exempel innehålla 6 kg eller 7 kg svart te. (1) räcker inte.\n⟦t⟧(2) ⟦m⟧200s + 320g = 250(s + g) ⟦t⟧ger 70g = 50s, alltså s : g = 7 : 5. ⟦t⟧Det bestämmer bara förhållandet, så blandningen kan till exempel innehålla 7 kg eller 14 kg svart te. (2) räcker inte.\n⟦t⟧Tillsammans: förhållandet 7 : 5 och totalvikten 12 kg ger s = 7 och g = 5. ⟦t⟧Kontroll: 200 · 7 + 320 · 5 = 3 000 kronor, och 3 000/12 = 250 kronor per kilogram. ⟦s⟧Blandningen innehåller 7 kg svart te, så tillräcklig information erhålls i (1) tillsammans med (2)."
+ },
+ "ovn-nog-056": {
+  "fp": "19sa4qu",
+  "text": "⟦t⟧Före bytet är spelarnas sammanlagda längd ⟦m⟧12 · 190 = 2 280 cm.\n⟦t⟧(1) Den nya medellängden beror också på hur lång spelaren som byts ut är. ⟦t⟧Byts en spelare på 186 cm ut blir summan 2 280 + 12 = 2 292 cm och medellängden 191 cm. ⟦t⟧Byts en spelare på 198 cm ut är medellängden fortfarande 190 cm. (1) räcker inte.\n⟦t⟧(2) Summan ökar med 18 cm till 2 298 cm, så medellängden blir ⟦m⟧2 298/12 = 191,5 cm. ⟦t⟧(2) räcker.\n⟦s⟧Tillräcklig information erhålls i (2) men ej i (1)."
+ },
+ "ovn-nog-057": {
+  "fp": "1r6pgq2",
+  "text": "⟦t⟧(1) n = 12k + 7 för något heltal k ≥ 0. ⟦t⟧Eftersom ⟦m⟧12k + 7 = 6(2k + 1) + 1 ⟦t⟧blir resten 1 vid division med 6. ⟦t⟧Till exempel ger både 7 och 19 resten 1. (1) räcker.\n⟦t⟧(2) n kan till exempel vara 4 eller 7. Vid division med 6 ger 4 resten 4 och 7 resten 1. (2) räcker inte.\n⟦s⟧Tillräcklig information erhålls alltså i (1) men ej i (2)."
+ },
+ "ovn-nog-058": {
+  "fp": "1b6pcc2",
+  "text": "⟦t⟧(1) är en ekvation med två obekanta. Den uppfylls till exempel av x = 8 och y = 0 och av x = 0 och y = 4. (1) räcker inte.\n⟦t⟧(2) Samma talpar uppfyller även (2), så y kan vara 0 eller 4. (2) räcker inte.\n⟦t⟧Tillsammans: ekvationen i (1) är ekvationen i (2) multiplicerad med 3. ⟦t⟧Påståendena ger alltså samma samband och inget nytt, och talparen ovan uppfyller båda. y kan fortfarande vara 0 eller 4. ⟦s⟧Tillräcklig information erhålls ej genom de båda påståendena."
+ },
+ "ovn-nog-059": {
+  "fp": "fs87yi",
+  "text": "⟦t⟧(1) ⟦m⟧4^x = (2²)^x = 2^(2x). ⟦t⟧Ekvationen ⟦m⟧2^(2x) = 2^(x + 4) ⟦t⟧ger 2x = x + 4, alltså x = 4. (1) räcker.\n⟦t⟧(2) ⟦m⟧x² − 8x + 16 = (x − 4)². ⟦t⟧Ekvationen (x − 4)² = 0 har bara lösningen x = 4, eftersom en kvadrat är 0 bara om det som kvadreras är 0. ⟦t⟧(2) räcker också, trots att det är en andragradsekvation.\n⟦s⟧Vart och ett av påståendena ger ensamt x = 4, så tillräcklig information erhålls i (1) och (2) var för sig."
+ },
+ "ovn-nog-060": {
+  "fp": "19r9u2t",
+  "text": "⟦t⟧(1) a² > a betyder ⟦m⟧a(a − 1) > 0, ⟦t⟧vilket gäller när a > 1 eller a < 0. ⟦t⟧Till exempel uppfyller både a = 2 och a = −1 villkoret. (1) räcker inte.\n⟦t⟧(2) a³ < a² betyder ⟦m⟧a²(a − 1) < 0. ⟦t⟧Då kan a inte vara 0, så a² > 0 och a − 1 < 0, alltså a < 1. ⟦t⟧Till exempel uppfyller både a = 1/2 och a = −1 villkoret. (2) räcker inte.\n⟦t⟧Tillsammans: (1) ger a > 1 eller a < 0, och (2) ger a < 1. ⟦t⟧Alltså är a < 0, och svaret på frågan är nej. ⟦s⟧Svaret är entydigt, så tillräcklig information erhålls i (1) tillsammans med (2)."
+ },
+ "ovn-nog-061": {
+  "fp": "1vvqtwc",
+  "text": "⟦t⟧(1) Med 200 medlemmar i fotboll och 320 i handboll är andelen 320/520 ≈ 62 procent. ⟦t⟧Med 240 i fotboll och 360 i handboll är den 360/600 = 60 procent. (1) räcker inte.\n⟦t⟧(2) Om fotbollssektionen har f medlemmar har handbollssektionen 1,5f. ⟦t⟧Andelen är ⟦m⟧1,5f/(f + 1,5f) = 1,5/2,5 = 0,6, ⟦t⟧alltså 60 procent, oavsett hur stor föreningen är. (2) räcker.\n⟦s⟧Tillräcklig information erhålls i (2) men ej i (1)."
+ },
+ "ovn-nog-062": {
+  "fp": "1waugoo",
+  "text": "⟦t⟧Låt kateterna vara a och b. Pythagoras sats ger ⟦m⟧a² + b² = 100, ⟦t⟧och arean är ab/2.\n⟦t⟧(1) Med a = 6 blir ⟦m⟧b² = 100 − 36 = 64, ⟦t⟧alltså b = 8. ⟦t⟧Arean är ⟦m⟧6 · 8/2 = 24 cm². ⟦t⟧(1) räcker.\n⟦t⟧(2) ⟦m⟧a + b = 24 − 10 = 14. ⟦t⟧Då är ⟦m⟧(a + b)² = a² + 2ab + b² = 196, ⟦t⟧och eftersom a² + b² = 100 blir 2ab = 96. ⟦t⟧Arean är ab/2 = 24 cm². ⟦t⟧Man behöver alltså inte känna kateterna var för sig. (2) räcker också.\n⟦s⟧Vart och ett av påståendena ger ensamt arean, så tillräcklig information erhålls i (1) och (2) var för sig."
+ },
+ "ovn-nog-063": {
+  "fp": "99te9u",
+  "text": "⟦t⟧Fler än hälften av 25 elever betyder minst 13 elever.\n⟦t⟧(1) Med 25 elever är medianen det trettonde värdet när poängen ordnas från lägst till högst. ⟦t⟧Det trettonde värdet och de tolv värdena över det är minst 32, så minst 13 elever fick minst 32 poäng och därmed minst 30 poäng. ⟦t⟧Svaret är ja. (1) räcker.\n⟦t⟧(2) Om alla elever fick 35 poäng är svaret ja. ⟦t⟧Men om 13 elever fick 29 poäng, 6 elever fick 41 poäng och 6 elever fick 42 poäng är summan ⟦m⟧377 + 246 + 252 = 875 ⟦t⟧och medelvärdet 875/25 = 35. ⟦t⟧Ingen fick mer än maxpoängen 50, och bara 12 elever fick minst 30 poäng. ⟦t⟧Då är svaret nej. (2) räcker inte.\n⟦s⟧Tillräcklig information erhålls alltså i (1) men ej i (2)."
+ },
+ "ovn-nog-064": {
+  "fp": "77dgy8",
+  "text": "⟦t⟧(1) n = 5 ger n − 2 = 3 och n är ett primtal, men n = 4 ger n − 2 = 2 och n är inte ett primtal. (1) räcker inte.\n⟦t⟧(2) n = 5 ger n + 2 = 7 och n = 9 ger n + 2 = 11. 5 är ett primtal men inte 9. (2) räcker inte.\n⟦t⟧Tillsammans: n = 5 ger primtalen 3 och 7, och n är ett primtal. ⟦t⟧Men n = 9 ger primtalen 7 och 11, och 9 = 3 · 3 är inte ett primtal. ⟦s⟧Tillräcklig information erhålls ej genom de båda påståendena."
+ },
+ "ovn-nog-065": {
+  "fp": "155y6qb",
+  "text": "⟦t⟧Låt s och b vara priserna i kronor på skjortan och byxorna före rean. Då är ⟦m⟧s + b = 900.\n⟦t⟧(1) ger reapriserna 0,8s och 0,7b, men inget om vad de blev. ⟦t⟧Byxorna kan till exempel ha kostat 300 eller 600 kronor före rean. (1) räcker inte.\n⟦t⟧(2) säger inget om hur mycket vart och ett av plaggen sänktes. ⟦t⟧Byxorna kan ha kostat 600 kronor och skjortan 300 kronor, men också 400 respektive 500 kronor om båda plaggen sänktes med 120 kronor. (2) räcker inte.\n⟦t⟧Tillsammans: 0,8s + 0,7b = 660 och s = 900 − b ger ⟦m⟧720 − 0,8b + 0,7b = 660, ⟦t⟧alltså 0,1b = 60 och b = 600. ⟦s⟧Byxorna kostade 600 kronor, så tillräcklig information erhålls i (1) tillsammans med (2)."
+ },
+ "ovn-nog-066": {
+  "fp": "vylofs",
+  "text": "⟦t⟧Låt Per vara p år.\n⟦t⟧(1) ger bara att p > 20. Per kan till exempel vara 22 eller 30 år. (1) räcker inte.\n⟦t⟧(2) ⟦m⟧p + 6 = 2(p − 9) ⟦t⟧ger p + 6 = 2p − 18, alltså p = 24. ⟦t⟧Kontroll: om 6 år är Per 30 år, och för 9 år sedan var han 15 år. (2) räcker.\n⟦s⟧Tillräcklig information erhålls i (2) men ej i (1)."
+ },
+ "ovn-nog-067": {
+  "fp": "1ql1eh8",
+  "text": "⟦t⟧(1) Om zinken väger z kg väger kopparn 3z kg och hela legeringen 4z kg. ⟦t⟧Andelen koppar är ⟦m⟧3z/(4z) = 3/4, ⟦t⟧alltså 75 procent, oavsett hur mycket legeringen väger. (1) räcker.\n⟦t⟧(2) Kopparn och zinken kan till exempel väga 4 kg och 1 kg, vilket ger 80 procent koppar, eller 4,5 kg och 1,5 kg, vilket ger 75 procent koppar. (2) räcker inte.\n⟦s⟧Tillräcklig information erhålls alltså i (1) men ej i (2)."
+ },
+ "ovn-nog-068": {
+  "fp": "jyinpk",
+  "text": "⟦t⟧Låt Simklubben ha s medlemmar i början av året. I slutet av året har den 1,2s medlemmar.\n⟦t⟧(1) Löparklubben hade s + 50 medlemmar och har i slutet av året ⟦m⟧1,1(s + 50) = 1,1s + 55. ⟦t⟧Den har fler än Simklubben om ⟦m⟧1,1s + 55 > 1,2s, ⟦t⟧alltså om s < 550. ⟦t⟧Med s = 300 blir det 385 mot 360 (ja), och med s = 600 blir det 715 mot 720 (nej). (1) räcker inte.\n⟦t⟧(2) säger ingenting om Löparklubben. (2) räcker inte.\n⟦t⟧Tillsammans: både s = 300 och s = 600 är större än 200, och de ger olika svar. ⟦s⟧Tillräcklig information erhålls ej genom de båda påståendena."
+ },
+ "ovn-nog-069": {
+  "fp": "1ixsc45",
+  "text": "⟦t⟧(1) ⟦m⟧n² + 2n = n(n + 2). ⟦t⟧Om n vore jämnt skulle produkten vara jämn. Eftersom produkten är udda måste n vara udda, och svaret är ja. (1) räcker.\n⟦t⟧(2) Om 3n + 1 är jämnt är 3n udda. ⟦t⟧En produkt av heltal är udda bara om alla faktorer är udda, så n är udda. (2) räcker också.\n⟦s⟧Vart och ett av påståendena ger ensamt att n är udda, så tillräcklig information erhålls i (1) och (2) var för sig."
  },
  "ovn-nog-070": {
   "fp": "mcp9pq",
   "text": "⟦t⟧(1) n kan vara 7, 14, 21, 28, 35, 42 eller 49. (1) räcker inte.\n⟦t⟧(2) n + 1 kan vara 9, 18, 27, 36 eller 45, så n kan vara 8, 17, 26, 35 eller 44. (2) räcker inte.\n⟦t⟧Tillsammans: det enda talet som finns i båda uppräkningarna är 35. ⟦s⟧Tillräcklig information erhålls i (1) tillsammans med (2)."
  },
+ "ovn-nog-071": {
+  "fp": "1wlwhtp",
+  "text": "⟦t⟧(1) a = 14 och b = 14 ger ab = 196, men a = 1 och b = 27 ger ab = 27. (1) räcker inte.\n⟦t⟧(2) Båda talen är multipler av 4 och delare till 48. ⟦t⟧De talpar som har största gemensamma delaren 4 och minsta gemensamma multipeln 48 är 4 och 48 samt 12 och 16. Båda paren ger produkten 192. ⟦t⟧Det stämmer med regeln att produkten av två positiva heltal är lika med deras största gemensamma delare gånger deras minsta gemensamma multipel: ⟦m⟧4 · 48 = 192. ⟦t⟧(2) räcker.\n⟦s⟧Tillräcklig information erhålls i (2) men ej i (1)."
+ },
+ "ovn-nog-072": {
+  "fp": "10wlpcf",
+  "text": "⟦t⟧Eftersom P ligger på linjen är ⟦m⟧b = 2a + 1.\n⟦t⟧(1) Om a > 0 är ⟦m⟧b = 2a + 1 > 1. ⟦t⟧Både a och b är positiva, så svaret är ja. (1) räcker.\n⟦t⟧(2) b > 0 ger ⟦m⟧2a + 1 > 0, ⟦t⟧alltså a > −1/2. ⟦t⟧Med a = 1 är P = (1, 3), som ligger i första kvadranten. Med a = −1/4 är P = (−1/4, 1/2), som inte gör det. (2) räcker inte.\n⟦s⟧Tillräcklig information erhålls alltså i (1) men ej i (2)."
+ },
+ "ovn-nog-073": {
+  "fp": "e4wzol",
+  "text": "⟦t⟧I en triangel är varje sida kortare än summan av de två andra sidorna. ⟦t⟧Därför gäller ⟦m⟧7 − 4 < AC < 7 + 4, ⟦t⟧alltså 3 < AC < 11.\n⟦t⟧(1) AC kan vara 4, 5, 6, 7, 8, 9 eller 10 cm. (1) räcker inte.\n⟦t⟧(2) AC är längre än 7 cm och kortare än 11 cm, till exempel 8 cm eller 9,5 cm. (2) räcker inte.\n⟦t⟧Tillsammans: AC kan vara 8, 9 eller 10 cm. ⟦s⟧Tillräcklig information erhålls ej genom de båda påståendena."
+ },
+ "ovn-nog-074": {
+  "fp": "1uj4q5e",
+  "text": "⟦t⟧Låt x vara antalet invånare år 2020.\n⟦t⟧(1) 8 procent av x är 1 200, så ⟦m⟧0,08x = 1 200 ⟦t⟧och x = 15 000. (1) räcker.\n⟦t⟧(2) En ökning med 10 procent i stället för 8 procent ger 2 procent av x fler invånare. ⟦t⟧Alltså är ⟦m⟧0,02x = 300 ⟦t⟧och x = 15 000. (2) räcker också.\n⟦s⟧Vart och ett av påståendena ger ensamt att kommunen hade 15 000 invånare, så tillräcklig information erhålls i (1) och (2) var för sig."
+ },
+ "ovn-nog-075": {
+  "fp": "1qoi2co",
+  "text": "⟦t⟧Låt det blå paketet väga b kg.\n⟦t⟧(1) Summan säger inget om hur vikten är fördelad. ⟦t⟧Det gula paketet kan till exempel väga 12 kg (med det röda 18 kg och det blå 9 kg) eller 15 kg (med det röda 14 kg och det blå 10 kg). (1) räcker inte.\n⟦t⟧(2) Det röda paketet väger 2b kg och det gula b + 3 kg, men b är okänt. (2) räcker inte.\n⟦t⟧Tillsammans: ⟦m⟧2b + b + (b + 3) = 39 ⟦t⟧ger 4b = 36, alltså b = 9. ⟦s⟧Det gula paketet väger 9 + 3 = 12 kg, så tillräcklig information erhålls i (1) tillsammans med (2)."
+ },
+ "ovn-nog-076": {
+  "fp": "g7lpzf",
+  "text": "⟦t⟧(1) x = 2 ger x² = 4 > 1 och x > 1. ⟦t⟧Men x = −2 ger också x² = 4 > 1, och då är x < 1. (1) räcker inte.\n⟦t⟧(2) Ett negativt tal eller 0 har en kub som är högst 0, och ett tal mellan 0 och 1 (eller lika med 1) har en kub som är högst 1. ⟦t⟧Alltså gäller x³ > 1 bara om x > 1, och svaret är ja. (2) räcker.\n⟦s⟧Tillräcklig information erhålls i (2) men ej i (1)."
+ },
+ "ovn-nog-077": {
+  "fp": "7ys2n1",
+  "text": "⟦t⟧En cylinder med radien r och höjden h har volymen πr²h och mantelarean 2πrh.\n⟦t⟧(1) Diametern är 8 cm, så höjden är 16 cm. ⟦t⟧Volymen är ⟦m⟧π · 4² · 16 = 256π cm³. ⟦t⟧(1) räcker.\n⟦t⟧(2) ⟦m⟧2πrh = 128π ⟦t⟧ger rh = 64. ⟦t⟧Med r = 4 och h = 16 är volymen 256π cm³, men med r = 8 och h = 8 är den π · 64 · 8 = 512π cm³. (2) räcker inte.\n⟦s⟧Tillräcklig information erhålls alltså i (1) men ej i (2)."
+ },
+ "ovn-nog-078": {
+  "fp": "10w5h7s",
+  "text": "⟦t⟧Medelvärdet för de kvarvarande blir högre än 30 000 kronor precis när den som lämnar har lägre inkomst än 30 000 kronor. ⟦t⟧Tänk på en grupp där inkomsterna i tusental kronor är 10, 31, 31, 31, 31, 33, 33, 33, 33 och 34. ⟦t⟧Summan är 300, så medelvärdet är 30, och medianen är (31 + 33)/2 = 32.\n⟦t⟧(1) Både personen med 10 och personerna med 31 har lägre inkomst än medianen. ⟦t⟧Lämnar personen med 10 blir medelvärdet 290/9 ≈ 32,2, alltså högre. ⟦t⟧Lämnar en person med 31 blir det 269/9 ≈ 29,9, alltså lägre. (1) räcker inte.\n⟦t⟧(2) säger inget om vem som lämnar, och i exemplet ovan, där medianen är 32 000 kronor, beror svaret på det. (2) räcker inte.\n⟦t⟧Tillsammans: exemplet uppfyller båda påståendena men kan ge båda svaren. ⟦s⟧Tillräcklig information erhålls ej genom de båda påståendena."
+ },
+ "ovn-nog-079": {
+  "fp": "13umtx0",
+  "text": "⟦t⟧Låt klubben ha j juniorer och s seniorer. Då är ⟦m⟧j + s = 24.\n⟦t⟧(1) j − 4 = s ger j = s + 4. ⟦t⟧Insättning ger ⟦m⟧(s + 4) + s = 24, ⟦t⟧alltså 2s = 20 och s = 10. (1) räcker.\n⟦t⟧(2) j = 1,4s ger ⟦m⟧1,4s + s = 24, ⟦t⟧alltså 2,4s = 24 och s = 10. (2) räcker också.\n⟦s⟧Vart och ett av påståendena ger ensamt att klubben har 10 seniorer, så tillräcklig information erhålls i (1) och (2) var för sig."
+ },
+ "ovn-nog-080": {
+  "fp": "1nk5v34",
+  "text": "⟦t⟧Låt hastigheten vara v km/h och avståndet s km. Restiden är s/v timmar.\n⟦t⟧(1) Både s och v är okända. ⟦t⟧Villkoret uppfylls till exempel av s = 240 och v = 60 (4 timmar mot 3 timmar med 80 km/h) och av s = 120 och v = 40 (3 timmar mot 2 timmar med 60 km/h). (1) räcker inte.\n⟦t⟧(2) Restiden beror på hastigheten, som är okänd. (2) räcker inte.\n⟦t⟧Tillsammans: ⟦m⟧240/v − 240/(v + 20) = 1. ⟦t⟧Multiplikation med v(v + 20) ger ⟦m⟧240 · 20 = v(v + 20), ⟦t⟧alltså v² + 20v − 4 800 = 0. ⟦t⟧Lösningarna är v = 60 och v = −80, och bara den positiva är möjlig. ⟦s⟧Resan tog 240/60 = 4 timmar, så tillräcklig information erhålls i (1) tillsammans med (2)."
+ },
+ "ovn-nog-081": {
+  "fp": "37tijz",
+  "text": "⟦t⟧(1) Varje värde på y ger ett eget värde på x. ⟦t⟧Till exempel ger y = 0 att x = 1, och y = 3 ger att x = 7. (1) räcker inte.\n⟦t⟧(2) På samma sätt uppfylls ekvationen av x = 4 och y = 0 och av x = 7 och y = 3. (2) räcker inte.\n⟦t⟧Tillsammans: sätt in y = x − 4 i (1). ⟦t⟧Det ger ⟦m⟧x = 2(x − 4) + 1 = 2x − 7, ⟦t⟧alltså x = 7. ⟦s⟧Tillräcklig information erhålls i (1) tillsammans med (2)."
+ },
+ "ovn-nog-082": {
+  "fp": "1ifj1ot",
+  "text": "⟦t⟧(1) ⟦m⟧0,375 = 375/1000 = 3/8, ⟦t⟧och 3/8 går inte att förkorta. ⟦t⟧Två bråk som inte går att förkorta och har samma värde har samma täljare och samma nämnare, så a = 3 och b = 8. (1) räcker.\n⟦t⟧(2) Med nämnaren 8 går bråket inte att förkorta när a är udda, till exempel 1/8, 3/8 eller 5/8. ⟦t⟧a kan alltså vara 1, 3, 5 och så vidare. (2) räcker inte.\n⟦s⟧Tillräcklig information erhålls i (1) men ej i (2)."
+ },
+ "ovn-nog-083": {
+  "fp": "nk795w",
+  "text": "⟦t⟧(1) Ekvationen kan skrivas ⟦m⟧x² − 6x + 9 = 0, ⟦t⟧alltså (x − 3)² = 0. ⟦t⟧Det gäller bara när x − 3 = 0, så x = 3 är den enda lösningen. ⟦t⟧En andragradsekvation behöver alltså inte ha två olika lösningar. (1) räcker.\n⟦t⟧(2) Nämnaren x − 1 kan inte vara 0, så båda leden kan multipliceras med x − 1. ⟦t⟧Det ger ⟦m⟧x + 1 = 2x − 2, ⟦t⟧alltså x = 3. (2) räcker också.\n⟦s⟧Vart och ett av påståendena ger ensamt x = 3, så tillräcklig information erhålls i (1) och (2) var för sig."
+ },
+ "ovn-nog-084": {
+  "fp": "99gmmw",
+  "text": "⟦t⟧Ett heltal är delbart med 9 precis när dess siffersumma är delbar med 9, och delbart med 3 precis när siffersumman är delbar med 3.\n⟦t⟧(1) n = 12 har siffersumman 3 och är inte delbart med 9, men n = 18 har siffersumman 9 och är delbart med 9. (1) räcker inte.\n⟦t⟧(2) Siffersumman 18 är delbar med 9, så n är delbart med 9. ⟦t⟧Svaret är ja. (2) räcker.\n⟦s⟧Tillräcklig information erhålls i (2) men ej i (1)."
+ },
+ "ovn-nog-085": {
+  "fp": "ggczmv",
+  "text": "⟦t⟧(1) n = 6 är inte delbart med 12, men n = 12 är det. (1) räcker inte.\n⟦t⟧(2) n = 2 och n = 12 är båda jämna, men bara 12 är delbart med 12. (2) räcker inte.\n⟦t⟧Tillsammans: ett tal som är delbart med 6 är redan jämnt, så (2) tillför ingenting. ⟦f:C⟧Att n är delbart med både 6 och 2 betyder inte att n är delbart med 6 · 2 = 12, eftersom 6 och 2 har den gemensamma faktorn 2. ⟦t⟧n = 6 uppfyller båda påståendena men är inte delbart med 12, medan n = 12 är det. ⟦s⟧Tillräcklig information erhålls ej genom de båda påståendena."
+ },
+ "ovn-nog-086": {
+  "fp": "2b8l6d",
+  "text": "⟦t⟧(1) ⟦m⟧3a + 6b = 3(a + 2b) = 21, ⟦t⟧så a + 2b = 7. ⟦t⟧Man behöver inte känna a och b var för sig. (1) räcker.\n⟦t⟧(2) Ekvationen uppfylls till exempel av a = 3 och b = 1, som ger a + 2b = 5, och av a = 5 och b = 2, som ger a + 2b = 9. (2) räcker inte.\n⟦s⟧Tillräcklig information erhålls i (1) men ej i (2)."
+ },
+ "ovn-nog-087": {
+  "fp": "senkrp",
+  "text": "⟦t⟧(1) (x − 3)² = 25 betyder att x − 3 = 5 eller x − 3 = −5, alltså x = 8 eller x = −2. (1) räcker inte.\n⟦t⟧(2) x² + 2x − 80 = 0 kan skrivas ⟦m⟧(x + 10)(x − 8) = 0, ⟦t⟧så x = −10 eller x = 8. (2) räcker inte.\n⟦t⟧Tillsammans: det enda värde som uppfyller båda ekvationerna är x = 8. ⟦s⟧Tillräcklig information erhålls i (1) tillsammans med (2)."
+ },
  "ovn-nog-088": {
   "fp": "x64n21",
   "text": "⟦t⟧(1) x² + 2x − 15 = 0 kan skrivas (x + 5)(x − 3) = 0, så x = −5 eller x = 3. (1) räcker inte.\n⟦t⟧(2) x³ = −125. Olika tal har alltid olika kuber, och (−5)³ = −125, så x = −5. (2) räcker.\n⟦s⟧Tillräcklig information erhålls i (2) men ej i (1)."
+ },
+ "ovn-nog-089": {
+  "fp": "1oulqed",
+  "text": "⟦t⟧(1) Lägg till 1 i alla led: ⟦m⟧4 < 2x < 10, ⟦t⟧alltså 2 < x < 5. ⟦t⟧Heltalen 3 och 4 uppfyller villkoret. (1) räcker inte.\n⟦t⟧(2) x² < 20 gäller för heltalen från −4 till 4. (2) räcker inte.\n⟦t⟧Tillsammans: både x = 3 (x² = 9) och x = 4 (x² = 16) uppfyller båda villkoren. ⟦s⟧Tillräcklig information erhålls ej genom de båda påståendena."
  },
  "ovn-nog-090": {
   "fp": "5eoav5",
   "text": "⟦t⟧(1) (x + y)/y = x/y + y/y = x/y + 1. Ekvationen x/y + 1 = 7/3 ger x/y = 4/3. (1) räcker.\n⟦t⟧(2) Dividera båda leden med 3y: x/y = 4/3. (2) räcker också.\n⟦s⟧Vart och ett av påståendena ger ensamt x/y = 4/3, så tillräcklig information erhålls i (1) och (2) var för sig."
  },
+ "ovn-nog-091": {
+  "fp": "1cg2jvd",
+  "text": "⟦t⟧(1) 2^(x + 1) = 2 · 2^x, så vänsterledet är ⟦m⟧2 · 2^x − 2^x = 2^x. ⟦t⟧Alltså är 2^x = 16. (1) räcker.\n⟦t⟧(2) x² = 16 ger x = 4 eller x = −4. ⟦t⟧Då är 2^x = 16 eller 2^x = 2^(−4) = 1/16. (2) räcker inte.\n⟦s⟧Tillräcklig information erhålls i (1) men ej i (2)."
+ },
+ "ovn-nog-092": {
+  "fp": "saptvr",
+  "text": "⟦t⟧(1) Till exempel ger x = 20, y = 0 och z = 0 summan x + y + z = 20, medan x = 0, y = 1 och z = 6 ger summan 7. (1) räcker inte.\n⟦t⟧(2) På samma sätt ger x = 0, y = 8 och z = 0 summan 8, medan x = 5, y = 0 och z = 1 ger summan 6. (2) räcker inte.\n⟦t⟧Tillsammans: addera ekvationerna. ⟦t⟧Det ger ⟦m⟧4x + 4y + 4z = 36, ⟦t⟧alltså x + y + z = 9. ⟦t⟧x, y och z går inte att bestämma var för sig, men det behövs inte. ⟦s⟧Tillräcklig information erhålls i (1) tillsammans med (2)."
+ },
+ "ovn-nog-093": {
+  "fp": "2a0ghb",
+  "text": "⟦t⟧Eftersom ⟦m⟧9^b = (3²)^b = 3^(2b) ⟦t⟧gäller frågan om a är större än 2b.\n⟦t⟧(1) a = 3 och b = 1 ger 3³ = 27, som är större än 9^1 = 9. ⟦t⟧Men a = 3 och b = 2 ger 27, som är mindre än 9² = 81. (1) räcker inte.\n⟦t⟧(2) a = 2b + 1, så ⟦m⟧3^a = 3^(2b + 1) = 3 · 9^b, ⟦t⟧som alltid är större än 9^b. ⟦t⟧Svaret är ja. (2) räcker.\n⟦s⟧Tillräcklig information erhålls i (2) men ej i (1)."
+ },
+ "ovn-nog-094": {
+  "fp": "1b261s",
+  "text": "⟦t⟧(1) n² − 3n − 40 = 0 kan skrivas ⟦m⟧(n − 8)(n + 5) = 0, ⟦t⟧så n = 8 eller n = −5. ⟦t⟧Eftersom n är positivt är n = 8. (1) räcker.\n⟦t⟧(2) 256 = 2^8, så n = 8. (2) räcker också.\n⟦s⟧Vart och ett av påståendena ger ensamt n = 8, så tillräcklig information erhålls i (1) och (2) var för sig."
+ },
+ "ovn-nog-095": {
+  "fp": "1hpz5md",
+  "text": "⟦t⟧(1) Till exempel uppfyller både x = 3, y = 4 och x = 6, y = 2 villkoret. (1) räcker inte.\n⟦t⟧(2) x = 3y uppfylls till exempel av x = 3, y = 1 och av x = 6, y = 2. (2) räcker inte.\n⟦t⟧Tillsammans: multiplicera ekvationerna med varandra. ⟦t⟧Det ger ⟦m⟧xy · x/y = x² = 36, ⟦t⟧så x = 6 eller x = −6. ⟦t⟧Båda fungerar: x = 6, y = 2 och x = −6, y = −2 ger båda xy = 12 och x/y = 3. ⟦t⟧Eftersom det inte står att talen är positiva går x inte att bestämma. ⟦s⟧Tillräcklig information erhålls ej genom de båda påståendena."
+ },
+ "ovn-nog-096": {
+  "fp": "1146vpq",
+  "text": "⟦t⟧(1) n = 1 ger resten 1, och n = 3 ger resten 3. (1) räcker inte.\n⟦t⟧(2) n + 5 = 8k för något positivt heltal k, så ⟦m⟧n = 8k − 5 = 8(k − 1) + 3. ⟦t⟧Talet 8(k − 1) är delbart med 4, så n ger alltid resten 3, till exempel n = 3, 11 och 19. (2) räcker.\n⟦s⟧Tillräcklig information erhålls i (2) men ej i (1)."
+ },
+ "ovn-nog-097": {
+  "fp": "wdtekw",
+  "text": "⟦t⟧Entalssiffrorna i 7^1 = 7, 7² = 49, 7³ = 343 och 7^4 = 2 401 är 7, 9, 3 och 1. ⟦t⟧Entalssiffran i nästa potens beror bara på entalssiffran i den föregående, så mönstret upprepas med perioden 4.\n⟦t⟧(1) Om n är delbart med 4 är entalssiffran 1. (1) räcker.\n⟦t⟧(2) n = 2 ger 49 med entalssiffran 9, men n = 4 ger 2 401 med entalssiffran 1. (2) räcker inte.\n⟦s⟧Tillräcklig information erhålls i (1) men ej i (2)."
+ },
+ "ovn-nog-098": {
+  "fp": "rbgmh4",
+  "text": "⟦t⟧(1) ⟦m⟧(x + y)² − (x − y)² = (x² + 2xy + y²) − (x² − 2xy + y²) = 4xy. ⟦t⟧Alltså är 4xy = 48 och xy = 12. (1) räcker.\n⟦t⟧(2) Vänsterledet är xy + 3x + 2y + 6. ⟦t⟧Ekvationen ⟦m⟧xy + 3x + 2y + 6 = 3x + 2y + 18 ⟦t⟧ger xy = 12. (2) räcker också.\n⟦s⟧Vart och ett av påståendena ger ensamt xy = 12, trots att x och y inte går att bestämma var för sig. Tillräcklig information erhålls i (1) och (2) var för sig."
+ },
+ "ovn-nog-099": {
+  "fp": "16e1fl6",
+  "text": "⟦t⟧(1) ⟦m⟧64 = 64^1 = 8² = 4³ = 2^6, ⟦t⟧så a kan vara 64, 8, 4 eller 2. (1) räcker inte.\n⟦t⟧(2) säger ingenting om a. (2) räcker inte.\n⟦t⟧Tillsammans: av exponenterna 1, 2, 3 och 6 i (1) är bara 3 ett udda primtal (1 räknas inte som primtal). ⟦s⟧Alltså är b = 3 och a = 4. Tillräcklig information erhålls i (1) tillsammans med (2)."
+ },
+ "ovn-nog-100": {
+  "fp": "1l1cwzl",
+  "text": "⟦t⟧(1) De primtalspar med summan 24 där p > q är 19 och 5, 17 och 7 samt 13 och 11. ⟦t⟧p kan alltså vara 19, 17 eller 13. (1) räcker inte.\n⟦t⟧(2) Till exempel ger p = 17, q = 7 produkten 119, och p = 13, q = 11 ger produkten 143. (2) räcker inte.\n⟦t⟧Tillsammans: 19 · 5 = 95 är mindre än 100, men både 17 · 7 = 119 och 13 · 11 = 143 är större än 100. ⟦t⟧p kan fortfarande vara 17 eller 13. ⟦s⟧Tillräcklig information erhålls ej genom de båda påståendena."
+ },
+ "ovn-nog-101": {
+  "fp": "1opbs0r",
+  "text": "⟦t⟧Det finns fyra sätt att skriva 10 som en summa av tre olika positiva heltal: 1 + 2 + 7, 1 + 3 + 6, 1 + 4 + 5 och 2 + 3 + 5.\n⟦t⟧(1) Produkterna är 14, 18, 20 och 30. ⟦t⟧Bara 2, 3 och 5 ger produkten 30, så det största talet är 5. (1) räcker.\n⟦t⟧(2) Talet 3 ingår både i 1 + 3 + 6 och i 2 + 3 + 5, så det största talet kan vara 6 eller 5. (2) räcker inte.\n⟦s⟧Tillräcklig information erhålls i (1) men ej i (2)."
+ },
+ "ovn-nog-102": {
+  "fp": "18bpxfv",
+  "text": "⟦t⟧De positiva kvadrater som är mindre än 100 är 1, 4, 9, 16, 25, 36, 49, 64 och 81.\n⟦t⟧(1) Av dessa är 4, 16, 36 och 64 delbara med 4. (1) räcker inte.\n⟦t⟧(2) Av dessa är bara 36 delbart med 12. ⟦t⟧Nästa kvadrat som är delbar med 12 är 144, som är för stor. (2) räcker.\n⟦s⟧Tillräcklig information erhålls i (2) men ej i (1)."
+ },
+ "ovn-nog-103": {
+  "fp": "1hsfuu3",
+  "text": "⟦t⟧(1) 4^y = 2^(2y) och 64 = 2^6, så ekvationen blir ⟦m⟧2^(x + 2y) = 2^6, ⟦t⟧alltså x + 2y = 6. ⟦t⟧Det uppfylls till exempel av x = 6, y = 0 och av x = 2, y = 2. (1) räcker inte.\n⟦t⟧(2) 9^y = 3^(2y) och 9 = 3², så ekvationen blir ⟦m⟧3^(x − 2y) = 3², ⟦t⟧alltså x − 2y = 2. ⟦t⟧Det uppfylls till exempel av x = 2, y = 0 och av x = 4, y = 1. (2) räcker inte.\n⟦t⟧Tillsammans: addera x + 2y = 6 och x − 2y = 2. ⟦t⟧Det ger ⟦m⟧2x = 8, ⟦t⟧alltså x = 4. ⟦s⟧Tillräcklig information erhålls i (1) tillsammans med (2)."
+ },
+ "ovn-nog-104": {
+  "fp": "kvo4c6",
+  "text": "⟦t⟧Kalla det större talet a och det mindre b, så att ⟦m⟧a + b = 20.\n⟦t⟧(1) b = 20 − a ger ⟦m⟧a(20 − a) = 96, ⟦t⟧alltså a² − 20a + 96 = 0. ⟦t⟧Det kan skrivas ⟦m⟧(a − 8)(a − 12) = 0, ⟦t⟧så talen är 8 och 12. ⟦t⟧Det större talet är 12. (1) räcker.\n⟦t⟧(2) ⟦m⟧a² − b² = (a + b)(a − b) = 20(a − b) = 80, ⟦t⟧så a − b = 4. ⟦t⟧Tillsammans med a + b = 20 ger det a = 12. (2) räcker också.\n⟦s⟧Vart och ett av påståendena ger ensamt att det större talet är 12, så tillräcklig information erhålls i (1) och (2) var för sig."
+ },
+ "ovn-nog-105": {
+  "fp": "18ak2ag",
+  "text": "⟦t⟧(1) x² − 4x = x(x − 4) = 0, så x = 0 eller x = 4. (1) räcker inte.\n⟦t⟧(2) x³ − 16x = x(x − 4)(x + 4) = 0, så x = 0, x = 4 eller x = −4. (2) räcker inte.\n⟦t⟧Tillsammans: både x = 0 och x = 4 uppfyller båda ekvationerna. ⟦f⟧Den som dividerar med x i början tappar lösningen x = 0 och tror felaktigt att x = 4 är det enda svaret. ⟦s⟧Tillräcklig information erhålls ej genom de båda påståendena."
+ },
+ "ovn-nog-106": {
+  "fp": "1qn3t0t",
+  "text": "⟦t⟧Ekvationen kan skrivas ⟦m⟧(a − 2)x = 6. ⟦t⟧Om a ≠ 2 finns exakt en lösning, x = 6/(a − 2). ⟦t⟧Om a = 2 blir ekvationen 0 = 6, som saknar lösning.\n⟦t⟧(1) a = 3 ger exakt en lösning, men a = 2 ger ingen lösning. (1) räcker inte.\n⟦t⟧(2) a = 3 eller a = −3. ⟦t⟧I båda fallen är a ≠ 2, så ekvationen har exakt en lösning. ⟦t⟧Svaret är ja. (2) räcker.\n⟦s⟧Tillräcklig information erhålls i (2) men ej i (1)."
+ },
+ "ovn-nog-107": {
+  "fp": "xqjpqh",
+  "text": "⟦t⟧Låt det ursprungliga talet ha tiotalssiffran a och entalssiffran b, så att talet är 10a + b. ⟦t⟧Då är ⟦m⟧(10b + a) − (10a + b) = 9(b − a) = 27, ⟦t⟧alltså b = a + 3. ⟦t⟧Möjliga tal är 14, 25, 36, 47, 58 och 69.\n⟦t⟧(1) ⟦m⟧a + (a + 3) = 11 ⟦t⟧ger a = 4, så talet är 47. (1) räcker.\n⟦t⟧(2) 14 = 2 · 7, 25 = 5 · 5, 36 = 6 · 6, 58 = 2 · 29 och 69 = 3 · 23 är inte primtal, men 47 är det. ⟦t⟧Talet är 47. (2) räcker också.\n⟦s⟧Vart och ett av påståendena ger ensamt talet 47, så tillräcklig information erhålls i (1) och (2) var för sig."
+ },
+ "ovn-nog-108": {
+  "fp": "1ixcvyg",
+  "text": "⟦t⟧(1) Om n har två olika primfaktorer p och q har n minst fyra delare: 1, p, q och n. ⟦t⟧Om n = p^k, där p är ett primtal, har n de k + 1 delarna 1, p, p², …, p^k. ⟦t⟧Exakt tre delare får man alltså bara när n är kvadraten av ett primtal, till exempel 4, 9, 25 eller 49. (1) räcker inte.\n⟦t⟧(2) Det finns många heltal mellan 20 och 40. (2) räcker inte.\n⟦t⟧Tillsammans: av kvadraterna av primtal, 4, 9, 25, 49 och så vidare, ligger bara 25 mellan 20 och 40. ⟦t⟧(36 = 6² har nio delare, eftersom 6 inte är ett primtal.) ⟦s⟧Alltså är n = 25. Tillräcklig information erhålls i (1) tillsammans med (2)."
+ },
+ "ovn-nog-109": {
+  "fp": "1oimbun",
+  "text": "⟦t⟧(1) Eftersom a ≠ b kan b inte vara 0, för då vore även a = 0. ⟦t⟧Insättning ger ⟦m⟧(3b + b)/(3b − b) = 4b/(2b) = 2. ⟦t⟧(1) räcker.\n⟦t⟧(2) a = 5 och b = 3 ger 8/2 = 4, medan a = 5 och b = −3 ger 2/8 = 1/4. (2) räcker inte.\n⟦s⟧Tillräcklig information erhålls i (1) men ej i (2)."
+ },
+ "ovn-nog-110": {
+  "fp": "1gdb25g",
+  "text": "⟦t⟧(1) ⟦m⟧x² − y² = (x − y)(x + y) = 15. ⟦t⟧Båda faktorerna är positiva heltal och x + y är den större, så antingen är x − y = 1 och x + y = 15, eller x − y = 3 och x + y = 5. ⟦t⟧Det ger x = 8, y = 7 eller x = 4, y = 1. (1) räcker inte.\n⟦t⟧(2) säger ingenting om x. (2) räcker inte.\n⟦t⟧Tillsammans: både y = 7 och y = 1 är udda, så x kan fortfarande vara 8 eller 4. ⟦s⟧Tillräcklig information erhålls ej genom de båda påståendena."
+ },
+ "ovn-nog-111": {
+  "fp": "1u7u0o2",
+  "text": "⟦t⟧(1) ⟦m⟧p² − q² = (p − q)(p + q) = 21. ⟦t⟧Eftersom p² > q² är p > q, så båda faktorerna är positiva och p + q är den större. ⟦t⟧Antingen är p + q = 21 och p − q = 1, vilket ger p = 11 och q = 10, eller p + q = 7 och p − q = 3, vilket ger p = 5 och q = 2. ⟦t⟧Eftersom 10 inte är ett primtal återstår bara p + q = 7. (1) räcker.\n⟦t⟧(2) Det enda sättet att skriva 10 som en produkt av två primtal är 2 · 5, så p + q = 7. (2) räcker också.\n⟦s⟧Vart och ett av påståendena ger ensamt p + q = 7, så tillräcklig information erhålls i (1) och (2) var för sig."
+ },
+ "ovn-nog-112": {
+  "fp": "159y1tc",
+  "text": "⟦t⟧Entalssiffran i n² och n³ beror bara på entalssiffran i n.\n⟦t⟧(1) 4² = 16 och 6² = 36 slutar båda på 6, så n kan sluta på 4 eller 6. (1) räcker inte.\n⟦t⟧(2) Kuberna av siffrorna 0 till 9 är 0, 1, 8, 27, 64, 125, 216, 343, 512 och 729. ⟦t⟧De slutar på tio olika siffror, och bara 4³ = 64 slutar på 4. ⟦t⟧n slutar alltså på 4. (2) räcker.\n⟦s⟧Tillräcklig information erhålls i (2) men ej i (1)."
+ },
+ "ovn-nog-113": {
+  "fp": "19y7l25",
+  "text": "⟦t⟧(1) x = 3, y = 1 ger svaret ja, men x = −3, y = 1 ger 9 > 1 och svaret nej. (1) räcker inte.\n⟦t⟧(2) x = 2, y = 1 ger svaret ja, men x = 1, y = 2 ger svaret nej. (2) räcker inte.\n⟦t⟧Tillsammans: (1) kan skrivas ⟦m⟧x² − y² = (x + y)(x − y) > 0. ⟦t⟧Enligt (2) är x + y positivt, och då måste även x − y vara positivt. ⟦s⟧Alltså är x > y, och svaret är ja. Tillräcklig information erhålls i (1) tillsammans med (2)."
+ },
+ "ovn-nog-114": {
+  "fp": "1sq6yb8",
+  "text": "⟦t⟧n² − 1 = (n − 1)(n + 1).\n⟦t⟧(1) Om n är udda är n − 1 och n + 1 två på varandra följande jämna tal. ⟦t⟧Ett av dem är då delbart med 4 och det andra med 2, så produkten är delbar med 4 · 2 = 8. ⟦t⟧Till exempel är 3² − 1 = 8, 5² − 1 = 24 och 7² − 1 = 48. ⟦t⟧Svaret är ja. (1) räcker.\n⟦t⟧(2) n = 2 ger 2² − 1 = 3, som inte är delbart med 8, men n = 5 ger 24, som är det. (2) räcker inte.\n⟦s⟧Tillräcklig information erhålls i (1) men ej i (2)."
+ },
+ "ovn-nog-115": {
+  "fp": "4p4fu3",
+  "text": "⟦t⟧(1) säger bara att x + y = 7 eller x + y = −7, till exempel x = 7, y = 0 eller x = 3, y = 4. (1) räcker inte.\n⟦t⟧(2) uppfylls till exempel av x = 5, y = 0 och av x = 3, y = 4. (2) räcker inte.\n⟦t⟧Tillsammans: ⟦m⟧(x + y)² = x² + 2xy + y², ⟦t⟧så ⟦m⟧49 = 25 + 2xy ⟦t⟧och xy = 12. ⟦t⟧Talen har alltså summan 7 eller −7 och produkten 12. ⟦t⟧Det ger x = 3, y = 4 eller x = 4, y = 3 eller x = −3, y = −4 eller x = −4, y = −3. ⟦t⟧x kan vara 3, 4, −3 eller −4. ⟦s⟧Tillräcklig information erhålls ej genom de båda påståendena."
+ },
+ "ovn-nog-116": {
+  "fp": "19ubgay",
+  "text": "⟦t⟧Enligt pq-formeln är ⟦m⟧x = −a/2 ± √(a²/4 − 9). ⟦t⟧Det finns två olika reella lösningar precis när ⟦m⟧a²/4 − 9 > 0, ⟦t⟧alltså när a² > 36.\n⟦t⟧(1) a = −7 ger a² = 49 > 36 och svaret ja, men a = −5,5 ger a² = 30,25 < 36 och svaret nej. (1) räcker inte.\n⟦t⟧(2) Om a² > 40 är a² också större än 36, så svaret är ja. (2) räcker.\n⟦s⟧Tillräcklig information erhålls i (2) men ej i (1)."
+ },
+ "ovn-nog-117": {
+  "fp": "l5j0sa",
+  "text": "⟦t⟧(1) Kvadrering ger ⟦m⟧x + 5 = x² − 2x + 1, ⟦t⟧alltså ⟦m⟧x² − 3x − 4 = (x − 4)(x + 1) = 0, ⟦t⟧så x = 4 eller x = −1. ⟦t⟧Kvadrering kan ge falska rötter, så båda måste prövas. ⟦t⟧x = 4 ger √9 = 3 = 4 − 1, vilket stämmer. ⟦t⟧x = −1 ger √4 = 2 i vänsterledet men −2 i högerledet, vilket inte stämmer. ⟦t⟧Alltså är x = 4. (1) räcker.\n⟦t⟧(2) x = 4 eller x = −4. (2) räcker inte.\n⟦s⟧Tillräcklig information erhålls i (1) men ej i (2)."
+ },
+ "ovn-nog-118": {
+  "fp": "n6ah87",
+  "text": "⟦t⟧(1) ⟦m⟧(x + 1/x)² = x² + 2 · x · 1/x + 1/x² = x² + 2 + 1/x² = 7 + 2 = 9. ⟦t⟧Alltså är x + 1/x = 3 eller x + 1/x = −3. ⟦t⟧Båda är möjliga, eftersom −x uppfyller villkoret om x gör det. (1) räcker inte.\n⟦t⟧(2) säger bara att x är positivt. (2) räcker inte.\n⟦t⟧Tillsammans: om x > 0 är även 1/x > 0, så x + 1/x är positivt och måste vara 3. ⟦s⟧Tillräcklig information erhålls i (1) tillsammans med (2)."
+ },
+ "ovn-nog-119": {
+  "fp": "nn5jgj",
+  "text": "⟦t⟧(1) n = 5k + 3 ger ⟦m⟧n² = 25k² + 30k + 9 = 5(5k² + 6k + 1) + 4, ⟦t⟧alltså resten 4. ⟦t⟧Till exempel ger 3² = 9 och 8² = 64 båda resten 4. (1) räcker.\n⟦t⟧(2) Om n ger resten 0, 1, 2, 3 eller 4 vid division med 5 ger 2n resten 0, 2, 4, 1 respektive 3. ⟦t⟧Bara resten 3 för n ger resten 1 för 2n, så n ger resten 3, och som i (1) ger n² då resten 4. (2) räcker också.\n⟦s⟧Vart och ett av påståendena ger ensamt resten 4, så tillräcklig information erhålls i (1) och (2) var för sig."
+ },
+ "ovn-nog-120": {
+  "fp": "n5hfjo",
+  "text": "⟦t⟧(1) x = 3, y = 1 ger x/y = 3 och svaret ja, men x = 1, y = −1 ger x/y = −1 och svaret nej. (1) räcker inte.\n⟦t⟧(2) xy > 0 betyder att x och y har samma tecken, så x/y är positivt. ⟦t⟧x = 3, y = 1 ger x/y = 3, men x = 1, y = 3 ger x/y = 1/3. (2) räcker inte.\n⟦t⟧Tillsammans: om båda talen är positiva ger x > y att x/y > 1. ⟦t⟧Men om båda är negativa vänder olikheten när man dividerar med y. ⟦t⟧Till exempel ger x = −1, y = −2 att x > y och xy = 2 > 0, men x/y = 1/2, som är mindre än 1. ⟦s⟧Tillräcklig information erhålls ej genom de båda påståendena."
+ },
+ "ovn-nog-121": {
+  "fp": "1f1ix8u",
+  "text": "⟦t⟧Enligt triangelolikheten är varje sida kortare än summan av de två andra, så ⟦m⟧12 − 5 < x < 12 + 5. ⟦t⟧x är alltså ett av heltalen 8–16.\n⟦t⟧(1) En likbent triangel har två lika långa sidor, så x = 5 eller x = 12. ⟦t⟧Men av sidorna 5, 5 och 12 cm går det inte att bilda en triangel, eftersom 5 + 5 < 12. ⟦t⟧Alltså är x = 12. (1) räcker.\n⟦t⟧(2) I en spetsvinklig triangel är kvadraten på den längsta sidan mindre än summan av kvadraterna på de två andra. ⟦t⟧Om x ≤ 12 är 12 cm den längsta sidan, och villkoret ⟦m⟧144 < 25 + x² ⟦t⟧ger x² > 119, alltså x = 11 eller x = 12. ⟦t⟧Om x > 12 krävs ⟦m⟧x² < 25 + 144 = 169, ⟦t⟧alltså x < 13, vilket inget heltal större än 12 uppfyller. ⟦t⟧x kan alltså vara 11 eller 12. (2) räcker inte.\n⟦s⟧Tillräcklig information erhålls alltså i (1) men ej i (2)."
+ },
+ "ovn-nog-122": {
+  "fp": "hh2t00",
+  "text": "⟦t⟧Villkoret i frågan betyder att funktionsvärdet ökar med 3 varje gång x ökar med 1.\n⟦t⟧(1) Att f(2) − f(1) = 3 följer redan av villkoret i frågan (sätt x = 1), så påståendet ger ingen ny information. ⟦t⟧Inget funktionsvärde är känt: till exempel uppfyller både f(x) = 3x och f(x) = 3x − 7 villkoret, men de ger f(10) = 30 respektive f(10) = 23. (1) räcker inte.\n⟦t⟧(2) Från x = 4 till x = 10 ökar x med 6, så ⟦m⟧f(10) = f(4) + 6 · 3 = 5 + 18 = 23. ⟦t⟧(2) räcker.\n⟦s⟧Tillräcklig information erhålls alltså i (2) men ej i (1)."
+ },
+ "ovn-nog-123": {
+  "fp": "mlxu34",
+  "text": "⟦t⟧Låt bottenytans sida vara s cm och höjden h cm. Volymen är s²h.\n⟦t⟧(1) s² = 16 ger s = 4, men höjden är okänd. (1) räcker inte.\n⟦t⟧(2) Begränsningsarean består av två kvadrater och fyra rektanglar, så ⟦m⟧2s² + 4sh = 96. ⟦t⟧Både s = 4, h = 4 (volymen 64 cm³) och s = 2, h = 11 (volymen 44 cm³) uppfyller detta. (2) räcker inte.\n⟦t⟧Tillsammans: ⟦m⟧2 · 16 + 4 · 4 · h = 96 ⟦t⟧ger 16h = 64, alltså h = 4. ⟦t⟧Volymen är 16 · 4 = 64 cm³.\n⟦s⟧Tillräcklig information erhålls alltså i (1) tillsammans med (2)."
+ },
+ "ovn-nog-124": {
+  "fp": "1vwsp2v",
+  "text": "⟦t⟧En romb har fyra lika långa sidor, och dess diagonaler delar varandra mitt itu under rät vinkel. ⟦t⟧Varje sida är därför hypotenusa i en rätvinklig triangel vars kateter är halva diagonalerna. ⟦t⟧Rombens area är produkten av diagonalerna delad med 2.\n⟦t⟧(1) Halva den kända diagonalen är 3 cm. ⟦t⟧Pythagoras sats ger att halva den andra diagonalen är ⟦m⟧√(25 − 9) = 4 cm, ⟦t⟧så den diagonalen är 8 cm. ⟦t⟧Arean är ⟦m⟧6 · 8/2 = 24 cm². ⟦t⟧(1) räcker.\n⟦t⟧(2) Diagonalerna kan skrivas 3k och 4k. ⟦t⟧Halvorna 1,5k och 2k ger ⟦m⟧(1,5k)² + (2k)² = 6,25k² = 25, ⟦t⟧alltså k = 2. ⟦t⟧Diagonalerna är 6 cm och 8 cm, och arean är 24 cm². (2) räcker också.\n⟦s⟧Vart och ett av påståendena ger ensamt arean, så tillräcklig information erhålls i (1) och (2) var för sig."
+ },
  "ovn-nog-125": {
   "fp": "1tfxvcr",
   "text": "⟦t⟧(1) De två andra sidorna är tillsammans 7 cm, men de kan fördelas på olika sätt. Sidorna 5, 4 och 3 cm ger arean 6 cm², medan sidorna 5, 5 och 2 cm ger arean √24 ≈ 4,9 cm² (höjden mot sidan 2 cm är √(25 − 1) = √24 cm). (1) räcker inte.\n⟦t⟧(2) Det finns många rätvinkliga trianglar med omkretsen 12 cm, till exempel den med sidorna 3, 4 och 5 cm (arean 6 cm²) och en likbent rätvinklig triangel med kateterna 12/(2 + √2) ≈ 3,5 cm (arean ≈ 6,2 cm²). (2) räcker inte.\n⟦t⟧Tillsammans: Det framgår inte om sidan 5 cm är hypotenusa eller katet.\n⟦t⟧Om 5 cm är hypotenusan gäller för kateterna a och b att ⟦m⟧a + b = 7 och a² + b² = 25. ⟦t⟧Då är 2ab = 49 − 25 = 24, och arean ab/2 är 6 cm².\n⟦t⟧Om 5 cm är en katet gäller för den andra kateten b och hypotenusan c att ⟦m⟧b + c = 7 och c² − b² = 25. ⟦t⟧Eftersom c² − b² = (c − b)(c + b) är c − b = 25/7, vilket ger b = 12/7 och c = 37/7. ⟦t⟧Arean är ⟦m⟧5 · (12/7)/2 = 30/7 ≈ 4,3 cm².\n⟦s⟧Arean kan alltså vara 6 cm² eller 30/7 cm², så tillräcklig information erhålls ej genom de båda påståendena."
+ },
+ "ovn-nog-126": {
+  "fp": "1h0jttt",
+  "text": "⟦t⟧Punkten (3, 4) ligger på avståndet ⟦m⟧√(3² + 4²) = 5 från origo. ⟦t⟧Den ligger innanför C om C:s radie är större än 5.\n⟦t⟧(1) Punkten (0, 6) ligger på avståndet 6 från origo, så radien är 6. ⟦t⟧Eftersom 5 < 6 ligger (3, 4) innanför C. (1) räcker.\n⟦t⟧(2) Punkten (2, 2) ligger på avståndet √8 ≈ 2,8 från origo, så radien är större än √8. ⟦t⟧Radien kan vara till exempel 4, och då ligger (3, 4) utanför C, eller 6, och då ligger den innanför. (2) räcker inte.\n⟦s⟧Tillräcklig information erhålls alltså i (1) men ej i (2)."
+ },
+ "ovn-nog-127": {
+  "fp": "3h2yka",
+  "text": "⟦t⟧Vinklarna A och B är tillsammans 90°.\n⟦t⟧(1) Att B är större än A betyder bara att A är mindre än 45°. ⟦t⟧A kan vara till exempel 20° eller 30°. (1) räcker inte.\n⟦t⟧(2) Låt D vara spegelbilden av B i linjen AC. ⟦t⟧Då ligger B, C och D på en rät linje, BD = 2 · BC = AB och AD = AB. ⟦t⟧Triangeln ABD är alltså liksidig, så vinkeln B är 60° och vinkeln A är ⟦m⟧90° − 60° = 30°. ⟦t⟧(2) räcker.\n⟦s⟧Tillräcklig information erhålls alltså i (2) men ej i (1)."
+ },
+ "ovn-nog-128": {
+  "fp": "bwb3nb",
+  "text": "⟦t⟧Arean är ⟦m⟧(12 + 6)/2 · h = 9h, ⟦t⟧där h är höjden. ⟦t⟧Det gäller alltså att bestämma h.\n⟦t⟧(1) När bara AD är känd kan sidan BC vara olika lång, och då kan höjden variera. ⟦t⟧Till exempel kan h vara 4 cm (arean 36 cm²) eller 3 cm (arean 27 cm²). (1) räcker inte.\n⟦t⟧(2) Av samma skäl räcker inte heller (2) ensamt.\n⟦t⟧Tillsammans: Dra höjderna från D och C ned mot AB. ⟦t⟧Då bildas två rätvinkliga trianglar med hypotenusan 5 cm och samma höjd h, så deras kateter längs AB är lika långa. ⟦t⟧Dessa kateter är tillsammans ⟦m⟧12 − 6 = 6 cm, ⟦t⟧alltså 3 cm vardera. ⟦t⟧(Om den ena fotpunkten hamnade utanför AB skulle kateterna i stället skilja sig åt med 6 cm, vilket är omöjligt när de är lika långa.) ⟦t⟧Pythagoras sats ger ⟦m⟧h = √(25 − 9) = 4 cm, ⟦t⟧och arean är ⟦m⟧9 · 4 = 36 cm².\n⟦s⟧Tillräcklig information erhålls alltså i (1) tillsammans med (2)."
+ },
+ "ovn-nog-129": {
+  "fp": "e7z25e",
+  "text": "⟦t⟧(1) f(1) = 1 + b + c och f(5) = 25 + 5b + c. ⟦t⟧Likheten ger ⟦m⟧1 + b = 25 + 5b, ⟦t⟧alltså 4b = −24 och b = −6. (1) räcker. ⟦t⟧(Det betyder att grafen är symmetrisk kring linjen x = 3, mitt emellan 1 och 5.)\n⟦t⟧(2) En andragradsfunktion där x² har koefficienten 1 och vars lägsta punkt är (3, −4) är ⟦m⟧f(x) = (x − 3)² − 4 = x² − 6x + 5. ⟦t⟧Alltså är b = −6. (2) räcker också.\n⟦s⟧Vart och ett av påståendena ger ensamt b, så tillräcklig information erhålls i (1) och (2) var för sig."
+ },
+ "ovn-nog-130": {
+  "fp": "eeraj6",
+  "text": "⟦t⟧Kalla kanterna a, b och c cm. Då är abc = 60, och begränsningsarean är ⟦m⟧2(ab + ac + bc).\n⟦t⟧(1) Till exempel ger kanterna 3, 4 och 5 cm begränsningsarean ⟦m⟧2(12 + 15 + 20) = 94 cm², ⟦t⟧medan kanterna 2, 5 och 6 cm ger ⟦m⟧2(10 + 12 + 30) = 104 cm². ⟦t⟧(1) räcker inte.\n⟦t⟧(2) De två andra kanterna har produkten 12 men kan vara till exempel 3 och 4 cm eller 2 och 6 cm, med olika begränsningsareor som följd. (2) räcker inte.\n⟦t⟧Tillsammans: De två andra kanterna kan vara 1 och 12 cm, 2 och 6 cm eller 3 och 4 cm. ⟦t⟧Det ger begränsningsareorna 2(5 + 12 + 60) = 154 cm², 104 cm² respektive 94 cm².\n⟦s⟧Tillräcklig information erhålls alltså ej genom de båda påståendena."
+ },
+ "ovn-nog-131": {
+  "fp": "mr3f2t",
+  "text": "⟦t⟧Konens volym är πr²h/3 och cylinderns volym är πR²H.\n⟦t⟧(1) Med r = 2R blir konens volym π · 4R² · h/3, alltså (4h/3) · πR². ⟦t⟧Den är större än cylinderns volym om 4h/3 > H, men inte annars. ⟦t⟧Till exempel ger h = H en större kon, medan h = H/2 ger en mindre. (1) räcker inte.\n⟦t⟧(2) Med h = H är konens volym (r²/3) · πH. ⟦t⟧Den är större än cylinderns volym πR²H bara om r² > 3R², och det beror på radierna. (2) räcker inte.\n⟦t⟧Tillsammans: Konens volym är ⟦m⟧π · 4R² · H/3 = (4/3) · πR²H, ⟦t⟧alltså 4/3 av cylinderns volym. ⟦t⟧Konen har större volym. ⟦f⟧Den som glömmer att radien ska kvadreras får 2/3 i stället och drar fel slutsats.\n⟦s⟧Tillräcklig information erhålls alltså i (1) tillsammans med (2)."
+ },
+ "ovn-nog-132": {
+  "fp": "1371tuc",
+  "text": "⟦t⟧L:s lutning är ⟦m⟧(0 − 2)/(a − 0) = −2/a. ⟦t⟧Den är positiv precis när a är negativt.\n⟦t⟧(1) a < 0 ger positiv lutning. (1) räcker.\n⟦t⟧(2) a² > 4 betyder att a > 2 eller a < −2. ⟦t⟧Med a = 3 är lutningen −2/3, och med a = −3 är den 2/3. (2) räcker inte.\n⟦s⟧Tillräcklig information erhålls alltså i (1) men ej i (2)."
+ },
+ "ovn-nog-133": {
+  "fp": "7pfitt",
+  "text": "⟦t⟧(1) y = 4 ger ⟦m⟧x² = 25 − 16 = 9, ⟦t⟧så x = 3 eller x = −3. (1) räcker inte.\n⟦t⟧(2) Linjens ekvation ger ⟦m⟧y = (25 − 3x)/4. ⟦t⟧Insättning i cirkelns ekvation ger ⟦m⟧x² + (25 − 3x)²/16 = 25, ⟦t⟧alltså ⟦m⟧16x² + 625 − 150x + 9x² = 400. ⟦t⟧Det förenklas till ⟦m⟧25x² − 150x + 225 = 0, ⟦t⟧eller x² − 6x + 9 = 0, alltså (x − 3)² = 0 och x = 3. ⟦t⟧Linjen tangerar cirkeln och har bara punkten (3, 4) gemensam med den. (2) räcker.\n⟦s⟧Tillräcklig information erhålls alltså i (2) men ej i (1). ⟦f:C⟧Den som tror att en linje alltid skär en cirkel i två punkter missar att (2) ensamt räcker."
+ },
+ "ovn-nog-134": {
+  "fp": "1skxjr9",
+  "text": "⟦t⟧Låt triangelns sida vara t cm och kvadratens sida s cm. ⟦t⟧Lika omkrets ger ⟦m⟧3t = 4s, ⟦t⟧alltså t = 4s/3.\n⟦t⟧(1) ⟦m⟧4s/3 + s = 14 ⟦t⟧ger 7s/3 = 14, alltså s = 6. (1) räcker.\n⟦t⟧(2) ⟦m⟧4s/3 = s + 2 ⟦t⟧ger s/3 = 2, alltså s = 6. (2) räcker också.\n⟦s⟧Vart och ett av påståendena ger ensamt kvadratens sida, så tillräcklig information erhålls i (1) och (2) var för sig."
+ },
+ "ovn-nog-135": {
+  "fp": "a127lu",
+  "text": "⟦t⟧Vinkelsumman i en fyrhörning är 360°.\n⟦t⟧(1) Då är ⟦m⟧C + D = 360° − 80° − 100° = 180°, ⟦t⟧men hur summan fördelas mellan C och D är okänt. (1) räcker inte.\n⟦t⟧(2) När AB och CD är parallella är de två vinklarna vid sidan AD tillsammans 180°, och likaså de två vinklarna vid sidan BC. ⟦t⟧Alltså är A + D = 180° och B + C = 180°. ⟦t⟧Det ger D = 100°, men B och därmed C är okända. (2) räcker inte.\n⟦t⟧Tillsammans: B + C = 180° ger ⟦m⟧C = 180° − 100° = 80°.\n⟦s⟧Tillräcklig information erhålls alltså i (1) tillsammans med (2)."
  },
  "ovn-nog-136": {
   "fp": "f6c3ao",
@@ -27,16 +543,256 @@
   "fp": "1dz0bod",
   "text": "⟦t⟧Minutvisaren vrider sig 360° på 60 minuter, alltså 6° per minut. Timvisaren vrider sig 30° på 60 minuter, alltså 0,5° per minut. ⟦t⟧Klockan 3 pekar minutvisaren mot 12 och timvisaren 90° längre fram.\n⟦t⟧(1) Efter m minuter har minutvisaren vridit sig 6m grader från 12, och timvisaren står 90 + 0,5m grader från 12. ⟦t⟧Visarna pekar åt samma håll när ⟦m⟧6m = 90 + 0,5m, alltså 5,5m = 90 och m = 180/11 = 16 4/11 (cirka 16,4 minuter). ⟦t⟧Mellan klockan 3 och 4 händer det bara vid denna tidpunkt. (1) räcker.\n⟦t⟧(2) Minutvisaren passerar siffran 3 kvart över tre, så det har gått mer än 15 minuter, men exakt hur många är okänt. (2) räcker inte.\n⟦s⟧Tillräcklig information erhålls alltså i (1) men ej i (2). ⟦f⟧Den som tror att visarna möts precis kvart över tre glömmer att timvisaren hinner flytta sig under kvarten."
  },
+ "ovn-nog-138": {
+  "fp": "17z1oxw",
+  "text": "⟦t⟧(1) f(0) = a · b^0 = a, så a = 2. Men b är okänt, och f(3) = 2 · b³ kan vara olika stort. (1) räcker inte.\n⟦t⟧(2) f(4)/f(2) = (a · b^4)/(a · b²) = b², så ⟦m⟧b² = 162/18 = 9. ⟦t⟧Eftersom b är positivt är b = 3. Då ger f(2) = 9a = 18 att a = 2, och ⟦m⟧f(3) = 2 · 3³ = 54. ⟦t⟧(2) räcker. ⟦f:C⟧Man behöver alltså inte f(0) från (1).\n⟦s⟧Tillräcklig information erhålls alltså i (2) men ej i (1)."
+ },
+ "ovn-nog-139": {
+  "fp": "1hwzeux",
+  "text": "⟦t⟧En sektor med medelpunktsvinkeln 60° är ⟦m⟧60/360 = 1/6 av en hel cirkel. ⟦t⟧Med radien r cm är bågen 2πr/6 = πr/3 cm och arean πr²/6 cm².\n⟦t⟧(1) ⟦m⟧πr/3 = 2π ⟦t⟧ger r = 6. ⟦t⟧Arean är ⟦m⟧π · 36/6 = 6π cm². ⟦t⟧(1) räcker.\n⟦t⟧(2) ⟦m⟧2r + πr/3 = 12 + 2π. ⟦t⟧Vänsterledet kan skrivas (r/6) · (12 + 2π), så r/6 = 1 och r = 6. ⟦t⟧Arean är 6π cm². (2) räcker också.\n⟦s⟧Vart och ett av påståendena ger ensamt arean, så tillräcklig information erhålls i (1) och (2) var för sig."
+ },
+ "ovn-nog-140": {
+  "fp": "vwc2um",
+  "text": "⟦t⟧I skärningspunkten är ⟦m⟧2x + a = −x + b, ⟦t⟧alltså x = (b − a)/3. ⟦t⟧Då är ⟦m⟧y = −x + b = (a + 2b)/3. ⟦t⟧P ligger ovanför x-axeln precis när a + 2b > 0.\n⟦t⟧(1) a = 3, b = 0 ger a + 2b = 3 > 0, men a = 3, b = −3 ger a + 2b = −3 < 0. (1) räcker inte.\n⟦t⟧(2) Samma två exempel uppfyller b < a och ger olika svar. (2) räcker inte.\n⟦t⟧Tillsammans: Båda exemplen uppfyller både a > 0 och b < a, men P ligger ovanför x-axeln i det första och under x-axeln i det andra. ⟦f:C⟧Den som tror att villkoren gör a + 2b positivt bortser från att b kan vara negativt.\n⟦s⟧Tillräcklig information erhålls alltså ej genom de båda påståendena."
+ },
+ "ovn-nog-141": {
+  "fp": "xkrpt4",
+  "text": "⟦t⟧Från varje hörn går diagonaler till alla hörn utom hörnet självt och dess två grannar, alltså n − 3 stycken. ⟦t⟧Eftersom varje diagonal då räknas från båda sina ändpunkter är antalet diagonaler ⟦m⟧n(n − 3)/2.\n⟦t⟧(1) n(n − 3)/2 = 20 ger ⟦m⟧n² − 3n − 40 = 0, ⟦t⟧alltså ⟦m⟧(n − 8)(n + 5) = 0. ⟦t⟧Eftersom n är positivt är n = 8. (1) räcker.\n⟦t⟧(2) Vinkelsumman i en månghörning med n hörn är (n − 2) · 180°. ⟦t⟧Villkoret ⟦m⟧(n − 2) · 180 > 900 ⟦t⟧ger n − 2 > 5, alltså n > 7. ⟦t⟧n kan vara 8, 9, 10 och så vidare. (2) räcker inte.\n⟦s⟧Tillräcklig information erhålls alltså i (1) men ej i (2)."
+ },
  "ovn-nog-142": {
   "fp": "1bxro9h",
   "text": "⟦t⟧(1) Golvet är 360 cm × 240 cm, men plattornas storlek är okänd. Plattor med sidan 30 cm ger 12 · 8 = 96 plattor, medan plattor med sidan 40 cm ger 9 · 6 = 54 plattor. (1) räcker inte.\n⟦t⟧(2) Plattornas sida är √900 = 30 cm, men golvets storlek är okänd. (2) räcker inte.\n⟦t⟧Tillsammans: Längs golvets längd får 360/30 = 12 plattor plats och längs bredden 240/30 = 8 plattor. Det går åt 12 · 8 = 96 plattor. ⟦t⟧Samma svar fås om golvets area 3,6 · 2,4 = 8,64 m² = 86 400 cm² delas med 900 cm². ⟦f⟧(Den som räknar om 900 cm² till 0,9 m² i stället för 0,09 m² får fel antal.)\n⟦s⟧Tillräcklig information erhålls alltså i (1) tillsammans med (2)."
+ },
+ "ovn-nog-143": {
+  "fp": "1ubysru",
+  "text": "⟦t⟧Ett klot med radien r har ytan 4πr² och volymen 4πr³/3.\n⟦t⟧(1) ⟦m⟧4πr² = 36π ⟦t⟧ger r² = 9, alltså r = 3 cm. ⟦t⟧Volymen är ⟦m⟧4π · 27/3 = 36π cm³. ⟦t⟧(1) räcker.\n⟦t⟧(2) Kubens kant är ⟦m⟧∛216 = 6 cm. ⟦t⟧Klotet tangerar två motstående sidoytor, så dess diameter är lika lång som kubens kant: 2r = 6 och r = 3 cm. ⟦t⟧Volymen är 36π cm³. (2) räcker också.\n⟦s⟧Vart och ett av påståendena ger ensamt volymen, så tillräcklig information erhålls i (1) och (2) var för sig."
+ },
+ "ovn-nog-144": {
+  "fp": "b3rlja",
+  "text": "⟦t⟧Kalla hörnen A, B och C, där AB = AC = 10 cm och BC är den tredje sidan.\n⟦t⟧(1) Påståendet säger inte mot vilken sida höjden är dragen.\n⟦t⟧Om höjden mot BC är 8 cm delar den BC mitt itu, och halva BC är ⟦m⟧√(100 − 64) = 6 cm. ⟦t⟧Då är BC = 12 cm och arean ⟦m⟧12 · 8/2 = 48 cm².\n⟦t⟧Om höjden från C mot sidan AB är 8 cm är arean i stället ⟦m⟧10 · 8/2 = 40 cm². ⟦t⟧(1) räcker inte.\n⟦t⟧(2) Den tredje sidan kan vara till exempel 12 cm (arean 48 cm²) eller 10 cm (en liksidig triangel med arean 25√3 ≈ 43,3 cm²). (2) räcker inte.\n⟦t⟧Tillsammans: I fallet med höjden mot AB ligger höjdens fotpunkt H på avståndet ⟦m⟧√(100 − 64) = 6 cm från A. ⟦t⟧Om H ligger på sidan AB är HB = 4 cm och ⟦m⟧BC = √(64 + 16) = √80 ≈ 8,9 cm, ⟦t⟧vilket är kortare än 16 cm. ⟦t⟧Både arean 48 cm² (med BC = 12 cm) och arean 40 cm² (med BC = √80 cm) är alltså möjliga.\n⟦s⟧Tillräcklig information erhålls alltså ej genom de båda påståendena."
+ },
+ "ovn-nog-145": {
+  "fp": "14amo9y",
+  "text": "⟦t⟧f är en andragradsfunktion med nollställena a och b, och grafen öppnar sig uppåt. ⟦t⟧Minsta värdet antas mitt emellan nollställena, där x = (a + b)/2. ⟦t⟧Där är x − a = (b − a)/2 och x − b = (a − b)/2, så minsta värdet är ⟦m⟧−((a − b)/2)². ⟦t⟧Det beror alltså bara på skillnaden mellan a och b.\n⟦t⟧(1) a = 3, b = 3 ger minsta värdet 0, medan a = 5, b = 1 ger −4. (1) räcker inte.\n⟦t⟧(2) a − b = 4 ger minsta värdet ⟦m⟧−(4/2)² = −4. ⟦t⟧(2) räcker.\n⟦s⟧Tillräcklig information erhålls alltså i (2) men ej i (1). ⟦f:C⟧Den som tror att man måste känna a och b var för sig väljer felaktigt att båda påståendena behövs."
+ },
+ "ovn-nog-146": {
+  "fp": "1ipt6bw",
+  "text": "⟦t⟧Sidan mellan (0, 0) och (6, 0) ligger på x-axeln och är 6 längdenheter. ⟦t⟧Höjden mot den är avståndet från (a, b) till x-axeln, alltså |b|. ⟦t⟧Arean är ⟦m⟧6 · |b|/2 = 3|b| areaenheter.\n⟦t⟧(1) b = 2a, men a är okänt. ⟦t⟧Till exempel ger a = 1 arean 6 och a = 3 arean 18. (1) räcker inte.\n⟦t⟧(2) Till exempel ger a = 3, b = 6 arean 18 och a = 4, b = 5 arean 15. (2) räcker inte.\n⟦t⟧Tillsammans: ⟦m⟧a + 2a = 9 ⟦t⟧ger a = 3 och b = 6. ⟦t⟧Arean är ⟦m⟧3 · 6 = 18 areaenheter.\n⟦s⟧Tillräcklig information erhålls alltså i (1) tillsammans med (2)."
+ },
+ "ovn-nog-147": {
+  "fp": "vs0s82",
+  "text": "⟦t⟧Vinklarna bildar två par av lika stora vertikalvinklar, x och 180° − x, där x ≤ 90°.\n⟦t⟧(1) Två lika stora vinklar skiljer sig inte åt, så skillnaden 40° måste gälla mellan x och 180° − x: ⟦m⟧180° − 2x = 40°, ⟦t⟧alltså x = 70°. ⟦t⟧Den minsta vinkeln är 70°. (1) räcker.\n⟦t⟧(2) De fyra vinklarna är tillsammans 360°, så den fjärde vinkeln är ⟦m⟧360° − 250° = 110°. ⟦t⟧Vinklarna är alltså 110°, 70°, 110° och 70°, och den minsta är 70°. (2) räcker också.\n⟦s⟧Vart och ett av påståendena ger ensamt den minsta vinkeln, så tillräcklig information erhålls i (1) och (2) var för sig."
+ },
+ "ovn-nog-148": {
+  "fp": "aexrpr",
+  "text": "⟦t⟧Stenen tränger undan lika mycket vatten som sin egen volym, och vattenytan stiger så mycket att den undanträngda volymen ryms ovanför den gamla ytan. ⟦t⟧Bottenarean är ⟦m⟧50 · 30 = 1 500 cm².\n⟦t⟧(1) ⟦m⟧3 liter = 3 dm³ = 3 000 cm³. ⟦t⟧Vattenytan stiger ⟦m⟧3 000/1 500 = 2 cm. ⟦t⟧(1) räcker.\n⟦t⟧(2) Det är stenens volym, inte dess vikt, som avgör hur mycket vatten den tränger undan. ⟦t⟧Utan att veta vad stenen väger per volymenhet går volymen inte att bestämma. (2) räcker inte.\n⟦s⟧Tillräcklig information erhålls alltså i (1) men ej i (2)."
+ },
+ "ovn-nog-149": {
+  "fp": "1btf5of",
+  "text": "⟦t⟧Eftersom DE är parallell med BC är trianglarna ADE och ABC likformiga. ⟦t⟧Om längdskalan är k är förhållandet mellan areorna k².\n⟦t⟧(1) Utan BC går skalan inte att bestämma. (1) räcker inte.\n⟦t⟧(2) AB = 3 + 6 = 9 cm, så ⟦m⟧k = AD/AB = 3/9 = 1/3. ⟦t⟧Areaförhållandet är ⟦m⟧(1/3)² = 1/9, ⟦t⟧så triangeln ADE:s area är 1/9 av triangeln ABC:s area. (2) räcker. ⟦f⟧(Den som jämför AD med DB i stället för med AB får skalan 1/2, och den som glömmer att kvadrera skalan får 1/3.)\n⟦s⟧Tillräcklig information erhålls alltså i (2) men ej i (1)."
+ },
+ "ovn-nog-150": {
+  "fp": "bxb68q",
+  "text": "⟦t⟧Grafen är en parabel med vändpunkten (0, c). ⟦t⟧Den öppnar sig uppåt om a > 0 och nedåt om a < 0.\n⟦t⟧(1) Med a > 0 är (0, c) grafens lägsta punkt. ⟦t⟧Om c = −1 når grafen ned till x-axeln, men om c = 1 ligger hela grafen ovanför x-axeln. (1) räcker inte.\n⟦t⟧(2) Vändpunkten ligger under x-axeln. ⟦t⟧Om a = 1 når grafen upp till x-axeln, men om a = −1 öppnar sig parabeln nedåt och hela grafen ligger under x-axeln. (2) räcker inte.\n⟦t⟧Tillsammans: Grafens lägsta punkt ligger under x-axeln och grafen öppnar sig uppåt, så den skär x-axeln, nämligen där x² = −c/a.\n⟦s⟧Tillräcklig information erhålls alltså i (1) tillsammans med (2)."
+ },
+ "ovn-nog-151": {
+  "fp": "eysr6f",
+  "text": "⟦t⟧Enligt randvinkelsatsen är en randvinkel hälften så stor som medelpunktsvinkeln på samma cirkelbåge.\n⟦t⟧(1) Om C ligger på den större bågen mellan A och B, på samma sida om AB som O, står vinkeln ACB på den mindre bågen, vars medelpunktsvinkel är 100°. ⟦t⟧Då är vinkeln ACB = 50°. ⟦t⟧Om C i stället ligger på den mindre bågen står vinkeln ACB på den större bågen, vars medelpunktsvinkel är ⟦m⟧360° − 100° = 260°, ⟦t⟧och då är vinkeln ACB = 130°. (1) räcker inte.\n⟦t⟧(2) Ingen vinkel är känd. (2) räcker inte.\n⟦t⟧Tillsammans: C ligger på den större bågen, så vinkeln ACB är 50°.\n⟦s⟧Tillräcklig information erhålls alltså i (1) tillsammans med (2)."
+ },
+ "ovn-nog-152": {
+  "fp": "1vpt38j",
+  "text": "⟦t⟧En regelbunden sexhörning med sidan s kan delas upp i sex liksidiga trianglar med sidan s och en gemensam spets i mitten. ⟦t⟧Den längsta diagonalen går genom mitten och är därför 2s. ⟦t⟧Arean bestäms helt av s.\n⟦t⟧(1) 6s = 36 ger s = 6 cm. (1) räcker.\n⟦t⟧(2) 2s = 12 ger s = 6 cm. (2) räcker också.\n⟦t⟧Arean är sex gånger arean av en liksidig triangel med sidan 6 cm, alltså ⟦m⟧6 · 9√3 = 54√3 cm². ⟦s⟧Vart och ett av påståendena ger ensamt arean, så tillräcklig information erhålls i (1) och (2) var för sig."
+ },
+ "ovn-nog-153": {
+  "fp": "1fwbh7p",
+  "text": "⟦t⟧Låt sidorna vara x cm och y cm, med xy = 48. ⟦t⟧Diagonalen är ⟦m⟧√(x² + y²) cm.\n⟦t⟧(1) x(x + 2) = 48 ger ⟦m⟧x² + 2x − 48 = 0, ⟦t⟧alltså ⟦m⟧(x − 6)(x + 8) = 0. ⟦t⟧Eftersom x > 0 är x = 6, och sidorna är 6 och 8 cm. ⟦t⟧Diagonalen är ⟦m⟧√(36 + 64) = 10 cm. ⟦t⟧(1) räcker.\n⟦t⟧(2) Sidorna 6 och 8 cm ger diagonalen 10 cm, och sidorna 4 och 12 cm ger diagonalen √160 ≈ 12,6 cm. ⟦t⟧Båda är längre än 9 cm. (2) räcker inte.\n⟦s⟧Tillräcklig information erhålls alltså i (1) men ej i (2)."
+ },
+ "ovn-nog-154": {
+  "fp": "1oxv0k8",
+  "text": "⟦t⟧(1) Diametern kan vara till exempel 9 cm eller 10 cm, vilket ger olika areor. (1) räcker inte.\n⟦t⟧(2) Den vinkelräta sträckan från medelpunkten till kordan delar kordan mitt itu. ⟦t⟧Radien till kordans ena ändpunkt är då hypotenusa i en rätvinklig triangel med kateterna 4 cm och 3 cm, så radien är ⟦m⟧√(16 + 9) = 5 cm. ⟦t⟧Arean är 25π cm². (2) räcker.\n⟦s⟧Tillräcklig information erhålls alltså i (2) men ej i (1)."
+ },
+ "ovn-nog-155": {
+  "fp": "13xgjhr",
+  "text": "⟦t⟧f(10) = 10k + m, så både k och m behöver bestämmas.\n⟦t⟧(1) 2k + m = 7 har många lösningar, till exempel k = 1, m = 5 (som ger f(10) = 15) och k = 2, m = 3 (som ger f(10) = 23). (1) räcker inte.\n⟦t⟧(2) ⟦m⟧f(−2) + f(6) = (−2k + m) + (6k + m) = 4k + 2m = 14, ⟦t⟧alltså 2k + m = 7. (2) räcker inte.\n⟦t⟧Tillsammans: Påståendena ger samma ekvation, eftersom 2 ligger mitt emellan −2 och 6. ⟦t⟧Det finns alltså bara ett villkor för två obekanta, och båda exemplen ovan uppfyller båda påståendena.\n⟦s⟧Tillräcklig information erhålls alltså ej genom de båda påståendena."
+ },
+ "ovn-nog-156": {
+  "fp": "4y3rn4",
+  "text": "⟦t⟧Linjen y = 2x − 5 har lutningen 2. ⟦t⟧L:s lutning är ⟦m⟧(b − 3)/(4 − 1) = (b − 3)/3.\n⟦t⟧(1) b = 9 ger lutningen ⟦m⟧6/3 = 2. ⟦t⟧L har ekvationen y = 2x + 1, alltså samma lutning som y = 2x − 5 men en annan skärning med y-axeln. ⟦t⟧L är parallell med linjen. (1) räcker.\n⟦t⟧(2) Om L har lutningen k skär L y-axeln i y = 3 − k, eftersom L går genom (1, 3). ⟦t⟧Villkoret ⟦m⟧3 − k > 0 ⟦t⟧ger k < 3. ⟦t⟧Både k = 2 (parallell) och k = 1 (inte parallell) är möjliga. (2) räcker inte.\n⟦s⟧Tillräcklig information erhålls alltså i (1) men ej i (2)."
+ },
+ "ovn-nog-157": {
+  "fp": "1nvzoc",
+  "text": "⟦t⟧Låt kanterna vara a, b och c cm. Volymen är abc cm³.\n⟦t⟧(1) Bara en kant är känd. ⟦t⟧Kanterna 4, 3 och 2 cm ger volymen 24 cm³, medan 4, 4 och 4 cm ger 64 cm³. (1) räcker inte.\n⟦t⟧(2) De tre sidoytorna har areorna ab, ac och bc. ⟦t⟧Deras produkt är ⟦m⟧(ab)(ac)(bc) = (abc)² = 6 · 8 · 12 = 576, ⟦t⟧så volymen är ⟦m⟧abc = √576 = 24 cm³. ⟦t⟧(2) räcker. ⟦t⟧(Kanterna blir 2, 3 och 4 cm, men det behöver man inte räkna ut.)\n⟦s⟧Tillräcklig information erhålls alltså i (2) men ej i (1)."
+ },
+ "ovn-nog-158": {
+  "fp": "98b5ib",
+  "text": "⟦t⟧(1) Lutningen är ⟦m⟧(7 − 3)/(2 − 0) = 2. ⟦t⟧(1) räcker.\n⟦t⟧(2) Två linjer som inte är parallella med någon av koordinataxlarna är vinkelräta när produkten av deras lutningar är −1. ⟦t⟧Linjen y = −x/2 + 1 har lutningen −1/2, så L:s lutning k uppfyller ⟦m⟧k · (−1/2) = −1, ⟦t⟧alltså k = 2. (2) räcker också.\n⟦s⟧Vart och ett av påståendena ger ensamt lutningen, så tillräcklig information erhålls i (1) och (2) var för sig."
+ },
+ "ovn-nog-159": {
+  "fp": "4v9kzv",
+  "text": "⟦t⟧Eftersom A och B ligger på samma vågräta linje är avståndet mellan dem skillnaden mellan deras x-koordinater.\n⟦t⟧(1) B:s x-koordinat är okänd. (1) räcker inte.\n⟦t⟧(2) B = (x, 3) med ⟦m⟧x² + 3² = 25, ⟦t⟧alltså x² = 16 och x = 4 eller x = −4. ⟦t⟧A:s läge är okänt. (2) räcker inte.\n⟦t⟧Tillsammans: A = (2, 3), och B är (4, 3) eller (−4, 3). ⟦t⟧Avståndet är 2 eller 6 längdenheter.\n⟦s⟧Tillräcklig information erhålls alltså ej genom de båda påståendena."
+ },
+ "ovn-nog-160": {
+  "fp": "hwp072",
+  "text": "⟦t⟧De små kuber som inte har någon målad sida bildar en inre kub med n − 2 små kuber längs varje kant. ⟦t⟧Antalet är (n − 2)³.\n⟦t⟧(1) De små kuber som har tre målade sidor sitter i den stora kubens hörn. ⟦t⟧En kub har alltid 8 hörn, så påståendet gäller för alla n ≥ 2 och ger ingen information. (1) räcker inte.\n⟦t⟧(2) n³ < 100 ger n = 2, 3 eller 4. ⟦t⟧Antalet omålade kuber blir då 0, 1 respektive 8. (2) räcker inte.\n⟦t⟧Tillsammans: (1) tillför ingenting, så antalet omålade kuber kan fortfarande vara 0, 1 eller 8.\n⟦s⟧Tillräcklig information erhålls alltså ej genom de båda påståendena."
+ },
+ "ovn-nog-161": {
+  "fp": "t3iaqu",
+  "text": "⟦t⟧Låt Olle vara o år och Pia p år.\n⟦t⟧(1) ger o = p + 20 men säger ingenting om Pias ålder. ⟦t⟧Olle kan till exempel vara 25 eller 30 år. (1) räcker inte.\n⟦t⟧(2) ger ⟦m⟧o + 10 = 2(p + 10), ⟦t⟧alltså o = 2p + 10. ⟦t⟧Det uppfylls till exempel av p = 5 och o = 20 och av p = 10 och o = 30. (2) räcker inte.\n⟦t⟧Tillsammans: ⟦m⟧p + 20 = 2p + 10 ⟦t⟧ger p = 10, och då är o = 30. ⟦s⟧Olle är 30 år, så tillräcklig information erhålls i (1) tillsammans med (2)."
  },
  "ovn-nog-162": {
   "fp": "1femns2",
   "text": "⟦t⟧Avståndet mellan cyklisterna minskar varje timme med summan av deras farter.\n⟦t⟧(1) Avståndet minskar med 20 + 16 = 36 km per timme, så de möts efter 36/36 = 1 timme. (1) räcker.\n⟦t⟧(2) Cyklisterna har då cyklat 20 km respektive 16 km, men det säger ingenting om hur fort det gick. ⟦t⟧Med farterna 20 och 16 km/h tar det 1 timme, och med farterna 10 och 8 km/h tar det 2 timmar. (2) räcker inte.\n⟦s⟧Tillräcklig information erhålls i (1) men ej i (2)."
  },
+ "ovn-nog-163": {
+  "fp": "11yk643",
+  "text": "⟦t⟧Låt lådan innehålla n bollar, varav y gula.\n⟦t⟧(1) säger att en tredjedel av bollarna är röda, men inget om hur resten fördelas mellan gula och gröna. (1) räcker inte.\n⟦t⟧(2) säger inget om antalet röda bollar. ⟦t⟧Med 2 gula, 6 gröna och 4 röda bollar är sannolikheten 2/12 = 1/6, och med 2 gula, 6 gröna och 2 röda bollar är den 2/10 = 1/5. (2) räcker inte.\n⟦t⟧Tillsammans: De gula och gröna bollarna utgör 2/3 av alla, så ⟦m⟧y + (y + 4) = 2n/3, ⟦t⟧vilket ger y = n/3 − 2. ⟦t⟧Sannolikheten blir ⟦m⟧y/n = 1/3 − 2/n, ⟦t⟧som beror på n. ⟦t⟧Med 12 bollar (4 röda, 2 gula, 6 gröna) är den 1/6, och med 15 bollar (5 röda, 3 gula, 7 gröna) är den 3/15 = 1/5. ⟦s⟧Tillräcklig information erhålls ej genom de båda påståendena."
+ },
+ "ovn-nog-164": {
+  "fp": "1dbx5c3",
+  "text": "⟦t⟧De fem paketen väger sammanlagt ⟦m⟧5 · 12 = 60 kg.\n⟦t⟧(1) Det tyngsta paketet väger minst lika mycket som medelvikten, 12 kg, men det kan till exempel väga 14 kg (om de andra fyra väger 11,5 kg var) eller 20 kg (om de andra fyra väger 10 kg var). (1) räcker inte.\n⟦t⟧(2) De fyra kvarvarande paketen väger sammanlagt ⟦m⟧4 · 11 = 44 kg, ⟦t⟧så det avlastade paketet väger ⟦m⟧60 − 44 = 16 kg. ⟦t⟧(2) räcker.\n⟦s⟧Tillräcklig information erhålls i (2) men ej i (1)."
+ },
+ "ovn-nog-165": {
+  "fp": "1bvh7tw",
+  "text": "⟦t⟧Låt Maja vara m år. Då är Anna 2m år.\n⟦t⟧(1) 2m − 12 = 4(m − 12) ger ⟦m⟧2m − 12 = 4m − 48, ⟦t⟧alltså 2m = 36 och m = 18. ⟦t⟧Anna är 36 år. (1) räcker.\n⟦t⟧(2) 2m + 18 = 1,5(m + 18) ger ⟦m⟧2m + 18 = 1,5m + 27, ⟦t⟧alltså 0,5m = 9 och m = 18. ⟦t⟧Anna är 36 år. (2) räcker.\n⟦t⟧Kontroll: för 12 år sedan var de 24 och 6 år, och om 18 år är de 54 och 36 år. ⟦s⟧Tillräcklig information erhålls i (1) och (2) var för sig."
+ },
+ "ovn-nog-166": {
+  "fp": "14cx21x",
+  "text": "⟦t⟧Mia hinner ikapp Viktor när hon har sprungit 400 meter längre än han, alltså ett helt varv mer.\n⟦t⟧(1) Försprånget växer med 1 meter per sekund, så det tar ⟦m⟧400/1 = 400 sekunder ⟦t⟧innan hon har sprungit ett varv mer än han. (1) räcker.\n⟦t⟧(2) Mias fart är 400/80 = 5 meter per sekund, men Viktors fart är okänd. ⟦t⟧Springer han 4 m/s växer försprånget med 1 m/s och det tar 400 sekunder, springer han 3 m/s tar det 400/2 = 200 sekunder. (2) räcker inte.\n⟦s⟧Tillräcklig information erhålls i (1) men ej i (2)."
+ },
+ "ovn-nog-167": {
+  "fp": "1x6zbni",
+  "text": "⟦t⟧Låt det finnas f förrätter, f efterrätter och v varmrätter. ⟦t⟧Antalet sätt att sätta ihop en måltid är ⟦m⟧f · v · f = f²v, ⟦t⟧och antalet rätter är 2f + v.\n⟦t⟧(1) f²v = 36 uppfylls av f = 1 och v = 36, f = 2 och v = 9, f = 3 och v = 4 samt f = 6 och v = 1. (1) räcker inte.\n⟦t⟧(2) 2f + v = 10 uppfylls till exempel av f = 2 och v = 6 och av f = 3 och v = 4. (2) räcker inte.\n⟦t⟧Tillsammans: Av de fyra möjligheterna i (1) ger bara f = 3 och v = 4 sammanlagt ⟦m⟧2 · 3 + 4 = 10 rätter; ⟦t⟧de andra ger 38, 13 och 13 rätter. ⟦s⟧Menyn har 4 varmrätter, så tillräcklig information erhålls i (1) tillsammans med (2)."
+ },
+ "ovn-nog-168": {
+  "fp": "lp21al",
+  "text": "⟦t⟧Låt en pocketbok kosta p kronor och en inbunden bok b kronor.\n⟦t⟧(1) 2p + b = 300 uppfylls till exempel av p = 50 och b = 200 och av p = 75 och b = 150. (1) räcker inte.\n⟦t⟧(2) 6p + 3b = 900 ger efter division med 3 samma ekvation, 2p + b = 300. (2) räcker inte.\n⟦t⟧Tillsammans: Påståendena ger samma information, och exemplen ovan uppfyller båda men ger olika priser för en inbunden bok. ⟦t⟧Det är alltså bara en ekvation för två obekanta. ⟦s⟧Tillräcklig information erhålls ej genom de båda påståendena."
+ },
+ "ovn-nog-169": {
+  "fp": "87z7fs",
+  "text": "⟦t⟧Låt blandningen innehålla a kg av sorten med 20 procent nötter och b kg av sorten med 50 procent nötter. ⟦t⟧Andelen nötter är ⟦m⟧(0,2a + 0,5b)/(a + b).\n⟦t⟧(1) a = b + 1. ⟦t⟧Med a = 2 och b = 1 blir andelen (0,4 + 0,5)/3 = 0,30, alltså 30 procent, men med a = 3 och b = 2 blir den (0,6 + 1,0)/5 = 0,32, alltså 32 procent. (1) räcker inte.\n⟦t⟧(2) a = 2b ger ⟦m⟧(0,4b + 0,5b)/(3b) = 0,9b/(3b) = 0,30. ⟦t⟧Blandningen innehåller 30 procent nötter oavsett hur mycket som blandas. ⟦f⟧Det ovägda medelvärdet 35 procent är fel, eftersom det finns mer av den första sorten. ⟦t⟧(2) räcker.\n⟦s⟧Tillräcklig information erhålls i (2) men ej i (1)."
+ },
+ "ovn-nog-170": {
+  "fp": "r5jwgn",
+  "text": "⟦t⟧Låt priset utan moms vara p kronor. ⟦t⟧Momsen är då 0,25p kronor och priset inklusive moms 1,25p kronor.\n⟦t⟧(1) 1,25p = 500 ger p = 400, så momsen är ⟦m⟧500 − 400 = 100 kronor. ⟦f⟧Att ta 25 procent av 500 kronor, alltså 125 kronor, är fel, eftersom de 25 procenten räknas på priset utan moms. ⟦t⟧(1) räcker.\n⟦t⟧(2) p − 0,25p = 300 ger ⟦m⟧0,75p = 300, ⟦t⟧alltså p = 400, och momsen är ⟦m⟧0,25 · 400 = 100 kronor. ⟦f⟧Att tolka 300 kronor som priset utan moms och svara 75 kronor är fel, eftersom 300 kronor är skillnaden mellan priset utan moms och momsen. ⟦t⟧(2) räcker.\n⟦s⟧Tillräcklig information erhålls i (1) och (2) var för sig."
+ },
+ "ovn-nog-171": {
+  "fp": "4510y0",
+  "text": "⟦t⟧Med n elever kan ordföranden väljas på n sätt och sekreteraren därefter på n − 1 sätt, så antalet sätt är n(n − 1). ⟦t⟧Rollerna är olika, så det ska inte delas med 2.\n⟦t⟧(1) n(n − 1) > 400 gäller till exempel för n = 21 (420 sätt) och för n = 25 (600 sätt). (1) räcker inte.\n⟦t⟧(2) ⟦m⟧n(n − 1) = 600 = 25 · 24 ⟦t⟧ger n = 25. ⟦t⟧Eftersom n(n − 1) blir större när n ökar finns ingen annan lösning. (2) räcker.\n⟦s⟧Tillräcklig information erhålls i (2) men ej i (1)."
+ },
+ "ovn-nog-172": {
+  "fp": "j6vw5a",
+  "text": "⟦t⟧Talen har summan ⟦m⟧5 · 10 = 50. ⟦t⟧Medianen är det mittersta talet när talen ordnas efter storlek.\n⟦t⟧(1) Talen 6, 10, 10, 10, 14 och 6, 8, 8, 14, 14 har båda summan 50 och största talet 14, men medianerna är 10 respektive 8. (1) räcker inte.\n⟦t⟧(2) Samma två exempel har båda minsta talet 6, så medianen kan vara både 10 och 8. (2) räcker inte.\n⟦t⟧Tillsammans: När det minsta talet är 6 och det största 14 ska de tre mittersta talen ha summan 30, och det kan ske på flera sätt. ⟦t⟧Exemplen ovan uppfyller båda påståendena men har olika medianer. ⟦s⟧Tillräcklig information erhålls ej genom de båda påståendena."
+ },
+ "ovn-nog-173": {
+  "fp": "13b4j0y",
+  "text": "⟦t⟧Låt klassen ha f flickor och p pojkar. ⟦t⟧Klassens medelpoäng är ⟦m⟧(24f + 18p)/(f + p) = 21 + 3(f − p)/(f + p). ⟦t⟧Den är alltså exakt 21 när det finns lika många flickor som pojkar och högre än 21 när flickorna är fler.\n⟦t⟧(1) f > p ger att medelpoängen är högre än 21. (1) räcker.\n⟦t⟧(2) Med 14 flickor och 14 pojkar blir medelpoängen exakt 21, men med 20 flickor och 8 pojkar blir den (480 + 144)/28 ≈ 22,3. (2) räcker inte.\n⟦s⟧Tillräcklig information erhålls i (1) men ej i (2)."
+ },
+ "ovn-nog-174": {
+  "fp": "we28re",
+  "text": "⟦t⟧Medelhastigheten är hela sträckan delad med hela tiden. ⟦t⟧Den första halvan, 60 km, tog ⟦m⟧60/60 = 1 timme.\n⟦t⟧(1) Den andra halvan tog ⟦m⟧60/90 = 2/3 timme, ⟦t⟧alltså 40 minuter. ⟦t⟧Hela tiden blev 1 timme och 40 minuter, det vill säga 5/3 timme, och medelhastigheten ⟦m⟧120/(5/3) = 72 km/h. ⟦f⟧Medelvärdet av 60 och 90, alltså 75 km/h, är fel, eftersom Johan körde längre tid med den lägre hastigheten. ⟦t⟧(1) räcker.\n⟦t⟧(2) Medelhastigheten är 120 km delat med 5/3 timme, alltså 72 km/h. (2) räcker.\n⟦s⟧Tillräcklig information erhålls i (1) och (2) var för sig."
+ },
+ "ovn-nog-175": {
+  "fp": "1tc774i",
+  "text": "⟦t⟧Låt tåget vara L meter långt och ha hastigheten v meter per sekund.\n⟦t⟧(1) Tåget flyttar sig sin egen längd på 6 sekunder, så L = 6v. ⟦t⟧Hastigheten är okänd, så L kan till exempel vara 120 eller 150 meter. (1) räcker inte.\n⟦t⟧(2) Tåget flyttar sig brons längd plus sin egen längd på 18 sekunder, så L + 300 = 18v. ⟦t⟧Det uppfylls till exempel av v = 20 och L = 60 och av v = 25 och L = 150. (2) räcker inte.\n⟦t⟧Tillsammans: ⟦m⟧6v + 300 = 18v ⟦t⟧ger 12v = 300, alltså v = 25 m/s, och ⟦m⟧L = 6 · 25 = 150 meter. ⟦s⟧Tillräcklig information erhålls i (1) tillsammans med (2)."
+ },
+ "ovn-nog-176": {
+  "fp": "18g8d0a",
+  "text": "⟦t⟧Avståndet mellan bilarna växer varje timme med skillnaden mellan deras hastigheter.\n⟦t⟧(1) Den långsammare bilens hastighet är okänd. ⟦t⟧Kör den 80 km/h är avståndet efter 3 timmar 30 km, och kör den 60 km/h är det 90 km. (1) räcker inte.\n⟦t⟧(2) Avståndet växer med 5 km på 20 minuter, alltså med 15 km per timme. ⟦t⟧Efter 3 timmar är avståndet ⟦m⟧3 · 15 = 45 km. ⟦t⟧(2) räcker.\n⟦s⟧Tillräcklig information erhålls i (2) men ej i (1)."
+ },
+ "ovn-nog-177": {
+  "fp": "1sw110c",
+  "text": "⟦t⟧En vanlig tärning visar något av talen 1–6.\n⟦t⟧(1) Produkten 12 fås med talen 2 och 6 eller med talen 3 och 4, i någon ordning. ⟦t⟧Summan blir 8 respektive 7, så den kan vara större än 7 men behöver inte vara det. (1) räcker inte.\n⟦t⟧(2) Röd 6 och blå 5 ger summan 11, men röd 2 och blå 1 ger summan 3. (2) räcker inte.\n⟦t⟧Tillsammans: De möjliga utfallen är röd 6 och blå 2, som ger summan 8, samt röd 4 och blå 3, som ger summan 7. ⟦t⟧Summan kan alltså både vara större än 7 och inte. ⟦s⟧Tillräcklig information erhålls ej genom de båda påståendena."
+ },
+ "ovn-nog-178": {
+  "fp": "cuxxfb",
+  "text": "⟦t⟧Låt rulltrappans längd vara s. ⟦t⟧Trappan för Noah framåt med farten s/60 per sekund.\n⟦t⟧(1) Noah går själv s/40 per sekund. ⟦t⟧När han går i den rullande trappan adderas farterna: ⟦m⟧s/60 + s/40 = 2s/120 + 3s/120 = s/24 per sekund. ⟦t⟧Det tar alltså 24 sekunder, oavsett hur lång trappan är. ⟦f⟧Att ta medelvärdet av 60 och 40 sekunder eller skillnaden mellan dem ger fel svar, eftersom det är farterna och inte tiderna som ska adderas. ⟦t⟧(1) räcker.\n⟦t⟧(2) Utan Noahs gångfart går tiden inte att räkna ut. (2) räcker inte.\n⟦s⟧Tillräcklig information erhålls i (1) men ej i (2)."
+ },
+ "ovn-nog-179": {
+  "fp": "h8fcn2",
+  "text": "⟦t⟧Låt det insatta beloppet vara K kronor och räntan r, skriven i decimalform. ⟦t⟧Efter två år finns K(1 + r)² kronor på kontot.\n⟦t⟧(1) ger r = 0,05 men inte K. (1) räcker inte.\n⟦t⟧(2) ger Kr = 400. ⟦t⟧Med r = 0,05 är K = 8 000 och beloppet efter två år 8 000 · 1,05² = 8 820 kronor. ⟦t⟧Med r = 0,10 är K = 4 000 och beloppet 4 000 · 1,1² = 4 840 kronor. (2) räcker inte.\n⟦t⟧Tillsammans: ⟦m⟧K = 400/0,05 = 8 000 kronor, ⟦t⟧och efter två år finns ⟦m⟧8 000 · 1,05² = 8 820 kronor på kontot. ⟦f⟧Att räkna med 400 kronors ökning båda åren, alltså 8 800 kronor, är fel, eftersom räntan det andra året också beräknas på det första årets ränta. ⟦s⟧Tillräcklig information erhålls i (1) tillsammans med (2)."
+ },
+ "ovn-nog-180": {
+  "fp": "1fkf61i",
+  "text": "⟦t⟧Efter påfyllningen innehåller kannan åter 2 liter, och vattnet som fylls på innehåller ingen juice. ⟦t⟧Det som behövs är alltså mängden juice som finns kvar när 0,5 liter har hällts ut.\n⟦t⟧(1) Blandningen är jämn, så de 0,5 liter som hälls ut är en fjärdedel av innehållet och innehåller ⟦m⟧1,2/4 = 0,3 liter juice. ⟦t⟧Kvar blir 0,9 liter juice av 2 liter, alltså 45 procent. ⟦f⟧Att dra av hela 0,5 liter från juicen ger det felaktiga svaret 35 procent. ⟦t⟧(1) räcker.\n⟦t⟧(2) Kannan innehåller 0,9 liter juice av 2 liter efter påfyllningen, alltså 45 procent. (2) räcker.\n⟦s⟧Tillräcklig information erhålls i (1) och (2) var för sig."
+ },
+ "ovn-nog-181": {
+  "fp": "q6j1zd",
+  "text": "⟦t⟧Låt Hedda ha skrivit n prov. ⟦t⟧Hennes poäng är då sammanlagt 72n.\n⟦t⟧(1) (72n + 90)/(n + 1) = 75 ger ⟦m⟧72n + 90 = 75n + 75, ⟦t⟧alltså 3n = 15 och n = 5. (1) räcker.\n⟦t⟧(2) (72n + 60)/(n + 1) = 70 ger ⟦m⟧72n + 60 = 70n + 70, ⟦t⟧alltså 2n = 10 och n = 5. (2) räcker.\n⟦t⟧Kontroll: fem prov ger summan 360, och 450/6 = 75 och 420/6 = 70. ⟦s⟧Tillräcklig information erhålls i (1) och (2) var för sig."
+ },
+ "ovn-nog-182": {
+  "fp": "1010n6h",
+  "text": "⟦t⟧Låt den fasta avgiften vara f kronor och timavgiften t kronor. ⟦t⟧Att parkera i h hela timmar kostar f + ht kronor.\n⟦t⟧(1) f + t = 30 och f + 5t = 90 ger 4t = 60, alltså t = 15 och f = 15. ⟦t⟧Tre timmar kostar ⟦m⟧15 + 3 · 15 = 60 kronor. ⟦t⟧(1) räcker.\n⟦t⟧(2) f + 2t = 45 uppfylls till exempel av f = 15 och t = 15, som ger 60 kronor för tre timmar, och av f = 25 och t = 10, som ger 55 kronor. (2) räcker inte.\n⟦s⟧Tillräcklig information erhålls i (1) men ej i (2)."
+ },
+ "ovn-nog-183": {
+  "fp": "1narj9a",
+  "text": "⟦t⟧(1) Andelen kvinnor på hela företaget är ett vägt medelvärde av 40 och 60 procent och beror på hur stora avdelningarna är. ⟦t⟧Är de lika stora blir andelen 50 procent, men har X 200 anställda och Y 100 anställda blir den (80 + 60)/300 ≈ 46,7 procent. (1) räcker inte.\n⟦t⟧(2) säger ingenting om hur många kvinnor som arbetar på avdelningarna. (2) räcker inte.\n⟦t⟧Tillsammans: Låt Y ha n anställda och X 2n anställda. ⟦t⟧Antalet kvinnor är ⟦m⟧0,4 · 2n + 0,6n = 1,4n av sammanlagt 3n anställda, ⟦t⟧alltså 1,4/3 ≈ 46,7 procent. ⟦f⟧Det ovägda medelvärdet 50 procent är fel, eftersom X är den större avdelningen. ⟦s⟧Tillräcklig information erhålls i (1) tillsammans med (2)."
+ },
+ "ovn-nog-184": {
+  "fp": "1iz7bmn",
+  "text": "⟦t⟧Med n smaker kan två olika smaker väljas på n(n − 1)/2 sätt. ⟦t⟧För n = 6, 7, 8, 9 och 10 blir antalet strutar 15, 21, 28, 36 och 45.\n⟦t⟧(1) gäller för alla n från 7 och uppåt. (1) räcker inte.\n⟦t⟧(2) gäller för alla n upp till 9. (2) räcker inte.\n⟦t⟧Tillsammans: 7, 8 och 9 smaker ger alla mellan 20 och 40 strutar (21, 28 respektive 36). ⟦f:C⟧Den som glömmer att dela med 2 räknar med n(n − 1) och får felaktigt att bara n = 6 passar. ⟦s⟧Tillräcklig information erhålls ej genom de båda påståendena."
+ },
+ "ovn-nog-185": {
+  "fp": "102kvsv",
+  "text": "⟦t⟧Låt dottern vara d år och pappan p år, så att ⟦m⟧p + d = 54.\n⟦t⟧(1) Om 6 år har var och en blivit 6 år äldre, så summan är då ⟦m⟧54 + 2 · 6 = 66 år oavsett hur gamla de är. ⟦t⟧Påståendet säger alltså inget nytt, och dottern kan till exempel vara 14 eller 20 år. (1) räcker inte.\n⟦t⟧(2) p = d + 26 ger ⟦m⟧d + 26 + d = 54, ⟦t⟧alltså 2d = 28 och d = 14. (2) räcker.\n⟦s⟧Tillräcklig information erhålls i (2) men ej i (1)."
+ },
+ "ovn-nog-186": {
+  "fp": "cobqoo",
+  "text": "⟦t⟧Låt sannolikheterna att Rut och Sam träffar vara r och s. ⟦t⟧Eftersom skotten är oberoende är sannolikheten att båda träffar r · s och sannolikheten att ingen träffar (1 − r)(1 − s).\n⟦t⟧(1) ger r = 0,6, men s är okänd. (1) räcker inte.\n⟦t⟧(2) (1 − r)(1 − s) = 0,1 uppfylls till exempel av r = 0,6 och s = 0,75, då sannolikheten att båda träffar är 0,45, och av r = 0,5 och s = 0,8, då den är 0,4. (2) räcker inte.\n⟦t⟧Tillsammans: ⟦m⟧0,4(1 − s) = 0,1 ⟦t⟧ger 1 − s = 0,25, alltså s = 0,75. ⟦t⟧Sannolikheten att båda träffar är ⟦m⟧0,6 · 0,75 = 0,45. ⟦s⟧Tillräcklig information erhålls i (1) tillsammans med (2)."
+ },
+ "ovn-nog-187": {
+  "fp": "15zkfto",
+  "text": "⟦t⟧Låt sannolikheten att hjulet stannar på rött i ett snurr vara p. ⟦t⟧Sannolikheten för vitt är då 1 − p, och sannolikheten för rött båda gångerna är p².\n⟦t⟧(1) ⟦m⟧(1 − p)² = 0,36 ⟦t⟧ger 1 − p = 0,6, eftersom en sannolikhet inte kan vara negativ. ⟦t⟧Då är p = 0,4 och sannolikheten för rött båda gångerna ⟦m⟧0,4² = 0,16. ⟦f⟧Att svara 1 − 0,36 = 0,64 är fel, eftersom det är sannolikheten att hjulet stannar på rött minst en av gångerna. ⟦t⟧(1) räcker.\n⟦t⟧(2) säger inte hur många av sektorerna som är röda. (2) räcker inte.\n⟦s⟧Tillräcklig information erhålls i (1) men ej i (2)."
+ },
+ "ovn-nog-188": {
+  "fp": "a7bp2f",
+  "text": "⟦t⟧Med n personer finns n · (n − 1) · … · 2 · 1 möjliga ordningar: den första platsen kan väljas på n sätt, den andra på n − 1 sätt och så vidare. ⟦t⟧Med 5 personer blir det 120 ordningar, med 6 personer 720 och med 7 personer 5 040.\n⟦t⟧(1) Det enda av dessa antal som ligger mellan 500 och 1 000 är 720, så det är 6 personer. (1) räcker.\n⟦t⟧(2) Med en person till blir det n + 1 personer, och då multipliceras antalet ordningar med n + 1. ⟦t⟧Av n + 1 = 7 följer n = 6. (2) räcker.\n⟦s⟧Tillräcklig information erhålls i (1) och (2) var för sig."
+ },
+ "ovn-nog-189": {
+  "fp": "1dsxlo2",
+  "text": "⟦t⟧Den procentuella ökningen av lönesumman är ett vägt medelvärde av de enskilda höjningarna, där varje höjning vägs efter hur stor den anställdes lön är.\n⟦t⟧(1) Får alla 2 procent ökar summan med 2 procent, och får alla 5 procent ökar den med 5 procent. (1) räcker inte.\n⟦t⟧(2) säger inget om den andra hälften. ⟦t⟧Anta att alla har samma lön. Får den andra hälften 1 procent ökar summan med 2,5 procent, och får den 5 procent ökar summan med 4,5 procent. (2) räcker inte.\n⟦t⟧Tillsammans: Anta att alla har samma lön och att hälften får 4 procent. ⟦t⟧Får den andra hälften 2 procent ökar summan med exakt ⟦m⟧(4 + 2)/2 = 3 procent, ⟦t⟧vilket inte är mer än 3 procent. ⟦t⟧Får den andra hälften 5 procent ökar summan med 4,5 procent. ⟦s⟧Tillräcklig information erhålls ej genom de båda påståendena."
+ },
+ "ovn-nog-190": {
+  "fp": "18rafyi",
+  "text": "⟦t⟧Låt antalet män vara m. ⟦t⟧Sannolikheten att en man lottas fram är m/(m + 12).\n⟦t⟧(1) m > 12 gäller till exempel för m = 13, som ger sannolikheten 13/25, och för m = 18, som ger 18/30 = 3/5. (1) räcker inte.\n⟦t⟧(2) ⟦m⟧(m + 2)/(m + 14) = 3/5 ⟦t⟧ger 5m + 10 = 3m + 42, alltså 2m = 32 och m = 16. ⟦t⟧Sannolikheten är 16/28 = 4/7. (2) räcker.\n⟦s⟧Tillräcklig information erhålls i (2) men ej i (1)."
+ },
+ "ovn-nog-191": {
+  "fp": "hkapud",
+  "text": "⟦t⟧Låt Alvas fart vara a km/h och Brunos b km/h. ⟦t⟧Mötesplatsen ligger så långt från Alvas hem som Alva hinner gå innan de möts.\n⟦t⟧(1) Tillsammans går de 12 km på 1,5 timmar, så a + b = 8. ⟦t⟧Mötesplatsen beror på hur farten fördelas mellan dem: med a = 4 och b = 4 möts de 6 km från Alvas hem, och med a = 5 och b = 3 möts de 7,5 km därifrån. (1) räcker inte.\n⟦t⟧(2) Med farterna 2a och 2b går de tillsammans 12 km på 0,75 timmar, så 2a + 2b = 16, alltså a + b = 8. ⟦t⟧Samma exempel som ovan visar att (2) inte räcker.\n⟦t⟧Tillsammans: Båda påståendena ger samma ekvation, a + b = 8, och mötesplatsen kan fortfarande ligga till exempel 6 km eller 7,5 km från Alvas hem. ⟦s⟧Tillräcklig information erhålls ej genom de båda påståendena."
+ },
  "ovn-nog-192": {
   "fp": "tf0abp",
   "text": "⟦t⟧Låt vindens fart vara w km/h, där w > 0. Planets fart över marken är dess fart i luften minus w på vägen dit och plus w på vägen tillbaka.\n⟦t⟧(1) Planets fart är okänd. Flyger det 400 km/h och vinden är 50 km/h tar resan 400/350 + 400/450 ≈ 2,0 timmar, men flyger det 100 km/h och vinden är 20 km/h tar resan 400/80 + 400/120 ≈ 8,3 timmar. (1) räcker inte.\n⟦t⟧(2) Avståndet är okänt. Är det 200 km och vinden 20 km/h tar resan 200/180 + 200/220 ≈ 2,0 timmar, och är det 800 km tar resan mer än 8 timmar. (2) räcker inte.\n⟦t⟧Tillsammans: Tiden blir ⟦m⟧400/(200 − w) + 400/(200 + w) = 400 · 400/(40 000 − w²) = 160 000/(40 000 − w²) timmar. ⟦t⟧Planet kom fram, så w < 200. Eftersom w > 0 är nämnaren mindre än 40 000, och tiden är alltid mer än 4 timmar, hur svag vinden än är. ⟦t⟧Till exempel ger w = 40 tiden 2,5 + 1,67 ≈ 4,17 timmar. Planet förlorar mer tid i motvinden än det vinner i medvinden. ⟦s⟧Tillräcklig information erhålls i (1) tillsammans med (2)."
+ },
+ "ovn-nog-193": {
+  "fp": "1bjxejt",
+  "text": "⟦t⟧Låt Tim ha f femkronor och 14 − f tiokronor. ⟦t⟧Han har då ⟦m⟧5f + 10(14 − f) = 140 − 5f kronor.\n⟦t⟧(1) ger f < 7, så f kan till exempel vara 2, som ger 130 kronor, eller 6, som ger 110 kronor. (1) räcker inte.\n⟦t⟧(2) Varje femkrona som byts mot en tiokrona ger 5 kronor mer, så 5f = 30 och f = 6. ⟦t⟧Tim har 6 femkronor och 8 tiokronor, alltså ⟦m⟧30 + 80 = 110 kronor. ⟦t⟧(2) räcker.\n⟦s⟧Tillräcklig information erhålls i (2) men ej i (1)."
+ },
+ "ovn-nog-194": {
+  "fp": "1h9m2vn",
+  "text": "⟦t⟧Låt det totala antalet sålda glassar år 2024 vara N. ⟦t⟧Frost sålde då 0,2N glassar.\n⟦t⟧(1) År 2025 såldes 0,9N glassar, och Frost sålde ⟦m⟧0,25 · 0,9N = 0,225N, ⟦t⟧vilket är fler än 0,2N oavsett vad N är. ⟦t⟧Frosts andel ökade med en fjärdedel, från 20 till 25 procent, medan totalen bara minskade med en tiondel, så Frosts försäljning multiplicerades med ⟦m⟧1,25 · 0,9 = 1,125. ⟦t⟧(1) räcker.\n⟦t⟧(2) Med N = 50 000 sålde Frost 10 000 glassar år 2024 och 0,25 · 35 000 = 8 750 år 2025, alltså färre. ⟦t⟧Med N = 200 000 sålde Frost 40 000 glassar år 2024 och 0,25 · 185 000 = 46 250 år 2025, alltså fler. (2) räcker inte.\n⟦s⟧Tillräcklig information erhålls i (1) men ej i (2)."
+ },
+ "ovn-nog-195": {
+  "fp": "1ll9bfi",
+  "text": "⟦t⟧Låt påsen innehålla v vita kulor och 10 − v svarta. ⟦t⟧Sannolikheten att båda dragna kulorna är vita är ⟦m⟧v/10 · (v − 1)/9.\n⟦t⟧(1) v/10 = 0,4 ger v = 4. ⟦t⟧Sannolikheten blir ⟦m⟧4/10 · 3/9 = 12/90 = 2/15. ⟦f⟧Att räkna 0,4 · 0,4 = 0,16 är fel, eftersom den första kulan inte läggs tillbaka. ⟦t⟧(1) räcker.\n⟦t⟧(2) Med s svarta kulor är sannolikheten att båda är svarta ⟦m⟧s/10 · (s − 1)/9 = 1/3, ⟦t⟧alltså s(s − 1) = 30. ⟦t⟧Det ger s = 6, eftersom s(s − 1) växer med s. ⟦t⟧Då finns 4 vita kulor, och sannolikheten att båda är vita är 2/15. (2) räcker.\n⟦s⟧Tillräcklig information erhålls i (1) och (2) var för sig."
+ },
+ "ovn-nog-196": {
+  "fp": "1frdakk",
+  "text": "⟦t⟧Låt klassen ha n elever. ⟦t⟧Antalet flickor är 0,6n = 3n/5, och det måste vara ett heltal. ⟦t⟧Eftersom 3 inte är delbart med 5 måste n vara delbart med 5.\n⟦t⟧(1) n är då ett udda tal som är delbart med 5. ⟦t⟧Klassen kan till exempel ha 15 elever, varav 6 pojkar, eller 25 elever, varav 10 pojkar. (1) räcker inte.\n⟦t⟧(2) Det enda heltal mellan 20 och 30 som är delbart med 5 är 25. ⟦t⟧Klassen har 25 elever, varav 15 flickor och 10 pojkar. ⟦f⟧Att (2) skulle tillåta vilket antal som helst från 21 till 29 är fel, eftersom till exempel 60 procent av 24 elever är 14,4 flickor. ⟦t⟧(2) räcker.\n⟦s⟧Tillräcklig information erhålls i (2) men ej i (1)."
+ },
+ "ovn-nog-197": {
+  "fp": "h005zn",
+  "text": "⟦t⟧Låt X stå för andelen a av den totala försäljningen år 2024. ⟦t⟧Den totala försäljningen multipliceras då med ⟦m⟧1,1a + 0,95(1 − a) = 0,95 + 0,15a, ⟦t⟧och det är större än 1 precis när a > 1/3.\n⟦t⟧(1) ger a < 0,5. ⟦t⟧Med a = 0,4 blir faktorn 1,01 (ökning), och med a = 0,1 blir den 0,965 (minskning). (1) räcker inte.\n⟦t⟧(2) ger a > 0,2. ⟦t⟧Med a = 0,4 blir det en ökning, och med a = 0,25 blir faktorn 0,9875 (minskning). (2) räcker inte.\n⟦t⟧Tillsammans: 0,2 < a < 0,5. ⟦t⟧Både a = 0,25, som ger en minskning, och a = 0,4, som ger en ökning, uppfyller båda påståendena. ⟦f⟧Att bara räkna 10 − 5 = 5 procent och svara ja är fel, eftersom ändringarna måste vägas efter hur stor del av försäljningen X och Y står för. ⟦s⟧Tillräcklig information erhålls ej genom de båda påståendena."
+ },
+ "ovn-nog-198": {
+  "fp": "1f2tt5e",
+  "text": "⟦t⟧Låt vännerna vara n stycken och hyran H kronor. ⟦t⟧Var och en betalade H/n kronor.\n⟦t⟧(1) ⟦m⟧H/n − H/(n + 1) = 90. ⟦t⟧Det uppfylls till exempel av n = 4 och H = 1 800 (450 mot 360 kronor per person) och av n = 5 och H = 2 700 (540 mot 450 kronor per person). (1) räcker inte.\n⟦t⟧(2) ger H = 450n, men n är okänt. (2) räcker inte.\n⟦t⟧Tillsammans: Med en person till hade var och en betalat ⟦m⟧450 − 90 = 360 kronor, ⟦t⟧så H = 360(n + 1). ⟦t⟧Av ⟦m⟧450n = 360(n + 1) ⟦t⟧följer 90n = 360, alltså n = 4 och H = 4 · 450 = 1 800 kronor. ⟦s⟧Tillräcklig information erhålls i (1) tillsammans med (2)."
+ },
+ "ovn-nog-199": {
+  "fp": "8lavxh",
+  "text": "⟦t⟧Med n pålägg finns n(n − 1)/2 kombinationer av två olika pålägg.\n⟦t⟧(1) När ett pålägg läggs till tillkommer just de kombinationer där det nya pålägget ingår, och det kan kombineras med vart och ett av de n gamla. ⟦t⟧Ökningen är alltså n, så n = 9. ⟦t⟧Algebraiskt: ⟦m⟧(n + 1)n/2 − n(n − 1)/2 = n. ⟦t⟧(1) räcker.\n⟦t⟧(2) Med 9 pålägg finns 36 kombinationer och med 10 pålägg 45 kombinationer, och båda talen är delbara med 9. (2) räcker inte.\n⟦s⟧Tillräcklig information erhålls i (1) men ej i (2)."
+ },
+ "ovn-nog-200": {
+  "fp": "1h9n2j0",
+  "text": "⟦t⟧Låt saltlösningen väga x kg från början och vattnet som hälls i y kg. ⟦t⟧Lösningen innehåller 0,1x kg salt, och salthalten efteråt är ⟦m⟧0,1x/(x + y).\n⟦t⟧(1) x = 3y ger ⟦m⟧0,3y/(4y) = 0,075, ⟦t⟧alltså 7,5 procent. (1) räcker.\n⟦t⟧(2) 0,1x/(x + 2y) = 0,06 ger ⟦m⟧0,1x = 0,06x + 0,12y, ⟦t⟧alltså 0,04x = 0,12y och x = 3y. ⟦t⟧Då blir salthalten 7,5 procent, precis som i (1). ⟦f⟧Att anta att salthalten sjunker lika mycket för varje portion vatten och svara 8 procent är fel, eftersom salthalten inte avtar linjärt med mängden vatten. ⟦t⟧(2) räcker.\n⟦s⟧Tillräcklig information erhålls i (1) och (2) var för sig."
  }
 }

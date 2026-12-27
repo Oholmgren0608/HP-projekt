@@ -1,42 +1,802 @@
 {
+ "ovn-elf-001": {
+  "fp": "vh5xw4",
+  "text": "⟦t⟧The author grants that urban birds sing differently but argues that the difference 'says nothing, on its own' about its cause, that it may equally reflect birds adjusting their song, and that such adaptability may also explain which species manage to settle in cities at all, ⟦s⟧so the songs may say more about adaptability than about rapid genetic change. ⟦f:A⟧The idea that traffic noise has forced rapid evolution is the headline reading the author questions. ⟦f:D⟧The suggestion that birds evolved their flexibility in response to city noise contradicts the text, which presents flexibility as 'a capacity they brought with them', not 'a change acquired after arrival'. ⟦f:B⟧Patient research is said to be needed to tell the two explanations apart, not to establish whether city birds sing differently, which the text treats as an observed fact."
+ },
+ "ovn-elf-002": {
+  "fp": "1v9gps8",
+  "text": "⟦t⟧The text says that individual birds of some species have been seen raising and lowering their pitch as the noise rises and falls, which is 'hard to square with the idea of a fixed, inherited trait'. ⟦f:D⟧Raising birds under identical conditions is mentioned only as the kind of study needed to tell the explanations apart; no results from such studies are reported. ⟦f:C⟧The young age of cities is part of the argument for rapid evolution, not an objection to inherited change. ⟦f:B⟧And the text says the opposite of the claim about rural birds: urban birds sing higher than their relatives in the countryside."
+ },
+ "ovn-elf-003": {
+  "fp": "gi12ed",
+  "text": "⟦t⟧The author says that headlines 'have rarely resisted the temptation' to treat the findings as evolution caught in the act, and then points out that a difference between populations 'says nothing, on its own' about its cause: ⟦s⟧the reports draw a conclusion about causes that the findings alone do not support. ⟦f:C⟧The author is sceptical, but not about the size of the difference, since the higher pitch of city birds is presented as an observed fact. ⟦f:A⟧Although the author understands why the evolutionary story 'appeals', nothing suggests that it will probably prove correct; if anything, the text leans towards the explanation based on flexibility. ⟦f:B⟧And describing the coverage as giving in to a temptation suggests an understandable mistake, not deliberate deception, so anger at journalists who knowingly mislead is too strong."
+ },
  "ovn-elf-004": {
   "fp": "1542kdc",
   "text": "⟦t⟧The final paragraph says that if flexibility is 'the price of admission', the species to worry about as cities spread are 'not those that already share our streets, but those whose habits are too fixed to follow', that is, species that have not moved into cities. ⟦f:D⟧The claim that species already living in cities are more at risk reverses this. ⟦f:C⟧The idea that flexible species will evolve into new urban species contradicts the previous paragraph, where the city is said to sort existing birds rather than create new kinds. ⟦f:A⟧The author says the flexibility story 'may prove the more useful one' but makes no prediction that scientists will abandon the evolutionary explanation."
+ },
+ "ovn-elf-005": {
+  "fp": "18wiw7q",
+  "text": "⟦t⟧The author argues that the main problem is not cheating but the conscientious employee who 'simply does what she has been asked', concentrating on the number she is judged by while the uncounted parts of the job shrink; ⟦s⟧no rule is broken, which is 'precisely why inspection cannot fix it'. ⟦f:A⟧This behaviour is 'far harder to detect' because nothing is being broken, not because employees hide what they neglect; the text says the shrinking happens 'without anyone ever deciding that they should'. ⟦f:C⟧The bias towards the confident, the visible and the familiar is attributed to impressions, not to inspectors. ⟦f:D⟧And the claim that cheating is too widespread contradicts the statement that cheating 'is not the heart of the problem'."
+ },
+ "ovn-elf-006": {
+  "fp": "hsf7xj",
+  "text": "⟦t⟧The paragraph opens 'It does not follow that we should throw our measurements away': after two paragraphs on how numbers distort work, the author rejects the tempting conclusion that measuring should be abandoned and turns to how measurements should be used. ⟦f:A⟧The hospital example is not a further case of measurement damaging work; it shows that dropping a measure does not by itself make an organisation better. ⟦f:B⟧Far from preferring impressions, the paragraph says they are 'hardly free of bias'. ⟦f:C⟧Nor does it criticise waiting times as a measure; it only says that no longer recording them would not make a hospital kinder."
+ },
+ "ovn-elf-007": {
+  "fp": "1s6t953",
+  "text": "⟦t⟧The author explains that a number used as the start of a conversation makes someone 'go and find out what is happening', whereas a number used as a verdict 'sets off an automatic penalty'; ⟦s⟧what differs is 'whether anyone is still expected to exercise judgement'. ⟦f:B⟧The word 'conversation' does not refer to sharing figures with staff rather than managers, and nothing is said about who sees the numbers. ⟦f:C⟧The text stresses that 'the figures are identical in both cases', so accuracy or manipulation cannot be the difference. ⟦f:D⟧Both cases concern the same team's figures, so the distinction is not between individuals and teams."
+ },
+ "ovn-elf-008": {
+  "fp": "1nt7suo",
+  "text": "⟦t⟧The phrase sums up the argument: when numbers replace judgement, people concentrate on what is counted and the uncounted parts of the work shrink, ⟦s⟧so the organisation measures an ever smaller share of what matters in ever greater detail. ⟦f:A⟧The problem described is not a flood of data that cannot be interpreted; the numbers are clear enough, they simply leave things out. ⟦f:B⟧Trusting impressions more is the opposite of what the sentence describes, since 'the alternative' to costly judgement is relying on numbers alone. ⟦f:D⟧'Less and less' refers to how much of the work the figures capture, not to the number of employees being measured."
+ },
+ "ovn-elf-009": {
+  "fp": "4s3qhu",
+  "text": "⟦t⟧The author's central claim is that 'the inference is weaker than it looks': the scene has long been cited as proof that silent reading was rare, but the circumstances and Augustine's own guesses suggest that it shows something narrower. ⟦f:A⟧The suggestion that silent reading may have been rarer than modern scholars assume runs against this argument, which weakens the evidence for rarity rather than strengthening it. ⟦f:B⟧Nor does the text claim that Augustine misunderstood Ambrose's reasons; his guesses are used as evidence of what puzzled him. ⟦f:C⟧Finally, the author does not argue that silent reading was widespread, since whether Augustine's expectations were shared by other readers is left as 'another question'."
+ },
+ "ovn-elf-010": {
+  "fp": "74v19k",
+  "text": "⟦t⟧Right after noting that Ambrose was not alone in a study but read this way while visitors waited, the author says that Augustine's guesses 'concern why a man would read silently in company, not whether such reading was possible'; ⟦s⟧the detail supports the idea that what surprised Augustine was the circumstances, not silent reading as such. ⟦f:B⟧The text gives no motive of consideration for the visitors; the reasons it mentions are avoiding requests to explain difficult passages and sparing a voice that tired easily. ⟦f:C⟧Nothing is said about how the visitors themselves reacted. ⟦f:D⟧And the detail is not there to explain how Augustine came to see the scene, but to weaken the old inference drawn from it."
+ },
+ "ovn-elf-011": {
+  "fp": "15kli4n",
+  "text": "⟦t⟧The text says that 'the bits survive' and that what disappears is everything needed to make sense of them: 'the program that created the file, the operating system that ran the program, the machine that ran the operating system'. ⟦f:A⟧The idea that the data fades contradicts this, as well as the statement that the disk may be in perfect condition. ⟦f:B⟧Nothing is said about modern computers being designed to refuse old files; the problem is that the layers needed to read them have disappeared. ⟦f:D⟧And 'make sense of them' refers to these technical layers, not to people forgetting what a document was for."
+ },
+ "ovn-elf-012": {
+  "fp": "1mtk5d8",
+  "text": "⟦t⟧The author says that putting files somewhere safe 'is only the beginning': someone must keep 'carrying them over into forms that the tools of the day can open, again and again'. ⟦s⟧An archive is therefore defined by continuing work rather than by a location. ⟦f:B⟧'Carrying them over' means converting files into forms that new tools can open, not moving them to safer storage, which the text says is not enough on its own. ⟦f:A,D⟧The phrase has nothing to do with remote access, and the comparison with a language is a metaphor, so nothing is said about staff translating between languages."
+ },
+ "ovn-elf-013": {
+  "fp": "gmfaxy",
+  "text": "⟦t⟧The author says that few forms of advertising are as persuasive as a line of people willing to stand in the rain, and adds that 'this one costs nothing', ⟦s⟧so the queue benefits the restaurant by attracting attention. ⟦f:C⟧The text does not say that the food really is better; the queue persuades passers-by, but nothing is said about whether that impression is accurate. ⟦f:D⟧Saying that the queue puts people off reverses the author's point. ⟦f:A⟧And the author notes that 'plenty' of customers would rather queue than book weeks ahead, which does not fit the idea that diners are secretly frustrated."
+ },
+ "ovn-elf-014": {
+  "fp": "19scmxq",
+  "text": "⟦t⟧The author contrasts the way such restaurants present the policy, as 'a kind of democracy', with economics that are 'less high-minded': refusing bookings moves the risk of no-shows onto waiting diners and supplies free advertising, and the text ends by urging us to be clear about 'whom the arrangement was designed to serve'. ⟦f:C⟧The queue is part of this argument, as evidence of what the restaurant gains, but explaining it is not the purpose of the text. ⟦f:A⟧No recommendation is made that restaurants go back to taking bookings. ⟦f:B⟧And the claim that customers generally lose out is contradicted by 'Customers are not necessarily the losers'."
+ },
+ "ovn-elf-015": {
+  "fp": "1s7p0sr",
+  "text": "⟦t⟧The author accepts that the fungal connections are 'real, and remarkable' but argues that 'the story told about them' goes beyond what has been shown, ending with a warning about a metaphor doing 'the work that evidence should be doing', which is what 'A Story That Has Outrun the Science' expresses. ⟦f:B⟧A title claiming that the wood wide web has been exposed as a myth is too strong, since the connections themselves are said to be real. ⟦f:C⟧A title about old trees caring for their young repeats the popular claim that the author questions. ⟦f:D⟧A title about a hidden network names the topic but leaves out the author's point, which is a criticism of how that network has been described."
+ },
+ "ovn-elf-016": {
+  "fp": "qgrigl",
+  "text": "⟦t⟧The text says that showing carbon or a chemical signal passing from one tree to another is 'hard enough', but that showing it 'travelled through the fungus rather than through the soil, and that the transfer makes any difference to the tree that receives it, is harder still'. ⟦f:C⟧Transfer between trees as such is therefore difficult, but not the most difficult. ⟦f:A⟧The option about the soil reverses the point: the hard task is to rule out the soil route, not to prove it. ⟦f:D⟧The view that books and documentaries exaggerate the evidence is attributed to several researchers; the text does not present it as something difficult to prove."
+ },
+ "ovn-elf-017": {
+  "fp": "o6k8f1",
+  "text": "⟦t⟧The previous sentence grants that the tools 'are not useless', and the sentence with the gap goes on to criticise them, ⟦s⟧so a concessive link meaning 'despite this' is needed: 'Even so'. ⟦f:A⟧'Consequently' would present the criticism as following from the tools being useful, which is illogical. ⟦f:B⟧'In other words' would introduce a restatement, but aiming at the wrong target does not rephrase being useful. ⟦f:C⟧'Likewise' signals a similar point, whereas the two sentences pull in opposite directions."
+ },
+ "ovn-elf-018": {
+  "fp": "e47te9",
+  "text": "⟦t⟧The next sentence calls the effect of delaying an immediate 'reward', so turning to something else must make the unpleasant feeling weaken: 'subside' means to become less intense or die down. ⟦f:B,D⟧If the feeling were to 'intensify' (grow stronger) or 'harden' (become firmer and more fixed), delaying would be a punishment rather than a reward. ⟦f:C⟧'Resurface' (come back after having gone away) does not fit either, since the feeling is already present and the point is the quick relief that keeps the habit going."
+ },
+ "ovn-elf-019": {
+  "fp": "1vh7n0d",
+  "text": "⟦t⟧The sentence explains why the habit persists: the reward comes now, while the cost comes later and is easy to 'discount', that is, to treat as less important than it really is. ⟦f:A,D⟧If the cost were easy to 'anticipate' or to 'measure', people would see it clearly in advance, which would make the habit easier, not harder, to break. ⟦f:B⟧Similarly, a cost that people tend to 'exaggerate' would put them off delaying. ⟦s⟧Only 'discount' explains why a delayed cost fails to outweigh the immediate reward."
+ },
+ "ovn-elf-020": {
+  "fp": "3qmvxh",
+  "text": "⟦t⟧The passage argues that people put tasks off in order to escape unpleasant feelings, so someone who now also feels guilty will tend to put things off even more: 'liable to' means likely to. ⟦f:A,C⟧'Unlikely' and 'reluctant' (unwilling) both express the common-sense idea that guilt pushes people into action, which is exactly the view the passage rejects when it says that urging and schedules 'may simply add guilt to the original discomfort'. ⟦f:D⟧'Entitled' (having a right) does not fit either, since the sentence describes how people tend to react, not what they have a right to do."
  },
  "ovn-elf-021": {
   "fp": "1er2fg",
   "text": "⟦t⟧The author argues that survival figures can improve without anyone living longer, and that overdiagnosis creates grateful 'survivors' who were never in danger, so that even a programme that 'did nothing but harm' could look like a great success; the usual evidence therefore says little about whether screening saves lives. ⟦f:A⟧The idea that screening may do more harm than good runs against 'None of this means that screening is a mistake', and the text never says how many of the tumours found are harmless. ⟦f:C⟧Starting the count at diagnosis is only one of the two distortions described, and the text does not single it out as the chief one; it even calls the second 'in some ways, more troubling'. A single distortion is in any case too narrow to be the main point. ⟦f:D⟧Nor does the author say that screening should be restricted to diseases where trials have shown a benefit; the conclusion is that people deserve to be told what they are being offered."
  },
+ "ovn-elf-022": {
+  "fp": "6ydw8v",
+  "text": "⟦t⟧In the example, screening moves the diagnosis from 64 to 58 while the woman still dies at 68, so her survival after diagnosis rises from four years to ten although 'her life has not been extended by a single day'. ⟦f:C⟧Living to an older age is exactly what the example rules out. ⟦f:A⟧That the treatment makes no difference is a supposition made for the sake of the example, not a claim that early treatment is often no better than later treatment. ⟦f:B⟧Nor does the example say that screening finds tumours too late; it finds this one six years before symptoms would have appeared."
+ },
+ "ovn-elf-023": {
+  "fp": "xghs05",
+  "text": "⟦t⟧Since no one can tell which tumours were harmless, every overdiagnosed person 'has reason to believe that the test saved their life', ⟦s⟧so the more overdiagnosis a programme causes, the more grateful survivors it has 'to speak on its behalf'. ⟦f:B⟧Overdiagnosis cannot lower the number of deaths, since the author points out that finding harmless tumours 'does not prevent' a single one. ⟦f:C⟧The tumours in question are by definition ones that would never have caused harm, not dangerous ones caught in time. ⟦f:D⟧The text does say that these patients receive treatment from which they cannot benefit, but it does not link the programme's popularity to their willingness to accept it."
+ },
+ "ovn-elf-024": {
+  "fp": "11r15j7",
+  "text": "⟦t⟧The author calls deaths from the disease among those invited 'the figure that matters' because 'neither distortion can flatter it': starting the clock earlier does not by itself postpone a death, and finding harmless tumours does not prevent one. ⟦f:A⟧The size and length of such trials are mentioned as difficulties, not as the reason why the measure is better. ⟦f:B⟧A count of deaths from the disease says nothing about harm caused by treatment, and the text never claims that it does. ⟦f:D⟧And the results of such trials are said to be 'rarely as dramatic as the stories told by survivors', the opposite of the claim about dramatic results."
+ },
+ "ovn-elf-025": {
+  "fp": "k3lkt8",
+  "text": "⟦t⟧The reviewer calls scenes like the one with the car 'the novel's great strength' and explains that 'we are always a step ahead of the narrator': the book does its work in the space between what Nell sees and what the reader understands. ⟦f:A⟧The closure is said to happen 'almost entirely offstage', so the book gives no detailed account of its economic effects. ⟦f:B⟧The chapters told from the father's point of view are what the reviewer criticises, not praises. ⟦f:D⟧And the prose is described as 'plain, almost to a fault', with few metaphors and fewer adjectives."
+ },
+ "ovn-elf-026": {
+  "fp": "21pfte",
+  "text": "⟦t⟧The remark sums up the criticism of the final third, where chapters about the father explain what readers 'had already worked out' for themselves: the author adds explanations because she does not trust her earlier scenes to have done their work. ⟦f:D⟧The reviewer contrasts this with the usual fault of first novels, 'putting too much in', so crowding the book with events is not what is meant. ⟦f:C⟧Leaving too much unexplained is the opposite of the criticism, since the reviewer praises the book's willingness to leave things unsaid. ⟦f:B⟧The slowness of the opening chapters is mentioned as something some readers may experience, not as a fear of the author's."
+ },
+ "ovn-elf-027": {
+  "fp": "1umukxv",
+  "text": "⟦t⟧The reviewer says that 'one can see the impulse' behind the tidy ending, but that tidiness is 'an odd reward' for a book whose great virtue was leaving things unsaid; ⟦s⟧the ending is thus understandable but at odds with the book's strengths. ⟦f:A⟧The reviewer does find it too tidy, but never calls it moving: only the father's chapters are said to be partly moving. ⟦f:B⟧The objection concerns tidiness, not likelihood, so the reviewer does not call the ending unrealistic. ⟦f:C⟧Finally, the earlier chapters are not spoiled, since the first two-thirds are 'as fine as anything I have read this year'."
+ },
+ "ovn-elf-028": {
+  "fp": "18614cy",
+  "text": "⟦t⟧The reviewer rates the first two-thirds 'as fine as anything I have read this year' but devotes two paragraphs to the problems of the final third and the tidy ending, ⟦s⟧so the view is highly appreciative but with serious reservations. ⟦f:A⟧'Largely disappointed' is too negative given that praise. ⟦f:C⟧The slow opening is not the reviewer's real objection, since readers are told to 'persist'; the reservations concern the last part. ⟦f:D⟧And far from doubting the author's future, the reviewer says that she 'will surely learn' to sustain her restraint to the last page."
+ },
+ "ovn-elf-029": {
+  "fp": "1ltz4wo",
+  "text": "⟦t⟧The child who says 'goed' has noticed that most verbs form the past tense with the same ending and has begun to apply that pattern even to verbs that do not follow it, building the form 'herself'; ⟦s⟧this shows that she is working out rules rather than repeating what she hears. ⟦f:A⟧Learning which verbs are exceptions comes later, when 'went' wins out again. ⟦f:B⟧The text says that she has not simply copied the form, and it says nothing about learning from other children. ⟦f:C⟧Nor is she correcting earlier mistakes, since at two she said 'went', which is correct."
+ },
  "ovn-elf-030": {
   "fp": "1ak2dn9",
   "text": "⟦t⟧The comparison suggests that a two-year-old's 'went' may be a word stored and repeated as a whole, like a name, without any understanding of how the past tense is formed; this is why its later replacement by 'goed' can be seen as progress. ⟦f:D⟧The claim that a two-year-old already understands how past tenses are formed reverses this point. ⟦f:A,C⟧The text makes no claim that the names of things are learned before verbs, or that words are learned most easily through play."
+ },
+ "ovn-elf-031": {
+  "fp": "15q4gyv",
+  "text": "⟦t⟧The text says that lifting 'was never the difficult part', since hoists had existed for centuries; what kept people off them was fear, and the brake and the demonstration gave them 'a reason to believe that one would not come down too fast'. ⟦f:B⟧Raising goods to the top of buildings was nothing new, as the old hoists show. ⟦f:C⟧The rope was not replaced: the brake worked when the rope went slack, and the demonstration involved cutting it. ⟦f:D⟧Nothing is said about how fast lifts travelled; 'too fast' refers to falling, not to the lift's normal speed."
+ },
+ "ovn-elf-032": {
+  "fp": "1da3yx5",
+  "text": "⟦t⟧Before lifts, the upper floors were 'the least desirable'; once the lift made height effortless, the top floor became 'the most expensive', ⟦s⟧so the ranking of the floors was reversed. ⟦f:A⟧Giving the rooms under the roof to servants and the poor describes the old order, not its reversal. ⟦f:B⟧Saying that the ground floor became the most expensive gets the reversal the wrong way round. ⟦f:D⟧And although the lift made height effortless, 'that order' refers to how desirable the different floors were, not to how people got to them."
+ },
+ "ovn-elf-033": {
+  "fp": "ya2snn",
+  "text": "⟦t⟧The author accepts the newer view that desire paths are 'information' about 'a mistake in the original design', but warns that it would be wrong 'to treat every worn track as an instruction': a path shows where people want to walk, not where they ought to, and the decision remains the planner's. ⟦f:A⟧Paving every worn track is exactly what the author warns against. ⟦f:C⟧The text says that 'some' shortcuts reflect only the convenience of the moment, not most of them. ⟦f:D⟧And the author never suggests that planners were wrong to stop discouraging desire paths; the newer view is presented sympathetically."
+ },
+ "ovn-elf-034": {
+  "fp": "1qjpkk6",
+  "text": "⟦t⟧The newer view treats a desire path as a record 'of a mistake in the original design', ⟦s⟧so it is humbler in that it accepts that planners can get things wrong and lets the evidence of use correct them. ⟦f:A⟧It does not call desire paths harmless; it calls them 'information' rather than vandalism, and the author later points out that some cross a fragile meadow. ⟦f:B⟧Nor does it do away with paved paths: the suggestion is to wait a season and then pave 'the routes that walkers have worn'. ⟦f:C⟧And nothing suggests that the view came from walkers; the text attributes the related proposal to 'some designers'."
+ },
+ "ovn-elf-035": {
+  "fp": "lumgu",
+  "text": "⟦t⟧The author calls for 'more questions—frequent, brief and with nothing riding on them', that is, questions whose results do not affect students' marks, so that being tested becomes part of learning. ⟦f:B⟧Smaller graded tests do not fit, since the author says that the answer is 'not more exams', and graded tests would have something riding on them. ⟦f:C⟧The text recommends recall rather than any improved form of rereading. ⟦f:D⟧And tests are not to stop measuring what students know: being tested should become part of learning 'rather than only its verdict', which still leaves room for the verdict."
  },
  "ovn-elf-036": {
   "fp": "s5xm8o",
   "text": "⟦t⟧The text says that rereading 'feels productive' because the text grows more familiar each time, and familiarity 'is easily mistaken for knowledge'. ⟦f:A⟧Showing what one has forgotten is what recall does, which is why recall 'feels like failure'. ⟦f:B⟧According to the psychologists, it is recall, not rereading, that keeps material in the memory for longer. ⟦f:D⟧And nothing is said about rereading making students less anxious about exams."
  },
+ "ovn-elf-037": {
+  "fp": "mvrleq",
+  "text": "⟦t⟧The next sentence contrasts chemicals that 'linger in soil and water for decades' with a streetlamp that 'stops doing harm the moment it is switched off', ⟦s⟧so the point is that light pollution can be undone more easily than other ways in which humans alter their surroundings: it is easily 'reversed'. ⟦t⟧That is also why it is 'all the more striking' that the problem keeps growing. ⟦f:A,C⟧'Ignored' and 'justified' may seem to fit the later remark that a brightly lit street seems self-evidently better than a dark one, but neither matches the contrast with lingering chemicals, and neither would make the growth of the problem striking; both would rather help to explain it. ⟦f:B⟧Nothing in the passage concerns how easily light pollution can be 'measured'."
+ },
+ "ovn-elf-038": {
+  "fp": "xo7gdq",
+  "text": "⟦t⟧The sentence after the gap explains why the problem keeps growing: light is associated with safety and progress, so a bright street seems self-evidently better than a dark one. ⟦s⟧The obstacle is how people see light, which is a matter of 'perception'. ⟦f:C⟧'Technology' does not fit, since the passage presents the technical remedies (shielding, warmer colours, dimming) as available and effective. ⟦f:B,D⟧And nothing in the passage presents 'cost' or 'regulation' as the reason."
+ },
+ "ovn-elf-039": {
+  "fp": "81aiog",
+  "text": "⟦t⟧The rest of the paragraph shows that much of the light shines where nobody needs it and that simple measures 'would prevent much of the harm without leaving anyone in the dark', ⟦s⟧so the damage is 'unnecessary'. ⟦f:A,C⟧'Inevitable' contradicts the existence of these simple remedies, and 'exaggerated' contradicts the statement that 'the costs are nonetheless real'. ⟦f:D⟧Nothing suggests that the harm is 'deliberate' either; it comes from badly designed and badly aimed lamps."
+ },
+ "ovn-elf-040": {
+  "fp": "slmv6b",
+  "text": "⟦t⟧The writer first says that more light 'is no guarantee of better vision' and then goes further: glare can actually make it harder to see. ⟦s⟧'If anything' introduces exactly such a stronger point, one that runs against what might be expected. ⟦f:A⟧'All the same' would signal a concession, although the second statement supports the first. ⟦f:B,D⟧'For that reason' gets the logic backwards, since glare is a reason why more light does not guarantee better vision, not a consequence of it, and 'In that case' needs a condition to refer back to, which the passage does not supply."
+ },
  "ovn-elf-041": {
   "fp": "13g9y9g",
   "text": "⟦t⟧The author accepts that suspicion of unfamiliar species is 'simply prudent' at the border, since newcomers are unpredictable and prevention is cheap, but argues that a species which has lived in a region for a long time should be judged by its observed effects, not by where it came from: origin is 'a useful first question' but should not be the last. ⟦f:B⟧The text does say that most introduced species are harmless, but the conclusion that money spent on controlling them would be better used elsewhere goes too far: the author supports checking cargo and banning risky plants, and says there is a case for controlling an established plant that does harm. ⟦f:A⟧Nothing suggests that biologists are less hostile than the public; the text says they 'take introductions seriously'. ⟦f:D⟧And although a warming climate makes the question of what is native 'harder still', the author does not conclude that the idea has lost its meaning, but goes on to defend origin as relevant at the border."
+ },
+ "ovn-elf-042": {
+  "fp": "1dxmcbb",
+  "text": "⟦t⟧The paragraph opens with the concession 'Some introduced species have certainly earned the hostility', and the snake, which wiped out most of the island's native forest birds, is the example of such a species; the author then turns to the main argument with 'They are, however, unrepresentative'. ⟦f:D⟧Precisely because such stories are called unrepresentative, the snake cannot illustrate what typically happens after an introduction. ⟦f:B⟧The text notes that Guam's birds had never met a climbing predator, but it draws no general comparison between islands and other places. ⟦f:C⟧The military cargo is only a detail of how the snake arrived and has nothing to do with the 'military language' discussed in the first paragraph."
+ },
+ "ovn-elf-043": {
+  "fp": "4hobnm",
+  "text": "⟦t⟧The example belongs to the paragraph arguing that the label 'native' is 'less precise than it sounds': as species shift their ranges northwards without anyone's help, 'it is not obvious' whether such a butterfly should be welcomed as a refugee or resisted as an intruder, ⟦s⟧so the distinction becomes harder to draw. ⟦f:A⟧The author leaves that question open and does not conclude that such species should be treated as natives. ⟦f:B,C⟧Nothing is said about introduced species becoming more harmful as the climate warms, or about how species arriving from the continent have actually been received; the words 'welcomed' and 'refugee' describe one of two possible attitudes, not what has happened."
  },
  "ovn-elf-044": {
   "fp": "11wm9k",
   "text": "⟦t⟧The sixth paragraph says that the effects of a long-established plant 'can be observed rather than guessed at', and that if it 'crowds out other species, damages riverbanks or poisons livestock, there is a case for controlling it'; if it does none of these things, its foreign origin is not a reason to remove it. ⟦s⟧Control is therefore justified when experience, rather than speculation, shows that the plant does damage. ⟦f:A⟧The year 1500 is mentioned only as the point before which British botanists treat plants as more or less native, not as a test for control. ⟦f:C⟧Not having been tested against local predators and competitors is the author's reason for caution towards newly arriving species, whereas a plant that has lived in a region for a hundred years 'is no longer an unknown quantity'. ⟦f:D⟧The point that prevention is cheaper than cure concerns stopping species at the border; once a species is widely established, removing it 'may be impossible at any price'."
  },
+ "ovn-elf-045": {
+  "fp": "18854i",
+  "text": "⟦t⟧The author has argued that decisions about established species should rest on weighing their actual effects and the best use of limited resources, which is 'a matter of judgement'. ⟦t⟧Deciding solely on the basis of where a species came from would instead make its fate depend on what it is, its 'identity', regardless of whether it does any harm. ⟦f:A,B⟧The text says nothing about conservationists identifying with native species, or about experts and volunteers differing in their ability to determine origins. ⟦f:D⟧And although a long-established plant is said to be 'no longer an unknown quantity', the author does not claim that its identity changes; the point is that its effects can now be observed."
+ },
+ "ovn-elf-046": {
+  "fp": "4rvu8q",
+  "text": "⟦t⟧The reviewer praises Coyle for resisting 'the temptation to make him a martyr to science': her FitzRoy is 'stubborn and thin-skinned' and 'all the more sympathetic for it', ⟦s⟧so he appears as a man with faults rather than as a heroic victim. ⟦f:A⟧Saying that the book shows how unfairly the press treated him reverses this point, since portraying him as wronged by his critics is exactly the martyr's story Coyle avoids. ⟦f:C,D⟧The review does not say that his forecasts were better than his critics believed, and his stubbornness is presented as a flaw of character, not as the reason for any success."
+ },
+ "ovn-elf-047": {
+  "fp": "7cyc80",
+  "text": "⟦t⟧The reviewer says that Coyle shows why the failure was instructive: 'his method was sound, but the data and the arithmetic available to him were not up to it'. ⟦s⟧In other words, it was the limitations of his era, not his approach, that caused the error. ⟦f:B⟧The idea that the failure showed physical equations to be unsuitable contradicts this, and the review notes that computers now solve that kind of equation. ⟦f:A,C⟧Nothing is said about the forecast leading to the development of computers, and the review itself calls the result 'wildly wrong', with no suggestion that it was less wrong than his contemporaries believed."
+ },
+ "ovn-elf-048": {
+  "fp": "1n1yot6",
+  "text": "⟦t⟧After criticising the hurried chapter on satellites and computers, the reviewer writes: 'It is hard not to suspect that Coyle simply finds the earlier period more congenial: it has more eccentrics in it, and fewer committees.' ⟦f:B⟧The reviewer does say that a textbook would teach readers more about modern forecasting, but this is a comparison of the books, not a claim that Coyle lacks the knowledge. ⟦f:C⟧The advice that readers interested in today's forecasts 'will have to look elsewhere' is a recommendation, not an explanation for her choices. ⟦f:D⟧Accessibility for readers without training is never mentioned as a motive."
+ },
+ "ovn-elf-049": {
+  "fp": "lkuqus",
+  "text": "⟦t⟧The reviewer objects that forecasters did not start speaking in probabilities 'simply because they became more modest' but 'in large part because they acquired the means of calculating those probabilities', and that these means are what the hurried chapter leaves out; ⟦s⟧the claim about learning to be uncertain thus overlooks the methods that made such forecasts possible. ⟦f:A⟧The reviewer does not question the honesty of modern forecasters and even calls the idea 'genuinely illuminating' in places. ⟦f:B⟧The complaint about the number of episodes is the reverse of what is said: the idea is 'applied to so many episodes' that it looks like a lens fitted in advance. ⟦f:D⟧Earlier historians of forecasting are not mentioned."
+ },
+ "ovn-elf-050": {
+  "fp": "vomyi4",
+  "text": "⟦t⟧The review ends by calling the book 'a fine book about the past of forecasting and a thin one about its present', and identifies 'the larger problem' as 'one of balance'. ⟦f:A⟧The reviewer criticises Coyle's fondness for weather metaphors but calls such lapses 'minor', so style is not what spoils the book. ⟦f:C⟧The textbook is mentioned only as a better source on modern forecasting, which is the opposite of praising the book as a textbook. ⟦f:D⟧And the reviewer's reservation about the central argument is not that the examples are badly chosen, but that the idea is repeated too often and ignores the means of calculation."
+ },
+ "ovn-elf-051": {
+  "fp": "7u75sj",
+  "text": "⟦t⟧The first paragraph sets out the thesis: each alarm 'was added by someone who wanted to make patients safer', but 'taken together' they may be doing the opposite; the rest of the text explains how too many signals lead staff to miss real emergencies and how the number could be reduced. ⟦f:A⟧Manufacturers' settings are explained by their wish to be protected if something goes wrong, not by indifference to nurses, and they are only part of the problem. ⟦f:B⟧The author describes staff as learning 'quite reasonably' that an alarm usually means nothing, which does not amount to calling them careless. ⟦f:C⟧And the remedies proposed adjust the alarms rather than replace them with checks by staff."
+ },
+ "ovn-elf-052": {
+  "fp": "ilkt02",
+  "text": "⟦t⟧The preceding sentences explain that 'most alarms require no action at all', because the patient has moved, a cable has come loose or a reading has returned to normal by itself; ⟦s⟧staff who hear hundreds of such signals are simply drawing the conclusion their experience supports. ⟦f:B,C⟧The text does not say that alarms sound after problems have been dealt with, nor that manufacturers admit anything; they set sensitive limits because doing so protects them. ⟦f:D⟧And the text says the opposite of the claim about a different sound: a real emergency went unnoticed because its signal 'sounded exactly like' the false ones."
+ },
+ "ovn-elf-053": {
+  "fp": "m9ly0v",
+  "text": "⟦t⟧The paragraph explains that 'every individual decision to add an alarm, or to make one more sensitive, is easy to defend'; ⟦s⟧the overall noise that nurses must live with is simply the result of all these separate decisions, and nobody is responsible for the total. ⟦f:A⟧The text does not say that nurses are forbidden to switch alarms off; it describes them silencing devices and widening limits. ⟦f:B⟧Manufacturers are described as protected if something goes wrong when their monitors are sensitive, not as denying responsibility for alarms that fail. ⟦f:D⟧Regulations are not mentioned."
+ },
+ "ovn-elf-054": {
+  "fp": "1da482z",
+  "text": "⟦t⟧After listing the measures, the author writes: 'What they require is a willingness to accept that an alarm which never sounds unnecessarily will occasionally stay silent when it should have sounded', a risk that may be smaller than the one it replaces. ⟦f:A⟧New technology is not what is needed, since 'none of these measures is technically demanding'. ⟦f:C⟧Sending alerts to individual nurses is one of the measures, but the text says nothing about funding being the obstacle. ⟦f:D⟧And the changes concern how alarms are set and routed, not how nurses respond to them."
+ },
+ "ovn-elf-055": {
+  "fp": "ennnx2",
+  "text": "⟦t⟧Some scholars object that the reconstructions 'rest on so little surviving paint that they are partly guesswork', and the author agrees that a fleck of blue does not reveal the exact shade or how it was combined with other colours; ⟦s⟧much of what the copies show must therefore be filled in. ⟦f:B,C⟧The text says nothing about anachronistic pigments or about paint added after antiquity. ⟦f:D⟧The complaint that the colours are garish comes from visitors, not from the scholars, and concerns taste rather than evidence."
+ },
  "ovn-elf-056": {
   "fp": "nhhpe9",
   "text": "⟦t⟧The author grants that the scholars' objection 'has some force', but adds that 'the discomfort seems to have older roots': the admiration for white marble formed in the eighteenth century, and what looks like 'a reaction to bad reconstruction may often be loyalty to that theory'. ⟦f:A⟧The dismay therefore does not confirm that the reconstructions are guesswork; the author suggests it may have little to do with their quality. ⟦f:B⟧The text does not compare how strongly scholars and visitors react. ⟦f:C⟧Nor does it draw any conclusion about how ancient taste in colour differed from ours; it only says that the statues were 'often' brightly painted."
+ },
+ "ovn-elf-057": {
+  "fp": "qbsykp",
+  "text": "⟦t⟧The first paragraph establishes that ancient statues were painted, and the rest of the text discusses why reconstructions of the colours 'regularly provoke dismay', concluding that the reaction may reflect loyalty to an eighteenth-century ideal; ⟦s⟧a title about why painted statues unsettle us covers this. ⟦f:A⟧The text says little about how the ancients painted, only that they did. ⟦f:C⟧Guesswork is one objection that the author partly accepts before moving on to the main explanation. ⟦f:D⟧And the eighteenth century is when the ideal of white marble took shape, not when colour was discovered."
+ },
+ "ovn-elf-058": {
+  "fp": "n0ggq2",
+  "text": "⟦t⟧The preceding sentence speaks of an 'obstacle' that has 'little to do with skill', and the examples after the colon (glued batteries, unusual screws, spare parts that are hard to get) all make repairing a product difficult, ⟦s⟧so the design makes repair 'impractical'. ⟦f:A⟧'Unnecessary' would mean that products no longer need repairing, but the examples hinder repair rather than remove the need for it. ⟦f:B⟧'Hazardous' does not fit, since the examples are presented as obstacles rather than dangers: unusual screws and restricted spare parts make repair harder, not riskier, and the risk to customers mentioned later is poor workmanship. ⟦f:D⟧'Unpopular' would concern people's attitudes, whereas the paragraph is about obstacles built into the products themselves."
+ },
+ "ovn-elf-059": {
+  "fp": "1nsjpkw",
+  "text": "⟦t⟧The sentence after the gap supports the manufacturers: a sealed phone 'does survive a fall into a puddle better', and only after that does the author add 'But they explain less than they claim to'. ⟦s⟧The gap must therefore grant that some of the arguments hold, which 'sound' does. ⟦f:B⟧'Misleading' anticipates the criticism, but it would clash with the example that immediately follows and make the 'But' illogical. ⟦f:C,D⟧Nothing suggests that the arguments are 'outdated', and the puddle example presents the advantage of sealing as established, not 'untested'."
+ },
+ "ovn-elf-060": {
+  "fp": "1i3qdfr",
+  "text": "⟦t⟧The following sentences explain what the movement does not demand (products that last forever, durability at the expense of good design) and what it does ask for: the same access to parts, tools and manuals as the manufacturer's technicians. ⟦s⟧This is a limited request, so 'modest' fits. ⟦f:A⟧'Radical' contradicts the list of things the movement does not demand. ⟦f:B⟧'Novel' does not fit either, since the text opens by saying that repairing things was for most of history 'simply what people did'. ⟦f:C⟧And the request is described in concrete terms, so it is not 'vague'."
+ },
+ "ovn-elf-061": {
+  "fp": "yvz2e6",
+  "text": "⟦t⟧The final sentence sums up the demand for access to parts, tools and manuals as a broader principle: a product should belong to the person who bought it. ⟦s⟧It restates the point in more general terms, which is signalled by 'In other words'. ⟦f:A⟧'For instance' would introduce an example, but the sentence is more general than the one before, not a case of it. ⟦f:C,D⟧'Nevertheless' and 'By contrast' would signal a concession or an opposing point, whereas the two sentences express the same demand."
+ },
+ "ovn-elf-062": {
+  "fp": "1yqaoth",
+  "text": "⟦t⟧The text lists several possible explanations (rest, familiarity with the pitch, supporters) and says there was 'no way of separating these factors, because they almost always came together'. ⟦s⟧In other words, the possible causes were hardly ever found apart, so their effects could not be told apart either. ⟦t⟧The empty stadiums of 2020 changed that by removing one of them, the crowds. ⟦f:A⟧The text states that statistics have long been kept and says nothing about how they were collected for away matches. ⟦f:B,D⟧No disagreement about measurement is mentioned, and the advantage is described as common to 'most sports', not as differing between them."
+ },
+ "ovn-elf-063": {
+  "fp": "1f4dox9",
+  "text": "⟦t⟧The sentence sums up the finding that without crowds the teams' play changed less clearly than referees' decisions, which in many leagues no longer favoured the home side as much as before. ⟦s⟧The crowd's effect thus seems to have worked mainly through the referee. ⟦f:B⟧The sentence is about where the crowd's influence had its effect, not about what supporters cared about, so it does not say that they were more interested in pressuring the referee than in cheering. ⟦f:C,D⟧Nothing is said about how home players performed when the crowd turned against the referee, and the point is not that referees missed the atmosphere but that their decisions changed once the pressure was gone."
+ },
+ "ovn-elf-064": {
+  "fp": "zxjl0a",
+  "text": "⟦t⟧The remark is one of several reasons given for not treating 'the matter as settled': if the advantage was already declining, part of the drop seen in 2020 may have been a continuation of that trend rather than an effect of the missing crowds. ⟦f:A⟧The author attributes the long-term decline to easier travel and more uniform pitches, not to crowds becoming less important. ⟦f:B⟧The text does not link the trend to the leagues where the advantage barely changed. ⟦f:C⟧And saying that travel and pitches may have eroded 'some of its older causes' is far from claiming that they account for most of the advantage."
+ },
+ "ovn-elf-065": {
+  "fp": "1o0lk5e",
+  "text": "⟦t⟧The text ends: 'The empty stadiums showed that crowds matter. They could not show how much, or that they matter in the same way everywhere.' ⟦f:A⟧The change in refereeing is presented as the most consistent finding, but the author warns against treating the matter as settled and does not reduce the whole home advantage to it. ⟦f:C⟧Although the season was 'hardly normal', the author still concludes that it showed that crowds matter, so the findings are not dismissed. ⟦f:D⟧The text makes no prediction about what will happen once crowds return."
+ },
+ "ovn-elf-066": {
+  "fp": "170wyhj",
+  "text": "⟦t⟧The author calls the story 'probably too neat to be true', with 'little evidence for it', but says it has survived 'because it captures something that later experiments have confirmed'. ⟦s⟧It is therefore doubtful as history but a fitting illustration. ⟦f:A⟧Since the author doubts that it happened, it cannot be treated as early evidence. ⟦f:B⟧Nothing suggests that the story has distorted research; on the contrary, the research is said to confirm the idea it captures. ⟦f:D⟧And the text does not present the story as an example of advertisers exploiting customers."
+ },
+ "ovn-elf-067": {
+  "fp": "h1ud0m",
+  "text": "⟦t⟧When participants had to take apart what they had built, or were stopped before finishing, 'the extra value largely disappeared'; ⟦s⟧the author concludes that people prize 'effort that has visibly paid off', that is, effort that has produced a finished object. ⟦f:B⟧The paragraph explicitly says that it is 'not effort as such' that people value, so the value does not simply grow with effort. ⟦f:C,D⟧Whether people chose the task themselves is never discussed, and the examples (a paper crane, a simple model) show that the effect is not limited to useful objects."
+ },
+ "ovn-elf-068": {
+  "fp": "p2vyxq",
+  "text": "⟦t⟧The text says that people who assemble flat-pack furniture or build a model 'tend to value the result more highly than an identical object made by someone else', which applies directly to a shelf assembled by a friend. ⟦f:A⟧The text does not compare long and quick efforts, and since 'it is not effort as such that people prize', it gives no support for the claim about struggling for hours. ⟦f:B⟧Experts are not mentioned, and the general finding that people prefer what they made over identical objects made by others points the other way. ⟦f:C⟧The claim about adding an ingredient rests on the cake-mix story, which the author considers 'probably too neat to be true'."
+ },
+ "ovn-elf-069": {
+  "fp": "1cggc1v",
+  "text": "⟦t⟧The next sentence explains the remark: each side 'can choose, honestly enough, the assumptions that suit it'. ⟦s⟧Because density and attendance vary so much, reasonable choices of input can lead to very different totals without anyone inventing a number. ⟦f:A⟧Private agreements between organisers and the police are never mentioned. ⟦f:C,D⟧The text does not describe errors growing as figures are passed on, and rounding up is not discussed; the point concerns the assumptions behind the calculation."
+ },
+ "ovn-elf-070": {
+  "fp": "xpsr7t",
+  "text": "⟦t⟧The text says that the area in front of a stage may be packed solid while the edges are thin, and that 'an estimate that takes the dense centre as typical can easily double the true figure'. ⟦f:A⟧Counting those present at peak attendance has the opposite effect, since it misses people who left early and so gives too low a figure. ⟦f:B⟧Estimating density in a sample of sections is the standard method described in the first paragraph, not an error in itself. ⟦f:D⟧And independent estimates based on aerial photographs are said to fall between the two sides' figures, not to be too high."
+ },
+ "ovn-elf-071": {
+  "fp": "cwpwoa",
+  "text": "⟦t⟧The text says that 'adding up everyone who passes a given point risks counting the same people twice if the route loops back on itself', which makes the total too high. ⟦f:B⟧Underestimating at peak attendance is a separate problem mentioned in the same sentence, caused by people who leave early, not by the shape of the route. ⟦f:A,C⟧Aerial photography is not linked to the shape of the route, and the text does not suggest that organisers choose their routes in order to inflate the count."
+ },
+ "ovn-elf-072": {
+  "fp": "lghhpb",
+  "text": "⟦t⟧The last paragraph says that the most useful question about a figure is 'how it was produced', since a number that comes with its method attached 'can be checked and argued with', unlike one that can only be believed or disbelieved. ⟦f:B⟧Independent estimates are only described as tending to fall between the two sides' figures; they are not recommended as a replacement. ⟦f:C⟧The remark that they do not always fall 'in the middle' tells against simply taking the average. ⟦f:D⟧And the author stresses that the figures are not 'arbitrary', so they should not all be dismissed as equally unreliable."
+ },
+ "ovn-elf-073": {
+  "fp": "1gzix5s",
+  "text": "⟦t⟧The European tradition held that 'what deserves protection is original material', and that replacing it 'however faithfully' destroys what makes a building valuable; ⟦s⟧buildings that are replaced every twenty years thus seemed to have 'nothing left to protect'. ⟦f:A⟧It is the practice of rebuilding, not the buildings, that is over a thousand years old; each building stands for only about twenty years. ⟦f:B⟧The text does not suggest that the new buildings are unfaithful copies, and the phrase 'however faithfully' shows that even faithful copies would not have satisfied the European view. ⟦f:C⟧The interruptions are mentioned by the author and are not presented as the source of the conservationists' objection."
+ },
+ "ovn-elf-074": {
+  "fp": "dtc1ag",
+  "text": "⟦t⟧The church is contrasted with Ise: it 'may stand intact while the skills needed to build it have long since vanished', whereas the twenty-year cycle at Ise ensures that the carpenters' knowledge is passed on. ⟦s⟧The example thus shows what the European focus on material can lose. ⟦f:A,B⟧The text does not rank the success of European and Japanese conservation, and nothing suggests that medieval churches were rebuilt; the example assumes the opposite. ⟦f:D⟧The idea that regular rebuilding leads to drift from the original form is never raised, and the text implies that the opposite is true at Ise, where the old techniques are kept alive."
+ },
+ "ovn-elf-075": {
+  "fp": "7gaszn",
+  "text": "⟦t⟧The sentence says that Ise 'did not change its practice to fit that view'; instead the view, according to which authenticity can lie in 'form, use and tradition as well as in material', 'was changed to make room for Ise'. ⟦s⟧Ise thus contributed to a broader understanding of authenticity. ⟦f:B⟧Saying that Ise adjusted its practice reverses the sentence. ⟦f:C⟧The words 'in part' show that Ise was one influence among others, so the guidelines were not written mainly to protect Japanese shrines. ⟦f:D⟧Nothing is said about the builders' attitude to the guidelines."
+ },
+ "ovn-elf-076": {
+  "fp": "1pa5oen",
+  "text": "⟦t⟧The author shows that most parts of the famous keyboard story have been questioned and concludes that, for the claim that markets can be stuck with a clearly worse choice, the keyboard 'is a weak witness'. ⟦f:A⟧The author explicitly says that 'none of this shows that markets never lock in inferior technologies', so the idea itself is not rejected. ⟦f:C⟧The text does not claim that QWERTY is better; the critics' view is that the alternative offered only a small improvement. ⟦f:D⟧And the cost of relearning is not said to be exaggerated: the government study found the gains too small to justify that cost, and the author accepts that habits are 'costly to change'."
+ },
+ "ovn-elf-077": {
+  "fp": "1wyi4wc",
+  "text": "⟦t⟧The remark comes in the sentence stating that the tests showing Dvorak's layout to be 'far superior' were mostly 'carried out or supervised by Dvorak himself': ⟦s⟧since he stood to gain from the layout's success, the evidence may have been biased. ⟦f:A,B⟧The text does not say that the patent made the layout expensive, and nothing is said about the makers of QWERTY holding a patent. ⟦f:D⟧The government study is mentioned as later evidence pointing the other way, but no reason is given for why it was carried out."
+ },
+ "ovn-elf-078": {
+  "fp": "1idcpxk",
+  "text": "⟦t⟧The fourth paragraph says that if the critics are right, the keyboard is 'not an example of a market trapped with an inferior product, but of a market that declined to pay for an improvement too small to be worth the trouble'. ⟦f:A⟧Being trapped with a worse product is exactly the original story that the critics question. ⟦f:B⟧The text does not say that QWERTY is the better technology, only that the alternative was not much better. ⟦f:C⟧And the author agrees with the defenders that early choices 'plainly' constrain later ones in the case of the keyboard."
+ },
+ "ovn-elf-079": {
+  "fp": "fzd81v",
+  "text": "⟦t⟧The author calls the reply 'reasonable' and agrees ('That is true') that early choices constrain later ones, but adds that 'it rather changes the subject': what made the example powerful was the stronger claim that whole markets can be stuck with a clearly worse choice, not the modest claim that habits are costly to change. ⟦f:B⟧Far from showing that early choices did not constrain later keyboards, the author accepts that in the case of the keyboard they 'plainly do'. ⟦f:C⟧The cost of retraining is not called overstated; the author treats habits as costly to change, a claim 'few would dispute'. ⟦f:D⟧And the author does not accuse the defenders of misunderstanding path dependence, but says that their point, though true, changes the subject and does not rescue the stronger claim."
+ },
+ "ovn-elf-080": {
+  "fp": "18yza2k",
+  "text": "⟦t⟧The author draws the lesson that 'a story can become famous because it illustrates an idea well, and then be cited as evidence for the idea it was chosen to illustrate', and adds that the better an example fits a theory, the more carefully it should be checked. ⟦f:A⟧The author does not reject illustrating theories with historical examples, only taking illustrations as proof without checking them. ⟦f:C⟧Nothing is said about little-known examples being more reliable. ⟦f:D⟧And the text says that the lesson has been applied to many other cases, such as video formats and railway gauges, without claiming that the idea's influence depends mainly on the keyboard."
+ },
+ "ovn-elf-081": {
+  "fp": "8nywqz",
+  "text": "⟦t⟧The author accepts that trees store carbon and that planting is not 'pointless', but argues that the figures announced say little about the real benefit: many saplings die, carbon is stored only slowly, planting in the wrong place can backfire, and promises to plant may excuse continued emissions. ⟦s⟧Pledges therefore tend to promise more than planting can reliably deliver. ⟦f:A⟧That planting is popular because it photographs well is said in the first paragraph, but only as the starting point for the argument. ⟦f:B⟧Letting forests return is said to be 'often' the cheapest and most reliable option, not better in almost every case. ⟦f:D⟧Planting on grassland or bog is one problem among several, and the author does not claim that it does more harm than good overall."
+ },
+ "ovn-elf-082": {
+  "fp": "486x1j",
+  "text": "⟦t⟧The paragraph points out that many young trees die within a few seasons and that a campaign reporting 'what was planted rather than what survived' can claim success for a hillside that is bare again later, ⟦s⟧so the figure says nothing about how many trees will still be standing. ⟦f:B⟧The text says that the figure is used because it can be announced on the day, not that organisers inflate it. ⟦f:C⟧Planting on grassland is discussed in the third paragraph, as a question of where trees are planted, not of how they are counted. ⟦f:D⟧Trees that seed themselves are discussed in the fourth paragraph as an alternative to planting, not as something missing from the count."
+ },
+ "ovn-elf-083": {
+  "fp": "143dqu9",
+  "text": "⟦t⟧In snowy regions a dark canopy that replaces pale ground can absorb more of the sun's heat, 'cancelling part of the cooling the trees provide', ⟦s⟧so the new forest partly works against its own benefit. ⟦f:A⟧Nothing is said about trees growing too slowly in cold climates; the slow storage of carbon in the second paragraph concerns young trees in general. ⟦f:B⟧Land that looks empty but holds much carbon is the grassland and peat bog mentioned earlier in the same paragraph, not snowy ground. ⟦f:C⟧Conifers are mentioned in connection with grassland and bog, and the text does not call them a poor choice for most projects."
+ },
+ "ovn-elf-084": {
+  "fp": "1bh8se7",
+  "text": "⟦t⟧The author notes that such forests are 'less dramatic to launch and harder to photograph', since for the first years there is little to show but scrub. ⟦s⟧In a text that opens by explaining the popularity of planting through how well it photographs, this suggests why the alternative may be overlooked. ⟦f:A⟧The text says nothing about these forests storing carbon faster than planted ones. ⟦f:C⟧Land that was recently forest is mentioned as a good place for planting, not as a condition for natural regrowth, which is said to happen 'in many places if left alone'. ⟦f:D⟧The text calls this way 'the cheapest and most reliable', so its results cannot be described as harder to rely on."
+ },
+ "ovn-elf-085": {
+  "fp": "qigtw5",
+  "text": "⟦t⟧The final paragraph warns that a promise to plant trees can be offered 'in exchange for permission to go on emitting', and that planting should be 'an addition to cutting emissions rather than a substitute for it'. ⟦s⟧To bury the question of what comes out of the chimney is thus to use planting as an excuse for not reducing emissions. ⟦f:B⟧The phrase is figurative and has nothing to do with where trees are planted in relation to factories. ⟦f:C⟧Honest reporting of stored carbon relates to the counting problem in the second paragraph, not to this phrase. ⟦f:D⟧Fires are mentioned only as one way in which carbon stored in forests can return to the air, not as emissions to be added to those of industry."
+ },
+ "ovn-elf-086": {
+  "fp": "a5f1gp",
+  "text": "⟦t⟧In the example no one does anything wrong: one team finds a 'significant' result by chance, the others leave their results unpublished, and the literature ends up saying that a useless supplement works. ⟦t⟧The author then stresses that the problem 'does not require anyone to cheat'. ⟦s⟧The example thus shows how a misleading picture can arise from honest studies, which rules out the reading that it is about dishonest reporting. ⟦f:B⟧The supplement is merely an illustration, and nothing suggests that such studies are especially unreliable. ⟦f:C⟧The text says that the record overstates how often things work, which is not the same as claiming that most published findings are false."
+ },
+ "ovn-elf-087": {
+  "fp": "18wbzs9",
+  "text": "⟦t⟧The text says that the distortion is invisible 'because the missing studies leave no trace': someone reading the published literature cannot see that other studies were carried out and found nothing. ⟦f:A⟧Nothing suggests that researchers are unaware of the statistical rules. ⟦f:C⟧Rejected papers are not the point either, since in the example the other teams simply put their data away rather than having papers turned down. ⟦f:D⟧That each decision seems sensible explains why the problem can arise without cheating, not why the distortion cannot be seen."
+ },
+ "ovn-elf-088": {
+  "fp": "e83gbq",
+  "text": "⟦t⟧Registration means that 'a study which quietly disappears can at least be seen to be missing', ⟦s⟧so it becomes possible to notice when a study has never been reported. ⟦f:A⟧A promise to publish whatever the results show is made by the journals that accept papers before results exist, which is a different remedy. ⟦f:B⟧Estimating the number of unpublished studies from the pattern of published ones is the statisticians' method, which the text does not link to registration. ⟦f:D⟧The words 'at least' show that registration does not make the missing study appear, so it is not presented as getting researchers to publish their null results."
+ },
+ "ovn-elf-089": {
+  "fp": "1lyaum7",
+  "text": "⟦t⟧The author says that such appeals have been made 'for decades, with little effect, because they ask individuals to bear a cost for a benefit that is shared by everyone', and adds that the researcher who publishes a null result is rarely thanked for it. ⟦f:B⟧The text calls a published null result 'a small gift to the field', which contradicts the idea that negative results are of little use. ⟦f:C⟧Nothing links any success of the appeals to the registration of trials. ⟦f:D⟧Nor does the author say that the new journal policies make the appeals unnecessary; on the contrary, the problem is described as continuing 'under the present system'."
+ },
+ "ovn-elf-090": {
+  "fp": "1o5bywh",
+  "text": "⟦t⟧The sentence explains why some of the saving is lost: the lower running cost is the reason the owner drives further or buys a larger car. ⟦s⟧A causal link, 'Because', is therefore needed. ⟦f:A,D⟧'Although' and 'Even if' would present the extra driving as happening in spite of the lower cost, which reverses the logic of the rebound effect that the passage goes on to name. ⟦f:C⟧'Unless' would make the extra driving depend on the car not being cheaper to run, which makes no sense."
+ },
+ "ovn-elf-091": {
+  "fp": "xcaqkk",
+  "text": "⟦t⟧The words after the gap say that estimates range 'from a small fraction of the expected saving to more than all of it', ⟦s⟧so researchers clearly disagree about the size of the effect: 'considerable dispute'. ⟦f:A,C⟧Such a wide range of estimates rules out both 'broad agreement' and 'growing certainty'. ⟦f:B⟧'Little interest' does not fit either, since the passage refers to many estimates and studies, which shows that the question has attracted a good deal of attention."
+ },
+ "ovn-elf-092": {
+  "fp": "tdfbv1",
+  "text": "⟦t⟧The outcome, a rise in total consumption as a technology becomes cheaper to use, is named after Jevons, and the passage links it to coal at a time when steam engines were growing more economical. ⟦s⟧It must therefore be an outcome that Jevons foresaw: 'predicted'. ⟦f:B,C,D⟧A paradox would hardly be named after someone who 'ruled out' or 'overlooked' the outcome in question, and an economist could not have 'prevented' an outcome that the passage presents as the classic example of the effect it describes."
+ },
+ "ovn-elf-093": {
+  "fp": "qldnse",
+  "text": "⟦t⟧The next sentence says that efficiency must be 'combined with' other measures if its benefit is not to leak away, ⟦s⟧so the author objects to treating efficiency as a solution on its own: 'in isolation'. ⟦f:A,D⟧'In practice' and 'in principle' would turn the sentence into an objection to efficiency as a solution altogether, whether in real life or even in theory, which contradicts the statement just before it that this is not an argument against efficiency. ⟦f:B⟧'In advance' gives no sensible meaning in the context."
+ },
+ "ovn-elf-094": {
+  "fp": "7ahv3n",
+  "text": "⟦t⟧The text describes how the ordinary room temperature in animal houses, chosen to suit the staff, forces mice to spend energy keeping warm, which may change their metabolism and their responses, so that 'some findings may owe something to the thermostat'. ⟦s⟧A routine detail may thus have been influencing results without anyone noticing. ⟦f:A⟧The text is concerned with what the cold does to research results, not with the animals' suffering. ⟦f:B⟧Nor does it say that results from mice cannot be applied to humans; the comparison is between cold and comfortable mice, and 'the humans' at the end refers to the staff. ⟦f:D⟧Finally, the author says that raising the temperature 'is not a simple fix', so the text does not recommend it."
+ },
+ "ovn-elf-095": {
+  "fp": "s984vr",
+  "text": "⟦t⟧The text says that removing a few large objects would help more 'since it is the large objects that would feed the chain': each collision between two large objects produces thousands of new fragments. ⟦f:B⟧It never says that small fragments are too numerous to deal with; it only argues that removing large objects would do more. ⟦f:C⟧That small fragments are hard to track is mentioned, but nothing suggests that large objects are cheap to remove, and removal is called 'difficult and costly'. ⟦f:D⟧Small fragments are described as able to wreck a spacecraft, so they cannot be said to cause little damage."
+ },
+ "ovn-elf-096": {
+  "fp": "1qzglgg",
+  "text": "⟦t⟧The author explains that many such materials break down only in an industrial composting plant and may persist for years elsewhere, or be screened out and burned. ⟦s⟧The label thus states a property of the material, but whether the cup is ever composted depends on where it ends up. ⟦f:A⟧Nothing suggests that the claims on such labels are untested or false: under the right conditions the material does break down. ⟦f:B⟧Persisting 'for years' happens in a garden heap, a hedge or the sea, not under the conditions that the label refers to. ⟦f:C⟧And the text describes what can happen to cups in different bins without saying what most people actually do with them."
+ },
+ "ovn-elf-097": {
+  "fp": "17ntik5",
+  "text": "⟦t⟧The refuges keep susceptible insects plentiful so that resistant survivors are likely to mate with them, and where resistance must be inherited from both parents, the offspring of such pairs 'remain vulnerable'. ⟦s⟧The purpose is thus to make resistant offspring less likely. ⟦f:A⟧The refuges are said to 'sacrifice part of the harvest', not to keep a reserve harvest. ⟦f:C⟧Nor are they meant to draw pests away from the protected crop; what matters is which insects mate with each other, not where they feed. ⟦f:D⟧Nothing is said about using refuges to detect resistant insects."
+ },
+ "ovn-elf-098": {
+  "fp": "15261ih",
+  "text": "⟦t⟧Those who did the work argue that a prevention that succeeds leaves nothing to see, so the uneventful new year, which others took as proof of needless alarm, may in fact show that the repairs did their job. ⟦f:A⟧That the repairs were unnecessary is the very conclusion the final sentence answers. ⟦f:B⟧The sentence points to the opposite of too much credit: successful prevention risks getting no credit at all, because its success is invisible. ⟦f:C⟧Nothing in the text suggests that programmers exaggerated the danger for their own benefit."
+ },
+ "ovn-elf-099": {
+  "fp": "1xfcyb9",
+  "text": "⟦t⟧Because the method is cheap, 'a single country, or even a wealthy consortium, could in principle attempt it alone', which raises the new question of 'who will be allowed to take' action and on whose behalf. ⟦f:B⟧The second paragraph does not claim that every country would prefer the method to cutting emissions; the worry that the idea might weaken the will to cut emissions is raised later, by critics, and concerns the idea itself rather than its cost. ⟦f:C⟧Nothing is said about countries refusing to share costs; the point is that cooperation would no longer be needed. ⟦f:D⟧Nor does the text link the low cost to underestimated risks."
+ },
+ "ovn-elf-100": {
+  "fp": "1eellyp",
+  "text": "⟦t⟧The particles fall out of the atmosphere within a few years, and if a programme were stopped abruptly, temperatures could rise far faster than if they had climbed gradually. ⟦s⟧The time gained would therefore depend on the programme being kept going. ⟦f:A⟧'Pay' is used figuratively: the text says nothing about costs rising over time and describes the method as cheap. ⟦f:B⟧Nor does it say that the money would be taken from efforts to cut emissions. ⟦f:D⟧Compensation between countries is not mentioned anywhere in the text."
+ },
+ "ovn-elf-101": {
+  "fp": "129824h",
+  "text": "⟦t⟧The critics fear that the idea of dimming the sun would weaken the pressure to cut emissions. ⟦t⟧The defenders answer that the same was once feared of adaptation, and that this fear 'has not obviously come true', which implies that the present fear may be just as unfounded. ⟦f:A⟧They do not classify dimming the sun as adaptation; they draw a parallel between two fears. ⟦f:C⟧The remark about coastal cities serves to show that adaptation is now generally accepted, not to make a separate argument about what cities must do. ⟦f:D⟧And the text says the opposite of the claim that adaptation has weakened efforts to cut emissions."
+ },
+ "ovn-elf-102": {
+  "fp": "1aarzw0",
+  "text": "⟦t⟧The last sentence says that 'a technology this cheap will not remain unexamined simply because the cautious decline to examine it': ⟦s⟧if careful researchers stay away, the method will be studied anyway. ⟦f:A⟧International control is not mentioned. ⟦f:B⟧The author says explicitly that whether studying the method makes its use more or less likely is a question 'no experiment can settle', so the text takes no position on that. ⟦f:C⟧And the final sentence implies that refusing to take part achieves little, which is far from saying that those who refuse are right."
+ },
+ "ovn-elf-103": {
+  "fp": "1iecwoz",
+  "text": "⟦t⟧The text presents dimming the sun as cheap and simple in principle and then sets out the drawbacks that come with it: the question of who may decide, the gases it would leave untouched, the danger of stopping, and the effect of the idea on efforts to cut emissions. ⟦s⟧A title that combines the low cost with the troublesome conditions attached fits best. ⟦f:A⟧A title about volcanoes helping to cool the planet takes the opening example as the topic and leaves out the author's misgivings. ⟦f:C⟧A title saying that the sun must never be dimmed is too categorical, since the author does not reject the idea outright and treats research as something that will happen anyway. ⟦f:D⟧The debate about adaptation and prevention occupies only one paragraph."
+ },
+ "ovn-elf-104": {
+  "fp": "15cbi4a",
+  "text": "⟦t⟧The text says that 'a company that ships a rough product in time to win customers may be better off than one that ships a polished product too late', ⟦s⟧so speed can sometimes be worth more than quality. ⟦f:A⟧The idea that tidying up later costs less than expected contradicts the claims that the debt 'carries interest' and that its size may be impossible to estimate in advance. ⟦f:B⟧What managers understand is the financial metaphor, not programs that were built quickly. ⟦f:D⟧And the text describes new shortcuts being piled on top of old ones, not shortcuts being removed when the program is changed."
+ },
+ "ovn-elf-105": {
+  "fp": "1iks482",
+  "text": "⟦t⟧Unlike a financial debt, which has 'a known size and a schedule of payments', technical debt 'is usually discovered only when someone tries to change the code', ⟦s⟧so its size becomes clear only once work begins. ⟦f:B⟧The text compares technical debt to a loan precisely because it 'carries interest' and grows with each new shortcut. ⟦f:C⟧Programs that outlive their authors are mentioned to show that the cost may fall on someone other than the borrower, but the text describes the cost as arising with 'every later change', not only in programs kept for many years. ⟦f:D⟧And it is the metaphor that managers find easy to understand, not the debt itself."
+ },
+ "ovn-elf-106": {
+  "fp": "27fqkt",
+  "text": "⟦t⟧The comparison with pollution follows directly on the point that the borrower does not always pay: programs outlive their authors, so 'the interest falls on people who never took the loan'. ⟦t⟧Pollution is described in the same way, as 'a cost created in one place and quietly passed on to someone else'. ⟦f:A,C⟧Deadline pressure and growing costs are features that the text already attributes to the debt metaphor, so they cannot explain why pollution would be a better comparison. ⟦f:B⟧Requirements to disclose costs are not mentioned."
+ },
+ "ovn-elf-107": {
+  "fp": "1eo9x1u",
+  "text": "⟦t⟧The sceptics were right that 'any single volunteer did make more mistakes than an expert', but this mattered little, because each image was shown to many volunteers and their combined verdict was, for most purposes, as good as a specialist's. ⟦f:A⟧The text says nothing about volunteers gaining experience over time. ⟦f:C⟧'Irrelevant' concerns the importance of the objection, not how much attention it received. ⟦f:D⟧And nothing limits the volunteers' mistakes to unusual images; unusual objects are mentioned later as something volunteers sometimes help to find."
+ },
+ "ovn-elf-108": {
+  "fp": "dnfmhc",
+  "text": "⟦t⟧The text says that volunteers, 'being untrained, sometimes notice what experts have learned to ignore', and that several unusual objects have come to light in this way. ⟦f:A⟧Comparing judgements with one another is part of how the crowd's answers are combined, and nothing suggests that volunteers check more carefully than experts. ⟦f:B⟧Long experience is precisely what volunteers lack; the text says the model works less well when such experience is needed. ⟦f:C⟧A willingness to do dull tasks would be part of the labour they supply, which the question excludes, and the text never describes the tasks as tedious to professionals."
+ },
+ "ovn-elf-109": {
+  "fp": "1u0xz4m",
+  "text": "⟦t⟧The model is said to work best when a task 'can be broken into many small judgements that are easy to compare with one another'. ⟦s⟧Looking for new roads in thousands of photos is such a task: each photo calls for a simple judgement, and the answers of many volunteers can be compared. ⟦f:B,C⟧Judging research proposals and diagnosing a rare disease call for the kind of long experience that the text says the model handles less well. ⟦f:D⟧A detailed account of a single galaxy is one large piece of work rather than many small judgements, even though the first project of this kind concerned galaxies."
+ },
+ "ovn-elf-110": {
+  "fp": "wgpvmj",
+  "text": "⟦t⟧Land behind a wall 'feels safe, so it is built on', and the more valuable it becomes, the stronger the case for raising the wall again when the sea rises further. ⟦f:A⟧Nothing suggests that a wall makes the sea rise faster; the sea is said to rise in any case. ⟦f:B⟧Nor does the text say that walls weaken over time; they are raised because the water gets higher, not because they wear out. ⟦f:D⟧And the text does not say that residents refuse other kinds of protection, only that the benefits of walls are easy to explain to them and that residents see managed retreat differently from engineers."
+ },
+ "ovn-elf-111": {
+  "fp": "82ngqy",
+  "text": "⟦t⟧To an engineer a field returned to the sea is 'a sensible trade', but to the family who farmed it, it is a loss 'that no calculation of averages will make good': ⟦s⟧what seems acceptable when costs and benefits are added up may feel quite different to those who lose their land. ⟦f:A⟧Engineers are said to regard such schemes as cheap, and nothing suggests that they get the costs wrong. ⟦f:C⟧That the benefits of walls are easy to explain is stated in the first paragraph, but the author does not say that residents prefer walls for that reason. ⟦f:D⟧Nor is anything said about what residents know about salt marshes; the difference lies in how the loss is valued, not in knowledge."
+ },
+ "ovn-elf-112": {
+  "fp": "1nche8o",
+  "text": "⟦t⟧The author says that the hardest part of retreat 'is rarely technical' but lies in deciding who must move, who will pay and who has the right to decide, which are questions of fairness and authority. ⟦f:B⟧The same remark rules out the idea that retreat is technically harder than building walls. ⟦f:C⟧Engineers describe such schemes as cheap, and nothing suggests that their costs are being played down. ⟦f:D⟧Turning farmland back into salt marsh is an example of what has been done 'in some places', not a condition for retreat to work."
+ },
+ "ovn-elf-113": {
+  "fp": "h2i2vs",
+  "text": "⟦t⟧The author reads the remark as 'a reminder that falling short is what a model is for' and adds that what makes a model valuable 'is precisely what it leaves out'. ⟦f:A⟧A call for modesty about accuracy is the kind of 'complaint' that the author says the remark is not mainly about. ⟦f:B⟧Nothing is said about keeping errors small; the map example shows that perfect accuracy can even make a model useless. ⟦f:C⟧And the text presents simplicity as a strength, not as a reason why models are of no use."
+ },
+ "ovn-elf-114": {
+  "fp": "oeihpt",
+  "text": "⟦t⟧When such a model produces a surprising result, 'it may be almost as hard to say why' as in the real world; the model has been 'made opaque'. ⟦s⟧Since only a result that can be understood 'can also be questioned', its results are hard to challenge. ⟦f:A⟧The text says that such models 'can make impressive predictions' and that simpler versions are not kept because they are more accurate, so poor accuracy is not the problem. ⟦f:B⟧Computing power is mentioned as what made the detailed models possible, not as something researchers lack. ⟦f:D⟧And the author stresses that the complex model 'has not been made wrong', which rules out the idea that the problem lies in mistakes."
+ },
+ "ovn-elf-115": {
+  "fp": "12dlnq0",
+  "text": "⟦t⟧The first paragraph argues that a model is valuable because of what it leaves out, and the second shows that models which leave out very little become hard to understand and to question, which is why simpler versions are kept. ⟦s⟧Simplification is thus presented as a strength that very detailed models risk losing. ⟦f:A⟧The claim that computers have made simple models unnecessary contradicts the point that many modellers keep simpler versions. ⟦f:C⟧Checking results against reality is not discussed; the text is concerned with understanding and questioning results. ⟦f:D⟧And the map example shows that a complete description of reality would be useless, which is the opposite of calling it the most valuable."
+ },
+ "ovn-elf-116": {
+  "fp": "kt3wd2",
+  "text": "⟦t⟧The author argues that such projects would produce a new animal resembling the old one, and that 'whether that matters depends on what the project is for': a substitute might restore a role in the habitat but could not undo a loss. ⟦f:B⟧Nothing is said about the genomes being incomplete; the point is that a genome cannot simply be switched back on, and the projects are not described as likely to fail. ⟦f:C⟧Restoring a role in the habitat is one of two possible aims mentioned, not the stated purpose of the projects. ⟦f:D⟧And the author does not call the projects pointless, since a convincing substitute 'might serve' some purposes."
+ },
+ "ovn-elf-117": {
+  "fp": "1k2g0c1",
+  "text": "⟦t⟧The author calls the comparison encouraging but warns that 'it can be pushed too far': the chemicals that harmed the ozone layer were made by few companies and could be replaced at modest cost, whereas carbon dioxide comes from almost every activity of a modern economy. ⟦s⟧The example therefore applies only in part. ⟦f:A⟧Nothing in the text compares international agreements with action by companies. ⟦f:B⟧The author does not claim that climate change can be solved quickly; the point is rather that it lacks the features that made the ozone problem easier. ⟦f:C⟧And the text speaks of the 'recovery' of the ozone layer, which contradicts the idea that the damage is permanent."
+ },
+ "ovn-elf-118": {
+  "fp": "z9jr65",
+  "text": "⟦t⟧The text argues that watching a system that almost never fails is tedious, so attention drifts, and that good automation deprives people of practice; when help is finally needed, the human is poorly prepared to give it. ⟦s⟧The less often help is needed, the harder it becomes to give it well. ⟦f:A⟧The text does not compare the overall safety of such cars with that of ordinary ones. ⟦f:B⟧It calls the warning reasonable and presents drifting attention as a human limitation, not as drivers ignoring warnings. ⟦f:D⟧And aviation is mentioned as a field where a related problem has long been known, not as the source of a recommendation about training."
+ },
+ "ovn-elf-119": {
+  "fp": "1j46pg2",
+  "text": "⟦t⟧Because the original was the kilogram by definition, 'whatever it weighed was one kilogram': even if it gained or lost material, its mass would officially still be exactly one kilogram, which is why no one could say whether the copies or the original had changed. ⟦f:A⟧That the cylinder was kept in one place is mentioned, but the weakness the text goes on to describe concerns the drift between the original and its copies. ⟦f:C⟧Nothing is said about the copies being made of a different material. ⟦f:D⟧And the differences are called 'tiny but measurable', so the problem was not a lack of precision but the definition itself."
+ },
+ "ovn-elf-120": {
+  "fp": "1g38cyl",
+  "text": "⟦t⟧The text says that peer review is 'much less good at catching' studies that are well presented but wrong, ⟦s⟧so a paper with mistaken results may well pass. ⟦f:A⟧The author says that the limits of peer review are 'no reason to dismiss it', which rules out calling it of little value. ⟦f:B⟧The text names 'honest error' as well as fraud as reasons why such a paper may be wrong, so wrong papers are not limited to cases of cheating. ⟦f:D⟧And although reviewers 'almost never repeat the experiments', the author does not propose that they should; the conclusion is instead that publication should be treated as the start of a result's testing."
+ },
+ "ovn-elf-121": {
+  "fp": "jsdsfk",
+  "text": "⟦t⟧The author describes how states made society 'readable from above', grants that this 'made possible much that we now take for granted', such as pensions and vaccination, and then warns that a simplified picture 'leaves things out', so that reforms can fail because the knowledge that would have warned officials had been swept away. ⟦f:C⟧The author explicitly declines to tell the story 'as one of simple oppression', so it is not best understood as a campaign against unwilling subjects. ⟦f:A⟧The shared village fields are a single example of an arrangement that was 'often managing risk', not the basis for a general claim that local customs were usually fairer. ⟦f:D⟧And the text blames failed reforms on officials forgetting what their picture leaves out, 'not because their designers were wicked', so it does not say that they cared more about records than about people."
+ },
+ "ovn-elf-122": {
+  "fp": "9tt30m",
+  "text": "⟦t⟧The text says that to an official such arrangements were 'less unjust than illegible': they 'could not be written down in a ledger, compared from one district to the next or added up into a total'. ⟦f:A⟧A widow's right to glean is mentioned as part of the customs, but the phrase 'less unjust than illegible' shows that unfairness was not the official's main objection. ⟦f:B⟧The people who used the land are said to have understood the customs 'perfectly well', so disagreement among villagers is not the problem. ⟦f:C⟧And according to the text it was the shared arrangement that protected families against a bad harvest; it was the neat private holdings that could leave owners 'more exposed'."
+ },
+ "ovn-elf-123": {
+  "fp": "lfvn60",
+  "text": "⟦t⟧The examples follow the statement that legibility 'also made possible much that we now take for granted': a pension cannot be paid to someone the state cannot identify, and 'the same records' that helped a government find young men for its armies later helped it find old people who were owed support. ⟦s⟧The point is that one and the same capacity served both control and welfare. ⟦f:B⟧The author never weighs benefits against costs; the next paragraph turns to 'the more troubling lesson', and the conclusion merely asks us to remember what registers are. ⟦f:C⟧The examples show records reaching people, not failing to reach them. ⟦f:D⟧And nothing is said about conscription having ended; the text only says that the records were 'later' also used to pay support."
+ },
+ "ovn-elf-124": {
+  "fp": "1vmmz4l",
+  "text": "⟦t⟧Just before the phrase, the author says that a simplified picture is useful 'precisely because it leaves things out' and that officials who work with it every day 'can forget that anything has been left out'; ⟦s⟧the map is mistaken for the territory when the record is taken to be the whole of reality. ⟦f:A⟧The problem is not errors of detail in the maps, since even an accurate simplification omits things. ⟦f:B⟧Nor do reformers knowingly ignore local knowledge: the author stresses that reforms fail 'not because their designers were wicked' but because officials forget what has been left out. ⟦f:D⟧The text says nothing about villagers misunderstanding the surveyors' boundaries."
+ },
+ "ovn-elf-125": {
+  "fp": "1il5lac",
+  "text": "⟦t⟧The example follows the claim that the knowledge which would have warned reformers 'existed only in the arrangements they had swept away': the shared fields looked complicated but were 'often managing risk', since no family was ruined by one bad harvest. ⟦f:A⟧The text says nothing about higher productivity; the neat private holdings only 'could look more rational' while leaving their owners 'more exposed'. ⟦f:C⟧The author denies that reforms failed because their designers were wicked, so the example does not show an aim of weakening villages. ⟦f:D⟧And although a widow's right to glean is mentioned earlier, the text presents spreading risk among all families, not protecting the poorest, as what the shared fields achieved."
+ },
+ "ovn-elf-126": {
+  "fp": "1dip04l",
+  "text": "⟦t⟧The text says that if musicians' pay had stayed where it was, 'almost nobody would become a musician', because people would 'take better-paid work elsewhere'; ⟦s⟧wages in such sectors must therefore keep roughly in step with wages in the rest of the economy. ⟦f:A⟧Nothing is said about concerts becoming more popular. ⟦f:B⟧The text stresses that a quartet takes about as long to perform as it always did, not that the music has become more demanding. ⟦f:D⟧And the cost of halls and instruments is never mentioned; rising rents appear only among the 'usual suspects' that the author says explain little."
+ },
+ "ovn-elf-127": {
+  "fp": "6nlog4",
+  "text": "⟦t⟧The text explains the phrase directly: services become more expensive not 'because anything has gone wrong in them' but 'because something has gone right elsewhere', that is, because productivity has risen in other parts of the economy. ⟦f:B⟧The text says the opposite of the claim that society grows poorer: 'the economy as a whole is growing richer', so society can in principle go on affording services. ⟦f:C⟧Nothing is said about slowing the effect down by making services more efficient. ⟦f:D⟧And the examples include haircuts and concerts, not only publicly funded services; schools and hospitals are mentioned in connection with the political danger."
+ },
+ "ovn-elf-128": {
+  "fp": "16yllhl",
+  "text": "⟦t⟧The author calls the danger 'political rather than economic': when the budgets of schools and hospitals rise faster than inflation, 'the increase looks like waste', and people demand cuts or search for 'inefficiencies that may not exist'. ⟦f:A⟧The text says that society 'can in principle go on affording' services, so being unable to pay is not the danger. ⟦f:B⟧Workers leaving for better pay is what would happen if wages did not keep up; it explains why costs rise, not what the author warns against. ⟦f:C⟧And taxes are not mentioned; it is budgets that are said to rise faster than inflation."
+ },
+ "ovn-elf-129": {
+  "fp": "j32yxg",
+  "text": "⟦t⟧The author concedes that 'not every service is stuck' and reports the objection about quality without rejecting it, but then continues: 'Still, the core of Baumol's argument has proved remarkably durable.' ⟦f:A⟧The objections are therefore not dismissed as misunderstandings. ⟦f:C⟧The final sentence applies the argument to teaching and caring for the elderly as well as to performing a play, so it is not limited to the arts. ⟦f:D⟧And nothing suggests that services will catch up with industry; the author ends by stressing that there is 'a limit to how much can be saved'."
+ },
+ "ovn-elf-130": {
+  "fp": "1chswfh",
+  "text": "⟦t⟧The final sentence says that where the product is 'essentially human time and attention', there is 'a limit to how much can be saved without changing what is being sold'. ⟦s⟧A school that teaches more pupils per teacher saves money only by giving each pupil less attention, which changes the service itself. ⟦f:B⟧The hospital example restates the earlier objection about quality, not the point about limits to saving. ⟦f:C⟧Banking is one of the services that the author says have been 'transformed by computers', so a bank shows a service that is not stuck. ⟦f:D⟧And rising rents are among the 'usual suspects' that the author says 'explain little'."
+ },
+ "ovn-elf-131": {
+  "fp": "cvqs52",
+  "text": "⟦t⟧The colon introduces a doubt about lot: 'surely the whole point of choosing officials is to find the most capable?' ⟦s⟧The gap must describe how filling offices by chance sounds to someone who expects officials to be chosen for their ability, and 'reckless' fits, especially as the next sentence, 'The Athenians saw it differently', marks a contrast. ⟦f:B⟧'Familiar' clashes with 'To modern ears', since modern democracies elect their officials. ⟦f:C⟧'Elitist' describes what the Athenians feared from elections, not from a lottery that gave every citizen 'the same chance of serving'. ⟦f:D⟧And 'fair' is how the Athenians saw lot, so it would leave nothing for 'saw it differently' to contrast with, and it does not fit the doubting question after the colon."
+ },
+ "ovn-elf-132": {
+  "fp": "qvhhcn",
+  "text": "⟦t⟧The colon explains the supporters' point: members 'do not need to raise money, please a party or think about the next election', so they escape the pressures that weigh on politicians, and the critics' reply then refers to 'this independence'. ⟦s⟧'Immune to' expresses exactly that. ⟦f:A⟧'Exposed to' says the opposite. ⟦f:B⟧'Accustomed to' would mean that members are used to such pressures, which makes no sense for citizens drawn by lot who do not face them. ⟦f:D⟧'Opposed to' would describe what the members think of the pressures, whereas the sentence explains why the pressures do not affect them."
+ },
+ "ovn-elf-133": {
+  "fp": "5y7uhw",
+  "text": "⟦t⟧The critics describe the price of independence: because the assembly 'need not answer to voters', the voters cannot hold it 'accountable' for its decisions either, and the following clause about having 'no mandate' continues the same objection. ⟦f:A⟧'Captive' would mean that voters cannot control or trap the assembly, which merely restates the independence that the supporters praise and is no price at all. ⟦f:C,D⟧'In esteem' and 'in contempt' concern how voters regard the assembly, and not having to answer to voters does not prevent them from either admiring or despising it."
+ },
+ "ovn-elf-134": {
+  "fp": "1kuxtea",
+  "text": "⟦t⟧The sentence turns from the critics to the method's champions, who regard the advisory role, which follows from the critics' objection, as 'no weakness'. ⟦s⟧This is a contrast, so 'however' is needed. ⟦f:A⟧'Therefore' would present the champions' view as a consequence of the critics' argument, which it is not. ⟦f:B⟧'For example' would make the sentence an illustration of what has just been said. ⟦f:C⟧And 'likewise' would suggest that the champions agree with the critics, whereas they disagree about whether the limitation matters."
+ },
+ "ovn-elf-135": {
+  "fp": "1tidko",
+  "text": "⟦t⟧The critics 'argued that the earth was much larger than he claimed', so that no ship could carry enough supplies to reach Asia by sailing west; ⟦s⟧in other words, Columbus had underestimated the distance. ⟦f:A⟧The objection was not about whether there was land to the west, since the critics took Asia to lie there; their point was that it was too far away. ⟦f:B⟧The fear of being lost at the edge of the world belongs to the false story that the author corrects. ⟦f:D⟧And it was the critics, not Columbus, who held the larger estimate of the earth's size."
+ },
+ "ovn-elf-136": {
+  "fp": "rose0v",
+  "text": "⟦t⟧The text says that popular biographies portrayed Columbus as a man of reason facing 'superstitious churchmen' and that writers 'eager to present science and religion as natural enemies' found the flat earth a convenient symbol; 'the tale suited them too well to be checked'. ⟦f:B⟧Nothing is said about medieval textbooks having been lost. ⟦f:C⟧The churchmen are the villains of the story, not the people who spread it. ⟦f:D⟧And the text traces the myth to nineteenth-century writers, not to anything Columbus himself wrote."
+ },
+ "ovn-elf-137": {
+  "fp": "1ukps9t",
+  "text": "⟦t⟧The final paragraph says that a story 'told to celebrate critical thinking' has survived because 'so few people have thought critically about it', so that a myth about 'the credulity of the past' becomes an example of 'credulity in the present': ⟦s⟧those who repeat it are as credulous as they imagine medieval people to have been. ⟦f:B⟧That Columbus's critics were right is pointed out in the first paragraph, but it is not the irony referred to at the end. ⟦f:A⟧The author does not compare medieval scholars with nineteenth-century writers as thinkers. ⟦f:C⟧And the problem described is the reverse of dismissing true accounts: a false account has been accepted without being checked."
+ },
+ "ovn-elf-138": {
+  "fp": "10bk8j4",
+  "text": "⟦t⟧The author calls the argument 'elegant' and says that under the conditions it assumes, users who never talk to one another and face no rules, 'it is correct', but adds that 'real commons rarely look like that'. ⟦f:A⟧The logic is therefore not said to be flawed. ⟦f:C⟧Far from describing most commons accurately, the argument fits few of them, and state control is one of the two solutions the essay was read as recommending, so the state is hardly overlooked. ⟦f:D⟧Nor is the argument said to have been made obsolete by modern regulation; the communities Ostrom studied had managed their resources 'for generations'."
+ },
+ "ovn-elf-139": {
+  "fp": "g99ggd",
+  "text": "⟦t⟧Among the features the successful communities had in common, the text lists 'rules made by the users themselves'. ⟦f:A⟧It explicitly says that what they shared was 'not exceptional virtue but structure', which rules out members who were unusually devoted to the common good. ⟦f:B⟧The size of the resources is never mentioned. ⟦f:C⟧And the penalties are described as starting small and growing 'with repeated offences', the opposite of severe punishment for a single breach."
+ },
+ "ovn-elf-140": {
+  "fp": "1ucsrvl",
+  "text": "⟦t⟧The paragraph says that outsiders who impose one of the two options, private property or state control, 'can destroy arrangements that were working better than either'. ⟦f:B⟧It does not say that self-government is nearly always better: Ostrom 'did not claim that self-government always works' and 'documented failures as well'. ⟦f:C⟧Nothing is said about the order in which solutions should be tried. ⟦f:D⟧And the point is that the choice 'is not limited to two options', so advising outsiders to pick one of them after studying local rules misses it."
+ },
+ "ovn-elf-141": {
+  "fp": "16ca5ur",
+  "text": "⟦t⟧The text says that the Luddites were 'not, for the most part, opposed to machinery as such' and that their anger was directed at 'particular employers' who used new equipment to replace skilled workers with cheaper labour and to cut wages. ⟦f:A⟧Many of them 'had worked with machines all their lives', so they were not protesting against machinery entering a hand trade. ⟦f:B⟧The lack of a vote and of the right to organise explains why they broke frames to put pressure on employers, not what they were protesting against. ⟦f:D⟧And the poor quality mentioned in the text concerns the cloth that undercut the trade, not the machines."
+ },
+ "ovn-elf-142": {
+  "fp": "1kgmzid",
+  "text": "⟦t⟧The phrase answers the economists' point that mechanisation 'eventually' made the country richer: for many of the workers involved, 'the gains arrived a generation too late, and for their children rather than for them'. ⟦f:A⟧The author agrees that 'over the long run they are right', so the economists are not accused of exaggerating. ⟦f:C⟧The phrase is about how long the benefits took to arrive, not about how long the machines took to spread. ⟦f:D⟧And nothing suggests that the protests delayed the gains."
+ },
+ "ovn-elf-143": {
+  "fp": "1x8nina",
+  "text": "⟦t⟧The author says that both optimists and pessimists 'tend to speak as if the outcome were decided by the machines themselves', whereas the Luddites knew that it was decided by the owners of the machines and 'by the laws under which they were used'. ⟦f:A⟧The criticism is aimed at both sides, not only at the pessimists, and the text does not discuss evidence about jobs today. ⟦f:B⟧Nothing is said about optimists dismissing workers' fears; the mocking use of the word 'Luddite' is mentioned only at the start. ⟦f:C⟧And the author does not claim that today's debates draw on the Luddites; on the contrary, the text suggests that they could learn from them."
+ },
+ "ovn-elf-144": {
+  "fp": "1kahby3",
+  "text": "⟦t⟧The author says that the explanation 'flatters the pollsters, implying that their methods were sound and their respondents at fault'. ⟦f:B⟧The text says the opposite of the claim that investigations support it: they 'have more often pointed to a duller problem'. ⟦f:C⟧Nothing is said about how easy the error would be to correct. ⟦f:D⟧And the explanation concerns supporters of an 'unfashionable' party being too embarrassed to say how they would vote, not supporters of small parties being hard to reach."
+ },
+ "ovn-elf-145": {
+  "fp": "bbd6wc",
+  "text": "⟦t⟧The phrase sums up the preceding sentences: pollsters can give a sample 'the right proportions' of men and women, young and old, and people from different regions, but if those who answer differ from those who do not within each group, for example by being more interested in politics, 'no amount of weighting by age and sex will correct the error'. ⟦s⟧The sample is then balanced on the characteristics that are measured but still unrepresentative. ⟦f:A⟧The text does not say that weighting creates errors, only that it cannot remove this one. ⟦f:B⟧'Balanced' refers to the make-up of the sample, not to a result that shows two parties level. ⟦f:D⟧And the final paragraph says only that a large sample is 'no guarantee of accuracy', not that large and small polls are equally likely to be wrong."
+ },
+ "ovn-elf-146": {
+  "fp": "bw1zle",
+  "text": "⟦t⟧The author says that asking 'ten thousand of the wrong people' produces 'a smaller margin of error around the wrong answer': ⟦s⟧a larger sample makes the result look more precise without correcting the bias. ⟦f:A⟧Nothing suggests that small polls are more accurate; size simply does not solve the problem. ⟦f:C⟧The author does not recommend that pollsters report wider margins of error. ⟦f:D⟧And the point is precisely that a large sample does not remove the error that arises when those who answer differ from those who do not."
+ },
+ "ovn-elf-147": {
+  "fp": "1myy7eb",
+  "text": "⟦t⟧The author says that the repeated issuing 'is the best evidence that they did not work: there is little point in forbidding what nobody does'. ⟦s⟧In other words, people kept doing what the laws forbade. ⟦f:A⟧The text says nothing about landlords supporting the laws; on the contrary, landlords are said to have competed for the remaining labourers. ⟦f:B⟧If wages had fallen back to their earlier level, the laws would have worked, which is the opposite of what the author concludes. ⟦f:C⟧And nothing is said about the laws becoming stricter."
+ },
+ "ovn-elf-148": {
+  "fp": "ozbw24",
+  "text": "⟦t⟧After describing rising wages in western Europe and the failure of the English wage laws, the text turns to eastern Europe, where landowners later tied peasants more tightly to the land, and concludes that 'the same shortage of labour could strengthen workers or their masters, depending on who held power when it arrived'. ⟦f:A⟧The improvement for ordinary people is described for 'much of western Europe', not for all of Europe. ⟦f:B⟧The English laws failed, but the eastern landowners succeeded, so the text does not present those in power as generally helpless; the failure in England is only part of the argument. ⟦f:D⟧For the same reason the text does not claim that wage laws must always fail; it only reports that the English ones did."
+ },
+ "ovn-elf-149": {
+  "fp": "eu5en4",
+  "text": "⟦t⟧The text says that a large share of children died before the age of five and that 'every death in infancy pulls the average down sharply', while a person who survived childhood had a reasonable chance of living into their fifties or sixties. ⟦f:B,D⟧Nothing is said about records understating ages or about the figures coming mainly from the poor. ⟦f:C⟧And the text does not claim that old people were too few to matter: they were 'far fewer than today' but 'not curiosities', and it is the many early deaths, not the scarcity of old people, that explain the low average."
+ },
+ "ovn-elf-150": {
+  "fp": "157varm",
+  "text": "⟦t⟧The text says that much of the rise in life expectancy 'reflects not so much longer lives for adults as a far greater chance of reaching adulthood at all': ⟦s⟧since deaths in childhood weigh so heavily in the average, the average can rise a great deal without adults living much longer. ⟦f:A⟧Nothing is said about how quickly people aged. ⟦f:C⟧Old people are described as 'far fewer than today', so old age was not as common as it is now. ⟦f:D⟧And falling child mortality explains the higher average at birth, not longer lives for adults; the text keeps the two apart."
+ },
+ "ovn-elf-151": {
+  "fp": "bcv0u5",
+  "text": "⟦t⟧The incentive is explained in the next sentence: a force that wins the trust of victims 'may look, in the statistics, like a force that is failing to protect them', while one that discourages reports may look like a success. ⟦s⟧Doing the job better can thus make the record look worse. ⟦f:A⟧A change in counting is mentioned as one reason why figures can rise, not as something forces do to keep them stable. ⟦f:B⟧Officers who dismissed incidents as private quarrels are mentioned in connection with training, but the incentive concerns the police, not the reasons victims stay silent. ⟦f:C⟧And the text says that rising figures may be misread as rising violence, not that campaigns are blamed for causing it."
+ },
+ "ovn-elf-152": {
+  "fp": "1axwqmr",
+  "text": "⟦t⟧The author concludes that microcredit works 'less as a ladder out of poverty than as a tool for living with it', which is 'useful, but not what was advertised': ⟦s⟧the loans help, for example in coping with emergencies, but not mainly by raising incomes. ⟦f:A⟧The text does not say that it has done little good; borrowers 'valued the loans', and buying goods they would otherwise have had to save for is presented as one of the benefits. ⟦f:B⟧Nor does it say that most borrowers' incomes rose; on average they rose 'little, if at all'. ⟦f:D⟧And the repayment rates only 'seemed to prove' that the poor were creditworthy; the later studies showed that the loans did not, on average, lift borrowers out of poverty."
+ },
+ "ovn-elf-153": {
+  "fp": "2sj85h",
+  "text": "⟦t⟧The text says that where almost everyone votes anyway, 'there is little to gain from rousing one's own side', so parties must 'win over voters with no strong attachment to either side'. ⟦f:B⟧Exciting the faithful is described as a strategy that can work where voting is voluntary, which is the opposite case. ⟦f:C⟧Nothing is said about parties spending less. ⟦f:D⟧And voters who 'know little and care less' appear in the critics' objection about who is brought to the polls, not in the description of how parties campaign."
+ },
+ "ovn-elf-154": {
+  "fp": "1u0uef3",
+  "text": "⟦t⟧The author argues that deciding the categories 'is rarely neutral': appearing on the form brings a claim on funding and representation, and a category used for decades 'tends to harden' as people describe themselves in its terms and organisations form around it. ⟦s⟧The census thus helps to shape the groups it appears simply to count. ⟦f:A⟧The text does not accuse governments of deliberately shrinking unpopular groups; it says only that groups not listed are folded into the category 'other'. ⟦f:C⟧It does not recommend frequent revision either, but notes that change becomes 'politically difficult'. ⟦f:D⟧And nothing is said about unlisted groups disappearing; the hardening over decades concerns categories that are used."
+ },
+ "ovn-elf-155": {
+  "fp": "zr0j03",
+  "text": "⟦t⟧The political explanation is that a government living on taxes must keep taxpayers 'at least partly content' and answer their questions about spending, whereas one living on oil revenue 'needs its citizens far less' and can 'ignore demands for accounts'. ⟦f:A⟧The stronger currency belongs to the economic explanation, not the political one. ⟦f:B⟧The text does not say that oil allows rulers to raise taxes; the point is that they do not need taxes at all. ⟦f:C⟧And paying for a loyal army is mentioned as one way of staying in power, not as spending taken away from farming and industry, whose decline is part of the economic explanation."
+ },
+ "ovn-elf-156": {
+  "fp": "rwunw4",
+  "text": "⟦t⟧The text explains that a guarantee is effective because savers who know their money is safe 'have no reason to join a run, and so runs do not start'; ⟦s⟧its most important work is preventing the fear that would otherwise make depositors withdraw. ⟦f:A⟧The text says nothing about what the guarantee costs, and it stresses that even a sound bank can be brought down by a run. ⟦f:B⟧The guarantee's main value lies on ordinary days, not on the days when a bank has failed. ⟦f:D⟧And it works precisely because savers know about it, since the text says 'if savers know that their money is safe'."
+ },
+ "ovn-elf-157": {
+  "fp": "aes4u",
+  "text": "⟦t⟧The text describes how wartime controls 'stayed' after the fighting ended and how a document that had been 'an exceptional measure became an ordinary part of travel', so that today few people see the passport as an emergency measure at all. ⟦f:A⟧Spies and deserters are only part of the governments' worries, which also included 'who was leaving and entering their territory', and the text's point concerns what happened to the controls afterwards, not why they were introduced. ⟦f:C⟧The text compares travel only before and after 1914 and makes no claim about every later period. ⟦f:D⟧And the international conferences standardised the passport rather than making travel simpler; they helped turn the controls into a permanent feature."
+ },
+ "ovn-elf-158": {
+  "fp": "70f9gw",
+  "text": "⟦t⟧The author argues that carrying on 'may not be an error of reasoning at all' but 'a perfectly sensible choice – for the minister', whose costs are 'borne by the taxpayer'. ⟦s⟧Calling it a fallacy is thus not kind enough, since it treats ministers as reasoning badly, and too kind, since it presents self-interest as an innocent mistake. ⟦f:A⟧The text does not blame failures on predecessors; it is the minister who launched the project who would have to admit the mistake, and only the reckoning may pass to someone else. ⟦f:B⟧Nothing is said about seemingly failing projects succeeding in the end; the projects in the text are 'plainly failing'. ⟦f:C⟧And the text does not compare what ministers and commentators know."
  },
  "ovn-elf-159": {
   "fp": "1pobad1",
   "text": "⟦t⟧The text says that the chance of working abroad 'can encourage many more to train in the first place' and that 'most of those who train end up staying at home', so the prospect of emigration may increase the number of skilled people in the country. ⟦f:B⟧The text says explicitly that emigration is not 'always a gain', and money sent home is only one of several effects, so it does not make emigration a benefit on its own. ⟦f:C⟧Small countries are mentioned as places where a shortage in one profession 'can be severe', not as places that suffer less. ⟦f:D⟧And only 'some' emigrants return; the text does not say that the cost of their education is usually repaid."
  },
+ "ovn-elf-160": {
+  "fp": "1x8rpzf",
+  "text": "⟦t⟧The text explains that reading was usually taught first and writing 'a year or two later', by which time many poorer children had left school, so that a person who made a mark 'might therefore have been able to read quite well'. ⟦f:A⟧Nothing is said about people who could write choosing not to sign. ⟦f:B⟧The text praises the method for 'being consistent across places and centuries', so it does not point to differences in how registers were kept. ⟦f:D⟧And the error the text describes runs the other way: signature counts understate reading ability, rather than counting people who could sign but not read."
+ },
+ "ovn-elf-161": {
+  "fp": "nln50f",
+  "text": "⟦t⟧The text argues that memories of shocking public news feel exceptionally clear and certain, but that they change over time as much as ordinary memories do, so that vividness and confidence are 'at best weak signs of accuracy'; ⟦s⟧a title stressing that such memories are vivid and confident yet often wrong captures this. ⟦f:A⟧The idea that shock sharpens memory is the impression the author sets out to correct. ⟦f:C⟧Retelling is presented as a likely reason why the memories change, not as a cure for forgetting. ⟦f:D⟧And the author does not say that witnesses cannot be trusted; the people who hold such memories are 'telling the truth as it now exists for them', and the advice is only that vivid memories may need checking."
+ },
+ "ovn-elf-162": {
+  "fp": "17vdae1",
+  "text": "⟦t⟧Studies comparing the two kinds of memory found that both 'fade and change at a broadly similar rate'; ⟦s⟧the difference is that people remain far more confident about the dramatic memory and recall it more vividly. ⟦f:A⟧The claim that they change less but are less vivid gets both parts wrong: they change at much the same rate and are recalled more vividly, not less. ⟦f:B⟧Nothing in the text says that they are more accurate at first and then fade faster; the comparison found a similar rate of change. ⟦f:D⟧And although the text says that such memories are retold, it explains this by the event being widely discussed, not by the memory being vivid."
+ },
+ "ovn-elf-163": {
+  "fp": "m6f1cm",
+  "text": "⟦t⟧The detail shows that there could be no doubt that the earlier accounts were the participants' own, yet a few still insisted that their later version must be right; ⟦s⟧their confidence in their present memory survived clear evidence that it had changed. ⟦f:B⟧The text says that seeing the earlier accounts did not make them 'suddenly remember', so it did not help them recall what had happened. ⟦f:C⟧The first accounts, written within a day or two, serve in the study as the record against which later memories are compared, not as unreliable ones. ⟦f:D⟧And the text says nothing about participants forgetting that they had written the accounts; the point is that they refused to accept them."
+ },
+ "ovn-elf-164": {
+  "fp": "v9uvxj",
+  "text": "⟦t⟧A public catastrophe is 'shared by millions', and the author suggests that remembering one's own circumstances when the news came is what gives each person a personal place in that shared event. ⟦f:A⟧The author does not suggest that people claim to have witnessed what they only heard about, and stresses that they are not 'deceiving anyone'. ⟦f:B⟧Nor does the text say that this part of the memory is accurate; on the contrary, the circumstances of hearing the news are exactly what the studies found to change. ⟦f:C⟧And nothing is said about memory being better for events that affect people personally; the point concerns why people need a place in the story, not how well they remember it."
+ },
+ "ovn-elf-165": {
+  "fp": "lsflra",
+  "text": "⟦t⟧The author warns that courts, historians and families tend to trust vivid, confident memories more than hesitant ones, although vividness and confidence are 'at best weak signs of accuracy', ⟦s⟧so such memories may need checking rather than being taken on trust. ⟦f:A,C⟧The author explicitly says that the people who hold these memories are not deceiving anyone, which does not support dismissing them as witnesses, and that the memories are not 'worthless'. ⟦f:D⟧Nor does the text claim that hesitant memories are more accurate; it says only that confidence is a poor guide, not that it points in the wrong direction."
+ },
+ "ovn-elf-166": {
+  "fp": "5pb8g",
+  "text": "⟦t⟧The reviewer's objection is to the story the exhibition tells: the late rooms present Maes's bold style as a 'breakthrough' and a 'liberation', yet the sketchbooks in the first room show that the same freedom 'was there fifty years earlier'. ⟦f:B⟧The reviewer calls the first room 'the best argument for going', so there is no complaint that the early work takes up too much space. ⟦f:C⟧The remark about scale is a reason to visit, not a complaint: the late canvases 'deserve to be seen at the scale for which they were made'. ⟦f:D⟧And the reviewer finds several late paintings 'very beautiful', without ranking them below the early work."
+ },
+ "ovn-elf-167": {
+  "fp": "gm9z10",
+  "text": "⟦t⟧The reviewer's point is that the free, bold manner of the late canvases was already present in the private sketchbooks fifty years earlier; ⟦s⟧what was new in old age was her willingness to put it into the paintings she showed in public. ⟦f:A⟧The phrase is not about her eyesight, which the text never mentions. ⟦f:B⟧Nor does it mean that she began exhibiting her sketchbooks; it is the exhibition that now displays them. ⟦f:D⟧And the idea that age gave her a new way of seeing is precisely the wall texts' claim that she was 'finally free to see', which the reviewer rejects."
+ },
+ "ovn-elf-168": {
+  "fp": "1387q95",
+  "text": "⟦t⟧The reviewer suspects that the answer to the exhibition's 'real question'—why a young painter 'waited so long' to use the freedom she already had—lies in these years of portrait commissions, teaching and rare exhibitions. ⟦f:A⟧The reviewer does not judge the portraits at all, let alone call them her finest work. ⟦f:B⟧These years are described as ones in which she 'exhibited rarely', which does not suggest success. ⟦f:C⟧And the reviewer offers this only as a suspicion ('I suspect'); nothing is said to prove that age played no part."
+ },
+ "ovn-elf-169": {
+  "fp": "1qf5v6z",
+  "text": "⟦t⟧The reviewer says that nothing 'should keep anyone away' and praises the late canvases and the sketchbooks, but criticises the story of late liberation told in the wall texts and tells visitors to 'look past' them. ⟦f:A⟧The reverse view, admiring the story but not the paintings, contradicts this. ⟦f:C⟧The late canvases are said to 'deserve to be seen', so the reviewer does not advise hurrying through them; it is the middle room that the exhibition itself treats as something to walk through quickly. ⟦f:D⟧And calling the exhibition a failure is far too negative, since several late paintings are described as 'very beautiful'."
+ },
+ "ovn-elf-170": {
+  "fp": "hnfd2t",
+  "text": "⟦t⟧The writer's complaint is that the columnist treats the meaning a word had when it entered the language as its true meaning and every later development as 'a kind of corruption'; she replies that 'the history of a word is evidence of where it has been, not a ruling on where it may go'. ⟦f:B⟧She does not dispute what the Roman army did, and even leaves its frequency open ('whatever its frequency'). ⟦f:C⟧Using 'decimate' to mean 'slightly reduce' is something she herself condemns, not a fact the columnist overlooked. ⟦f:D⟧And nothing in the letter suggests that the columnist rates Latin above other sources of English; it is the writer who teaches Latin."
+ },
+ "ovn-elf-171": {
+  "fp": "tbaiou",
+  "text": "⟦t⟧'Nice' once meant foolish, yet 'nobody now thinks that a nice afternoon was a stupid one': ⟦s⟧the example shows a change of meaning that everyone accepts, which undermines the idea that later meanings are corruptions. ⟦f:A⟧The writer says nothing about Latin words changing more often than others. ⟦f:B⟧She does not accuse the columnist of misusing words; she says that if he applied his own principle consistently, he would have to object to many of the words he uses. ⟦f:C⟧And the example makes no prediction about the old sense of 'decimate'."
+ },
+ "ovn-elf-172": {
+  "fp": "i1dvw9",
+  "text": "⟦t⟧The writer's test is 'whether the meaning is shared and clear', and her example of misuse is 'decimate' meaning 'slightly reduce', a sense readers would not recognise. ⟦f:A⟧She nowhere limits the word to killing people; the modern sense she defends concerns damaging things badly. ⟦f:B⟧Judging a use by its Latin sense is the columnist's approach, which she rejects. ⟦f:D⟧And her remark about words for complete destruction is an argument that the modern sense fills a gap, not a rule for when the word should be avoided."
+ },
+ "ovn-elf-173": {
+  "fp": "271ph9",
+  "text": "⟦t⟧The following sentence compares boredom with hunger and pain and says that 'it tells us' something, namely that we should look for something else to do; ⟦s⟧it is therefore regarded as a 'signal', something that carries information. ⟦f:D⟧A 'weakness' would mean much the same as the 'failing' that the sentence sets it against. ⟦f:C⟧A 'luxury' would be something pleasant and unnecessary, whereas the text stresses that boredom is unpleasant for a reason. ⟦f:A⟧And a 'challenge' is something to be overcome, which does not fit the idea that boredom 'tells us' something."
+ },
+ "ovn-elf-174": {
+  "fp": "g4rpls",
+  "text": "⟦t⟧The next sentences describe the feeling being 'silenced the moment it arrives' by reaching for a screen, ⟦s⟧so the problem is that we get away from boredom too quickly: 'escape'. ⟦f:B⟧To 'recognise' the feeling quickly would be no problem on this view, since a signal can only work if it is noticed. ⟦f:C⟧To 'indulge' it would mean giving in to it and dwelling on it, the opposite of silencing it. ⟦f:D⟧And to 'express' the feeling would mean showing it to others, which has nothing to do with the distraction the text describes."
+ },
+ "ovn-elf-175": {
+  "fp": "1mr8t01",
+  "text": "⟦t⟧The person who reaches for a screen 'gets relief', and the sentence contrasts what the distraction does to the symptom with the cause, which is left 'untouched', ⟦s⟧so the distraction must make the symptom less troublesome: 'eases'. ⟦f:B⟧'Worsens' contradicts the relief just mentioned. ⟦f:A,C⟧'Reveals' and 'explains' do not fit the contrast with 'leaving the cause untouched', and the point of the paragraph is that distraction hides what boredom was pointing towards rather than bringing it to light."
+ },
+ "ovn-elf-176": {
+  "fp": "1ymmxmj",
+  "text": "⟦t⟧The brief spell of boredom is set against being 'smothered', and the text has argued that boredom is a message worth acting on, ⟦s⟧so it must be heeded: 'listened to'. ⟦f:A,B⟧'Avoided' and 'shortened' would mean roughly the same as smothering the feeling, so 'rather than' would make no sense. ⟦f:D⟧'Prolonged' clashes with the 'brief spell' in the same sentence and with the remark that nobody thinks long stretches of boredom are good for us."
+ },
+ "ovn-elf-177": {
+  "fp": "1x5pzcx",
+  "text": "⟦t⟧The author grants that the intensifying use has 'a real cost', since 'literally' becomes less useful in the rare cases where its strict sense is needed, but insists that this is 'not a collapse of meaning'; ⟦s⟧the complaint thus inflates a small loss. ⟦f:B⟧The view that the word now means nothing is the complaint itself, which the author argues against by showing that context prevents confusion. ⟦f:C⟧Saying that the change costs nothing goes too far, since the author admits a real cost. ⟦f:D⟧And the author does not accept the complaint in substance; the remark about teenagers is only one of several points made against it."
+ },
+ "ovn-elf-178": {
+  "fp": "1uy4690",
+  "text": "⟦t⟧'Very', 'really' and 'truly' once vouched for accuracy and are now used mainly for emphasis; the author mentions them to show that 'literally' is following 'a path that many other words have taken before it'. ⟦f:A⟧The text does not recommend these words instead, and indeed says that such words wear out. ⟦f:C⟧No time span for changes of meaning is given; the 'century' in the text refers to how long the intensifying use of 'literally' has existed. ⟦f:D⟧And the author does not argue that the strict meaning will soon disappear altogether; the text says only that those who need it may now have to add 'and I mean that literally'."
+ },
+ "ovn-elf-179": {
+  "fp": "cmp0gt",
+  "text": "⟦t⟧The author says that the intensifier destroys the usefulness of 'literally' as a precise tool, so that a speaker who means it in the strict sense 'may now have to add' that they mean it literally. ⟦f:A⟧The text says the opposite of the claim that listeners will misunderstand: they rarely mistake an exaggeration for a report, because context does the work. ⟦f:B⟧Emphatic words are described as wearing out and being replaced, so nothing is said to be irreplaceable. ⟦f:C⟧And although some listeners are said to wince, the text does not suggest that careful speakers will stop using the word."
+ },
+ "ovn-elf-180": {
+  "fp": "1dkqe7f",
+  "text": "⟦t⟧The text describes 'a shared misjudgement': each passenger underestimates how interested the others would be in talking, and since no one tests the belief, no one discovers that it is wrong. ⟦f:A⟧The text rejects the idea that the silence reflects a genuine preference ('not a shared preference'). ⟦f:B⟧Experience does not teach people that strangers are unwilling, since very few of those who talked were rebuffed; the belief survives precisely because it is not tested. ⟦f:D⟧And it is a conversation, not a silent journey, whose pleasantness people underestimate."
+ },
+ "ovn-elf-181": {
+  "fp": "1ezkjkn",
+  "text": "⟦t⟧The author explains that the quiet carriage 'looks like proof that people want quiet': because everybody keeps silent, the mistaken belief that others prefer silence seems to be confirmed and is never tested. ⟦f:B,C⟧The text says nothing about silence becoming harder to break as a journey goes on, or about people coming to prefer silence on later journeys; the point concerns how a false belief is kept alive, not habit. ⟦f:D⟧And the experiments found the opposite of people discovering that they enjoy silence: those who talked had the most pleasant journeys."
+ },
+ "ovn-elf-182": {
+  "fp": "omg2yd",
+  "text": "⟦t⟧The final paragraph rejects the simple message that everyone should talk more and says instead that we are 'poor judges' of when a conversation would be welcome and that our errors 'tend to run in one direction'—in the context of the text, towards underestimating others' interest. ⟦f:A⟧Campaigns are mentioned only as an easy but too simple response, without any prediction that they would make journeys worse. ⟦f:B⟧The text does not question the experimental findings; it only warns against drawing too broad a conclusion from them. ⟦f:C⟧And nothing is said about what people who want to be left alone should do."
+ },
+ "ovn-elf-183": {
+  "fp": "ou66rg",
+  "text": "⟦t⟧The critics argued that 'we cannot hear with eighteenth-century ears': modern listeners, used to amplified sound, cannot recover the silence against which the first audiences heard the music, ⟦s⟧so the same notes cannot mean the same to them. ⟦f:A⟧The text does not say that the instruments could not be rebuilt; it says that the musicians rebuilt them. ⟦f:C⟧The second criticism runs the other way: the new style was said to owe too much to modern taste, not too little. ⟦f:D⟧And the large orchestras belonged to twentieth-century performances, not to the music's first audiences."
+ },
+ "ovn-elf-184": {
+  "fp": "1cnwn7r",
+  "text": "⟦t⟧The author says that the musicians dropped the word 'authenticity' but kept the practice, which 'has outlived the quarrel', so that even conductors of modern orchestras now play Bach more lightly: ⟦s⟧the movement failed to prove what it claimed yet changed how everyone plays. ⟦f:A⟧The idea that its influence faded reverses this. ⟦f:B⟧The text speaks of modern orchestras playing in a lighter style, not of their switching to period instruments. ⟦f:D⟧And it is the musicians who accepted the critics' point, not the critics who came round to the musicians."
+ },
+ "ovn-elf-185": {
+  "fp": "1cszzw7",
+  "text": "⟦t⟧The comparison is explained in the same sentence: in the lighter performances, 'colours that had been dulled for generations suddenly came through', ⟦s⟧so the music seemed fresh and clear to many listeners. ⟦f:B⟧Cleaning implies that what was dulled could be recovered, so the image does not suggest permanent damage. ⟦f:C⟧The point of the comparison is the effect on listeners, not the care with which the musicians worked. ⟦f:D⟧And the image of cleaning suggests revealing colours that were already there, not adding new ones; the critics' later point about modern taste is not part of this comparison."
+ },
+ "ovn-elf-186": {
+  "fp": "1sisjam",
+  "text": "⟦t⟧The text reports that visitors who photographed objects remembered fewer details of them, but that those asked to zoom in on a detail did not suffer in the same way, and concludes that the difference 'lies less in the camera than in the attention behind it': ⟦s⟧a photograph taken 'in order to stop looking' costs us something, while one taken 'as a way of looking more closely' may cost very little. ⟦f:A⟧Looking at the photographs afterwards is not mentioned. ⟦f:B,C⟧Nor does the text compare people who take many photographs with those who take few, or famous objects with little-known ones; the famous painting only frames the discussion and plays no part in the studies."
+ },
+ "ovn-elf-187": {
+  "fp": "9393qt",
+  "text": "⟦t⟧The author concludes that the problem is not the phones themselves but that so many are used 'to tick something off rather than to see it', that is, to record having been there instead of looking. ⟦f:A⟧The author sets aside the question of rudeness as less interesting, so spoiling the view for others is not the main objection. ⟦f:C⟧The studies suggest that photographs taken in order to stop looking weaken memory, so they are unlikely to help. ⟦f:D⟧And the author does not call for a ban; the point is about how phones are used."
+ },
  "ovn-elf-188": {
   "fp": "ngcotr",
   "text": "⟦t⟧Later studies found that the effect was not specific to Mozart: a story the listeners enjoyed worked about as well, slow, sad music did not, and what mattered was the listener's mood and alertness. ⟦f:A⟧The author says that the effect was 'real enough in its original small form', so it did not vanish completely. ⟦f:B⟧It was not tied to classical music, since slow, sad music gave no benefit and a story did. ⟦f:D⟧And the text says nothing about research on infants; babies are mentioned only as the target of CDs sold after the first study."
  },
+ "ovn-elf-189": {
+  "fp": "ybw24",
+  "text": "⟦t⟧The original effect was 'small' and lasted 'only about a quarter of an hour', yet the idea 'proved irresistible' and was soon used to sell CDs promising to boost babies' intelligence; ⟦s⟧the author presents this as blowing a modest finding out of proportion. ⟦f:B⟧The text describes the study's results as small and short-lived, so it does not blame the study for exaggerating. ⟦f:C⟧Nothing is said about whether the recordings did any harm. ⟦f:D⟧And the text does not link the mixed results of later studies to the way the finding was received."
+ },
+ "ovn-elf-190": {
+  "fp": "yxlnuz",
+  "text": "⟦t⟧The text says that nostalgia tends to arrive when people feel lonely, uncertain or low, but that it works 'less as a symptom of those states than as a response to them': ⟦s⟧rather than merely reflecting low mood, it counters it, leaving people feeling more connected to others and more confident that their lives have meaning. ⟦f:A⟧Nothing suggests that it signals a worsening mood. ⟦f:B⟧It makes people feel more connected, not more lonely. ⟦f:C⟧And the idea that it is a refusal to face the present is the older view that the recent research is said to correct."
+ },
+ "ovn-elf-191": {
+  "fp": "1wh1nuu",
+  "text": "⟦t⟧The text contrasts the long history of nostalgia as an illness and a 'sentimental weakness' with recent findings that it helps people feel connected and that their lives have meaning, ending with the suggestion that it may be one of the ways in which the mind 'keeps itself steady'. ⟦f:A⟧The text does not say whether the doctors were wrong about the soldiers; their view is reported only as background. ⟦f:C⟧Greater optimism is mentioned as a result in some studies, not as a trait of people who often think about the past. ⟦f:D⟧And although the early sufferers were soldiers far from home, the recent research links nostalgia to feeling lonely, uncertain or low, not to living far from home."
+ },
+ "ovn-elf-192": {
+  "fp": "wiycii",
+  "text": "⟦t⟧The author mentions the ring to support the claim that the reaction to forgeries 'is not confined to people who care about prestige': we value personal objects partly for their history, and a copy, however identical, lacks it. ⟦f:A⟧The ring in the example is an identical copy, but the point is not that copies are hard to detect. ⟦f:B⟧The author does not recommend how paintings ought to be valued, but uses the ring to explain how they already are. ⟦f:D⟧And the example is used against the snobbery explanation, not to show that people secretly care about prestige."
+ },
+ "ovn-elf-193": {
+  "fp": "8y77af",
+  "text": "⟦t⟧The author concludes that the fall in value is 'not a failure of taste' but what happens when we learn 'that we have been told the wrong story about an object', since part of a painting's value lies in its being a record of a particular person's hand. ⟦f:B⟧The idea that viewers were never really looking is the snobbery explanation, which the author accepts only in part and says 'cannot be the whole story'. ⟦f:C⟧The fact that the painting looks the same is the puzzle the text sets out to explain, not the author's conclusion. ⟦f:D⟧And the text says that a forgery is someone else's record 'however skilful', so greater skill would not prevent the fall."
+ },
+ "ovn-elf-194": {
+  "fp": "fjbx6r",
+  "text": "⟦t⟧The users of British and American Sign Language largely cannot understand each other although the hearing people of the two countries share a spoken language; ⟦s⟧this shows that a sign language is not the surrounding spoken language turned into signs but 'a language in its own right', with its own grammar and word order. ⟦f:A,B⟧The text says nothing about how hard sign languages are for hearing people to learn, or about how often deaf communities meet. ⟦f:C⟧And the example shows the opposite of a shared spoken language making sign languages mutually understandable."
+ },
+ "ovn-elf-195": {
+  "fp": "bpzq09",
+  "text": "⟦t⟧The author argues that a proverb is 'not a law of nature to be tested against all cases' but 'a tool' to be used when a situation calls for it; it need only be true often enough. ⟦f:A⟧The author does not deny that proverbs contradict each other, and the opening examples are presented as genuine contradictions. ⟦f:C⟧The origins of the proverbs are not discussed. ⟦f:D⟧And the author does not concede that proverbs give poor advice; they compress observations that are 'true often enough', and their memorable form is what makes that advice available at the right moment."
+ },
+ "ovn-elf-196": {
+  "fp": "187ouht",
+  "text": "⟦t⟧The text argues that laughter is less a reaction to jokes than a social signal, pointing out that most laughter follows remarks that are not funny and that people laugh far more in company than alone. ⟦s⟧A finding that people watching a comedy alone rarely laugh, even at scenes they find very funny, would support this, since the humour is there but, with nobody to signal to, the laughter is not. ⟦f:A,B⟧Findings that a joke is less funny the second time, or that jokes about familiar situations get more laughs, concern what makes jokes funny and so treat laughter as a reaction to humour. ⟦f:D⟧And the popularity of good joke tellers says nothing about why or when people laugh."
+ },
+ "ovn-elf-197": {
+  "fp": "1magrzr",
+  "text": "⟦t⟧The reply explains the mismatch by saying that the giver is thinking about 'the moment of unwrapping', when surprise counts, while the receiver is thinking about the following months, when what counts is whether the gift is used. ⟦f:B⟧Nothing is said about how much givers spend. ⟦f:C⟧Receivers are said to appreciate requested gifts more and not to regard them as less personal, so they do not feel awkward about them. ⟦f:D⟧And it is givers, not receivers, who place great weight on surprise."
+ },
  "ovn-elf-198": {
   "fp": "bvn0ox",
   "text": "⟦t⟧The author suggests that knowing the outcome frees readers to enjoy how a story unfolds, and adds that this 'would also explain' why people happily reread and rewatch stories whose endings they know well; the rereading is thus offered as further support for the view that knowing the ending need not spoil a story. ⟦f:A⟧The text does not suggest that suspense returns; on the contrary, it presents suspense as only one of a story's pleasures. ⟦f:B⟧Nothing indicates that the readers in the experiments knew the stories beforehand. ⟦f:C⟧And the text says that people know the endings 'perfectly well', not that they have forgotten them."
+ },
+ "ovn-elf-199": {
+  "fp": "1wvxb7l",
+  "text": "⟦t⟧The writer argues that people who listen follow long and demanding stories just as readers of print do, ⟦s⟧so a survey that excludes them ends up recording who is able to read with their eyes rather than who is actually taking in books. ⟦f:A,B⟧Nothing in the letter says whom the survey reached, and the writer does not ask for questions about eyesight; the word is used to describe what the figures end up showing. ⟦f:D⟧And the writer's point is that people with poor sight do take in books, but by listening, so the claim that they read fewer books is exactly the impression the survey wrongly creates."
+ },
+ "ovn-elf-200": {
+  "fp": "xloql2",
+  "text": "⟦t⟧The text says that a full stop at the end of a one-line reply strikes many younger readers as curt 'precisely because it is unnecessary': ⟦s⟧since the line break already marks the end, the full stop seems to have been added on purpose. ⟦f:A⟧The text does not claim that younger readers have not learned the rules; it says the full stop was 'once simply correct'. ⟦f:C⟧Letters are mentioned only as a medium in which writers had time and space to make their attitude clear, not as something a full stop calls to mind. ⟦f:D⟧And nothing is said about the full stop being used mainly by writers who are annoyed; the point is how readers interpret it."
  }
 }

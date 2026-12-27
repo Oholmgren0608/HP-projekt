@@ -1,6 +1,7 @@
 # Bättre svar och förklaringar i appen – plan
 
-Status: **godkänd av Marcus 2026-12-27.** Steg 1–3 är byggda; steg 4 väntar på att Marcus har tittat på de 80 frågorna.
+Status: **godkänd av Marcus 2026-12-27.** Alla fyra stegen är byggda och alla 1 529 förklaringar är uppdelade.
+Kvar: prov på en riktig iPhone med VoiceOver, och läsning av ett urval per delprov av en människa.
 Genomgånget med Codex i två omgångar.
 
 ## Problemet

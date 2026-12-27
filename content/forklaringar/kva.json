@@ -1,42 +1,830 @@
 {
+ "ovn-kva-001": {
+  "fp": "56uocf",
+  "text": "⟦t⟧Skriv ekvationen som ⟦m⟧x² − 5x = 0, alltså x(x − 5) = 0. ⟦t⟧Den har två lösningar: x = 0 och x = 5. ⟦t⟧Med x = 0 är II större (0 < 3), men med x = 5 är I större (5 > 3). ⟦s⟧Båda värdena är möjliga, så varken att I är större, att II är större eller att de är lika gäller alltid. ⟦f:A⟧Fällan är att dela båda leden med x och bara få x = 5 – det får man bara göra om x ≠ 0, och x = 0 är också en lösning."
+ },
+ "ovn-kva-002": {
+  "fp": "1jzfyyp",
+  "text": "⟦t⟧Cirkelns area är πr² = 16π, så r² = 16 och radien är 4 cm. ⟦t⟧Omkretsen blir ⟦m⟧2π · 4 = 8π cm. ⟦t⟧Kvadratens omkrets är ⟦m⟧4 · 6 = 24 cm. ⟦s⟧Eftersom π > 3 är 8π > 8 · 3 = 24 (8π ≈ 25,1), så I är större. ⟦f:B,C⟧Den som avrundar π till 3 får felaktigt att de är lika, och II kan inte vara större eftersom 8π > 24. ⟦f:D⟧Båda omkretsarna går att beräkna exakt, så informationen räcker."
+ },
+ "ovn-kva-003": {
+  "fp": "13wcvsw",
+  "text": "⟦t⟧Bryt ut kvadrattal ur rötterna: ⟦m⟧√50 = √(25 · 2) = 5√2, √8 = √(4 · 2) = 2√2 och √18 = √(9 · 2) = 3√2. ⟦t⟧Kvantitet I blir ⟦m⟧5√2 − 2√2 = 3√2, ⟦s⟧vilket är exakt kvantitet II, så de är lika. ⟦f:A⟧Fällan är att räkna √50 − √8 som √(50 − 8) = √42 och svara att I är större; en differens av rötter är inte roten ur differensen. ⟦f:B,D⟧Det finns inga okända, så informationen räcker, och II är inte heller större."
+ },
+ "ovn-kva-004": {
+  "fp": "1oi8nxk",
+  "text": "⟦t⟧Förhållandet 1 : 4 betyder 1 del koncentrat på 4 delar vatten, alltså 1 del av totalt 1 + 4 = 5 delar. ⟦t⟧Koncentratets andel är ⟦m⟧1/5 = 20 %, ⟦s⟧så II är större. ⟦f:A,C⟧Den som läser förhållandet som 1 del av 4 får 1/4 = 25 % och svarar felaktigt att de är lika; att I är större är inte heller möjligt. ⟦f:D⟧Andelen beror inte på hur mycket dryck som blandas, så informationen räcker."
+ },
  "ovn-kva-005": {
   "fp": "1rg905g",
   "text": "⟦t⟧Ökningen i kronor beror både på procentsatsen och på lönen före höjningen. Lisa hade den högre lönen men fick den lägre procentsatsen, så de två faktorerna drar åt olika håll. ⟦t⟧Om Lisa tjänade 40 000 kr och Per 20 000 kr blir ökningarna 4 000 kr och 3 000 kr, så I är större. ⟦t⟧Om Lisa tjänade 32 000 kr och Per 30 000 kr blir ökningarna 3 200 kr och 4 500 kr, så II är större. ⟦t⟧(Om Lisa tjänade 30 000 kr och Per 20 000 kr blir båda ökningarna 3 000 kr.) ⟦t⟧Lisas ökning är större bara om hennes lön är mer än 1,5 gånger så hög som Pers, och det framgår inte av texten. ⟦s⟧Jämförelsen kan alltså gå åt båda hållen, och varken att I är större, att II är större eller att de är lika gäller alltid. ⟦f:A,B⟧Fällan är att låta den högre lönen avgöra och svara att I är större, eller att låta den högre procentsatsen avgöra och svara att II är större."
+ },
+ "ovn-kva-006": {
+  "fp": "1a3kusl",
+  "text": "⟦t⟧Pump A tömmer 1/4 av bassängen per timme och pump B 1/12. ⟦t⟧Tillsammans tömmer de ⟦m⟧1/4 + 1/12 = 3/12 + 1/12 = 4/12 = 1/3 av bassängen per timme, ⟦t⟧så hela bassängen tar 3 timmar. ⟦s⟧Kvantiteterna är alltså lika. ⟦f:A⟧Den som tar medelvärdet av tiderna, (4 + 12)/2 = 8 timmar, får felaktigt att I är större. ⟦f:A,B,D⟧Båda takterna är kända, så tiden kan beräknas exakt; varken I eller II är större, och informationen räcker."
+ },
+ "ovn-kva-007": {
+  "fp": "eo66qh",
+  "text": "⟦t⟧Skillnaden x − y blir så liten som möjligt när x är litet och y är stort. ⟦t⟧Eftersom x > 3 och y < 2 är ⟦m⟧x − y > 3 − 2 = 1; ⟦t⟧till exempel ger x = 3,1 och y = 1,9 att x − y = 1,2. ⟦t⟧Värdet 1 nås aldrig, eftersom x = 3 och y = 2 inte är tillåtna (olikheterna är stränga). ⟦s⟧Alltså är x − y alltid större än 1 (och mindre än 5 − 1 = 4), så I är större för alla tillåtna värden och informationen räcker. ⟦f:B,C⟧Fällan är att tro att x − y kan bli 1 eller mindre, men varken likhet eller att II är större är möjligt."
+ },
+ "ovn-kva-008": {
+  "fp": "1miyrti",
+  "text": "⟦t⟧Kalla det ursprungliga priset p. ⟦t⟧Efter sänkningen är priset 0,75p och efter höjningen ⟦m⟧1,30 · 0,75p = 0,975p. ⟦s⟧Slutpriset är alltså 2,5 % lägre än det ursprungliga, så II är större. ⟦f:A⟧Fällan är att räkna −25 % + 30 % = +5 % och svara att I är större; höjningen räknas på det lägre priset 0,75p och blir därför bara 0,30 · 0,75p = 0,225p, vilket är mindre än sänkningen på 0,25p. ⟦f:C,D⟧Kvantiteterna är inte lika, och det okända priset spelar ingen roll eftersom 0,975p < p för alla positiva priser."
+ },
+ "ovn-kva-009": {
+  "fp": "7edd3b",
+  "text": "⟦t⟧Det finns 6 · 6 = 36 lika sannolika utfall. ⟦t⟧Summan 7 fås på 6 sätt: (1, 6), (2, 5), (3, 4), (4, 3), (5, 2) och (6, 1). ⟦t⟧Samma tal fås också på 6 sätt: (1, 1), (2, 2), …, (6, 6). ⟦s⟧Båda sannolikheterna är 6/36 = 1/6, så kvantiteterna är lika. ⟦f:B⟧Den som räknar talparen utan hänsyn till ordningen (3 par för summan 7) får felaktigt att II är större. ⟦f:A,D⟧Inget är okänt, så informationen räcker, och I är inte heller större."
+ },
+ "ovn-kva-010": {
+  "fp": "emodhx",
+  "text": "⟦t⟧Vinkeln på 50° kan vara antingen toppvinkeln eller en av de två lika basvinklarna. ⟦t⟧Är den toppvinkeln blir basvinklarna (180° − 50°)/2 = 65° vardera, så den största vinkeln är 65° och II är större. ⟦t⟧Är den en basvinkel blir vinklarna 50°, 50° och 80°, så den största vinkeln är 80° och I är större. ⟦s⟧Båda trianglarna är möjliga, så varken att I är större, att II är större eller att de är lika gäller i alla fall."
+ },
+ "ovn-kva-011": {
+  "fp": "1u5owf6",
+  "text": "⟦t⟧Skriv båda talen med samma exponent: ⟦m⟧2^45 = (2³)^15 = 8^15 och 3^30 = (3²)^15 = 9^15. ⟦t⟧Med samma exponent avgör basen, och eftersom 9 > 8 är 9^15 > 8^15, ⟦s⟧så II är större. ⟦f:A⟧Fällan är att låta den större exponenten avgöra och svara att I är större. ⟦f:C,D⟧Talen kan inte vara lika (2^45 är jämnt och 3^30 är udda), och informationen räcker eftersom inga okända finns."
+ },
+ "ovn-kva-012": {
+  "fp": "1vhx1hz",
+  "text": "⟦t⟧Medelhastighet är total sträcka delad med total tid. ⟦t⟧De första 30 km tar 30/20 = 1,5 timmar och de följande 30 km tar 30/30 = 1 timme. ⟦t⟧Hela sträckan på 60 km tar alltså 2,5 timmar, och medelhastigheten blir ⟦m⟧60/2,5 = 24 km/h, ⟦s⟧så II är större. ⟦f:C⟧Fällan är att ta medelvärdet av hastigheterna, (20 + 30)/2 = 25, och svara att de är lika – men Elin cyklar längre tid med den lägre hastigheten, som därför väger tyngre. ⟦f:A,D⟧I kan inte vara större, och allt som behövs är givet."
+ },
+ "ovn-kva-013": {
+  "fp": "1uq323g",
+  "text": "⟦t⟧Ordföranden kan väljas på 7 sätt och kassören därefter på 6 sätt, så ⟦m⟧I = 7 · 6 = 42; ⟦t⟧här spelar ordningen roll eftersom uppdragen är olika. ⟦t⟧I arbetsgruppen har alla samma roll. Väljer man en person i taget får man 7 · 6 · 5 = 210 ordnade val, men varje grupp om tre räknas då 3 · 2 · 1 = 6 gånger, så ⟦m⟧II = 210/6 = 35. ⟦s⟧Alltså är I större. ⟦f:B⟧Den som tror att fler valda personer alltid ger fler möjligheter svarar att II är större. ⟦f:C,D⟧Kvantiteterna är inte lika eftersom 42 ≠ 35, och inget är okänt, så informationen räcker."
+ },
+ "ovn-kva-014": {
+  "fp": "vpn5cq",
+  "text": "⟦t⟧Att x/y > 1 betyder att x och y har samma tecken och att x ligger längre från noll än y. ⟦t⟧Om x = 6 och y = 3 är x/y = 2 och I är större. ⟦t⟧Om x = −6 och y = −3 är också x/y = 2, men då är x < y och II är större. ⟦s⟧Båda fallen är möjliga, så det går inte att avgöra. ⟦f:A⟧Fällan är att multiplicera båda leden med y och få x > y – det gäller bara om y är positivt; är y negativt vänder olikheten. ⟦f:C⟧Likhet är inte heller möjlig, eftersom x = y ger x/y = 1."
+ },
+ "ovn-kva-015": {
+  "fp": "thnt8k",
+  "text": "⟦t⟧En summa av två heltal är udda bara om det ena talet är jämnt och det andra udda. ⟦t⟧Det enda jämna primtalet är 2, så ett av talen är 2 – säg p = 2. ⟦t⟧Då är ⟦m⟧I = 2q och II = 2(2 + q − 2) = 2q, ⟦t⟧alltså lika. Båda uttrycken är symmetriska i p och q, så samma sak gäller om i stället q = 2. ⟦t⟧Exempel: p = 2 och q = 7 ger I = 14 och II = 2 · 7 = 14. ⟦s⟧Kvantiteterna är lika för alla tillåtna primtal, så varken I eller II är större, och informationen räcker."
+ },
+ "ovn-kva-016": {
+  "fp": "a36pjr",
+  "text": "⟦t⟧Den största vinkeln ligger mitt emot den längsta sidan, 11 cm, alltså mellan sidorna 6 cm och 8 cm. ⟦t⟧Om den vinkeln vore 90° skulle den tredje sidan enligt Pythagoras sats vara ⟦m⟧√(6² + 8²) = √100 = 10 cm. ⟦t⟧Ju större vinkeln mellan två givna sidor är, desto längre blir sidan mitt emot. ⟦s⟧Sidan är 11 cm, alltså längre än 10 cm, så vinkeln är större än 90° och I är större. ⟦f:B,C,D⟧En rät vinkel skulle ge exakt 10 cm och en spetsig vinkel en kortare sida, så varken likhet eller att II är större är möjligt; de tre sidorna bestämmer triangeln helt, så informationen räcker."
+ },
+ "ovn-kva-017": {
+  "fp": "6olr3h",
+  "text": "⟦t⟧Sannolikheten beror på hur många kulor det finns av varje färg. ⟦t⟧Med 2 röda och 1 blå kula blir den 2/3 · 1/2 = 1/3, så II är större. ⟦t⟧Med 5 röda och 1 blå blir den 5/6 · 4/5 = 2/3, så I är större. ⟦t⟧(Med 3 röda och 1 blå blir den 3/4 · 2/3 = 1/2, alltså lika.) ⟦s⟧Olika fördelningar ger olika resultat, så varken att I är större, att II är större eller att de är lika gäller alltid. ⟦f:A⟧Att det finns fler röda kulor än blå räcker inte för att sannolikheten för två röda ska bli större än 1/2."
+ },
+ "ovn-kva-018": {
+  "fp": "1j350eo",
+  "text": "⟦t⟧Medelvärdet 12 betyder att summan av talen är ⟦m⟧3 · 12 = 36. ⟦t⟧Medianen är det mittersta talet, 15, så det minsta och det största talet har tillsammans summan 36 − 15 = 21. ⟦t⟧Det största talet är minst 15, så det minsta är högst ⟦m⟧21 − 15 = 6. ⟦t⟧Det minsta talet kan variera (till exempel 6, 15, 15 eller 1, 15, 20), men det är aldrig större än 6. ⟦s⟧Därför är II alltid större trots att talen inte är bestämda, och varken att I är större eller att de är lika är möjligt."
+ },
+ "ovn-kva-019": {
+  "fp": "hpc0vd",
+  "text": "⟦t⟧Kvadrera båda leden: ⟦m⟧(x + 1/x)² = x² + 2 · x · (1/x) + 1/x² = x² + 2 + 1/x². ⟦t⟧Eftersom x + 1/x = 3 är detta 3² = 9, så ⟦m⟧x² + 1/x² = 9 − 2 = 7. ⟦s⟧Kvantiteterna är alltså lika. ⟦f:D⟧Ekvationen har två lösningar, x = (3 + √5)/2 och x = (3 − √5)/2, men räkningen gäller för båda, så informationen räcker. ⟦f:A,B⟧Den som glömmer dubbla produkten 2 · x · (1/x) = 2 får 9 och svarar felaktigt att I är större; II kan inte heller vara större."
+ },
+ "ovn-kva-020": {
+  "fp": "16ebhlv",
+  "text": "⟦t⟧När ett tal mellan −1 och 0 upphöjs till 3 hamnar det närmare noll, eftersom |x| < 1 ger |x³| < |x|. ⟦t⟧Både x³ och x är negativa, och av två negativa tal är det som ligger närmast noll störst, så x³ > x. ⟦t⟧Exempel: x = −1/2 ger x³ = −1/8, och −1/8 > −1/2. ⟦t⟧Algebraiskt är ⟦m⟧x³ − x = x(x − 1)(x + 1), ⟦t⟧där x < 0, x − 1 < 0 och x + 1 > 0, så skillnaden är positiv för alla tillåtna x. ⟦s⟧I är alltså större. ⟦f:B,C⟧Likhet gäller bara för x = −1, 0 och 1, som inte är tillåtna, och II är aldrig större i intervallet."
+ },
+ "ovn-kva-021": {
+  "fp": "4am1z3",
+  "text": "⟦t⟧Medelvärdet 10 för fem tal betyder att talens summa är ⟦m⟧5 · 10 = 50. ⟦t⟧När talet 14 tas bort är summan av de fyra tal som är kvar 50 − 14 = 36, och deras medelvärde blir ⟦m⟧36/4 = 9. ⟦s⟧Kvantiteterna är alltså lika. ⟦f:D⟧Vilka de andra talen är spelar ingen roll, eftersom bara summan behövs, så informationen räcker. ⟦f:B⟧Fällan är att dela den nya summan med 5 i stället för 4; då fås 7,2 och II ser ut att vara större. ⟦f:A⟧I är inte heller större."
+ },
+ "ovn-kva-022": {
+  "fp": "9rckgq",
+  "text": "⟦t⟧Att x · y < 0 betyder att x och y har olika tecken och att ingen av dem är 0. ⟦t⟧Eftersom x < y måste x vara det negativa talet och y det positiva. ⟦s⟧Då är 1/x negativt och 1/y positivt, så II är större för alla tillåtna värden. ⟦t⟧Exempel: x = −2 och y = 4 ger 1/x = −0,5 och 1/y = 0,25. ⟦f:A⟧Fällan är att resonera att 1/x > 1/y eftersom x < y och svara att I är större – att det mindre talet ger det större värdet av 1 delat med talet gäller bara när båda talen har samma tecken. ⟦f:C,D⟧Kvantiteterna kan inte vara lika, och informationen räcker."
+ },
+ "ovn-kva-023": {
+  "fp": "1a7htw2",
+  "text": "⟦t⟧Pröva några värden på n. n = 1 ger 2 och 1, så I är större. ⟦t⟧n = 3 ger 2³ = 8 och 3² = 9, så II är större. ⟦t⟧(n = 2 och n = 4 ger dessutom lika: 4 och 4 respektive 16 och 16.) ⟦s⟧Eftersom olika tillåtna värden på n ger olika resultat gäller varken att I är större, att II är större eller att de är lika för alla n. ⟦f:A⟧Fällan är att tro att 2^(n) alltid är störst eftersom 2^(n) växer snabbare än n² när n blir stort – det stämmer för n = 1 och för alla n från 5 och uppåt (n = 5 ger 32 och 25), men inte för n = 2, 3 och 4."
  },
  "ovn-kva-024": {
   "fp": "14egum9",
   "text": "⟦t⟧Båda kvantiteterna är positiva, så de kan jämföras genom att man kvadrerar dem. ⟦m⟧(√0,4)² = 0,4 och 0,6² = 0,36. ⟦t⟧Eftersom 0,4 > 0,36 är √0,4 > 0,6 (√0,4 ≈ 0,63), ⟦s⟧så I är större. ⟦f:B⟧Fällan är att tro att √0,4 = 0,2 och svara att II är större – men 0,2² = 0,04, inte 0,4. ⟦f:C,D⟧Kvantiteterna är inte lika, och inget är okänt, så informationen räcker."
  },
+ "ovn-kva-025": {
+  "fp": "zm0yka",
+  "text": "⟦t⟧Enligt potenslagarna är ⟦m⟧3^(n + 2) = 3² · 3^(n) = 9 · 3^(n). ⟦t⟧Kvantitet I blir då ⟦m⟧9 · 3^(n) − 3^(n) = 8 · 3^(n), ⟦s⟧vilket är exakt kvantitet II, så de är lika för varje n. ⟦t⟧Kontroll med n = 1: 3³ − 3 = 27 − 3 = 24 och 8 · 3 = 24. ⟦f:B⟧Fällan är att subtrahera exponenterna och få 3^(n + 2) − 3^(n) = 3² = 9; då ser II ut att vara större. Exponenter subtraheras bara när potenser med samma bas divideras. ⟦f:A,D⟧Informationen räcker, och I är inte heller större."
+ },
+ "ovn-kva-026": {
+  "fp": "3d6n1c",
+  "text": "⟦t⟧I en triangel är varje sida kortare än de två andra sidorna tillsammans. ⟦t⟧Kalla den tredje sidan c. Sidan 9 cm måste vara kortare än 4 + c, så c är större än 5 cm (och c är mindre än 4 + 9 = 13 cm). ⟦s⟧Omkretsen 4 + 9 + c = 13 + c är därför alltid större än 13 + 5 = 18 cm, så I är större. ⟦f:D⟧Fällan är att tro att den tredje sidan kan vara hur kort som helst och svara att informationen är otillräcklig. ⟦f:B,C⟧Med c = 5 cm skulle sidorna 4 cm och 5 cm precis räcka till 9 cm och lägga sig längs en rak linje, så ingen triangel bildas; varken likhet eller att II är större är möjligt."
+ },
+ "ovn-kva-027": {
+  "fp": "1tdek2i",
+  "text": "⟦t⟧Förhållandet 3 : 2 betyder att blandningen består av 3 + 2 = 5 lika stora delar, och att skillnaden mellan vikterna är 3 − 2 = 1 del, alltså en femtedel av blandningens vikt. ⟦t⟧Eftersom blandningen väger minst 500 g är skillnaden minst ⟦m⟧500/5 = 100 g. ⟦t⟧I 500 g blandning finns 300 g cashewnötter och 200 g jordnötter, så skillnaden är precis 100 g och kvantiteterna är lika. ⟦t⟧I 1 kg blandning finns 600 g cashewnötter och 400 g jordnötter, så skillnaden är 200 g och I är större. ⟦s⟧Båda fallen är möjliga, så jämförelsen går inte att avgöra. ⟦f:B⟧(II kan aldrig vara större, eftersom skillnaden är minst 100 g.) ⟦f:A,C⟧Fällan är att bara tänka på blandningar som väger mer än 500 g och svara att I är större, eller att bara pröva 500 g och svara att de är lika."
+ },
+ "ovn-kva-028": {
+  "fp": "3bsuh0",
+  "text": "⟦t⟧En cirkels area är proportionell mot kvadraten på diametern, så om diametern fördubblades till 12 m skulle arean bli 2² = 4 gånger så stor, inte dubbelt så stor. ⟦t⟧Den första dammen har arean π · 3² = 9π m², så den andra har arean 18π m². ⟦t⟧Dess radie r uppfyller r² = 18, så r = √18 ≈ 4,24 m och diametern är ungefär 8,5 m (exakt 6√2 m). ⟦s⟧Eftersom 8,5 < 12 är II större. ⟦f:C⟧Fällan är att tro att dubbel area ger dubbel diameter och svara att de är lika. ⟦f:A,D⟧I kan inte vara större, och allt som behövs är givet."
+ },
+ "ovn-kva-029": {
+  "fp": "1cutvf",
+  "text": "⟦t⟧Om man bortser från ordningen kan 36 skrivas som en produkt av två positiva heltal på fem sätt: 1 · 36, 2 · 18, 3 · 12, 4 · 9 och 6 · 6, med summorna 37, 20, 15, 13 och 12. ⟦t⟧Om a = 4 och b = 9 är a + b = 13, så I är större. ⟦t⟧Om a = b = 6 är a + b = 12, så de är lika. ⟦s⟧Båda fallen är tillåtna, så jämförelsen går inte att avgöra. ⟦f:B⟧(II kan aldrig vara större, eftersom 12 är den minsta möjliga summan.) ⟦f:A,C⟧Fällan är att bara tänka på ett av fallen: den som glömmer att a och b får vara lika svarar att I är större, och den som bara prövar a = b = 6 svarar att de är lika."
+ },
+ "ovn-kva-030": {
+  "fp": "fpr5yq",
+  "text": "⟦t⟧När två linjer skär varandra är motstående vinklar (vertikalvinklar) lika stora, och två vinklar som ligger bredvid varandra är tillsammans 180°. ⟦t⟧De fyra vinklarna är alltså v, 180° − v, v och 180° − v. ⟦t⟧En vinkel kan inte vara tre gånger så stor som en lika stor vinkel, så det måste gälla två vinklar som ligger bredvid varandra: ⟦m⟧v + 3v = 180°, ⟦t⟧vilket ger v = 45°. ⟦s⟧Vinklarna är 45°, 135°, 45° och 135°, och den minsta är 45°, så kvantiteterna är lika. ⟦f:D⟧Fällan är att tro att vinklarna inte går att bestämma när man inte vet hur linjerna lutar och svara att informationen är otillräcklig. ⟦f:A,B⟧Varken I eller II kan vara större."
+ },
+ "ovn-kva-031": {
+  "fp": "6v74il",
+  "text": "⟦t⟧Eftersom y är negativt är −y positivt, så kvantitet I är ⟦m⟧x − y = x + |y|, ⟦t⟧summan av två positiva tal. ⟦t⟧I summan x + y dras |y| i stället ifrån x, så |x + y| är skillnaden mellan de positiva talen x och |y| (det större minus det mindre). ⟦t⟧En skillnad mellan två positiva tal är alltid mindre än deras summa. ⟦t⟧Exempel: x = 5 och y = −2 ger x − y = 7 och |x + y| = 3, och x = 2 och y = −6 ger x − y = 8 och |x + y| = 4. ⟦s⟧I är alltså större för alla tillåtna värden. ⟦f:C⟧Fällan är att tro att absolutbeloppet gör |x + y| lika stort som x − y; det skulle kräva att x eller y var 0, vilket inte är tillåtet. ⟦f:B,D⟧II kan aldrig vara större, och informationen räcker."
+ },
  "ovn-kva-032": {
   "fp": "12f8om0",
   "text": "⟦t⟧När x ökar från 2 till 6 ökar f(x) från 5 till 13, så ⟦m⟧k = (13 − 5)/(6 − 2) = 8/4 = 2. ⟦t⟧Av f(2) = 2 · 2 + m = 5 följer m = 1, alltså är f(x) = 2x + 1. Då är ⟦m⟧f(10) = 21 och 2 · f(5) = 2 · 11 = 22, ⟦s⟧så II är större. ⟦f:C⟧Fällan är att tro att f(10) = 2 · f(5) eftersom 10 = 2 · 5 och svara att de är lika – det gäller bara om m = 0, alltså om linjen går genom origo. ⟦f:A,D⟧Funktionen är helt bestämd, så informationen räcker, och I är inte större."
+ },
+ "ovn-kva-033": {
+  "fp": "1icbg4a",
+  "text": "⟦t⟧Om de fyra bokstäverna i ANNA vore olika skulle de kunna ordnas på 4 · 3 · 2 · 1 = 24 sätt. ⟦t⟧Men de två A:na kan byta plats med varandra utan att följden ändras, och likaså de två N:en, så varje följd räknas 2 · 2 = 4 gånger. ⟦t⟧Antalet olika följder är därför 24/4 = 6: AANN, ANAN, ANNA, NAAN, NANA och NNAA. ⟦t⟧De tre olika bokstäverna i SOL kan ordnas på 3 · 2 · 1 = 6 sätt. ⟦s⟧Kvantiteterna är alltså lika. ⟦f:A⟧Fällan är att räkna 24 följder för ANNA och svara att I är större. ⟦f:B,D⟧Inget är okänt, så informationen räcker, och II är inte större."
+ },
+ "ovn-kva-034": {
+  "fp": "97rb2c",
+  "text": "⟦t⟧Ekvationen x² = 9 har lösningarna x = 3 och x = −3. ⟦t⟧För x = 3 är |x − 1| = |2| = 2, som inte är större än 3, så det värdet uppfyller inte det andra villkoret. ⟦t⟧För x = −3 är |x − 1| = |−4| = 4, som är större än 3. ⟦s⟧Alltså är x = −3, och eftersom −3 < −2 är II större. ⟦f:D⟧Fällan är att bara använda x² = 9, se att x kan vara 3 eller −3 och svara att informationen är otillräcklig – det andra villkoret utesluter x = 3. ⟦f:A,C⟧Kvantiteterna är inte lika, och I är inte större."
+ },
+ "ovn-kva-035": {
+  "fp": "e3gz8",
+  "text": "⟦t⟧Skriv x = 3t och y = 4t, där t > 0. Då är kvantitet I (3t + 1)/(4t + 1). ⟦t⟧Eftersom båda nämnarna är positiva kan bråken jämföras genom korsmultiplikation: ⟦m⟧4(3t + 1) = 12t + 4 och 3(4t + 1) = 12t + 3. ⟦s⟧Eftersom 12t + 4 > 12t + 3 för alla t är I större. ⟦t⟧Exempel: x = 3 och y = 4 ger 4/5 = 0,8, och x = 30 och y = 40 ger 31/41 ≈ 0,756, båda större än 0,75. ⟦f:C⟧Fällan är att tro att förhållandet är oförändrat när man lägger till lika mycket i täljare och nämnare och svara att de är lika. ⟦f:B,D⟧Kvoten kommer närmare 3/4 ju större talen är men når aldrig ner dit, så II kan inte vara större, och informationen räcker."
+ },
+ "ovn-kva-036": {
+  "fp": "1a4rzby",
+  "text": "⟦t⟧Utan x är skillnaden mellan det största och det minsta talet 12 − 2 = 10. ⟦t⟧För att variationsbredden ska bli 12 måste x därför vara ett nytt minsta eller ett nytt största tal. ⟦t⟧Är x minst gäller 12 − x = 12, alltså x = 0, och då är II större. ⟦t⟧Är x störst gäller x − 2 = 12, alltså x = 14, och då är I större. ⟦t⟧Ett x mellan 2 och 12 ger variationsbredden 10 och är inte tillåtet. ⟦s⟧Både x = 0 och x = 14 är möjliga, så varken att I är större, att II är större eller att de är lika gäller alltid. ⟦f:A⟧Fällan är att bara tänka på fallet där x är det största talet."
+ },
+ "ovn-kva-037": {
+  "fp": "qj9iee",
+  "text": "⟦t⟧Alla 20 tal är lika sannolika, så det räcker att räkna tal. ⟦t⟧Delbara med 3 är 3, 6, 9, 12, 15 och 18, alltså 6 tal, vilket ger sannolikheten 6/20. ⟦t⟧Primtalen är 2, 3, 5, 7, 11, 13, 17 och 19, alltså 8 tal, vilket ger 8/20 (1 är inte ett primtal). ⟦s⟧Eftersom 8/20 > 6/20 är II större. ⟦f⟧Att talet 3 finns i båda grupperna spelar ingen roll, eftersom sannolikheterna jämförs var för sig. Även den som glömmer att 2 är ett primtal får fler primtal än tal delbara med 3. ⟦f:A,C,D⟧Kvantiteterna är inte lika, I är inte större, och informationen räcker."
+ },
+ "ovn-kva-038": {
+  "fp": "b25k4u",
+  "text": "⟦t⟧Linjen skär y-axeln där x = 0, alltså i punkten (0, m), så m är negativt. ⟦t⟧Linjen skär x-axeln där kx + m = 0, alltså där x = −m/k. ⟦t⟧Eftersom m är negativt är −m positivt, och för att −m/k ska vara positivt måste även k vara positivt. ⟦t⟧(k kan inte vara 0, för då vore linjen y = m parallell med x-axeln och skulle aldrig skära den.) ⟦t⟧Samma sak syns om man ritar linjen: den går genom en punkt på y-axeln under origo och en punkt på x-axeln till höger om origo och lutar alltså uppåt. ⟦s⟧Då är k > 0 > m, så I är större för alla sådana linjer. ⟦f:B,C,D⟧Fällan är att tro att lutningen kan ha vilket tecken som helst och svara att informationen är otillräcklig; varken likhet eller att II är större är möjligt."
+ },
+ "ovn-kva-039": {
+  "fp": "vz900c",
+  "text": "⟦t⟧Ett udda tal kan skrivas n = 2k + 1, där k är ett heltal. ⟦t⟧Då är ⟦m⟧n² = 4k² + 4k + 1 = 4k(k + 1) + 1. ⟦t⟧Av de två på varandra följande heltalen k och k + 1 är ett jämnt, så k(k + 1) är jämnt och 4k(k + 1) är delbart med 8. ⟦t⟧Resten blir därför alltid 1. ⟦t⟧Kontroll: 3² = 9 = 8 + 1, 5² = 25 = 3 · 8 + 1 och 7² = 49 = 6 · 8 + 1. ⟦s⟧Kvantiteterna är lika för alla udda n. ⟦f:A,B,D⟧Fällan är att tro att resten beror på vilket udda tal n är och svara att informationen är otillräcklig; varken I eller II kan vara större."
+ },
+ "ovn-kva-040": {
+  "fp": "1sdwf7t",
+  "text": "⟦t⟧Grafen är en parabel som är symmetrisk kring linjen x = 3. ⟦t⟧Punkten x = 0 ligger 3 steg från symmetrilinjen och x = 5 ligger 2 steg från den. ⟦t⟧Om parabeln öppnar sig uppåt ökar funktionsvärdet ju längre från symmetrilinjen man kommer: f(x) = (x − 3)² ger f(0) = 9 och f(5) = 4, så I är större. ⟦t⟧Om parabeln öppnar sig nedåt är det tvärtom: f(x) = −(x − 3)² ger f(0) = −9 och f(5) = −4, så II är större. ⟦s⟧Båda fallen är möjliga, så varken att I är större, att II är större eller att de är lika gäller alltid. ⟦f:A⟧Fällan är att utan vidare anta att parabeln öppnar sig uppåt och svara att I är större."
+ },
+ "ovn-kva-041": {
+  "fp": "ebe5en",
+  "text": "⟦t⟧Kvantitet I är två likadana termer: ⟦m⟧5^10 + 5^10 = 2 · 5^10. ⟦t⟧Kvantitet II kan skrivas ⟦m⟧10^10 = (2 · 5)^10 = 2^10 · 5^10 = 1 024 · 5^10. ⟦s⟧II är alltså 512 gånger så stor som I, så II är större. ⟦f:A,C⟧Fällan är att lägga ihop baserna och få 10^10, så att kvantiteterna ser lika ut, eller att lägga ihop exponenterna och få 5^20, så att I ser större ut. ⟦f:D⟧Det finns inga okända, så informationen räcker."
+ },
+ "ovn-kva-042": {
+  "fp": "mouhys",
+  "text": "⟦t⟧Kalla det ursprungliga priset p. Efter höjningen är priset 1,25p. ⟦t⟧För att komma tillbaka till p ska det nya priset multipliceras med ⟦m⟧p/(1,25p) = 0,8, ⟦t⟧alltså sänkas med 20 %. Sänkningen räknas på det högre priset och blir därför mindre i procent än höjningen. ⟦s⟧Eftersom 25 % > 20 % är I större. ⟦f:C⟧Fällan är att tro att en sänkning med 25 % tar ut höjningen och svara att de är lika – men 0,75 · 1,25p = 0,9375p, som är lägre än det ursprungliga priset. ⟦f:D⟧Det okända priset spelar ingen roll, så informationen räcker."
+ },
+ "ovn-kva-043": {
+  "fp": "x8agq",
+  "text": "⟦t⟧Kvadratens diagonal går genom cirkelns medelpunkt, så den är lika lång som cirkelns diameter, 10 cm. ⟦t⟧Om kvadratens sida är s ger Pythagoras sats ⟦m⟧s² + s² = 10², ⟦t⟧alltså 2s² = 100 och s² = 50. ⟦s⟧Kvadratens area är s² = 50 cm², så kvantiteterna är lika. ⟦f:A,B⟧Fällan är att tro att kvadratens sida är lika lång som radien (arean blir då 25 cm²) eller som diametern (arean blir då 100 cm²). ⟦f:D⟧Allt som behövs är givet, så informationen räcker."
+ },
+ "ovn-kva-044": {
+  "fp": "379uh1",
+  "text": "⟦t⟧Ett tal som avrundas till 4 ligger mellan 3,5 och 4,5, och ett tal som avrundas till 3 ligger mellan 2,5 och 3,5. ⟦t⟧Skillnaden a − b kan därför bli olika stor. ⟦t⟧Med a = 4 och b = 3 blir den 1, så kvantiteterna är lika. ⟦t⟧Med a = 4,4 och b = 2,6 blir den 1,8, så I är större. ⟦t⟧Med a = 3,6 och b = 3,4 blir den 0,2, så II är större. ⟦s⟧Eftersom alla tre fallen är möjliga gäller ingen av relationerna alltid, så informationen är otillräcklig. ⟦f:C⟧Fällan är att räkna med de avrundade talen, 4 − 3 = 1, och svara att de är lika."
+ },
+ "ovn-kva-045": {
+  "fp": "1no4p3z",
+  "text": "⟦t⟧Utveckla kvadraten: ⟦m⟧(x − 2)² = x² − 4x + 4. ⟦t⟧Villkoret säger att detta är 9, så ⟦m⟧x² − 4x = 9 − 4 = 5, ⟦t⟧oavsett vilken lösning x har. ⟦t⟧Ekvationen har två lösningar, x = 5 och x = −1, och båda ger 5: 25 − 20 = 5 och 1 + 4 = 5. ⟦s⟧Kvantiteterna är alltså lika. ⟦f:D⟧Fällan är att se att x kan ha två olika värden och svara att informationen är otillräcklig utan att pröva vad uttrycket blir för dem."
+ },
+ "ovn-kva-046": {
+  "fp": "18fxv2f",
+  "text": "⟦t⟧Para ihop de tal som går jämnt upp i 80 två och två, så att produkten i varje par blir 80: 1 · 80, 2 · 40, 4 · 20, 5 · 16 och 8 · 10. Det är 10 olika tal. ⟦t⟧Gör likadant för 100: 1 · 100, 2 · 50, 4 · 25, 5 · 20 och 10 · 10. ⟦t⟧I det sista paret är båda talen 10, som bara räknas en gång, så för 100 finns det 9 sådana tal. ⟦t⟧Det räcker att pröva tal tills paren möts: 3, 6 och 7 går inte jämnt upp i 80, och 3, 6, 7, 8 och 9 går inte jämnt upp i 100. ⟦s⟧Eftersom 10 > 9 är I större. ⟦f:B,C⟧Fällan är att räkna två tal i varje par även för 10 · 10 och svara att de är lika, eller att tro att det större talet har fler tal som går jämnt upp i det och svara att II är större. ⟦f:D⟧Det finns inga okända, så informationen räcker."
+ },
+ "ovn-kva-047": {
+  "fp": "cf57tr",
+  "text": "⟦t⟧Minutvisaren pekar på 6, alltså 180° från 12. ⟦t⟧Timvisaren går 360°/12 = 30° på en timme, alltså 0,5° per minut. ⟦t⟧Klockan tre pekar den på 3, 90° från 12, och på 30 minuter flyttar den sig ytterligare 15°, till 105°. ⟦t⟧Vinkeln mellan visarna är därför ⟦m⟧180° − 105° = 75°, ⟦s⟧och eftersom 75° < 80° är II större. ⟦f:A⟧Fällan är att tro att timvisaren fortfarande pekar exakt på 3, så att vinkeln blir 90°, och svara att I är större. ⟦f:D⟧Allt som behövs är givet, så informationen räcker."
+ },
+ "ovn-kva-048": {
+  "fp": "14e2o1n",
+  "text": "⟦t⟧Faktorisera med konjugatregeln: ⟦m⟧a² − b² = (a + b)(a − b). ⟦t⟧Eftersom a − b = 3 blir ⟦m⟧(a + b) · 3 = 21, ⟦t⟧så a + b = 7. ⟦t⟧Addera ekvationerna a + b = 7 och a − b = 3: ⟦m⟧2a = 10, ⟦t⟧alltså a = 5 och b = 2. ⟦t⟧Kontroll: 5² − 2² = 25 − 4 = 21. ⟦f:D⟧Fällan är att tro att kvadraterna gör att det finns flera lösningar och svara att informationen är otillräcklig – men eftersom a − b är känt kan man dela med det, och då bestäms a och b entydigt. ⟦s⟧a är exakt 5, så I är lika med II."
+ },
+ "ovn-kva-049": {
+  "fp": "umfns6",
+  "text": "⟦t⟧Andelen ökade med 25 − 20 = 5 procentenheter. ⟦t⟧Den procentuella ökningen anger hur stor ökningen är i förhållande till värdet före ökningen: ⟦m⟧5/20 = 0,25 = 25 %. ⟦f:B⟧En fälla är att blanda ihop procentenheter och procent och tro att ökningen är 5 %, vilket skulle göra II större. ⟦f:C⟧En annan är att dela med det nya värdet, 5/25 = 20 %, och svara att de är lika – en procentuell förändring räknas alltid från värdet före förändringen. ⟦f:D⟧Andelarna är givna, så antalet elever behövs inte. ⟦s⟧Ökningen är 25 %, så I är större."
+ },
+ "ovn-kva-050": {
+  "fp": "17nfzdf",
+  "text": "⟦t⟧Om x är negativt är x² positivt (två negativa faktorer) medan x³ är negativt (tre negativa faktorer), så då är I större. ⟦t⟧Exempel: x = −2 ger x² = 4 och x³ = −8. ⟦t⟧Men villkoret x ≤ 0 tillåter också x = 0, och då är x² = 0 och x³ = 0, så kvantiteterna är lika. ⟦f:A⟧Fällan är att bara tänka på negativa tal och svara att I är större. ⟦s⟧II kan aldrig vara större, men både I större och likhet är möjliga, så informationen är otillräcklig."
+ },
+ "ovn-kva-051": {
+  "fp": "14foapn",
+  "text": "⟦t⟧f(2) = 3² = 9 och f(3) = 3³ = 27, så ⟦m⟧f(2) · f(3) = 9 · 27 = 243. ⟦t⟧Enligt potenslagarna adderas exponenterna när potenser med samma bas multipliceras, så produkten är ⟦m⟧3^(2 + 3) = 3^5 = f(5). ⟦t⟧Kvantitet II är f(6) = 3^6 = 729, alltså tre gånger så mycket. ⟦f:C⟧Fällan är att multiplicera exponenterna, 2 · 3 = 6, och svara att kvantiteterna är lika. ⟦f:D⟧Båda värdena går att räkna ut exakt, så informationen räcker, ⟦s⟧och 243 < 729, så II är större."
+ },
+ "ovn-kva-052": {
+  "fp": "15dr6z",
+  "text": "⟦t⟧Båda talen är negativa och a ligger längre till vänster på tallinjen, alltså längre från 0 än b. ⟦t⟧Därför är |a| > |b|, och kvadraten blir störst för det tal som ligger längst från 0: a² > b². ⟦t⟧Exempel: a = −5 och b = −2 ger a² = 25 och b² = 4. ⟦f:B⟧Fällan är att tro att olikheten a < b behålls när man kvadrerar och svara att II är större – det gäller bara när talen inte är negativa. ⟦f:C⟧Likhet skulle kräva |a| = |b|, vilket är omöjligt för två olika negativa tal. ⟦s⟧Alltså är a² > b² för alla tillåtna värden, så I är större."
+ },
+ "ovn-kva-053": {
+  "fp": "1xaxfg7",
+  "text": "⟦t⟧Använd Pythagoras sats två gånger. ⟦t⟧Diagonalen i sidoytan med kanterna 3 cm och 6 cm är ⟦m⟧√(3² + 6²) = √45 cm. ⟦t⟧Den diagonalen och den återstående kanten 2 cm är kateter i en rätvinklig triangel där rymddiagonalen är hypotenusa: ⟦m⟧√(45 + 2²) = √49 = 7 cm. ⟦t⟧Kortare uttryckt är rymddiagonalen √(2² + 3² + 6²). ⟦f:B⟧Fällan är att stanna vid en sidodiagonal, till exempel √45 ≈ 6,7 cm, och svara att II är större. ⟦f:D⟧Alla mått är givna, så informationen räcker, ⟦s⟧och rymddiagonalen är exakt 7 cm, så I är lika med II."
+ },
+ "ovn-kva-054": {
+  "fp": "fnuj49",
+  "text": "⟦t⟧Kalla antalet cyklar som butik B sålde för b. Då sålde butik A 1,2b cyklar, och jämförelsen gäller 1,2b och b + 20. ⟦t⟧Skillnaden ⟦m⟧1,2b − (b + 20) = 0,2b − 20 ⟦t⟧är 0 precis när b = 100. ⟦t⟧Med b = 100 sålde A 120 cyklar och II är också 120, så de är lika. ⟦t⟧Med b = 50 sålde A 60 cyklar medan II är 70. ⟦t⟧Med b = 200 sålde A 240 cyklar medan II är 220. ⟦f:C⟧Fällan är att likställa 20 % med 20 stycken och svara att kvantiteterna är lika – 20 % fler är bara 20 cyklar om B sålde exakt 100. ⟦s⟧Alla tre fallen är möjliga, så informationen är otillräcklig."
+ },
+ "ovn-kva-055": {
+  "fp": "hax2wj",
+  "text": "⟦t⟧Fyra kast ger 2^4 = 16 lika sannolika utfall. ⟦t⟧Skriv K för krona och L för klave. Exakt två krona får man i utfallen KKLL, KLKL, KLLK, LKKL, LKLK och LLKK, alltså 6 utfall. ⟦t⟧Sannolikheten är ⟦m⟧6/16 = 3/8 = 0,375. ⟦f:C⟧Fällan är att resonera att hälften av kasten i genomsnitt blir krona och att exakt två krona därför har sannolikheten 1/2, och svara att de är lika. Två krona är visserligen det vanligaste antalet, men det inträffar i mindre än hälften av fallen. ⟦s⟧0,375 < 0,5, så II är större."
+ },
+ "ovn-kva-056": {
+  "fp": "1cydhhd",
+  "text": "⟦t⟧När två figurer är likformiga med längdskalan k är areaskalan k². ⟦t⟧Här är areaskalan 36/9 = 4, så längdskalan är √4 = 2. ⟦t⟧Alla sträckor i den större triangeln är dubbelt så långa, och därmed också omkretsen: ⟦m⟧2 · 12 = 24 cm. ⟦f:C⟧Fällan är att använda areaskalan på omkretsen, 4 · 12 = 48 cm, och svara att kvantiteterna är lika. ⟦f:D⟧Omkretsen är entydigt bestämd, så informationen räcker, ⟦s⟧och 24 cm < 48 cm, så II är större."
+ },
+ "ovn-kva-057": {
+  "fp": "10zdai3",
+  "text": "⟦t⟧Dela upp exponenten: 8^(1/3) är kubikroten ur 8, alltså 2, så 8^(2/3) = 2² = 4. ⟦t⟧En negativ exponent betyder det inverterade värdet: ⟦m⟧8^(−2/3) = 1/8^(2/3) = 1/4 = 0,25. ⟦f:B⟧En fälla är att tro att en negativ exponent ger ett negativt tal, till exempel −4, och svara att II är större. ⟦f:A⟧En annan är att räkna 8 · (2/3) eller att strunta i minustecknet och få ett tal större än 1, och svara att I är större. ⟦f:D⟧Det finns inga okända, så informationen räcker, ⟦s⟧och 8^(−2/3) är exakt 0,25, så I är lika med II."
+ },
+ "ovn-kva-058": {
+  "fp": "1wgp54j",
+  "text": "⟦t⟧Tre av de fem lapparna har udda tal: 1, 3 och 5. ⟦t⟧Med återläggning är chansen 3/5 vid båda dragningarna: ⟦m⟧3/5 · 3/5 = 9/25 = 0,36. ⟦t⟧Utan återläggning finns efter ett udda första drag bara 2 udda lappar kvar av 4: ⟦m⟧3/5 · 2/4 = 6/20 = 0,3. ⟦f:C⟧Fällan är att tro att återläggningen inte spelar någon roll och svara att de är lika. Utan återläggning minskar andelen udda lappar efter det första draget, så chansen att även det andra blir udda är lägre. ⟦s⟧0,36 > 0,3, så I är större."
+ },
+ "ovn-kva-059": {
+  "fp": "1jgk663",
+  "text": "⟦t⟧Sätt in y = 7 − x i xy = 12: ⟦m⟧x(7 − x) = 12, ⟦t⟧alltså x² − 7x + 12 = 0 och (x − 3)(x − 4) = 0. Då är x = 3 eller x = 4. ⟦t⟧Om x = 4 är y = 3 och I är större, men om x = 3 är y = 4 och II är större. ⟦t⟧Villkoren ändras inte om x och y byter plats, så ingenting avgör vilket av talen som är 4. ⟦f:A⟧Fällan är att hitta lösningen x = 4, y = 3 och svara att I är större. ⟦s⟧Kvantiteterna kan aldrig vara lika, men båda ordningarna är möjliga, så informationen är otillräcklig."
+ },
+ "ovn-kva-060": {
+  "fp": "eia50a",
+  "text": "⟦t⟧Vinkelsumman i en n-hörning är (n − 2) · 180°, eftersom den kan delas i n − 2 trianglar med diagonaler från ett hörn. ⟦t⟧För en åttahörning blir vinkelsumman ⟦m⟧6 · 180° = 1 080°. ⟦t⟧Alla åtta vinklarna är lika stora, så varje vinkel är ⟦m⟧1 080°/8 = 135°. ⟦f:B⟧Fällan är att dela ett helt varv, 360°, med 8 och få 45° – det är yttervinkeln, inte vinkeln i hörnet – och svara att II är större. ⟦s⟧Vinkeln är entydigt bestämd, så I är lika med II."
+ },
+ "ovn-kva-061": {
+  "fp": "x2w5f8",
+  "text": "⟦t⟧Med sex tal är medianen medelvärdet av de två mittersta talen när talen står i storleksordning, och vilka de är beror på n. ⟦t⟧Om n = 8 blir ordningen 3, 5, 8, 10, 14, 15 och medianen (8 + 10)/2 = 9, så kvantiteterna är lika. ⟦t⟧Om n = 1 är de mittersta talen 5 och 10, och medianen 7,5 är mindre än 9. ⟦t⟧Om n = 20 är de mittersta talen 10 och 14, och medianen 12 är större än 9. ⟦f:A⟧Fällan är att ta medianen av de fem kända talen, 10, och svara att I är större, utan att tänka på att n kan hamna var som helst i ordningen. ⟦s⟧Alla tre fallen är möjliga, så informationen är otillräcklig."
+ },
+ "ovn-kva-062": {
+  "fp": "6mswcg",
+  "text": "⟦t⟧En negativ exponent ger det inverterade värdet: om x = −t, där t > 0, är 2^x = 1/2^t och 3^x = 1/3^t. ⟦t⟧Eftersom 3^t > 2^t för alla positiva t är 1/3^t < 1/2^t. ⟦t⟧Exempel: x = −1 ger 2^x = 1/2 och 3^x = 1/3, och x = −2 ger 1/4 och 1/9. ⟦f:B⟧Fällan är att tro att den större basen alltid ger den större potensen och svara att II är större – det gäller bara för positiva exponenter. ⟦f:C⟧Likhet gäller bara för x = 0, som inte är tillåtet. ⟦s⟧För alla negativa x är 2^x störst, så I är större."
+ },
+ "ovn-kva-063": {
+  "fp": "1k8wypn",
+  "text": "⟦t⟧Båda kvantiteterna är positiva, så man kan jämföra deras kvadrater. ⟦t⟧Kvadraten av I är a² + 9 och kvadraten av II är ⟦m⟧(a + 3)² = a² + 6a + 9. ⟦t⟧Skillnaden är 6a, som är positiv eftersom a > 0. ⟦t⟧Exempel: a = 4 ger √25 = 5 mot 4 + 3 = 7. ⟦f:C⟧Fällan är att ta roten ur varje term för sig, √(a² + 9) = a + 3, och svara att de är lika – det stämmer bara för a = 0, som inte är tillåtet. ⟦s⟧Skillnaden 6a är positiv för alla tillåtna a, så II är större."
+ },
+ "ovn-kva-064": {
+  "fp": "1air3h9",
+  "text": "⟦t⟧Räkna ut poängsummorna: klass A har tillsammans 20 · 14 = 280 poäng och klass B 30 · 19 = 570 poäng. ⟦t⟧Det blir 850 poäng för 50 elever, alltså medelpoängen ⟦m⟧850/50 = 17. ⟦f:C⟧Fällan är att ta medelvärdet av de två medelvärdena, (14 + 19)/2 = 16,5, och svara att de är lika – det fungerar bara om klasserna är lika stora. Här väger klass B tyngre eftersom den har fler elever, så medelvärdet hamnar närmare 19. ⟦s⟧17 > 16,5, så I är större."
+ },
+ "ovn-kva-065": {
+  "fp": "1lg9tf3",
+  "text": "⟦t⟧Av medelvärdena följer att a + b = 20 och b + c = 28. ⟦t⟧Subtrahera den första ekvationen från den andra: ⟦m⟧(b + c) − (a + b) = 28 − 20, ⟦t⟧alltså c − a = 8. ⟦t⟧Talet b försvinner, så det spelar ingen roll att a, b och c inte går att bestämma var för sig. ⟦f:B⟧En fälla är att subtrahera medelvärdena direkt, 14 − 10 = 4, och svara att II är större. ⟦f:D⟧En annan är att tro att tre okända kräver tre ekvationer och svara att informationen är otillräcklig. ⟦s⟧c − a är alltid 8, så I är lika med II."
+ },
+ "ovn-kva-066": {
+  "fp": "rg67g2",
+  "text": "⟦t⟧Räkna med komplementhändelsen. ⟦t⟧Sannolikheten att det inte regnar en viss dag är 1 − 0,3 = 0,7, och att det inte regnar någon av de två dagarna är ⟦m⟧0,7 · 0,7 = 0,49. ⟦t⟧Sannolikheten för minst en regndag är då ⟦m⟧1 − 0,49 = 0,51. ⟦f:C⟧Fällan är att addera sannolikheterna, 0,3 + 0,3 = 0,6, och svara att de är lika. Additionen räknar fallet att det regnar båda dagarna två gånger: 0,6 − 0,3 · 0,3 = 0,51. ⟦s⟧0,51 < 0,6, så II är större."
+ },
+ "ovn-kva-067": {
+  "fp": "u530sj",
+  "text": "⟦t⟧En parallellograms area är basen gånger höjden. ⟦t⟧Med sidan 6 cm som bas är höjden avståndet mellan de två långa sidorna, och den kan aldrig vara längre än den lutande sidan på 4 cm. ⟦t⟧Om vinklarna är räta är parallellogrammen en rektangel, höjden 4 cm och arean 6 · 4 = 24 cm², så kvantiteterna är lika. ⟦t⟧Lutar sidorna blir höjden kortare; med till exempel höjden 2 cm är arean 12 cm² och II är större. ⟦f:C⟧Fällan är att räkna 6 · 4 = 24 cm² som om figuren alltid vore en rektangel och svara att de är lika. ⟦s⟧I kan aldrig vara större, men både likhet och II större är möjliga, så informationen är otillräcklig."
+ },
+ "ovn-kva-068": {
+  "fp": "62mrm2",
+  "text": "⟦t⟧Skriv förändringarna som förändringsfaktorer: 30 % större betyder x = 1,3y och 40 % mindre betyder y = 0,6z. ⟦t⟧Sätt in y: ⟦m⟧x = 1,3 · 0,6z = 0,78z, ⟦t⟧alltså 78 % av z. ⟦t⟧Det gäller hur stort z än är, eftersom båda kvantiteterna då är samma uttryck 0,78z. ⟦f:A⟧En fälla är att räkna ihop procentsatserna, +30 % och −40 % blir −10 %, få x = 0,9z och svara att I är större. ⟦f:D⟧En annan är att tro att man måste känna till z och svara att informationen är otillräcklig. ⟦s⟧x är alltid exakt 78 % av z, så I är lika med II."
+ },
+ "ovn-kva-069": {
+  "fp": "zvu3iz",
+  "text": "⟦t⟧Eftersom 2x och 12 är jämna måste 3y vara jämnt, så y är jämnt. ⟦t⟧y = 2 ger 2x = 6 och x = 3. ⟦t⟧y = 4 ger 2x = 0 och x = 0, som inte är positivt, och större y ger negativa x. ⟦t⟧Den enda lösningen är alltså x = 3 och y = 2. ⟦f:D⟧Fällan är att se en ekvation med två okända och svara att informationen är otillräcklig – utan kravet på heltal finns oändligt många lösningar, till exempel x = 1,5 och y = 3, men kravet att båda ska vara positiva heltal lämnar bara en. ⟦s⟧3 > 2, så I är större."
+ },
+ "ovn-kva-070": {
+  "fp": "sgem0f",
+  "text": "⟦t⟧De tal som är delbara med både 4 och 6 är multiplerna av deras minsta gemensamma multipel. ⟦t⟧Eftersom 4 = 2 · 2 och 6 = 2 · 3 är den 2 · 2 · 3 = 12, så n kan vara 12, 24, 36 och så vidare. ⟦t⟧Med n = 12 är II större, med n = 24 är de lika och med n = 36 är I större. ⟦f:C⟧Fällan är att multiplicera 4 · 6 = 24 och tro att det är det enda talet som är delbart med båda, och svara att de är lika – 4 och 6 har den gemensamma faktorn 2, så redan 12 fungerar. ⟦s⟧Alla tre fallen är möjliga, så informationen är otillräcklig."
+ },
+ "ovn-kva-071": {
+  "fp": "vmkhk1",
+  "text": "⟦t⟧Förläng med konjugatet: ⟦m⟧(√11 − √10)(√11 + √10) = 11 − 10 = 1, ⟦t⟧så √11 − √10 = 1/(√11 + √10). ⟦t⟧På samma sätt är ⟦m⟧√10 − 3 = √10 − √9 = 1/(√10 + 3). ⟦t⟧Båda är 1 delat med en summa, och eftersom √11 > 3 är nämnaren i I störst, vilket gör I minst. ⟦t⟧Kvadratroten växer alltså allt långsammare: steget från 10 till 11 ger en mindre ökning än steget från 9 till 10. ⟦t⟧Närmevärden bekräftar det: √11 ≈ 3,3166 och √10 ≈ 3,1623 ger I ≈ 0,154 och II ≈ 0,162. ⟦f:C⟧Fällan är att tro att två steg på en enhet ger lika stor skillnad och svara att de är lika. ⟦f:D⟧Det finns inga okända, så informationen räcker, ⟦s⟧och II är större."
+ },
+ "ovn-kva-072": {
+  "fp": "1p6ncrk",
+  "text": "⟦t⟧Produkten 0,5 · 0,4 = 0,2 gäller bara om A och B är oberoende, och det står inte i uppgiften. ⟦t⟧Tänk på ett lyckohjul med tio lika stora fält numrerade 1–10, och låt A vara att hjulet stannar på 1–5. ⟦t⟧Om B är att det stannar på 1–4 inträffar båda med sannolikheten 0,4, så I är större. ⟦t⟧Om B är 6–9 kan de aldrig inträffa samtidigt, sannolikheten är 0 och II är större. ⟦t⟧Om B är 4–7 inträffar båda vid 4 och 5, med sannolikheten 0,2, så de är lika. ⟦f:C⟧Fällan är att multiplicera sannolikheterna utan att veta att händelserna är oberoende och svara att de är lika. ⟦s⟧Alla tre fallen är möjliga, så informationen är otillräcklig."
+ },
+ "ovn-kva-073": {
+  "fp": "u84mnk",
+  "text": "⟦t⟧Kvadratkomplettera: ⟦m⟧x² − 6x + 10 = (x − 3)² − 9 + 10 = (x − 3)² + 1. ⟦t⟧En kvadrat är aldrig negativ och är 0 när x = 3, så det minsta värdet är f(3) = 1. ⟦t⟧Kontroll: 3² − 6 · 3 + 10 = 9 − 18 + 10 = 1. ⟦f:A⟧Fällan är att tro att det minsta värdet är konstanttermen, f(0) = 10, och svara att I är större. ⟦s⟧Grafen är en parabel som öppnar sig uppåt med minimipunkten (3, 1), så det minsta värdet är exakt 1, och I är lika med II."
+ },
+ "ovn-kva-074": {
+  "fp": "4puwod",
+  "text": "⟦t⟧60° är 60/360 = 1/6 av ett helt varv. ⟦t⟧Hela cirkelns omkrets är 2π · 6 = 12π cm, så bågen är ⟦m⟧12π/6 = 2π cm ≈ 6,28 cm. ⟦f:C⟧Fällan är att avrunda π till 3, få bågen till 6 cm och svara att de är lika. ⟦t⟧Man kan också se det utan räkning: de två radierna och den raka sträckan mellan bågens ändpunkter bildar en liksidig triangel, eftersom vinkeln mellan radierna är 60°. ⟦t⟧Den raka sträckan är alltså 6 cm, och bågen är längre än den raka sträckan. ⟦s⟧Bågen är 2π cm > 6 cm, så I är större."
+ },
+ "ovn-kva-075": {
+  "fp": "gck9lb",
+  "text": "⟦t⟧Flickor som spelar utgör 25 % av 60 %, alltså 0,25 · 0,60 = 0,15 av alla elever. ⟦t⟧Pojkarna är 40 % av eleverna, och de som spelar utgör 0,40 · 0,40 = 0,16 av alla elever. ⟦t⟧Totalt spelar ⟦m⟧0,15 + 0,16 = 0,31, ⟦t⟧det vill säga 31 %. ⟦f:C⟧Fällan är att ta medelvärdet av 25 % och 40 %, vilket ger 32,5 %, och svara att de är lika – det stämmer bara om det finns lika många flickor som pojkar. Här är flickorna fler, så den lägre andelen väger tyngre. ⟦f:D⟧Antalet elever behövs inte eftersom alla uppgifter är andelar. ⟦s⟧31 % < 32,5 %, så II är större."
+ },
+ "ovn-kva-076": {
+  "fp": "1gklvmv",
+  "text": "⟦t⟧Från varje hörn i en sexhörning går det diagonaler till alla hörn utom hörnet självt och de två grannhörnen, alltså till 6 − 3 = 3 hörn. ⟦t⟧Det ger 6 · 3 = 18, men då har varje diagonal räknats två gånger, en gång från varje ände, så antalet är ⟦m⟧18/2 = 9. ⟦t⟧Kontroll: det finns 6 · 5/2 = 15 sträckor mellan två hörn, och 6 av dem är sidor, så 15 − 6 = 9 är diagonaler. ⟦f:A⟧En fälla är att glömma att dela med 2 och svara att I är större. ⟦f:B⟧En annan är att bara räkna de tre långa diagonalerna genom mitten och svara att II är större. ⟦s⟧Sexhörningen behöver inte vara regelbunden; det finns alltid 9 diagonaler, så I är lika med II."
+ },
+ "ovn-kva-077": {
+  "fp": "m3uvph",
+  "text": "⟦t⟧x² är större ju längre från 0 talet x ligger. ⟦t⟧På den positiva sidan når x bara upp mot 2, där x² närmar sig 4. ⟦t⟧På den negativa sidan når x ner mot −3, där x² närmar sig 9 – men eftersom −3 inte är tillåtet blir x² aldrig 9. ⟦t⟧Exempel: x = −2,9 ger x² = 8,41. ⟦t⟧För alla tillåtna x är alltså |x| < 3 och x² < 9. ⟦f:D⟧Fällan är att behandla −3 som tillåtet, så att x² = 9 verkar möjligt, och svara att informationen är otillräcklig. ⟦f⟧Det går inte heller att kvadrera gränserna direkt, eftersom kvadrering inte bevarar olikheter när talen kan vara negativa. ⟦s⟧x² är alltid mindre än 9, så II är större."
+ },
+ "ovn-kva-078": {
+  "fp": "11kbha6",
+  "text": "⟦t⟧Om alla sju tal ökas med 3 ökar medelvärdet med 3, till 11. ⟦t⟧Om alla sedan multipliceras med 2 fördubblas medelvärdet, till 22. ⟦t⟧Summan av de sju nya talen är då ⟦m⟧7 · 22 = 154. ⟦t⟧När talet 26 läggs till blir summan 154 + 26 = 180 och antalet tal 8, så medelvärdet blir ⟦m⟧180/8 = 22,5. ⟦f:D⟧De enskilda talen behövs inte. ⟦f:C⟧En fälla är att glömma det åttonde talet, få 22 och svara att de är lika. ⟦f:B⟧En annan är att göra stegen i fel ordning, 2 · 8 + 3 = 19, vilket ger summan 7 · 19 + 26 = 159 och medelvärdet 159/8 ≈ 19,9, och svara att II är större. ⟦s⟧Medelvärdet blir 22,5, så I är större."
+ },
+ "ovn-kva-079": {
+  "fp": "1o7mwac",
+  "text": "⟦t⟧Undersök skillnaden: ⟦m⟧x² − (2x + 1) = x² − 2x − 1 = (x − 1)² − 2. ⟦t⟧Den är 0 när (x − 1)² = 2, alltså när x = 1 + √2 ≈ 2,41, och det värdet ligger i intervallet. ⟦t⟧Med x = 1 + √2 är kvantiteterna alltså lika. ⟦t⟧Med x = 2,1 är x² = 4,41 och 2x + 1 = 5,2, så II är större. ⟦t⟧Med x = 2,9 är x² = 8,41 och 2x + 1 = 6,8, så I är större. ⟦f:A⟧Fällan är att pröva bara ett värde, till exempel x = 2,5, som ger 6,25 mot 6, och svara att I är större. ⟦s⟧Alla tre fallen är möjliga, så informationen är otillräcklig."
+ },
+ "ovn-kva-080": {
+  "fp": "5f5dai",
+  "text": "⟦t⟧|x − 3| är avståndet från x till 3 på tallinjen och |x + 1| är avståndet från x till −1. ⟦t⟧Det enda tal som ligger lika långt från 3 och −1 är mittpunkten ⟦m⟧(3 + (−1))/2 = 1. ⟦t⟧Algebraiskt: antingen är x − 3 = x + 1, som ger −3 = 1 och saknar lösning, eller x − 3 = −(x + 1), som ger 2x = 2 och x = 1. ⟦t⟧Kontroll: |1 − 3| = 2 och |1 + 1| = 2. ⟦f:D⟧Fällan är att tro att en ekvation med absolutbelopp alltid har två lösningar och svara att informationen är otillräcklig. ⟦s⟧x = 1 är den enda lösningen, så I är lika med II."
+ },
+ "ovn-kva-081": {
+  "fp": "5hf2uj",
+  "text": "⟦t⟧f(3) = 9a + c och f(1) = a + c. ⟦t⟧Olikheten f(3) > f(1) blir ⟦m⟧9a + c > a + c. ⟦t⟧Subtrahera a + c från båda leden, så försvinner c och kvar blir 8a > 0, alltså a > 0. ⟦f:D⟧Fällan är att tro att den okända konstanten c gör det omöjligt att avgöra och svara att informationen är otillräcklig. ⟦f:B,C⟧a = 0 är inte möjligt, eftersom f då vore konstant och f(3) = f(1), och ett negativt a skulle ge f(3) < f(1). ⟦s⟧a är alltså positivt, så I är större."
+ },
+ "ovn-kva-082": {
+  "fp": "13q4o7q",
+  "text": "⟦t⟧Sätt y = 10 − x. ⟦t⟧Då är ⟦m⟧xy = x(10 − x) = 10x − x² = 25 − (x − 5)². ⟦t⟧Eftersom (x − 5)² aldrig är negativt är xy högst 25, och det värdet nås bara när x = y = 5. ⟦t⟧Med x = y = 5 är kvantiteterna alltså lika, men med till exempel x = 2 och y = 8 är xy = 16 och II är större. ⟦f:C⟧En fälla är att pröva bara x = y = 5 och svara att de är lika. ⟦f:B⟧En annan är att se att produkten aldrig överstiger 25 och svara att II är större utan att tänka på likhetsfallet. ⟦s⟧I kan aldrig vara större, men både likhet och II större är möjliga, så informationen är otillräcklig."
+ },
+ "ovn-kva-083": {
+  "fp": "1fzzwem",
+  "text": "⟦t⟧Entalssiffran i en produkt beror bara på faktorernas entalssiffror, så entalssiffrorna i en potens upprepar sig i ett mönster. ⟦t⟧För 7 ger 7, 7² = 49, 7³ = 343 och 7^4 = 2 401 entalssiffrorna 7, 9, 3, 1, och sedan börjar mönstret om. ⟦t⟧För 3 ger 3, 9, 27 och 81 entalssiffrorna 3, 9, 7, 1. ⟦t⟧Båda mönstren har längden 4, och 23 = 4 · 5 + 3, så exponenten 23 hamnar på tredje platsen. ⟦t⟧Entalssiffran i 7^23 är därför 3 och i 3^23 är den 7. ⟦f:A⟧En fälla är att tro att den större basen ger den större entalssiffran och svara att I är större. ⟦f:C⟧En annan är att se att mönstren innehåller samma siffror och svara att de är lika. ⟦s⟧3 < 7, så II är större."
+ },
+ "ovn-kva-084": {
+  "fp": "9ja41q",
+  "text": "⟦t⟧|a − 2| är avståndet från a till 2 och |a + 2| är avståndet från a till −2. ⟦t⟧När a ligger mellan −2 och 2 är summan av avstånden till intervallets ändpunkter lika med intervallets längd, 4. ⟦t⟧Algebraiskt: för −2 ≤ a ≤ 2 är a − 2 ≤ 0 och a + 2 ≥ 0, så ⟦m⟧f(a) = (2 − a) + (a + 2) = 4. ⟦t⟧Exempel: f(0) = 2 + 2 = 4 och f(1,5) = 0,5 + 3,5 = 4, och även ändpunkterna ger f(2) = f(−2) = 4. ⟦f:D⟧Fällan är att tro att f(a) måste bero på a och svara att informationen är otillräcklig; utanför intervallet blir f större än 4, men det är uteslutet här. ⟦s⟧f(a) är alltid 4, så I är lika med II."
  },
  "ovn-kva-085": {
   "fp": "u1zye4",
   "text": "⟦t⟧Skriv olikheten som x³ − x > 0, alltså ⟦m⟧x(x − 1)(x + 1) > 0. ⟦t⟧Produkten är positiv när x > 1 och när −1 < x < 0. ⟦t⟧Med x = 2 är 8 > 2, så villkoret gäller och I är större. ⟦t⟧Med x = −0,5 är x³ = −0,125, som är större än −0,5, så villkoret gäller och II är större. ⟦f:A⟧Fällan är att dela båda leden med x utan att tänka på att olikheten vänder när x är negativt, få x² > 1 och tro att x > 1, och svara att I är större. ⟦f:C⟧Likhet är omöjlig, eftersom x = 1 ger 1 > 1, som inte stämmer. ⟦s⟧Både I större och II större är möjliga, så informationen är otillräcklig."
  },
+ "ovn-kva-086": {
+  "fp": "1obe976",
+  "text": "⟦t⟧Bilda skillnaden med gemensam nämnare: ⟦m⟧x/(x + 1) − (x − 1)/x = (x² − (x − 1)(x + 1))/(x(x + 1)) = (x² − x² + 1)/(x(x + 1)) = 1/(x(x + 1)). ⟦t⟧När x > 0 är nämnaren positiv, så skillnaden är positiv. ⟦t⟧Exempel: x = 1 ger 1/2 mot 0, och x = 4 ger 4/5 = 0,8 mot 3/4 = 0,75. ⟦f:C⟧Fällan är att se att båda bråken närmar sig 1 när x växer och svara att de är lika, men skillnaden 1/(x(x + 1)) blir aldrig 0. ⟦f:B⟧Villkoret x > 0 behövs: för −1 < x < 0 vore nämnaren negativ och II större. ⟦s⟧Skillnaden är positiv för alla tillåtna x, så I är större."
+ },
+ "ovn-kva-087": {
+  "fp": "1em9zfz",
+  "text": "⟦t⟧Vinkeln vid B är okänd, så arean kan variera, men den har ett största värde. ⟦t⟧Räkna BC som bas. Höjden mot BC är avståndet från A till linjen genom B och C, och det kan aldrig vara längre än sträckan AB = 5 cm. ⟦t⟧Arean är därför högst ⟦m⟧7 · 5/2 = 17,5 cm², ⟦t⟧och det värdet nås bara när vinkeln vid B är rät. ⟦f:D⟧Fällan är att se att vinkeln saknas och svara att informationen är otillräcklig – arean kan visserligen variera, men den når aldrig upp till 18 cm². ⟦s⟧Arean är alltid högst 17,5 cm², så II är större."
+ },
+ "ovn-kva-088": {
+  "fp": "f8frhw",
+  "text": "⟦t⟧Skriv båda leden med basen 3: ⟦m⟧9^x = (3²)^x = 3^(2x). ⟦t⟧Ekvationen blir 3^(2x) = 3^(x + 4), så exponenterna måste vara lika: ⟦m⟧2x = x + 4, ⟦t⟧alltså x = 4. ⟦s⟧Eftersom 4 > 3 är I större. ⟦f:D⟧Den som i stället skriver 9^x som 3^(x + 2) får x + 2 = x + 4, som saknar lösning, och kan frestas att svara att informationen är otillräcklig – men när en potens upphöjs till x multipliceras exponenten, så det blir 3^(2x). ⟦f:B,C,D⟧Ekvationen har exakt en lösning, så x är bestämt och varken lika med eller mindre än 3."
+ },
+ "ovn-kva-089": {
+  "fp": "1jcaloo",
+  "text": "⟦t⟧I kvantitet I är (−2)³ = −8 och (−2)² = 4, så ⟦m⟧I = −8 − 4 = −12. ⟦t⟧I kvantitet II gäller potensen bara tvåan: −2³ = −(2³) = −8 och 2² = 4, så ⟦m⟧II = −8 − 4 = −12. ⟦s⟧De är alltså lika. ⟦f:A⟧Den som räknar (−2)² som −4 får I = −8 + 4 = −4 och svarar att I är större, ⟦f:B⟧och den som tror att −2³ blir +8 får II = 8 − 4 = 4 och svarar att II är större. ⟦f:D⟧Det finns inga okända, så informationen räcker."
+ },
+ "ovn-kva-090": {
+  "fp": "ngwzf1",
+  "text": "⟦t⟧Subtrahera 3 från båda leden: ⟦m⟧−2x > 4. ⟦t⟧Dividera sedan med −2; när man delar en olikhet med ett negativt tal vänder olikhetstecknet, så x < −2. ⟦s⟧Kvantitet I är alltså alltid mindre än −2, och II är större. ⟦f:A⟧Den vanliga fällan är att glömma att vända tecknet och få x > −2, vilket ger svaret att I är större. ⟦f:C⟧Lika kan de inte vara, eftersom x = −2 ger 3 + 4 = 7, som inte är större än 7. ⟦f:D⟧Olikheten bestämmer på vilken sida om −2 som x ligger, så informationen räcker."
+ },
+ "ovn-kva-091": {
+  "fp": "1qhugzh",
+  "text": "⟦t⟧x² > 9 gäller både när x > 3 och när x < −3, eftersom även negativa tal ger stora kvadrater. ⟦t⟧Med x = 4 är I större (4 > −3), men med x = −4 är II större (−4 < −3). ⟦s⟧Båda fallen är möjliga, så informationen är otillräcklig. ⟦f:A⟧Fällan är att dra roten ur båda leden och bara få x > 3 – då verkar I alltid vara större. ⟦f:C⟧Lika kan de inte vara, eftersom x = −3 ger x² = 9, som inte är större än 9."
+ },
  "ovn-kva-092": {
   "fp": "1mnmi2b",
   "text": "⟦t⟧Utveckla med kvadreringsregeln: ⟦m⟧(√5 + √3)² = 5 + 2 · √5 · √3 + 3 = 8 + 2√15. ⟦t⟧Jämfört med 15 gäller det alltså om 2√15 är större än 7. Kvadrera båda (de är positiva): ⟦m⟧(2√15)² = 4 · 15 = 60 och 7² = 49. ⟦t⟧Eftersom 60 > 49 är 2√15 > 7, ⟦s⟧så I är större (I ≈ 15,75). ⟦f:B⟧Fällan är att glömma dubbla produkten och räkna (√5 + √3)² = 5 + 3 = 8, vilket ger svaret att II är större. ⟦f:C,D⟧Lika kan de inte vara eftersom 60 ≠ 49, och det finns inga okända, så informationen räcker."
+ },
+ "ovn-kva-093": {
+  "fp": "1c2aqh7",
+  "text": "⟦t⟧Addera ekvationerna: ⟦m⟧5x + 5y = 25, ⟦t⟧alltså x + y = 5. ⟦t⟧Subtrahera den andra ekvationen från den första: ⟦m⟧x − y = 12 − 13 = −1. ⟦t⟧Då är x = 2 och y = 3 (kontroll: 6 + 6 = 12 och 4 + 9 = 13), ⟦s⟧så II är större. ⟦f:A⟧Den som slarvar med tecknen vid subtraktionen och får x − y = 1 kommer fram till x = 3 och y = 2 och svarar att I är större. ⟦f:C,D⟧Ekvationssystemet har exakt en lösning, så x och y är bestämda och informationen räcker; de är inte lika."
+ },
+ "ovn-kva-094": {
+  "fp": "1baeraa",
+  "text": "⟦t⟧Vänsterledet består av fyra likadana termer: ⟦m⟧4 · 2^x = 2² · 2^x = 2^(x + 2). ⟦t⟧Ekvationen blir 2^(x + 2) = 2^9, så x + 2 = 9 och x = 7. ⟦s⟧Kvantiteterna är alltså lika. ⟦f:B⟧Fällan är att skriva vänsterledet som 2^(4x); då blir 4x = 9 och x = 2,25, så att II verkar större. ⟦f:B⟧Den som i stället skriver 4 · 2^x som 8^x = 2^(3x) får 3x = 9 och x = 3, vilket också felaktigt ger att II är större. ⟦f:A,D⟧Ekvationen har bara en lösning, så informationen räcker, och I kan inte vara större."
  },
  "ovn-kva-095": {
   "fp": "22jnnp",
   "text": "⟦t⟧Kvadrera båda leden: ⟦m⟧x = x², alltså x² − x = 0 och x(x − 1) = 0. ⟦t⟧Både x = 0 och x = 1 uppfyller den ursprungliga ekvationen (√0 = 0 och √1 = 1). ⟦t⟧Med x = 0 är II större, men med x = 1 är I större, ⟦s⟧så informationen är otillräcklig. ⟦f:A⟧Fällan är att dividera båda leden med √x och bara få x = 1, vilket ger svaret att I är större – men det får man bara göra om x ≠ 0. ⟦f:C⟧Inget av de möjliga värdena är 1/2, så kvantiteterna kan inte heller vara lika."
  },
+ "ovn-kva-096": {
+  "fp": "wmjmuu",
+  "text": "⟦t⟧Skriv olikheten som ⟦m⟧x² − 4x < 0, alltså x(x − 4) < 0. ⟦t⟧En produkt är negativ bara om faktorerna har olika tecken, och det gäller när 0 < x < 4. ⟦t⟧Man kan också se det direkt: x² är aldrig negativt, så 4x måste vara positivt och därmed x > 0. ⟦s⟧Kvantitet I är alltså alltid större. ⟦f:D⟧Fällan är att dividera båda leden med x och få x < 4, som verkar tillåta negativa x och ger svaret att informationen är otillräcklig – men för negativa x skulle olikheten vända. ⟦f:B,C⟧Med x = 0 blir båda leden 0, så x kan inte vara 0, och II kan aldrig vara större."
+ },
+ "ovn-kva-097": {
+  "fp": "f0pjuf",
+  "text": "⟦t⟧Förläng bråket med √3 + √2 och använd konjugatregeln i nämnaren: ⟦m⟧1/(√3 − √2) = (√3 + √2)/((√3 − √2)(√3 + √2)) = (√3 + √2)/(3 − 2) = √3 + √2. ⟦s⟧Kvantiteterna är alltså exakt lika. ⟦f:B⟧Fällan är att dela upp bråket som 1/√3 − 1/√2, som är negativt, och svara att II är större. ⟦f:A⟧Den som räknar med grovt avrundade närmevärden, till exempel √3 ≈ 1,7 och √2 ≈ 1,4, får I ≈ 1/0,3 ≈ 3,3 och II ≈ 3,1 och kan felaktigt svara att I är större. ⟦f:D⟧Det finns inga okända, så informationen räcker."
+ },
+ "ovn-kva-098": {
+  "fp": "1sjf336",
+  "text": "⟦t⟧För tal mellan 0 och 1 är roten större än talet självt: x = √x · √x, och eftersom √x < 1 blir x < √x. ⟦t⟧Till exempel är √(1/4) = 1/2, som är större än 1/4. ⟦s⟧Ett bråk med större nämnare är mindre, så 1/√x < 1/x och II är större; med x = 1/4 blir I = 2 och II = 4. ⟦f:A⟧Fällan är att tro att roten alltid är mindre än talet, vilket bara gäller för tal större än 1, och därför svara att I är större. ⟦f:C⟧Likhet skulle kräva √x = x, alltså x = 0 eller x = 1, och de värdena är uteslutna. ⟦f:D⟧Resultatet gäller för varje x i intervallet, så informationen räcker."
+ },
+ "ovn-kva-099": {
+  "fp": "424rrr",
+  "text": "⟦t⟧Av x/y = 3 följer x = 3y, och skillnaden mellan kvantiteterna är ⟦m⟧x − 2y = 3y − 2y = y. ⟦t⟧Om y är positivt, till exempel y = 1 och x = 3, är I större (3 > 2). ⟦t⟧Om y är negativt, till exempel y = −1 och x = −3, är II större (−3 < −2). ⟦s⟧Tecknet på y är okänt, så informationen är otillräcklig. ⟦f:A⟧Fällan är att tänka att tre gånger ett tal alltid är mer än två gånger samma tal och svara att I är större – det gäller bara positiva tal. ⟦f:C⟧Lika kan de inte vara, eftersom det skulle kräva y = 0, och då är x/y inte definierat."
+ },
  "ovn-kva-100": {
   "fp": "19wxazo",
   "text": "⟦t⟧Skriv om med primfaktorer: ⟦m⟧4^10 = 2^20 och 25^5 = 5^10. ⟦t⟧Då är ⟦m⟧I = 2^20 · 5^10 = 2^10 · (2^10 · 5^10) = 2^10 · 10^10 = 1024 · 10^10. ⟦t⟧Kvantitet II är 10^13 = 1000 · 10^10. ⟦s⟧Eftersom 1024 > 1000 är I större. ⟦f:C⟧Fällan är att avrunda 2^10 till 1000 och svara att de är lika. ⟦f:B⟧Den som slår ihop baserna utan att ta hänsyn till de olika exponenterna, till exempel 4^10 · 25^5 = 100^5 = 10^10, får felaktigt att II är större. ⟦f:D⟧Det finns inga okända, så informationen räcker."
+ },
+ "ovn-kva-101": {
+  "fp": "xtf9cd",
+  "text": "⟦t⟧Multiplicera in i parenteserna: ⟦m⟧5x − 10 − 3x + 12 = 10. ⟦t⟧Det ger 2x + 2 = 10, alltså 2x = 8 och x = 4. ⟦s⟧Eftersom 4 < 5 är II större. ⟦f:A⟧Den vanliga fällan är teckenfelet −3(x − 4) = −3x − 12; då blir ekvationen 2x − 22 = 10 och x = 16, så att I verkar större. ⟦f:A⟧Den som glömmer att multiplicera −3 med −4 och skriver 5x − 10 − 3x − 4 = 10 får 2x = 24 och x = 12, vilket också felaktigt ger att I är större. ⟦f:C,D⟧Ekvationen har exakt en lösning, så informationen räcker, och x är inte 5."
+ },
+ "ovn-kva-102": {
+  "fp": "1ualrxy",
+  "text": "⟦t⟧Faktorisera: ⟦m⟧x² − 2x = x(x − 2) = (√3 + 1)(√3 − 1) = (√3)² − 1² = 3 − 1 = 2. ⟦s⟧Kvantiteterna är alltså lika. ⟦t⟧Man kan också räkna direkt: x² = 3 + 2√3 + 1 = 4 + 2√3 och 2x = 2√3 + 2, så x² − 2x = 2. ⟦f:B⟧Fällan är att räkna (√3 + 1)² som 3 + 1 = 4 utan dubbla produkten; då blir I = 4 − 2√3 − 2 = 2 − 2√3, som är negativt, och II verkar större. ⟦f:A,D⟧x är ett bestämt tal, så informationen räcker, och I är inte större."
+ },
+ "ovn-kva-103": {
+  "fp": "1x8nulu",
+  "text": "⟦t⟧Multiplicera båda leden med 6 (ett positivt tal, så olikheten behåller riktningen): ⟦m⟧2(x + 2) − 3(x − 1) > 6, ⟦t⟧alltså 2x + 4 − 3x + 3 > 6. ⟦t⟧Det ger −x + 7 > 6, alltså −x > −1 och x < 1. ⟦s⟧Både x = 0,5 (I större), x = −1 (II större) och x = 0 (lika) uppfyller olikheten, så informationen är otillräcklig. ⟦f:B⟧Den som missar teckenbytet i −3(x − 1) och skriver −3x − 3 får −x + 1 > 6, alltså x < −5, och svarar att II är större. ⟦f:A⟧Den som glömmer att vända olikheten vid divisionen med −1 får x > 1 och svarar att I är större."
+ },
+ "ovn-kva-104": {
+  "fp": "1ncalt3",
+  "text": "⟦t⟧Kvadrera båda leden: ⟦m⟧x + 7 = (x − 5)² = x² − 10x + 25, ⟦t⟧alltså x² − 11x + 18 = 0, som kan skrivas (x − 2)(x − 9) = 0. ⟦t⟧Kvadreringen kan ge falska rötter, så båda måste prövas. ⟦t⟧x = 9 ger √16 = 4 och 9 − 5 = 4, vilket stämmer. ⟦t⟧x = 2 ger √9 = 3 men 2 − 5 = −3, vilket inte stämmer, eftersom en kvadratrot aldrig är negativ. ⟦s⟧Den enda lösningen är x = 9, och I är större. ⟦f:D⟧Den som behåller den falska roten tror att x kan vara både 2 och 9 och svarar att informationen är otillräcklig. ⟦f:B⟧Den som glömmer dubbla produkten och skriver (x − 5)² = x² − 25 får x² − x − 32 = 0, vars lösningar (ungefär 6,2 och −5,2) båda är mindre än 8, och svarar att II är större. ⟦f:C⟧Lika kan de inte vara, eftersom x = 8 ger √15 i vänsterledet men 3 i högerledet."
+ },
+ "ovn-kva-105": {
+  "fp": "sj1027",
+  "text": "⟦t⟧Använd kvadreringsregeln: ⟦m⟧(x + y)² = x² + 2xy + y² = 10 + 2 · 3 = 16. ⟦s⟧Eftersom x och y är positiva är x + y positivt, så x + y = 4 och kvantiteterna är lika (talen är 3 och 1). ⟦f:B⟧Fällan är att räkna (x + y)² = x² + y² = 10 och få x + y = √10 ≈ 3,16, vilket ger svaret att II är större. ⟦f:D⟧Den som tror att man måste känna x och y var för sig svarar att informationen är otillräcklig, men summan är bestämd ändå – det är villkoret att talen är positiva som utesluter x + y = −4. ⟦f:A⟧I kan inte vara större än 4."
+ },
+ "ovn-kva-106": {
+  "fp": "flu0qj",
+  "text": "⟦t⟧|x − 2| < 3 betyder att avståndet mellan x och 2 är mindre än 3, alltså −1 < x < 5. ⟦t⟧Heltalen är 0, 1, 2, 3 och 4, så I = 5. ⟦t⟧x² < 10 gäller för −√10 < x < √10, där √10 ≈ 3,16. ⟦t⟧Heltalen är −3, −2, −1, 0, 1, 2 och 3, så II = 7, ⟦s⟧och II är större. ⟦f:A⟧Den som glömmer de negativa heltalen i II får bara 0, 1, 2 och 3, alltså 4 tal, och svarar att I är större. ⟦f:C⟧Den som tar med ändpunkterna −1 och 5 i I får 7 tal och svarar att de är lika. ⟦f:D⟧Båda antalen går att räkna fram exakt, så informationen räcker."
+ },
+ "ovn-kva-107": {
+  "fp": "uys13e",
+  "text": "⟦t⟧Bryt ut 10^19 i II: ⟦m⟧10^20 − 10^19 = 10^19 · (10 − 1) = 9 · 10^19. ⟦t⟧Kvantitet I kan skrivas 9 · 9^19. ⟦s⟧Båda har faktorn 9, och eftersom 9^19 < 10^19 är I mindre, så II är större. ⟦f:A⟧Fällan är att subtrahera exponenterna och tro att 10^20 − 10^19 = 10^1 = 10; då verkar I vara mycket större. ⟦f:C⟧Den som tycker att både 9^20 och II ligger nära 10^20 kan gissa att de är ungefär lika, men II är 90 % av 10^20 medan 9^20 bara är cirka 12 % av 10^20. ⟦f:D⟧Det finns inga okända, så informationen räcker."
+ },
+ "ovn-kva-108": {
+  "fp": "txg3r3",
+  "text": "⟦t⟧Båda talen är positiva, så de kan jämföras genom att kvadreras: ⟦m⟧(2√7)² = 4 · 7 = 28 och (3√3)² = 9 · 3 = 27. ⟦s⟧Eftersom 28 > 27 är I större. ⟦f:B⟧Fällan är att låta den större faktorn framför roten avgöra och svara att II är större; men √7 är så mycket större än √3 att det mer än väger upp. ⟦f:C⟧Närmevärdena ligger nära varandra (I ≈ 5,29 och II ≈ 5,20), så det är lätt att gissa att de är lika, men kvadreringen visar exakt att de skiljer sig åt. ⟦f:D⟧Det finns inga okända, så informationen räcker."
+ },
+ "ovn-kva-109": {
+  "fp": "wq8ved",
+  "text": "⟦t⟧Den andra ekvationen är exakt den första multiplicerad med 2, så den ger ingen ny information. ⟦t⟧Systemet har därför oändligt många lösningar: x = 6 och y = 0 ger att I är större, x = 0 och y = 4 ger att II är större, och x = y = 2,4 ger att de är lika. ⟦s⟧Informationen är alltså otillräcklig. ⟦f⟧Fällan är att tro att två ekvationer med två obekanta alltid bestämmer båda talen; försöker man eliminera x försvinner även y och man får 0 = 0, vilket visar att ekvationerna säger samma sak."
+ },
+ "ovn-kva-110": {
+  "fp": "w4beuh",
+  "text": "⟦t⟧27^(2/3) betyder tredjeroten ur 27 upphöjd till 2: 3² = 9. ⟦t⟧16^(−1/4) betyder 1 delat med fjärderoten ur 16, alltså 1/2. ⟦t⟧Produkten blir ⟦m⟧9 · 1/2 = 4,5, ⟦s⟧så kvantiteterna är lika. ⟦f:A⟧Fällan är att multiplicera basen med exponenten, 27 · 2/3 = 18, vilket ger I = 9 och svaret att I är större. ⟦f:B⟧Den som tror att den negativa exponenten gör talet negativt och räknar 16^(−1/4) som −2 får I = −18 och svarar att II är större. ⟦f:D⟧Det finns inga okända, så informationen räcker."
+ },
+ "ovn-kva-111": {
+  "fp": "11htusv",
+  "text": "⟦t⟧Eftersom a² aldrig är negativt måste a ≠ 0 och b < 0, men om a vet man bara att det inte är 0. ⟦t⟧Med a = 1 och b = −1 är I större, med a = −3 och b = −1 är II större (a²b = −9), och med a = b = −1 är de lika (a²b = −1). ⟦s⟧Informationen är alltså otillräcklig. ⟦f:A⟧Fällan är att tro att a måste vara positivt och b negativt för att produkten ska bli negativ och därför svara att I är större – men a² är positivt oavsett vilket tecken a har."
+ },
+ "ovn-kva-112": {
+  "fp": "6u4eq3",
+  "text": "⟦t⟧Primtalsfaktorisera 72: ⟦m⟧72 = 8 · 9 = 2³ · 3². ⟦t⟧Ekvationen kan då skrivas ⟦m⟧2^(x − 3) = 3^(2 − y). ⟦t⟧En heltalspotens av 2 kan bara vara lika med en heltalspotens av 3 om båda är 1, så x = 3 och y = 2, ⟦s⟧och I är större. ⟦f:B⟧Fällan är att blanda ihop exponenterna och skriva 72 = 2² · 3³ – men 4 · 27 = 108, så det stämmer inte; det felet ger svaret att II är större. ⟦f:C,D⟧Faktoriseringen är entydig och ger bara en lösning, så informationen räcker, och x och y är inte lika."
+ },
+ "ovn-kva-113": {
+  "fp": "lv4uaz",
+  "text": "⟦t⟧Skillnaden mellan kvantiteterna är ⟦m⟧x − y = 2y + 1 − y = y + 1. ⟦s⟧Eftersom y < −1 är y + 1 < 0, alltså x < y och II är större. ⟦t⟧Till exempel ger y = −2 att x = −3. ⟦f:A⟧Fällan är att tänka att dubbla talet plus 1 alltid är större än talet och svara att I är större – för negativa tal blir dubbla talet mindre. ⟦f:C,D⟧Lika skulle kräva y = −1, men det är uteslutet, och eftersom y + 1 är negativt för alla tillåtna y räcker informationen."
+ },
+ "ovn-kva-114": {
+  "fp": "whdw5i",
+  "text": "⟦t⟧Pröva några värden. n = 1 ger −2 och −3, så I är större. ⟦t⟧n = 2 ger 4 och 9, så II är större. ⟦t⟧n = 0 ger 1 och 1, så de är lika. ⟦s⟧Eftersom alla tre utfallen är möjliga är informationen otillräcklig. ⟦f:A,B⟧Fällan är att utgå från att −2 > −3 och svara att I alltid är större, eller att −3 har större belopp och svara att II alltid är större. Vilken kvantitet som är störst beror på n, bland annat på om n är udda eller jämnt."
+ },
+ "ovn-kva-115": {
+  "fp": "mlssab",
+  "text": "⟦t⟧Skriv vänsterledet på gemensamt bråkstreck: ⟦m⟧1/a + 1/b = (a + b)/(ab) = 18/(ab). ⟦t⟧Ekvationen blir 18/(ab) = 1/2, alltså ab = 36, ⟦s⟧och kvantiteterna är lika. ⟦f:D⟧Man behöver inte känna a och b var för sig, så svaret att informationen är otillräcklig är fel (sådana tal finns, eftersom t² − 18t + 36 = 0 har två reella lösningar). ⟦f:B⟧Den som vänder på bråket fel och räknar ab = 18/2 = 9 svarar att II är större. ⟦f:A⟧Den som gissar att a = b = 9 får ab = 81 och svarar att I är större, men då blir 1/a + 1/b = 2/9, inte 1/2."
+ },
+ "ovn-kva-116": {
+  "fp": "jjxvir",
+  "text": "⟦t⟧En negativ exponent betyder att bråket vänds: ⟦m⟧(1/2)^(−3) = 2³ = 8 och (1/4)^(−1/2) = 4^(1/2) = √4 = 2. ⟦s⟧Kvantitet I är alltså 8 + 2 = 10, som är större än 9. ⟦f:B⟧Den som tappar minustecknet och räknar (1/4)^(−1/2) som (1/4)^(1/2) = 1/2 får I = 8,5 och svarar att II är större, och den som tror att den negativa exponenten ger ett negativt tal, (1/2)^(−3) = −8, får också att II är större. ⟦f:C,D⟧Lika blir det inte, eftersom 10 ≠ 9, och det finns inga okända, så informationen räcker."
+ },
+ "ovn-kva-117": {
+  "fp": "te1r5",
+  "text": "⟦t⟧Skriv båda med samma bas: 0,25 = 0,5², så ⟦m⟧0,25^4 = (0,5²)^4 = 0,5^8. ⟦t⟧När basen ligger mellan 0 och 1 blir potensen mindre ju större exponenten är, så 0,5^10 < 0,5^8 ⟦s⟧och II är större (I = 1/1024 och II = 1/256). ⟦f:A⟧Fällan är att jämföra baserna och tro att den mindre basen 0,25 ger det mindre talet, vilket ger svaret att I är större. ⟦f:C,D⟧Lika är de inte, eftersom exponenterna 10 och 8 skiljer sig när basen är densamma, och det finns inga okända, så informationen räcker."
+ },
+ "ovn-kva-118": {
+  "fp": "1h4ohnk",
+  "text": "⟦t⟧Sätt t = 3^x. ⟦t⟧Eftersom 3^(2x) = (3^x)² blir ekvationen ⟦m⟧t² − 2t − 3 = 0, ⟦t⟧som kan skrivas (t − 3)(t + 1) = 0. Alltså är t = 3 eller t = −1. ⟦t⟧Men 3^x är positivt för alla x, så t = −1 är omöjligt och 3^x = 3. ⟦s⟧Kvantiteterna är lika. ⟦f:D⟧Den som behåller lösningen t = −1 tror att 3^x kan vara både 3 och −1 och svarar att informationen är otillräcklig. ⟦f:B⟧Den som faktoriserar med fel tecken, (t + 3)(t − 1) = 0, får 3^x = 1 och svarar att II är större. ⟦f:A⟧Den enda möjliga lösningen ger exakt 3, så I kan inte vara större."
+ },
+ "ovn-kva-119": {
+  "fp": "ja0c5v",
+  "text": "⟦t⟧Roten ur ett tal i kvadrat är talets belopp: √(x²) = |x|. ⟦t⟧Ekvationen |x| = −x gäller för alla x ≤ 0. ⟦t⟧Med x = 0 är I större, med x = −2 är II större (√4 = 2 = −(−2)), och med x = −1 är de lika. ⟦s⟧Informationen är alltså otillräcklig. ⟦f:A⟧Fällan är att förenkla √(x²) till x; då blir ekvationen x = −x, som bara har lösningen x = 0, och svaret blir att I är större."
+ },
+ "ovn-kva-120": {
+  "fp": "p0jqos",
+  "text": "⟦t⟧Utveckla: ⟦m⟧(a − b)² = a² − 2ab + b². ⟦t⟧Skillnaden mot II är alltså −2ab. ⟦t⟧Eftersom a är positivt och b negativt är ab negativt, och då är −2ab positivt. ⟦s⟧I är därför alltid större; till exempel ger a = 1 och b = −1 att I = 4 och II = 2. ⟦f:C⟧Fällan är att glömma dubbla produkten och tro att (a − b)² = a² + b², vilket ger svaret att de är lika. ⟦f:B⟧Den som tror att (a − b)² = a² − b² svarar att II är större. ⟦f:D⟧Tecknen på a och b räcker för att avgöra saken, så informationen räcker."
+ },
+ "ovn-kva-121": {
+  "fp": "1fupqw6",
+  "text": "⟦t⟧Skriv ekvationen som ⟦m⟧x² − 2x − 15 = 0, ⟦t⟧som kan faktoriseras till (x − 5)(x + 3) = 0. ⟦t⟧Lösningarna är x = 5 och x = −3, men villkoret x < 0 lämnar bara x = −3. ⟦s⟧Då är x² = 9, som är mindre än 10, så II är större. ⟦f:A⟧Den som väljer x = 5 får x² = 25 och svarar att I är större, ⟦f:D⟧och den som bortser från villkoret ser två möjliga värden (25 och 9) och svarar att informationen är otillräcklig. ⟦f:C⟧Eftersom 9 ≠ 10 är kvantiteterna inte lika."
+ },
+ "ovn-kva-122": {
+  "fp": "1wuvhfv",
+  "text": "⟦t⟧Pröva några talpar. a = 2 och b = 1 ger 4 > 3, och då är I större. ⟦t⟧a = b = −1 ger 1/2 > 1/3, och då är de lika. ⟦t⟧a = −3 och b = −2 ger 1/8 > 1/9, och då är II större. ⟦s⟧Alla tre utfallen är möjliga, så informationen är otillräcklig. ⟦f:A⟧Fällan är att resonera att 3^b är större än 2^b och att a därför måste vara större än b, och svara att I är större – det stämmer när b ≥ 0, men för negativa b är 3^b mindre än 2^b."
+ },
+ "ovn-kva-123": {
+  "fp": "1j6y3gz",
+  "text": "⟦t⟧Undersök skillnaden ⟦m⟧x + 4/x − 4 = (x² − 4x + 4)/x = (x − 2)²/x. ⟦t⟧Täljaren är en kvadrat och därför aldrig negativ, och nämnaren är positiv, så x + 4/x ≥ 4 för alla positiva x (med likhet när x = 2). ⟦s⟧Kvantitet I är alltså alltid minst 4 och därmed större än 3. ⟦f:D⟧Fällan är att tro att uttrycket kan bli litet när x är litet – men då blir 4/x stort – och därför svara att informationen är otillräcklig. ⟦f:B,C⟧Likhet med 3 skulle kräva x² − 3x + 4 = 0, som saknar reella lösningar, och II kan aldrig vara större."
+ },
+ "ovn-kva-124": {
+  "fp": "113k3na",
+  "text": "⟦t⟧x − y blir störst när x är så stort och y så litet som möjligt: ⟦m⟧1 − (−3) = 4, ⟦t⟧så I = 4. ⟦t⟧För produkten måste ytterlighetsvärdena prövas: 1 · 2 = 2, 1 · (−3) = −3, (−4) · 2 = −8 och (−4) · (−3) = 12. ⟦s⟧Den största produkten är 12, så II är större. ⟦f:A⟧Fällan är att multiplicera de två största värdena, 1 · 2 = 2, och svara att I är större. ⟦f:D⟧Den som tror att svaret beror på vilka värden x och y faktiskt har svarar att informationen är otillräcklig, men frågan gäller de största möjliga värdena, och de är bestämda. ⟦f:C⟧4 och 12 är inte lika."
+ },
+ "ovn-kva-125": {
+  "fp": "mdjjse",
+  "text": "⟦t⟧Multiplicera båda leden med x − 2 (som inte kan vara 0, eftersom bråket då inte är definierat): ⟦m⟧x = 3(x − 2) = 3x − 6. ⟦t⟧Det ger 2x = 6 och x = 3, och kontrollen 3/(3 − 2) = 3 stämmer. ⟦s⟧Kvantiteterna är alltså lika. ⟦f:B⟧Fällan är att bara multiplicera 3 med x och skriva 3x − 2; då blir x = 1 och II verkar större. ⟦f:B⟧Den som slarvar med tecknet och skriver 3x + 6 får x = −3, vilket också felaktigt ger att II är större. ⟦f:A,D⟧Ekvationen har exakt en lösning, så informationen räcker, och I kan inte vara större."
+ },
+ "ovn-kva-126": {
+  "fp": "1dvyzhi",
+  "text": "⟦t⟧Uttrycket 4x − 2y är exakt dubbla vänsterledet: ⟦m⟧4x − 2y = 2(2x − y) = 2 · 5 = 10. ⟦t⟧Då är ⟦m⟧I = 10 + 1 = 11, ⟦s⟧och kvantiteterna är lika. ⟦f:D⟧Fällan är att tro att man måste känna x och y var för sig och därför svara att informationen är otillräcklig – det finns oändligt många par (x, y), men alla ger samma värde på 4x − 2y. ⟦f:A⟧Den som räknar 2(2x − y) + 1 som 2 · (5 + 1) = 12 svarar felaktigt att I är större. ⟦f:B⟧II kan inte vara större, eftersom I alltid är exakt 11."
+ },
+ "ovn-kva-127": {
+  "fp": "sd60yb",
+  "text": "⟦t⟧Eftersom 2^6 = 64 är a = 2 en lösning, men exponenten är jämn, så även (−2)^6 = 64. ⟦t⟧Ekvationen har alltså lösningarna a = 2 och a = −2. ⟦s⟧Med a = 2 är kvantiteterna lika, och med a = −2 är II större, så informationen är otillräcklig. ⟦f:C⟧Fällan är att bara ta med den positiva lösningen och svara att de är lika. ⟦f:A⟧Den som dividerar 64 med 6 i stället för att dra sjätteroten får a ≈ 10,7 och svarar att I är större."
+ },
+ "ovn-kva-128": {
+  "fp": "1fhjy1o",
+  "text": "⟦t⟧Kalla sidorna a och b. ⟦t⟧Omkretsen ger 2(a + b) = 28, så a + b = 14, och Pythagoras sats ger ⟦m⟧a² + b² = 10² = 100. ⟦t⟧Eftersom (a + b)² = a² + 2ab + b² blir ⟦m⟧196 = 100 + 2ab, ⟦t⟧så 2ab = 96 och arean ab = 48 cm². (Sidorna är 6 cm och 8 cm.) ⟦s⟧Kvantiteterna är alltså lika. ⟦f:D⟧Fällan är att tro att informationen är otillräcklig eftersom sidorna inte anges – omkretsen och diagonalen bestämmer tillsammans arean exakt. ⟦f:A⟧Den som räknar 7 · 7 = 49 cm², som om sidorna vore lika långa, svarar felaktigt att I är större; med två sidor på 7 cm skulle diagonalen bli √98 ≈ 9,9 cm, inte 10 cm. ⟦f:B⟧Arean är exakt 48 cm², så II är inte heller större."
+ },
+ "ovn-kva-129": {
+  "fp": "db7y0i",
+  "text": "⟦t⟧Klotet nuddar alla sidoytor, så dess diameter är lika med kubens kantlängd, 6 cm, och radien är 3 cm. ⟦t⟧Klotets volym är ⟦m⟧(4/3)π · 3³ = 36π cm³. ⟦t⟧Kubens volym är 6³ = 216 cm³, så halva kubens volym är 108 cm³. ⟦s⟧Eftersom π > 3 är 36π > 36 · 3 = 108 (36π ≈ 113,1), så I är större. ⟦f:C⟧Den som avrundar π till 3 får felaktigt att kvantiteterna är lika, ⟦f:B⟧och den som glömmer faktorn 4/3 får 27π ≈ 84,8 cm³ och tror att II är större. ⟦f:D⟧Alla mått är givna, så informationen räcker."
  },
  "ovn-kva-130": {
   "fp": "1xbk1wo",
   "text": "⟦t⟧Rita en rektangel med hörnen (0, 0), (4, 0), (4, 3) och (0, 3) runt triangeln. Rektangeln har arean 4 · 3 = 12. ⟦t⟧Dra bort de tre rätvinkliga trianglar som ligger innanför rektangeln men utanför triangeln: mellan (0, 0) och (4, 1) är kateterna 4 och 1, arean 2; mellan (4, 1) och (1, 3) är kateterna 3 och 2, arean 3; mellan (1, 3) och (0, 0) är kateterna 1 och 3, arean 1,5. ⟦t⟧Triangelns area blir ⟦m⟧12 − (2 + 3 + 1,5) = 5,5 areaenheter, ⟦s⟧så II är större. ⟦f:C⟧Fällan är att tro att triangeln täcker halva rektangeln och svara att de är lika – det gäller bara när en av triangelns sidor är en hel sida av rektangeln och det tredje hörnet ligger på den motsatta sidan, och här ligger bara ett av hörnen i rektangelns hörn. ⟦f:A,D⟧Arean är mindre än 6, så I är inte större, och hörnen är givna, så informationen räcker."
  },
+ "ovn-kva-131": {
+  "fp": "1mwsntl",
+  "text": "⟦t⟧Att punkten ligger på linjen betyder att b = 2a − 3. ⟦t⟧Vilken punkt på linjen det är framgår inte, så pröva några: med a = 0 blir b = −3 och I är större; med a = 5 blir b = 7 och II är större; med a = 3 blir b = 3 och de är lika. ⟦t⟧Skillnaden b − a = a − 3 kan alltså vara negativ, positiv eller noll. ⟦f:B⟧Fällan är att tro att y-värdet måste vara störst eftersom linjen lutar uppåt – lutningen säger bara hur b förändras när a ökar, inte hur stort b är jämfört med a. ⟦s⟧Ingen av de tre jämförelserna gäller alltid, så informationen är otillräcklig."
+ },
+ "ovn-kva-132": {
+  "fp": "1im9rpp",
+  "text": "⟦t⟧Räkna inifrån och ut. ⟦m⟧I: g(2) = 2² − 1 = 3, och f(3) = 2 · 3 + 3 = 9. ⟦m⟧II: f(2) = 2 · 2 + 3 = 7, och g(7) = 7² − 1 = 48. ⟦s⟧Alltså är II större. ⟦f:C⟧Fällan är att tro att ordningen inte spelar någon roll och svara att de är lika – det stämmer för produkten f(2) · g(2) = 7 · 3 = 21, men inte för sammansatta funktioner. ⟦f:A⟧Den som blandar ihop vilken funktion som ska användas först byter plats på kvantiteterna och svarar felaktigt att I är större. ⟦f:D⟧Båda värdena går att beräkna, så informationen räcker."
+ },
+ "ovn-kva-133": {
+  "fp": "1qdvuwf",
+  "text": "⟦t⟧Mittpunkten ligger lika långt från A som från B, så steget från A till mittpunkten ska tas en gång till. ⟦t⟧Från A = (−1, 1) till (3, 4) ökar x med 4 och y med 3. ⟦t⟧Ett lika stort steg till ger ⟦m⟧B = (3 + 4, 4 + 3) = (7, 7). ⟦s⟧Båda koordinaterna är 7, så kvantiteterna är lika. ⟦f:A,B⟧Fällan är att ta medelvärdet av A och mittpunkten, vilket ger x = 1 och y = 2,5 och svaret att II är större, eller att stanna vid stegen 4 och 3 och svara att I är större. ⟦f:D⟧Punkten B är entydigt bestämd, så informationen räcker."
+ },
+ "ovn-kva-134": {
+  "fp": "z605a5",
+  "text": "⟦t⟧Kalla den gemensamma omkretsen O. Kvadratens sida är O/4, så dess area är O²/16. ⟦t⟧Cirkelns radie är O/(2π), så dess area är ⟦m⟧π · (O/(2π))² = O²/(4π). ⟦s⟧Eftersom 4π ≈ 12,6 är mindre än 16 är O²/(4π) större än O²/16, alltså är I större. ⟦t⟧Exempel: med omkretsen 4π cm har cirkeln radien 2 cm och arean 4π ≈ 12,6 cm², medan kvadraten har sidan π cm och arean π² ≈ 9,9 cm². ⟦f:C,D⟧Fällan är att tro att samma omkrets ger samma area, eller att svaret beror på hur stor omkretsen är – förhållandet mellan areorna är alltid 16/(4π) = 4/π, så I är större oavsett storlek och informationen räcker."
+ },
+ "ovn-kva-135": {
+  "fp": "g40dx0",
+  "text": "⟦t⟧Vinkelsumman är 180°, så de två andra vinklarna är tillsammans 80°. Hur de fördelas framgår inte. ⟦t⟧Är de 40° och 40° är den minsta vinkeln 40° och I är större. ⟦t⟧Är de 20° och 60° är den minsta 20° och II är större. ⟦t⟧Är de 30° och 50° är den minsta 30° och kvantiteterna är lika. ⟦f:A⟧Fällan är att anta att triangeln är likbent och räkna med 40° – det står inte i uppgiften. ⟦s⟧Alla tre fallen är möjliga, så informationen är otillräcklig."
+ },
+ "ovn-kva-136": {
+  "fp": "w818zf",
+  "text": "⟦t⟧Diagonalerna i en romb halverar varandra och skär varandra under rät vinkel. ⟦t⟧De delar romben i fyra rätvinkliga trianglar med kateterna 3 cm och 4 cm, så sidan är ⟦m⟧√(3² + 4²) = 5 cm. ⟦t⟧Arean är diagonalernas produkt delad med 2: ⟦m⟧6 · 8/2 = 24 cm². ⟦t⟧Arean är också sida gånger höjd, så höjden är ⟦m⟧24/5 = 4,8 cm, ⟦s⟧och II är större. ⟦f:C⟧Fällan är att ta sidan 5 cm som höjd och svara att de är lika – höjden är bara lika med sidan när vinklarna är räta, och då vore diagonalerna lika långa. ⟦f:A,D⟧Höjden kan aldrig vara längre än sidan, så I är inte större, och allt går att räkna ut, så informationen räcker."
+ },
+ "ovn-kva-137": {
+  "fp": "1wkvtp3",
+  "text": "⟦t⟧Villkoret f(4) > 7 betyder 4k + 3 > 7, alltså 4k > 4 och k > 1. ⟦t⟧Då är ⟦m⟧f(2) = 2k + 3 > 2 · 1 + 3 = 5, ⟦s⟧så I är större. ⟦f:D⟧Fällan är att svara att informationen är otillräcklig eftersom k inte är känt – olikheten räcker för att avgöra jämförelsen. ⟦f⟧Den som halverar hela olikheten och drar slutsatsen att f(2) > 3,5 glömmer att konstanten 3 inte ska halveras och får en för svag slutsats. ⟦f:B,C⟧Eftersom k > 1 kan f(2) varken vara lika med 5 eller mindre än 5."
+ },
+ "ovn-kva-138": {
+  "fp": "1mlgbz9",
+  "text": "⟦t⟧Båda trianglarna är likbenta, så höjden mot basen delar basen mitt itu. ⟦t⟧P: halva basen är 3 cm, höjden √(5² − 3²) = 4 cm och arean 6 · 4/2 = 12 cm². ⟦t⟧Q: halva basen är 4 cm, höjden √(5² − 4²) = 3 cm och arean 8 · 3/2 = 12 cm². ⟦s⟧Areorna är lika. ⟦f:B⟧Fällan är att tro att Q har störst area eftersom den har längre bas och större omkrets och svara att II är större – den längre basen vägs exakt upp av den lägre höjden. ⟦f:A⟧Den som tror att P är större för att den liknar en liksidig triangel mer gör samma misstag åt andra hållet. ⟦f:D⟧Alla sidor är givna, så informationen räcker."
+ },
+ "ovn-kva-139": {
+  "fp": "1nzrde0",
+  "text": "⟦t⟧Den längsta sträckan mellan två punkter på en cirkel är en diameter, här 2 · 5 = 10 cm. ⟦t⟧Ligger A och B mitt emot varandra är AB = 10 cm och kvantiteterna lika; ligger de närmare varandra är AB kortare och II är större. ⟦s⟧AB kan aldrig vara längre än 10 cm, men eftersom både likhet och II större är möjliga är informationen otillräcklig. ⟦f:B,C⟧Fällan är att svara att II är större utan att tänka på fallet där AB är en diameter, eller att anta att AB är en diameter och svara att de är lika."
+ },
+ "ovn-kva-140": {
+  "fp": "ex1qu5",
+  "text": "⟦t⟧Cylinderns volym är ⟦m⟧π · r² · h = π · 3² · 4 = 36π cm³. ⟦t⟧En kons volym är en tredjedel av volymen hos en cylinder med samma botten och höjd: ⟦m⟧π · 6² · 3/3 = 36π cm³. ⟦s⟧Kvantiteterna är lika. ⟦f:B⟧Den som glömmer att dela med 3 får konens volym till 108π cm³ och svarar att II är större. ⟦f:A⟧Den som räknar med radien i stället för radien i kvadrat får 12π cm³ för cylindern och 6π cm³ för konen och svarar att I är större. ⟦f:D⟧Alla mått är givna, så informationen räcker."
+ },
+ "ovn-kva-141": {
+  "fp": "10tkgk9",
+  "text": "⟦t⟧En tangent är vinkelrät mot radien i tangeringspunkten, så triangeln PTM har en rät vinkel vid T. ⟦t⟧Hypotenusan är PM = 13 cm och kateten MT = 5 cm, så ⟦m⟧PT = √(13² − 5²) = √(169 − 25) = √144 = 12 cm. ⟦s⟧Alltså är II större. ⟦f:A⟧Fällan är att addera kvadraterna, √(13² + 5²) ≈ 13,9 cm, och svara att I är större – men PT är en katet och måste vara kortare än hypotenusan 13 cm. ⟦f:D⟧Det finns två tangenter från P, men de är lika långa, så PT är entydigt bestämd och informationen räcker; ⟦f:C⟧12 cm är inte lika med 12,5 cm."
+ },
+ "ovn-kva-142": {
+  "fp": "459mo1",
+  "text": "⟦t⟧Lutningen är ⟦m⟧k = (−3 − 5)/(6 − 2) = −8/4 = −2, ⟦t⟧så linjen är y = −2x + m. ⟦t⟧Punkten (2, 5) ger 5 = −4 + m, alltså m = 9. ⟦t⟧Linjen skär y-axeln där x = 0, i y = 9, och x-axeln där y = 0: 0 = −2x + 9 ger x = 4,5. ⟦s⟧Alltså är I större. ⟦f:B⟧Den som räknar lutningen som förändringen i x delad med förändringen i y får k = −1/2 och linjen y = −x/2 + 6, med skärningarna 6 och 12, och svarar felaktigt att II är större. ⟦f:C,D⟧Två punkter bestämmer linjen entydigt, så informationen räcker, och 9 och 4,5 är inte lika."
+ },
+ "ovn-kva-143": {
+  "fp": "1qvo8c3",
+  "text": "⟦t⟧Diagonalernas längder beror på parallellogrammens vinklar, som inte är givna. ⟦t⟧Diagonalen BD ligger mitt emot vinkel A i triangeln ABD, och diagonalen AC ligger mitt emot vinkel B i triangeln ABC. ⟦t⟧Båda trianglarna har sidorna 8 cm och 5 cm kring vinkeln, och med samma två sidor blir den motstående sidan längre ju större vinkeln är. ⟦t⟧Är vinkel A spetsig är vinkel B trubbig, och då är AC längst och I större. ⟦t⟧Är vinkel A trubbig gäller det omvända och II är större. ⟦t⟧Är alla vinklar räta är båda diagonalerna √(8² + 5²) = √89 cm och kvantiteterna lika. ⟦f:C⟧Fällan är att räkna som om vinklarna vore räta och svara att de är lika. ⟦s⟧Alla tre fallen är möjliga, så informationen är otillräcklig."
+ },
+ "ovn-kva-144": {
+  "fp": "1o5rikm",
+  "text": "⟦t⟧Höjden delar den liksidiga triangeln i två rätvinkliga trianglar med hypotenusan 4 cm och den kortare kateten 2 cm. ⟦t⟧Höjden är ⟦m⟧√(4² − 2²) = √12 = 2√3 cm, ⟦t⟧och arean är ⟦m⟧4 · 2√3/2 = 4√3 cm². ⟦s⟧Eftersom 4√3 = √48 och √48 < √49 = 7 är arean mindre än 7 cm² (ungefär 6,93 cm²), så II är större. ⟦f:A⟧Fällan är att ta sidan 4 cm som höjd och få 4 · 4/2 = 8 cm², vilket ger svaret att I är större. ⟦f:C,D⟧Triangeln är helt bestämd, så informationen räcker, och arean är inte exakt 7 cm²."
+ },
+ "ovn-kva-145": {
+  "fp": "1yeqppp",
+  "text": "⟦t⟧Dela f(3) med f(1): ⟦m⟧a · b³/(a · b) = b² = 24/6 = 4. ⟦t⟧Eftersom b är positiv är b = 2, och då ger f(1) = 2a = 6 att a = 3. ⟦t⟧Alltså är ⟦m⟧f(0) = a · b^0 = 3 · 1 = 3, ⟦s⟧och kvantiteterna är lika. ⟦f:B⟧Fällan är att tro att funktionen ökar lika mycket i varje steg, som en rät linje: ökningen 18 på två steg ger 9 per steg och f(0) = 6 − 9 = −3, och svaret blir då att II är större. ⟦f:B⟧Den som glömmer faktorn a och svarar f(0) = b^0 = 1 hamnar också fel. ⟦f:A,D⟧Villkoren bestämmer a och b entydigt, så informationen räcker, och I är inte större."
+ },
+ "ovn-kva-146": {
+  "fp": "lk1s7",
+  "text": "⟦t⟧Kantlängderna är positiva heltal med produkten 24. ⟦t⟧Med kanterna a, b och c är begränsningsarean 2(ab + ac + bc). ⟦t⟧Alla möjligheter: 1 · 1 · 24 ger 98 cm², 1 · 2 · 12 ger 76 cm², 1 · 3 · 8 ger 70 cm², 1 · 4 · 6 ger 68 cm², 2 · 2 · 6 ger 56 cm² och 2 · 3 · 4 ger 2(6 + 8 + 12) = 52 cm². ⟦t⟧Begränsningsarean är alltså aldrig mindre än 52 cm², men den kan vara lika med 52 cm² (kanterna 2, 3 och 4 cm) eller större (till exempel 56 cm²). ⟦f:A,C⟧Fällan är att bara pröva det mest kubliknande rätblocket och svara att de är lika, eller att se att 52 cm² är det minsta värdet och svara att I är större. ⟦s⟧Eftersom både likhet och I större är möjliga är informationen otillräcklig."
+ },
+ "ovn-kva-147": {
+  "fp": "6q0zvh",
+  "text": "⟦t⟧Med radien r är omkretsen 2πr, och med radien r + 1 är den ⟦m⟧2π(r + 1) = 2πr + 2π. ⟦t⟧Omkretsen ökar alltså med 2π cm ≈ 6,28 cm, oavsett hur stor cirkeln är från början. ⟦s⟧Eftersom 2π > 6 är I större. ⟦f:D⟧Fällan är att svara att informationen är otillräcklig eftersom radien inte är given – ökningen beror inte på radien. ⟦f:B,C⟧Den som räknar med π ≈ 3 får ökningen 6 cm och svarar felaktigt att de är lika, och II kan aldrig vara större."
+ },
+ "ovn-kva-148": {
+  "fp": "dgv1hc",
+  "text": "⟦t⟧Nollställena är −1 och 5, och x²-termen har koefficienten 1, så f kan skrivas ⟦m⟧f(x) = (x + 1)(x − 5) = x² − 5x + x − 5 = x² − 4x − 5. ⟦s⟧Alltså är b = −4 och c = −5, och eftersom −4 > −5 är II större. ⟦f:A⟧Fällan är att slarva med tecknen: konstanttermen är 1 · (−5) = −5, inte 5. Den som får c = 5 svarar felaktigt att I är större. ⟦f:C,D⟧Nollställena bestämmer båda konstanterna entydigt, så informationen räcker, och −5 och −4 är inte lika."
+ },
+ "ovn-kva-149": {
+  "fp": "1vyjxe",
+  "text": "⟦t⟧Stegen, väggen och marken bildar en rätvinklig triangel med hypotenusan 5 m. ⟦t⟧Från början når toppen höjden ⟦m⟧√(5² − 3²) = √16 = 4 m. ⟦t⟧När foten står 4 m från väggen når toppen ⟦m⟧√(5² − 4²) = √9 = 3 m. ⟦s⟧Toppen glider alltså 4 − 3 = 1 m nedåt, precis lika långt som foten flyttas utåt, och kvantiteterna är lika. ⟦f:A,B⟧Fällan är att gissa att toppen måste röra sig kortare eller längre än foten och svara att I eller II är större – i de flesta lägen skiljer sig sträckorna, men just här blir de lika. ⟦f:D⟧Alla mått är givna, så informationen räcker."
+ },
+ "ovn-kva-150": {
+  "fp": "19njyn5",
+  "text": "⟦t⟧Kalla sidorna a och b, så att ab = 18. ⟦t⟧Eftersom (a − b)² ≥ 0 är a² + b² ≥ 2ab, och därmed är ⟦m⟧(a + b)² = a² + 2ab + b² ≥ 4ab = 72. ⟦t⟧Alltså är a + b ≥ √72 ≈ 8,49 och omkretsen 2(a + b) ≥ 2√72 ≈ 16,97 cm. ⟦t⟧Det minsta värdet nås när båda sidorna är √18 cm; alla andra sidlängder ger större omkrets, till exempel 3 cm och 6 cm med omkretsen 18 cm. ⟦s⟧Omkretsen är därför alltid större än 16 cm, och I är större. ⟦f:B,C,D⟧Fällan är att svara att informationen är otillräcklig eftersom sidorna inte är kända – omkretsen kan visserligen variera, men den kommer aldrig ner till 16 cm, så varken likhet eller II större är möjligt."
+ },
+ "ovn-kva-151": {
+  "fp": "1wl1sgl",
+  "text": "⟦t⟧Pythagoras sats ger c² = a² + b², så II är 2a² + 2b². ⟦t⟧Kvantitet I är (a + b)² = a² + 2ab + b². ⟦t⟧Skillnaden ⟦m⟧II − I = a² − 2ab + b² = (a − b)², ⟦t⟧som aldrig är negativ. ⟦t⟧Är kateterna olika långa är skillnaden positiv och II större, till exempel med a = 3, b = 4 och c = 5: I är 49 och II är 50. ⟦t⟧Är kateterna lika långa är skillnaden 0 och kvantiteterna lika, till exempel med a = b = 1 och c = √2: båda är 4. ⟦f:B⟧Fällan är att pröva bara en välkänd triangel som 3, 4, 5 och svara att II är större. ⟦s⟧I kan aldrig vara större, men eftersom både likhet och II större är möjliga är informationen otillräcklig."
+ },
+ "ovn-kva-152": {
+  "fp": "cisyhg",
+  "text": "⟦t⟧Dra höjderna från den korta sidans ändpunkter ner till den långa sidan. ⟦t⟧Eftersom de lutande sidorna är lika långa sticker den långa sidan ut lika mycket på var sida: ⟦m⟧(10 − 4)/2 = 3 cm. ⟦t⟧Varje lutande sida är då hypotenusa i en rätvinklig triangel med kateten 3 cm, så höjden är ⟦m⟧√(5² − 3²) = 4 cm. ⟦t⟧Arean är ⟦m⟧(4 + 10)/2 · 4 = 28 cm², ⟦s⟧så II är större. ⟦f:A⟧Fällan är att använda den lutande sidan 5 cm som höjd: (4 + 10)/2 · 5 = 35 cm², vilket ger svaret att I är större. ⟦f:C,D⟧Måtten bestämmer figuren entydigt, så informationen räcker, och 28 cm² är inte lika med 30 cm²."
+ },
+ "ovn-kva-153": {
+  "fp": "3yxi36",
+  "text": "⟦t⟧Grafen till y = |x − 3| är ett V med spetsen i (3, 0). ⟦t⟧Den skär linjen y = 3 där |x − 3| = 3, det vill säga där x = 0 och där x = 6. ⟦t⟧Triangeln har alltså hörnen (0, 3), (6, 3) och (3, 0). ⟦t⟧Basen längs linjen y = 3 är 6 och höjden från spetsen upp till linjen är 3, så arean är ⟦m⟧6 · 3/2 = 9 areaenheter. ⟦s⟧Kvantiteterna är lika. ⟦f:A,B⟧Fällan är att bara hitta skärningen x = 6 och räkna med basen 3, vilket ger 4,5 och svaret att II är större, eller att glömma att dela med 2 och få 18 och svaret att I är större. ⟦f:D⟧Området är entydigt bestämt, så informationen räcker."
+ },
+ "ovn-kva-154": {
+  "fp": "1qzt1dz",
+  "text": "⟦t⟧En liter är 1 dm³ = 1 000 cm³, så 20 liter är 20 000 cm³. ⟦t⟧Bottenytan är ⟦m⟧50 · 30 = 1 500 cm². ⟦t⟧Det tillsatta vattnet bildar ett rätblock med den bottenytan, så ytan stiger ⟦m⟧20 000/1 500 ≈ 13,3 cm. ⟦s⟧Alltså är I större. ⟦f:B⟧Den som räknar med att en liter är 100 cm³ får att ytan stiger ungefär 1,3 cm och svarar att II är större. ⟦f:C,D⟧Eftersom väggarna är lodräta beror stigningen inte på hur mycket vatten som redan fanns i akvariet, så informationen räcker, och 13,3 cm är inte lika med 13 cm."
+ },
+ "ovn-kva-155": {
+  "fp": "oosj5r",
+  "text": "⟦t⟧Vinkelsumman 180° fördelas på 2 + 3 + 4 = 9 delar, så en del är ⟦m⟧180°/9 = 20°. ⟦t⟧Vinklarna är 40°, 60° och 80°, och den största är 80°. ⟦s⟧Alltså är II större – triangeln är spetsvinklig. ⟦f:A⟧Den som fördelar 360° i stället för 180° får den största vinkeln till 160° och svarar felaktigt att I är större. ⟦f:C⟧Den som tror att den största vinkeln är rät, som i en triangel där vinklarna förhåller sig som 1 : 2 : 3, svarar att de är lika. ⟦f:D⟧Förhållandet bestämmer vinklarna entydigt, så informationen räcker."
+ },
+ "ovn-kva-156": {
+  "fp": "vbrufx",
+  "text": "⟦t⟧Att linjen går genom (2, 3) betyder att 3 = 2k + m, så m = 3 − 2k och k + m = 3 − k. ⟦t⟧Värdet beror på lutningen, som inte är given. ⟦t⟧Med k = 0 (linjen y = 3) är k + m = 3 och kvantiteterna lika. ⟦t⟧Med k = 1 (linjen y = x + 1) är k + m = 2 och II större. ⟦t⟧Med k = −1 (linjen y = −x + 5) är k + m = 4 och I större. ⟦f:C⟧Fällan är att tro att k + m = 3, men k + m är linjens y-värde där x = 1, inte där x = 2. ⟦s⟧Oändligt många linjer går genom punkten, så informationen är otillräcklig."
+ },
+ "ovn-kva-157": {
+  "fp": "8mjdzj",
+  "text": "⟦m⟧g(3) = f(5) − f(3) = 5² − 3² = 25 − 9 = 16, och f(4) = 4² = 16. ⟦s⟧Kvantiteterna är lika. ⟦t⟧(Allmänt är g(x) = (x + 2)² − x² = 4x + 4.) ⟦f:B⟧Fällan är att tro att f(x + 2) = x² + 2 eller x² + 4, vilket ger g(3) = 2 eller 4 och svaret att II är större. ⟦f:A⟧Den som räknar f(3 + 2) = 25 men glömmer att dra bort f(3) svarar felaktigt att I är större. ⟦f:D⟧Båda värdena går att beräkna exakt, så informationen räcker."
+ },
+ "ovn-kva-158": {
+  "fp": "wy2bk1",
+  "text": "⟦t⟧Sträckorna från medelpunkten till hörnen delar en regelbunden sexhörning i sex liksidiga trianglar med sidan 2 cm. ⟦t⟧Varje triangel har höjden √(2² − 1²) = √3 cm och arean ⟦m⟧2 · √3/2 = √3 cm², ⟦t⟧så sexhörningen har arean 6√3 cm². ⟦s⟧Eftersom 6√3 = √108 och √108 > √100 = 10 är arean större än 10 cm² (ungefär 10,4 cm²), så I är större. ⟦f:B⟧Den som tror att varje triangels höjd är halva sidan, 1 cm, får arean 6 cm² och svarar att II är större. ⟦f:C,D⟧Sexhörningen är helt bestämd, så informationen räcker, och √108 är inte lika med 10."
+ },
+ "ovn-kva-159": {
+  "fp": "ppoba7",
+  "text": "⟦t⟧Cirkeln P har diametern 2 cm, alltså radien 1 cm och arean π cm². ⟦t⟧Den del av kvadraten som ligger utanför P har arean ⟦m⟧4 − π ≈ 0,86 cm². ⟦t⟧Cirkeln Q har kvadratens diagonal, 2√2 cm, som diameter, så radien är √2 cm och arean π · (√2)² = 2π cm². ⟦t⟧Den del av Q som ligger utanför kvadraten har arean ⟦m⟧2π − 4 ≈ 2,28 cm². ⟦s⟧Alltså är II större. ⟦f:C⟧Fällan är att tro att de två mellanrummen är lika stora, eftersom båda ligger mellan samma kvadrat och en cirkel, och svara att kvantiteterna är lika. ⟦f:A,D⟧Allt bestäms av kvadratens sida, så informationen räcker, och I är inte större."
+ },
+ "ovn-kva-160": {
+  "fp": "1d9s516",
+  "text": "⟦t⟧f(1) = |1 − a| = 2 betyder att a ligger på avståndet 2 från 1 på tallinjen, alltså a = 3 eller a = −1. ⟦t⟧Med a = 3 är f(5) = |5 − 3| = 2, och II är större. ⟦t⟧Med a = −1 är f(5) = |5 + 1| = 6, och I är större. ⟦f:A,B⟧Fällan är att lösa ekvationen utan absolutbelopp, 1 − a = 2, och bara få a = −1, vilket ger svaret att I är större – eller att bara se a = 3 och svara att II är större. ⟦s⟧Båda värdena på a är möjliga och ger olika svar, så informationen är otillräcklig."
+ },
+ "ovn-kva-161": {
+  "fp": "2zx89",
+  "text": "⟦t⟧Kalla bottenytans area B, konens höjd H och cylinderns höjd h. ⟦t⟧Konens volym är B · H/3 och cylinderns är B · h. ⟦t⟧Villkoret ger ⟦m⟧B · H/3 = 2 · B · h. ⟦t⟧Dela med B och multiplicera med 3: H = 6h. ⟦s⟧Kvantiteterna är lika. ⟦f:B⟧Den som glömmer att en kons volym är en tredjedel av motsvarande cylinders får H = 2h och svarar att II är större. ⟦f:A,D⟧Den som tror att höjderna inte går att jämföra utan mått missar att bottenytan försvinner när båda leden delas med B, så informationen räcker, och I kan inte vara större."
+ },
+ "ovn-kva-162": {
+  "fp": "ktbp82",
+  "text": "⟦t⟧I en triangel står den största vinkeln mot den längsta sidan, och en längre sida har alltid en större vinkel mitt emot sig. ⟦t⟧Vinkel C ligger mitt emot sidan AB, och vinkel B ligger mitt emot sidan AC. ⟦s⟧Eftersom AB är längre än AC är vinkel C större än vinkel B, så I är större. ⟦f:B⟧Fällan är att koppla ihop vinkeln med en sida som utgår från vinkelns eget hörn – sidan AB går genom B, men vinkeln mitt emot AB är C. Den som gör så svarar felaktigt att II är större. ⟦f:C,D⟧Vinklarna kan inte vara lika, för då vore AB = AC, och sambandet gäller i alla trianglar, så informationen räcker."
+ },
+ "ovn-kva-163": {
+  "fp": "1ghawc5",
+  "text": "⟦t⟧Varje steg på 1 i x ökar funktionsvärdet med 3. ⟦t⟧Från x = 0 till x = 5 tas 5 steg, så f(5) = 2 + 5 · 3 = 17, och från x = 0 till x = 10 tas 10 steg, så f(10) = 2 + 10 · 3 = 32. ⟦s⟧II är 2 · 17 = 34, alltså är II större. ⟦f:C⟧Fällan är att tro att dubbelt så stort x ger dubbelt så stort funktionsvärde och svara att de är lika – det gäller bara om f(0) = 0. Startvärdet 2 räknas en gång i f(10) men två gånger i 2 · f(5), och därför skiljer det exakt 2. ⟦f:A,D⟧Värdena är entydigt bestämda, så informationen räcker, och I är inte större."
+ },
  "ovn-kva-164": {
   "fp": "8l5vcf",
   "text": "⟦t⟧Med sidan 6 cm som bas är höjden 2 · 12/6 = 4 cm. ⟦t⟧Det motstående hörnet ligger alltså 4 cm från linjen genom basen, och därför är var och en av de två andra sidorna minst 4 cm – en sträcka från en punkt till en linje är aldrig kortare än det vinkelräta avståndet. ⟦t⟧Basen är 6 cm, så den kortaste sidan är minst 4 cm. ⟦t⟧Är vinkeln vid basens ena ändpunkt rät är sidan från den ändpunkten till det motstående hörnet exakt 4 cm (sidorna blir 4 cm, 6 cm och √52 cm), och kvantiteterna är lika. ⟦t⟧Är triangeln likbent med sidorna 5 cm, 5 cm och 6 cm är den kortaste sidan 5 cm, och I är större. ⟦f:A,C⟧Fällan är att se att höjden är 4 cm och svara att de är lika, eller att se att ingen sida kan vara kortare än 4 cm och svara att I är större. ⟦s⟧Båda fallen är möjliga, så informationen är otillräcklig."
  },
+ "ovn-kva-165": {
+  "fp": "9qe6yc",
+  "text": "⟦t⟧I en liksidig triangel har båda cirklarna sin medelpunkt i den punkt där höjderna skär varandra, och den punkten delar varje höjd i förhållandet 2 : 1 räknat från hörnet. ⟦t⟧Avståndet till ett hörn, den omskrivna cirkelns radie, är därför dubbelt så stort som avståndet till en sida, den inskrivna cirkelns radie. ⟦t⟧Areor växer med kvadraten på radien, så den omskrivna cirkelns area är 2² = 4 gånger den inskrivna cirkelns. ⟦s⟧Kvantiteterna är lika. ⟦f:B⟧Fällan är att tro att dubbel radie ger dubbel area och svara att II är större. ⟦f:A,D⟧Förhållandet är detsamma för alla liksidiga trianglar, så informationen räcker trots att sidan inte är given, och I kan inte vara större."
+ },
+ "ovn-kva-166": {
+  "fp": "1qx9te8",
+  "text": "⟦t⟧I skärningspunkterna är ⟦m⟧x² = x + 6, ⟦t⟧alltså x² − x − 6 = 0, som kan skrivas (x − 3)(x + 2) = 0. ⟦t⟧Skärningarna har x = 3 och x = −2, och y-koordinaterna är 3 + 6 = 9 och −2 + 6 = 4 (samma värden fås ur y = x²). ⟦s⟧Summan är 13, så I är större. ⟦f:B⟧Den som räknar (−2)² som −4 och får summan 9 + (−4) = 5, eller av misstag summerar x-koordinaterna och får 1, svarar felaktigt att II är större. ⟦f:C,D⟧Skärningspunkterna är entydigt bestämda, så informationen räcker, och 13 är inte lika med 12."
+ },
+ "ovn-kva-167": {
+  "fp": "9bij2x",
+  "text": "⟦t⟧Volymen är πr²h = 54π, så r²h = 54. ⟦t⟧Med höjden 6 cm blir r² = 9 och r = 3 cm, och kvantiteterna är lika. ⟦t⟧Med höjden 24 cm blir r² = 2,25 och r = 1,5 cm, och II är större. ⟦t⟧Med höjden 5,4 cm, som också är större än 5 cm, blir r² = 10 och r = √10 ≈ 3,16 cm, och I är större. ⟦t⟧Villkoret ger bara att r² < 54/5 = 10,8, alltså att radien är mindre än ungefär 3,29 cm, och det räcker inte för att avgöra jämförelsen med 3 cm. ⟦f:B⟧Fällan är att tro att villkoret håller radien under 3 cm och svara att II är större. ⟦s⟧Informationen är otillräcklig."
+ },
+ "ovn-kva-168": {
+  "fp": "lvfg01",
+  "text": "⟦t⟧Skriv bråken med den gemensamma nämnaren 60: ⟦m⟧1/3 = 20/60, 1/4 = 15/60 och 1/5 = 12/60. ⟦t⟧Summan blir 47/60. Kvantitet II är 4/5 = 48/60, alltså 1/60 mer än I. ⟦f:C⟧Skillnaden är så liten att man måste räkna exakt: avrundar man 1/3 grovt uppåt till 0,35 blir summan 0,35 + 0,25 + 0,20 = 0,80, och då ser kvantiteterna lika stora ut. ⟦f:D⟧Båda kvantiteterna är bestämda tal, så informationen räcker. ⟦s⟧II är större."
+ },
+ "ovn-kva-169": {
+  "fp": "1ywfzgx",
+  "text": "⟦t⟧Talen under 100 som är delbara med 6 är 6, 12, 18, …, 96, alltså 16 stycken. ⟦t⟧Ett tal som är delbart med både 6 och 4 är delbart med deras minsta gemensamma multipel 12, och talen 12, 24, …, 96 är 8 stycken. ⟦t⟧Kvar blir 16 − 8 = 8 tal, till exempel 6, 18 och 30. ⟦f:A⟧Fällan är att tro att talen som är delbara med både 6 och 4 är multiplerna av 6 · 4 = 24. Då stryker man bara 24, 48, 72 och 96, får 12 tal kvar och tror att I är större. ⟦f:D⟧Antalet är helt bestämt, så informationen räcker. ⟦s⟧Kvantiteterna är lika."
+ },
+ "ovn-kva-170": {
+  "fp": "1xxizty",
+  "text": "⟦t⟧Efter ett år är beloppet 1,05 gånger så stort och efter två år ⟦m⟧1,05 · 1,05 = 1,1025 gånger så stort. ⟦t⟧Det har alltså ökat med 10,25 %, vilket är lite mer än 10,2 %. ⟦f:B⟧Fällan är att lägga ihop räntorna till 10 % och svara att II är större – då glömmer man att räntan det andra året också räknas på det första årets ränta (ränta på ränta). ⟦f:D⟧Beloppets storlek påverkar inte den procentuella ökningen, så informationen räcker. ⟦s⟧I är större."
+ },
+ "ovn-kva-171": {
+  "fp": "bs7goy",
+  "text": "⟦t⟧Ett tal är delbart med 4 om talet som bildas av de två sista siffrorna är det. ⟦t⟧Av 02, 12, 22, …, 92 är bara 12, 32, 52, 72 och 92 delbara med 4, så x är 1, 3, 5, 7 eller 9. ⟦t⟧Ett tal är delbart med 3 om siffersumman är det. Siffersumman är 7 + x + 2 = 9 + x, så x måste vara 0, 3, 6 eller 9. ⟦t⟧Båda villkoren gäller för x = 3 och x = 9, alltså talen 732 och 792. ⟦t⟧Med x = 3 är II större, men med x = 9 är I större. ⟦f:B⟧Fällan är att nöja sig med den första lösningen man hittar och svara att II är större. ⟦s⟧Informationen är otillräcklig."
+ },
+ "ovn-kva-172": {
+  "fp": "bru91j",
+  "text": "⟦t⟧Summan av talen är ⟦m⟧5 · 6 = 30. ⟦t⟧Ordna talen i storleksordning. Det mittersta är 8, så de två största är minst 8 vardera, och de två minsta är minst 1 vardera eftersom talen är positiva heltal. ⟦t⟧Det största talet blir så stort som möjligt när de övriga fyra är så små som möjligt: ⟦m⟧1 + 1 + 8 + 8 = 18, ⟦t⟧och då blir det största talet 30 − 18 = 12, som i 1, 1, 8, 8, 12. ⟦t⟧Det största talet kan variera, men det kan aldrig bli 13. ⟦f:A,D⟧Fällan är att se att talen inte är bestämda och svara att informationen är otillräcklig, eller att glömma att det fjärde talet måste vara minst 8 och tro att det största talet kan bli större. ⟦s⟧II är större."
+ },
+ "ovn-kva-173": {
+  "fp": "dnu2rc",
+  "text": "⟦t⟧Varje snurr ger ett udda tal med sannolikheten 4/8 = 1/2 och ett jämnt tal med sannolikheten 1/2. ⟦t⟧Produkten blir udda bara om båda talen är udda, vilket har sannolikheten ⟦m⟧1/2 · 1/2 = 1/4. ⟦t⟧Produkten är alltså jämn med sannolikheten ⟦m⟧1 − 1/4 = 3/4. ⟦t⟧Summan är jämn när båda talen är udda eller båda är jämna: ⟦m⟧1/4 + 1/4 = 1/2. ⟦f:C⟧Fällan är att tro att produkten och summan är jämna lika ofta, eftersom varje enskilt tal är jämnt med sannolikheten 1/2 – men det räcker med ett jämnt tal för att produkten ska bli jämn. ⟦s⟧I är större."
+ },
+ "ovn-kva-174": {
+  "fp": "1rypnpb",
+  "text": "⟦t⟧Hela gruppens medellängd är ett vägt medelvärde. Den hamnar någonstans mellan 166 cm och 180 cm, närmare männens värde om männen är fler och närmare kvinnornas om kvinnorna är fler. ⟦t⟧Med lika många män och kvinnor blir den 173 cm. ⟦t⟧Med 3 män och 1 kvinna blir den (3 · 180 + 166)/4 = 176,5 cm, och med 1 man och 3 kvinnor blir den (180 + 3 · 166)/4 = 169,5 cm. ⟦f:C⟧Fällan är att ta medelvärdet av 180 och 166 och svara att kvantiteterna är lika – det stämmer bara om det finns lika många män som kvinnor, och det vet vi inte. ⟦s⟧Informationen är otillräcklig."
+ },
+ "ovn-kva-175": {
+  "fp": "16nmktq",
+  "text": "⟦t⟧Summan av talen är 3 + 8 + 8 + 10 + 11 + 14 = 54, och medelvärdet är ⟦m⟧54/6 = 9. ⟦t⟧Talen står redan i storleksordning, och eftersom de är sex stycken är medianen medelvärdet av de två mittersta: ⟦m⟧(8 + 10)/2 = 9. ⟦f:A⟧Fällan är att ta det tredje talet, 8, som median – eller att blanda ihop medianen med typvärdet, som också är 8 – och svara att I är större. ⟦s⟧Kvantiteterna är lika."
+ },
+ "ovn-kva-176": {
+  "fp": "jj3381",
+  "text": "⟦t⟧Det finns sex lika sannolika ordningar. ⟦t⟧Ada står först i två av dem (Ada–Bo–Cem och Ada–Cem–Bo), så I är 2/6 = 1/3. ⟦t⟧Ada står före Bo i tre av dem (Ada–Bo–Cem, Ada–Cem–Bo och Cem–Ada–Bo), så II är 3/6 = 1/2. ⟦t⟧Det följer också av symmetri: i varje ordning står antingen Ada före Bo eller Bo före Ada, och de två fallen är lika vanliga. ⟦f:C⟧Fällan är att läsa ”före Bo” som ”direkt före Bo”. Det gäller bara i två ordningar (Ada–Bo–Cem och Cem–Ada–Bo), och då ser kvantiteterna lika stora ut. ⟦s⟧II är större."
+ },
+ "ovn-kva-177": {
+  "fp": "1qpr6lf",
+  "text": "⟦t⟧Efter sänkningen kostar varan 80 % av det ursprungliga priset. ⟦t⟧Om 0,8 gånger det ursprungliga priset är 480 kr är det ursprungliga priset ⟦m⟧480/0,8 = 600 kr. ⟦t⟧Kontroll: 600 − 0,2 · 600 = 480. ⟦f:C⟧Fällan är att räkna 480 kr plus 20 % av 480 kr, alltså 576 kr, och svara att kvantiteterna är lika. Men de 20 procenten räknades på det ursprungliga, högre priset och inte på 480 kr. ⟦s⟧I är större."
+ },
+ "ovn-kva-178": {
+  "fp": "15pdtr8",
+  "text": "⟦t⟧Varje nolla i slutet av ett tal kommer från en faktor 10 = 2 · 5. ⟦t⟧Bland talen 1 till 30 finns många fler faktorer 2 än faktorer 5, så antalet nollor bestäms av antalet faktorer 5. ⟦t⟧Talen 5, 10, 15, 20, 25 och 30 är delbara med 5, och 25 = 5 · 5 innehåller dessutom en extra femma. ⟦t⟧Det ger 6 + 1 = 7 faktorer 5 och därmed 7 nollor. ⟦f:B⟧Fällan är att glömma den extra femman i 25 och få 6 nollor, eller att bara räkna talen 10, 20 och 30, som själva slutar på noll – i båda fallen ser II större ut. ⟦s⟧Kvantiteterna är lika."
+ },
+ "ovn-kva-179": {
+  "fp": "1lum79s",
+  "text": "⟦t⟧I har 20 termer och II har 19 termer. ⟦t⟧Para ihop varje jämnt tal i II med det udda tal i I som är 1 större: 2 med 3, 4 med 5, …, 38 med 39. ⟦t⟧I varje par är det udda talet 1 större, vilket ger I sammanlagt 19 mer, och dessutom har I talet 1, som inte ingår i något par. ⟦t⟧I är alltså 19 + 1 = 20 större än II (summorna är 400 och 380). ⟦f:B⟧Fällan är att tänka att varje jämnt tal är större än det udda talet före och svara att II är större, utan att lägga märke till att I går ända till 39 och har en term mer. ⟦s⟧I är större."
+ },
+ "ovn-kva-180": {
+  "fp": "7kudkk",
+  "text": "⟦t⟧Ett primtal större än 2 är udda, och kvadraten på ett udda tal ger alltid resten 1 vid division med 4 (till exempel 9 = 2 · 4 + 1 och 49 = 12 · 4 + 1). II är alltså alltid 1. ⟦t⟧Om p inte är delbart med 3 ger p² resten 1 vid division med 3 (till exempel 25 = 8 · 3 + 1 och 49 = 16 · 3 + 1), och då är kvantiteterna lika. ⟦t⟧Men p = 3 är också ett primtal större än 2, och då är p² = 9 delbart med 3, så I är 0 och II är större. ⟦f:C⟧Fällan är att pröva primtal som 5, 7 och 11, glömma p = 3 och svara att kvantiteterna är lika. ⟦s⟧Informationen är otillräcklig."
+ },
+ "ovn-kva-181": {
+  "fp": "1lsbhcf",
+  "text": "⟦t⟧Kalla det ordinarie priset för P. ⟦t⟧I butik A betalar man för två exemplar, alltså 2P. ⟦t⟧I butik B kostar varje exemplar 0,7P, och tre exemplar kostar ⟦m⟧3 · 0,7P = 2,1P. ⟦t⟧Erbjudandet i A motsvarar en rabatt på en tredjedel, ungefär 33 %, vilket är mer än 30 %. ⟦f:C⟧Fällan är att avrunda en tredjedel till 30 % och svara att priserna är lika. ⟦f:D⟧Det ordinarie priset är okänt, men båda priserna är proportionella mot det, så informationen räcker. ⟦s⟧II är större."
+ },
+ "ovn-kva-182": {
+  "fp": "1026jm8",
+  "text": "⟦t⟧Det finns 4 · 6 = 24 lika sannolika utfall. Skriv den fyrsidiga tärningens tal först. ⟦t⟧Summan 5 fås med (1, 4), (2, 3), (3, 2) och (4, 1), alltså 4 utfall. ⟦t⟧Summan 8 fås bara med (2, 6), (3, 5) och (4, 4), alltså 3 utfall – om den fyrsidiga tärningen visar 1 skulle den andra behöva visa 7. ⟦t⟧Sannolikheterna är 4/24 och 3/24. ⟦f:B⟧Fällan är att räkna som om båda tärningarna vore sexsidiga. Då är summan 8 vanligare än summan 5 (5 utfall mot 4), och II ser större ut. ⟦s⟧I är större."
+ },
+ "ovn-kva-183": {
+  "fp": "1b6xmle",
+  "text": "⟦t⟧Eftersom 6 går jämnt upp i båda talen kan man skriva a = 6m och b = 6n, där m och n är positiva heltal utan gemensam faktor större än 1 (annars vore den största gemensamma delaren större än 6). ⟦t⟧Den minsta gemensamma multipeln är då 6mn = 72, så mn = 12. ⟦t⟧Det ger ⟦m⟧a · b = 36mn = 36 · 12 = 432. ⟦t⟧Talen själva är inte bestämda – både paret 6 och 72 och paret 18 och 24 uppfyller villkoren – men produkten blir 432 i alla fall. ⟦f:D⟧Fällan är att se att a och b kan väljas på flera sätt och svara att informationen är otillräcklig. ⟦s⟧Kvantiteterna är lika."
+ },
+ "ovn-kva-184": {
+  "fp": "as8h1k",
+  "text": "⟦t⟧Abonnemangen kostar lika mycket när samtalen med A kostar 149 − 99 = 50 kr, det vill säga vid 50/0,50 = 100 minuter. ⟦t⟧Ringer Lisa 80 minuter kostar A 99 + 40 = 139 kr, vilket är mindre än 149 kr. ⟦t⟧Ringer hon 120 minuter kostar A 99 + 60 = 159 kr, vilket är mer. ⟦f:A,B,C⟧Fällan är att räkna med bara en av gränserna, eller med mittvärdet 100 minuter och svara att kostnaderna är lika. ⟦s⟧Vi vet bara att Lisa ringer mellan 80 och 120 minuter, så informationen är otillräcklig."
+ },
+ "ovn-kva-185": {
+  "fp": "r4nzwb",
+  "text": "⟦t⟧Fem personer kan ställa sig på rad på 5 · 4 · 3 · 2 · 1 = 120 sätt. ⟦t⟧Om Dan och Eva ska stå bredvid varandra kan man se dem som ett block. ⟦t⟧Blocket och de tre andra personerna kan ordnas på 4 · 3 · 2 · 1 = 24 sätt, och inom blocket kan Dan stå antingen till vänster eller till höger om Eva. ⟦t⟧Det ger ⟦m⟧24 · 2 = 48 sätt. ⟦t⟧Resten, 120 − 48 = 72 sätt, är de där Dan och Eva inte står bredvid varandra. ⟦f:C⟧Fällan är att tro att två bestämda personer står bredvid varandra lika ofta som de inte gör det och svara att kvantiteterna är lika. ⟦s⟧II är större."
+ },
+ "ovn-kva-186": {
+  "fp": "zec5xp",
+  "text": "⟦t⟧Delarna i ett tal kommer i par: om d går jämnt upp i n gör även n/d det. Antalet delare blir därför udda bara när n är en kvadrat, eftersom √n då bildar par med sig själv. ⟦t⟧Exakt tre delare har n precis när n är kvadraten på ett primtal p; delarna är då 1, p och p². ⟦t⟧Talet n kan alltså vara 4, 9 eller 25, som är mindre än 30, men också 49 (delarna 1, 7 och 49) eller 121, som är större. ⟦f:B⟧Fällan är att bara komma på det minsta exemplet, 4 med delarna 1, 2 och 4, och svara att II är större. ⟦s⟧Informationen är otillräcklig."
+ },
+ "ovn-kva-187": {
+  "fp": "13nvs7q",
+  "text": "⟦t⟧0,4 % är 0,004, och ⟦m⟧0,004 · 2 500 000 = 10 000. ⟦t⟧25 % är en fjärdedel, och ⟦m⟧40 000/4 = 10 000. ⟦f:A⟧Fällan är att räkna 0,4 % som 0,04 i stället för 0,004. Då blir I tio gånger för stort, 100 000, och verkar större. ⟦f:B⟧Den som i stället räknar 0,4 % som 0,0004 – alltså delar 0,4 med 1 000 i stället för med 100 – får 1 000 och tror att II är större. ⟦s⟧Kvantiteterna är lika."
+ },
+ "ovn-kva-188": {
+  "fp": "bnx7f3",
+  "text": "⟦t⟧Sex av de tio personerna saknar glasögon. Sannolikheten att den första som väljs saknar glasögon är 6/10. ⟦t⟧Om så är fallet återstår nio personer, varav fem utan glasögon, så sannolikheten att även den andra saknar glasögon är 5/9. ⟦t⟧Tillsammans blir det ⟦m⟧6/10 · 5/9 = 30/90 = 1/3. ⟦f:A⟧Fällan är att räkna som om samma person kunde väljas två gånger, alltså 6/10 · 6/10 = 0,36, och svara att I är större. ⟦s⟧Kvantiteterna är lika."
+ },
+ "ovn-kva-189": {
+  "fp": "7axkur",
+  "text": "⟦t⟧Räkna entalssiffror och tiotalssiffror var för sig. ⟦t⟧Siffran 1 står som entalssiffra i 1, 11, 21, …, 91, alltså 10 gånger. Den står som tiotalssiffra i 10, 11, 12, …, 19, alltså 10 gånger till. ⟦t⟧Talet 11 räknas i båda grupperna, eftersom det innehåller två ettor. ⟦t⟧Till sist innehåller 100 en etta. ⟦t⟧Totalt blir det ⟦m⟧10 + 10 + 1 = 21. ⟦f:C⟧Fällan är att glömma talet 100, eller att bara räkna en etta i 11, och få 20 så att kvantiteterna verkar lika. ⟦s⟧I är större."
+ },
+ "ovn-kva-190": {
+  "fp": "efvwi7",
+  "text": "⟦t⟧Sätt grundpriset till 100 kr. Före höjningen är det totala priset 112 kr och efter höjningen 125 kr. ⟦t⟧Ökningen är 13 kr, och i förhållande till det tidigare priset 112 kr blir det ⟦m⟧13/112 ≈ 0,116, ⟦t⟧alltså ungefär 11,6 %. Det är mindre än 12 %. ⟦f:A⟧Fällan är att räkna med skillnaden mellan 25 % och 12 %, det vill säga 13 procentenheter, och tro att priset ökar med 13 % – men ökningen ska jämföras med 112 kr, inte med 100 kr. Det blir också fel om man räknar hur mycket själva avgiften ökar, 13/12 ≈ 108 %. ⟦f:D⟧Grundpriset påverkar inte den procentuella ökningen, så informationen räcker. ⟦s⟧II är större."
+ },
+ "ovn-kva-191": {
+  "fp": "1rthury",
+  "text": "⟦t⟧Talen som är delbara med 6 är 6, 12, 18, 24 och så vidare. ⟦t⟧Talet 6 ger resten 2 vid division med 4 (6 = 4 + 2), medan 12 ger resten 0. ⟦t⟧Eftersom n är jämnt kan resten bara bli 0 eller 2 – aldrig 1 – men den kan alltså vara både mindre och större än 1. ⟦f:A,B⟧Fällan är att bara pröva n = 6 och svara att I är större, eller bara pröva n = 12 och svara att II är större. ⟦s⟧Informationen är otillräcklig."
+ },
+ "ovn-kva-192": {
+  "fp": "1pz0d4u",
+  "text": "⟦t⟧Till (4, 2) behövs 6 drag, varav 4 åt höger och 2 uppåt. ⟦t⟧En väg bestäms av vilka 2 av de 6 dragen som går uppåt, och de kan väljas på ⟦m⟧(6 · 5)/(2 · 1) = 15 sätt. ⟦t⟧Till (3, 3) behövs också 6 drag, men nu ska 3 av dem gå uppåt, och de kan väljas på ⟦m⟧(6 · 5 · 4)/(3 · 2 · 1) = 20 sätt. ⟦f:C⟧Fällan är att tro att antalet vägar är lika stort eftersom båda punkterna nås med 6 drag och svara att kvantiteterna är lika. ⟦s⟧II är större."
+ },
+ "ovn-kva-193": {
+  "fp": "1u6k5hg",
+  "text": "⟦t⟧Sätt priset på B till 100 kr. ⟦t⟧Då kostar A 120 kr, och C kostar 20 % mindre än 120 kr, alltså ⟦m⟧120 − 24 = 96 kr. ⟦t⟧C är därmed 4 % billigare än B. ⟦f:C⟧Fällan är att tro att en ökning med 20 % och en minskning med 20 % tar ut varandra och svara att priserna är lika – men minskningen räknas på det högre priset för A och blir därför fler kronor än ökningen. ⟦f:D⟧Förhållandet är detsamma vilket pris B än har, så informationen räcker. ⟦s⟧I är större."
+ },
+ "ovn-kva-194": {
+  "fp": "c1r41b",
+  "text": "⟦t⟧Skriv vänsterledet som ⟦m⟧(x − y)(x + y) = 15. ⟦t⟧Eftersom x och y är positiva heltal och x² > y² är både x − y och x + y positiva heltal, och x + y är det större av dem. De måste vara två delare till 15 med produkten 15. ⟦t⟧Antingen är x − y = 1 och x + y = 15, vilket ger x = 8 och y = 7, eller så är x − y = 3 och x + y = 5, vilket ger x = 4 och y = 1. ⟦t⟧Kontroll: 64 − 49 = 15 och 16 − 1 = 15. ⟦t⟧Med x = 8 är I större, men med x = 4 är II större. ⟦f⟧Fällan är att nöja sig med den lösning man hittar först. ⟦s⟧Informationen är otillräcklig."
+ },
+ "ovn-kva-195": {
+  "fp": "w3cd38",
+  "text": "⟦t⟧Antalet olika par av lag är 6 · 5/2 = 15 – man delar med 2 eftersom paret A–B är samma par som B–A. ⟦t⟧Varje par möts två gånger, så serien har ⟦m⟧15 · 2 = 30 matcher. ⟦f:A⟧Fällan är att räkna 6 · 5 · 2 = 60 matcher; då räknas varje match två gånger, en gång för vartdera laget, och I verkar större. ⟦f:B⟧Den som glömmer att lagen möts två gånger får 15 och tror att II är större. ⟦s⟧Kvantiteterna är lika."
+ },
+ "ovn-kva-196": {
+  "fp": "7tyge3",
+  "text": "⟦t⟧Exakt en av dem kan komma för sent på två sätt. ⟦t⟧Anna kommer för sent och Bo i tid: ⟦m⟧0,1 · 0,8 = 0,08. ⟦t⟧Bo kommer för sent och Anna i tid: ⟦m⟧0,2 · 0,9 = 0,18. ⟦t⟧Sammanlagt blir det ⟦m⟧0,08 + 0,18 = 0,26. ⟦f:C⟧Fällan är att lägga ihop 0,1 och 0,2 och få 0,3 så att kvantiteterna verkar lika. Den summan räknar med fallet där båda kommer för sent, som har sannolikheten 0,1 · 0,2 = 0,02, två gånger: 0,3 − 2 · 0,02 = 0,26. ⟦s⟧II är större."
+ },
+ "ovn-kva-197": {
+  "fp": "1j3hn3o",
+  "text": "⟦t⟧Pröva till exempel n = 3 och n = 10. ⟦t⟧Med n = 3 är 2n = 6, som ger resten 6, och n² = 9 = 7 + 2, som ger resten 2. ⟦t⟧Med n = 10 är 2n = 20 = 2 · 7 + 6 och n² = 100 = 14 · 7 + 2 – samma rester. ⟦t⟧Allmänt är n = 7k + 3 för något heltal k ≥ 0, så ⟦m⟧2n = 7 · 2k + 6 och n² = 49k² + 42k + 9 = 7(7k² + 6k + 1) + 2. ⟦t⟧Resterna är alltså alltid 6 och 2. ⟦f:B⟧Fällan är att kvadrera resten 3 till 9 och glömma att 9 i sin tur ger resten 2 vid division med 7 – då ser II större ut. ⟦s⟧I är större."
+ },
+ "ovn-kva-198": {
+  "fp": "beaiss",
+  "text": "⟦t⟧Utöver varmrätten finns tre fall: bara en förrätt (4 sätt), bara en efterrätt (3 sätt) eller både förrätt och efterrätt (4 · 3 = 12 sätt). ⟦t⟧Det ger ⟦m⟧4 + 3 + 12 = 19 sätt, ⟦t⟧och med 5 varmrätter blir det ⟦m⟧5 · 19 = 95 middagar. ⟦f:C⟧Fällan är att räkna förrätten som 4 + 1 = 5 val (en av fyra eller ingen) och efterrätten som 3 + 1 = 4 val och få 5 · 5 · 4 = 100 – då räknas även middagar som bara består av en varmrätt, och de är inte tillåtna. ⟦s⟧II är större."
+ },
+ "ovn-kva-199": {
+  "fp": "v1vs1o",
+  "text": "⟦t⟧Skalan betyder att 1 cm på kartan motsvarar 50 000 cm = 500 m = 0,5 km i verkligheten. ⟦t⟧En kvadrat med sidan 1 cm på kartan motsvarar därför en kvadrat med sidan 0,5 km, och den har arean ⟦m⟧0,5 · 0,5 = 0,25 km². ⟦t⟧Varje kvadratcentimeter på kartan motsvarar alltså 0,25 km², och 4 cm² motsvarar ⟦m⟧4 · 0,25 = 1 km². ⟦f:A⟧Fällan är att räkna med längdskalan direkt på arean, 4 · 0,5 = 2 km², och svara att I är större – areor ändras med kvadraten på skalan. ⟦f:D⟧Områdets form spelar ingen roll. ⟦s⟧Kvantiteterna är lika."
+ },
+ "ovn-kva-200": {
+  "fp": "1yldhz0",
+  "text": "⟦t⟧Medianen är det fjärde talet i storleksordning. ⟦t⟧Om det minsta talet är litet ändras ingenting: talen 1, 2, 3, 10, 11, 12, 13 blir 6, 2, 3, 10, 11, 12, 13, och medianen är fortfarande 10. ⟦t⟧Men om det minsta talet ligger nära 10 kan det ökade talet hamna över 10: talen 7, 8, 9, 10, 11, 12, 13 blir 12, 8, 9, 10, 11, 12, 13. ⟦t⟧I storleksordning är det 8, 9, 10, 11, 12, 12, 13, och medianen är 11. ⟦f:C⟧Fällan är att tro att en ändring av det minsta talet aldrig kan påverka medianen och svara att kvantiteterna är lika. ⟦s⟧Medianen kan bli 10 men också större, så informationen är otillräcklig."
+ },
+ "ovn-kva-201": {
+  "fp": "1077ba2",
+  "text": "⟦t⟧Summan av talen ökar med 18, och eftersom talen är nio ökar medelvärdet med ⟦m⟧18/9 = 2. ⟦t⟧Medianen är det femte talet i storleksordning. ⟦t⟧Det största talet blir ännu större och ligger kvar sist, så det femte talet är detsamma som förut och medianen ökar inte alls. ⟦f:C,D⟧Fällan är att tro att medianen påverkas på samma sätt som medelvärdet och svara att kvantiteterna är lika, eller att tro att det behövs fler uppgifter om de enskilda talen. ⟦s⟧Medelvärdet ökar alltid med 2 och medianen med 0. I är större."
+ },
+ "ovn-kva-202": {
+  "fp": "1wkisvc",
+  "text": "⟦t⟧I ett tresiffrigt tal är hundratalssiffran minst 1. ⟦t⟧Talen med siffersumman 3 är 102, 111, 120, 201, 210 och 300, alltså 6 stycken. ⟦t⟧I ett tvåsiffrigt tal kan tiotalssiffran vara 1–6, och entalssiffran blir det som fattas upp till 6: 15, 24, 33, 42, 51 och 60, alltså också 6 stycken. ⟦f:B⟧Fällan är att glömma talen som innehåller en nolla, som 102, 120, 201, 210, 300 och 60. Då återstår bara 111 i I men fem tal i II, och II ser större ut. ⟦s⟧Kvantiteterna är lika."
+ },
+ "ovn-kva-203": {
+  "fp": "12ridrm",
+  "text": "⟦t⟧Skriv faktorerna som avvikelser från 1 000: ⟦m⟧998 · 1002 = (1 000 − 2)(1 000 + 2) = 1 000 000 − 4 = 999 996 och 999 · 1001 = (1 000 − 1)(1 000 + 1) = 1 000 000 − 1 = 999 999. ⟦f:C⟧Fällan är att tro att produkterna är lika eftersom faktorerna i båda fallen har summan 2 000. Men när två tal har en given summa blir produkten större ju närmare varandra talen ligger. ⟦s⟧II är större."
+ },
+ "ovn-kva-204": {
+  "fp": "1mooj94",
+  "text": "⟦t⟧Lägger man ihop 25 och 20 får man 45, vilket är 5 fler än antalet anställda. ⟦t⟧Minst 5 personer måste alltså ha räknats två gånger, det vill säga tala båda språken, så I är minst 5. ⟦t⟧Det blir exakt 5 om alla anställda talar minst ett av språken, men det står inte att de gör det. ⟦t⟧Om till exempel 3 anställda talar varken engelska eller tyska talar 37 personer minst ett av språken, och då talar 45 − 37 = 8 personer båda. ⟦f:C⟧Fällan är att anta att alla talar engelska eller tyska och svara att kvantiteterna är lika. ⟦s⟧I kan vara 5 men också större, så informationen är otillräcklig."
+ },
+ "ovn-kva-205": {
+  "fp": "1ejl39",
+  "text": "⟦t⟧Anta att kommunen först hade 1 000 invånare. ⟦t⟧Då var 5 % av dem, alltså 50 personer, över 80 år. ⟦t⟧Efter minskningen finns 900 invånare, och 6 % av dem är ⟦m⟧0,06 · 900 = 54 personer. ⟦t⟧Antalet ökade alltså, med 8 %. ⟦t⟧Det gäller oavsett hur många invånare kommunen hade från början, eftersom 0,06 · 0,9 = 0,054 är mer än 0,05. ⟦f:B⟧Fällan är att tro att en ökning med 1 procentenhet väger lätt mot en minskning med 10 % och svara att II är större – men en ökning från 5 % till 6 % innebär att andelen blir 20 % större. ⟦s⟧I är större."
+ },
  "ovn-kva-206": {
   "fp": "mts3to",
   "text": "⟦t⟧Den felaktiga poängsumman var ⟦m⟧25 · 70 = 1 750. ⟦t⟧Rättelsen ökar summan med 95 − 45 = 50 till 1 800, och den nya medelpoängen är ⟦m⟧1 800/25 = 72. ⟦t⟧Man kan också se det direkt: 50 extra poäng fördelade på 25 elever höjer medelvärdet med 50/25 = 2. ⟦f:A⟧Fällan är att dela ökningen med fel antal, till exempel med 24 för ”de andra eleverna”, och få en något större höjning så att I verkar större. ⟦s⟧Kvantiteterna är lika."
+ },
+ "ovn-kva-207": {
+  "fp": "1ovjkcu",
+  "text": "⟦t⟧Medelvärdet är (20 + x)/4. ⟦t⟧Medianen är medelvärdet av de två mittersta talen och beror på var x hamnar i storleksordningen. ⟦t⟧Med x = 1 blir talen 1, 3, 7, 10: medelvärdet är 21/4 = 5,25 och medianen (3 + 7)/2 = 5, så I är större. ⟦t⟧Med x = 10 blir talen 3, 7, 10, 10: medelvärdet är 30/4 = 7,5 och medianen (7 + 10)/2 = 8,5, så II är större. ⟦f⟧Fällan är att pröva bara ett värde på x och dra slutsatsen från det. ⟦s⟧Informationen är otillräcklig."
  }
 }

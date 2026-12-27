@@ -1,42 +1,802 @@
 {
+ "ovn-las-001": {
+  "fp": "6t3xcj",
+  "text": "⟦t⟧Enligt texten har det gula funnits i bladet hela sommaren men döljs av klorofyllet; när trädet bryter ned klorofyllet träder de gula tonerna fram. ⟦f:A⟧Att trädet bildar gula färgämnen som skydd medan näringen förs ut blandar ihop det gula med de röda antocyaninerna, som är de färgämnen som nybildas och skyddar bladet under den tiden. ⟦f:B⟧Texten säger inte att klorofyllet omvandlas till gula färgämnen, utan att det bryts ned så att färgämnen som redan fanns blir synliga. ⟦f:D⟧Kvävet nämns som den näring som förs ut ur bladet, inte som orsak till någon färg."
+ },
+ "ovn-las-002": {
+  "fp": "1a428xv",
+  "text": "⟦t⟧Iakttagelsen kommer direkt efter beskrivningen av solskyddsförklaringen och sägs stämma ”väl med denna förklaring”: om det röda skyddar mot ljus är det rimligt att löven blir rödast där ljuset är starkast. ⟦f:B⟧Sockret tas upp först i sista stycket, och texten ställer aldrig socker mot ljus som förklaring till iakttagelsen. ⟦f:C⟧Att trädet först skulle tömma de blad som får mest sol sägs ingenstans. ⟦f:D⟧Skillnaden mellan arter som blir röda och arter som blir gula nämns i texten, men iakttagelsen gäller skillnader mellan olika sidor av ett och samma träd."
+ },
  "ovn-las-003": {
   "fp": "zpjos7",
   "text": "⟦t⟧Enligt texten är klorofyllet bundet till kvävehaltiga proteiner, och innan bladet fälls monteras fotosyntesapparaten ned och näringen förs in i grenar och stam för att användas igen nästa vår; det gula lövet beskrivs som ”ett blad som håller på att tömmas”. ⟦t⟧Ett löv som faller medan det ännu är grönt har kvar sitt klorofyll och har alltså inte hunnit tömmas, så trädet förlorar näring som det annars kunnat ta tillvara. ⟦f:A⟧Att röda löv skulle ha mer kväve kvar vänder på sambandet, eftersom det röda enligt solskyddsförklaringen skyddar bladet just medan näringen förs ut. ⟦f:B⟧Att soliga höstar skulle föra tillbaka mer näring har inget stöd: det röda skyddar enligt texten mot det starka ljus som klara dagar för med sig, och under en mulen höst utsätts bladen inte för samma ljus, så rödare löv visar inte att mer näring tas tillvara. ⟦f:C⟧Att träd med röda löv skulle lägga mindre resurser på bladen motsägs av att antocyaninerna beskrivs som en satsning på något nytt i ett skede då trädet annars sparar."
+ },
+ "ovn-las-004": {
+  "fp": "13g3pxi",
+  "text": "⟦t⟧Texten säger att solskyddsförklaringen har fått starkt stöd, men beskriver också insektsidén som elegant men svår att pröva och påpekar att de två förklaringarna inte nödvändigtvis utesluter varandra; ⟦s⟧frågan hålls alltså delvis öppen. ⟦f:B⟧Att texten skulle betrakta frågan som avgjord stämmer därför inte, även om det är riktigt att solskyddsförklaringen har starkt stöd. ⟦f:C⟧Vädret påverkar enligt texten hur röda löven blir, men texten drar inte slutsatsen att färgen saknar funktion. ⟦f:D⟧Att texten skulle ge störst tyngd åt insektsförklaringen stämmer inte, eftersom det är solskyddsförklaringen som sägs ha fått starkt stöd medan insektsidén beskrivs som svår att pröva."
+ },
+ "ovn-las-005": {
+  "fp": "1x1mqz3",
+  "text": "⟦t⟧Författaren menar att ett lottat råd är olämpligt som beslutande organ, eftersom ingen kan ställas till svars, men framhåller samtidigt att råden inte saknar värde: de kan visa vad människor kommer fram till med tid och kunskap och ge politiker mod att genomföra reformer. ⟦f:A⟧Att råden skulle kunna fatta bättre beslut än politikerna, bara deltagarna får tid och kunskap, motsägs av invändningen att rådet är olämpligt som beslutande organ eftersom ingen kan ställas till svars; tid och kunskap nämns i stället som det som gör rådens rekommendationer värdefulla. ⟦f:C⟧Att de bör undvikas för att de för det mesta tillsätts för att skjuta upp beslut stämmer inte, eftersom texten säger att det sker ”ibland”. ⟦f:D⟧Att politikerna på förhand bör lova att genomföra alla förslag skulle i praktiken göra rådet beslutande, vilket författaren avvisar."
+ },
+ "ovn-las-006": {
+  "fp": "ypa1bk",
+  "text": "⟦t⟧Att en lottad församling speglar befolkningen bättre än ett parlament presenteras som den första av de fördelar som ”förespråkarna brukar framhålla”, och författaren gör den inte uttryckligen till sin egen. ⟦f:A,B,C⟧De övriga uppfattningarna framför författaren i eget namn. ⟦f:A⟧Att råden kan ge politiker mod att genomföra svåra reformer står i stycket där författaren beskriver rådens styrka. ⟦f:B,C⟧Att råden inte bör ha sista ordet följer av författarens invändning att de är olämpliga som beslutande organ, och att råd ibland tillsätts för att ge sken av folklig förankring är en del av författarens egen kritik."
+ },
+ "ovn-las-007": {
+  "fp": "lzfphm",
+  "text": "⟦t⟧Författaren skriver att råden kan visa vad vanliga människor kommer fram till när de har fått tid och kunskap, något som opinionsmätningar, där man svarar ”på stående fot”, aldrig kan fånga; ⟦s⟧jämförelsen ringar alltså in rådens särskilda bidrag. ⟦f:A⟧Att råden skulle vara mer representativa än opinionsmätningarnas urval sägs inte; representativiteten tas upp som förespråkarnas argument och jämförs då med parlamentet. ⟦f:C⟧Jämförelsen förklarar inte heller varför politiker sällan vågar lägga fram djärva förslag: att rådens besked kan ge politiker mod nämns visserligen i meningen efter, men som en följd av det råden kan visa, inte som en förklaring till varför politiker saknar mod. ⟦f:D⟧Jämförelsen hör till det stycke där författaren försvarar rådens värde, inte till invändningen om att ingen kan ställas till svars."
+ },
+ "ovn-las-008": {
+  "fp": "2ael2n",
+  "text": "⟦t⟧Författaren skriver att följden blir ökad misstro när politikerna först lovar att ta rådets slutsatser på största allvar och sedan i tysthet låter dem rinna ut i sanden, och att man i förväg bör tala om vem som har sista ordet; ⟦s⟧ett öppet nej är därför bättre än ett löfte som i tysthet glöms bort. ⟦f:A⟧Att politiker i regel bör följa rådets rekommendationer går emot författarens invändning att rådet är olämpligt som beslutande organ, och argumentet att rådet speglar befolkningen är förespråkarnas. ⟦f:B⟧Att vänta med att bestämma vem som har sista ordet tills förslagen är klara går emot författarens krav på att detta ska sägas i förväg. ⟦f:D⟧Att deltagare ändrar uppfattning framställs i texten som något positivt som följer av samtalet, inte som ett tecken på ensidigt underlag."
+ },
+ "ovn-las-009": {
+  "fp": "1238h6l",
+  "text": "⟦t⟧Författaren skriver att bilden av ett tidigt läsande folk är ”inte felaktig” men behöver preciseras: läsningen var skild från skrivandet, gällde få och välbekanta texter och var något annat än det som dagens läsforskning frågar efter. ⟦f:A⟧Texten påstår inte att läskunnigheten har överdrivits eller att längderna är opålitliga, utan kallar dem ”en ovärderlig källa”. ⟦f:B⟧Att många knappt kunde skriva stämmer, men författaren betonar i fjärde stycket att kyrkans läsundervisning tvärtom hade stor betydelse. ⟦f:D⟧Att de flesta kunde både läsa och skriva motsägs av att kyrkan krävde läsning, inte skrivning, och att många som läste obehindrat knappt kunde skriva sitt namn."
  },
  "ovn-las-010": {
   "fp": "12mjzuo",
   "text": "⟦t⟧De två föregående styckena lyfter fram begränsningarna i den tidiga läskunnigheten, och stycket slår fast att detta inte betyder att kyrkans undervisning saknade betydelse, för att sedan visa vad den faktiskt åstadkom. ⟦s⟧Stycket nyanserar alltså resonemanget så att förbehållen inte läses som ett underkännande. ⟦f:A⟧Det sammanfattar inte förbehållen utan väger upp dem. ⟦f:C⟧Att det fanns en tradition att ansluta till när folkskolan infördes är inte detsamma som att kyrkans undervisning var en förutsättning för folkskolan. ⟦f:D⟧Prästernas sätt att bedöma läsningen behandlas i det föregående stycket, inte i detta."
  },
+ "ovn-las-011": {
+  "fp": "75gtaj",
+  "text": "⟦t⟧Enligt texten frågar dagens läsforskning efter förmågan att förstå, värdera och använda texter som man aldrig har sett förut, och det är just vad uppgiften med det okända informationsbladet prövar. ⟦f:A⟧Att läsa högt ur en okänd psalm prövar visserligen läsning av en ny text, men bara hur flytande man läser, inte om man förstår och kan använda innehållet. ⟦f:B⟧Att förklara ett välbekant bibelställe prövar förståelse, men av en text som man redan känner, vilket är den sortens förtrogenhet som husförhören mätte. ⟦f:C⟧Att läsa katekesen ur boken utan stöd av minnet motsvarar husförhörens läsning i bok och gäller också en välbekant text."
+ },
+ "ovn-las-012": {
+  "fp": "tl7iqg",
+  "text": "⟦t⟧Författaren skriver att texterna i husförhören var få och välbekanta, och att även de bästa vitsorden därför säger mer om förtrogenhet med ett begränsat antal texter än om förmågan att ta sig an en okänd text. ⟦f:B⟧Att många som läste obehindrat knappt kunde skriva stämmer enligt texten, men det gäller skillnaden mellan läsning och skrivning, inte vad läsvitsorden säger. ⟦f:C⟧Att prästerna sällan skulle ha skilt mellan läsning i bok och utantillkunskap stämmer inte: enligt texten gjorde man den åtskillnaden på många håll, men även de bästa vitsorden gällde ändå ett fåtal välbekanta texter. ⟦f:D⟧Att längderna inte finns bevarade överallt kan man ana av texten, men det har inget med vitsordens innebörd att göra."
+ },
+ "ovn-las-013": {
+  "fp": "5vocir",
+  "text": "⟦t⟧Författaren medger att det är lätt att göra sig lustig över besökarna men skriver att beteendet ”förtjänar att tas på allvar” och ägnar sedan resten av texten åt att förklara det. ⟦f:A⟧Att författaren skulle göra sig lustig över dem stämmer alltså inte; det är tvärtom en hållning som författaren tar avstånd från. ⟦f:B⟧Texten säger ingenting om att fotograferandet förstör upplevelsen för andra; det som skymmer sikten är andra besökares huvuden, och det nämns för att visa att synintrycket i salen är dåligt. ⟦f:C⟧Författaren beskriver inte heller dragningen till originalet som en missuppfattning, utan som ett uttryck för att vi alltid har tillskrivit konstverk ett värde som inte syns."
+ },
+ "ovn-las-014": {
+  "fp": "1935h7z",
+  "text": "⟦t⟧Författaren menar att det kanske inte är målningen som är målet utan själva närvaron, att kunna säga att man har varit där; mobilbilden fungerar då ”inte som en bild av konstverket” utan som ett belägg för besöket. ⟦f:A⟧Att bilden skulle vara ett minne av målningen att återvända till går emot detta, och bilden sägs dessutom vara sämre än de fotografier som redan finns att tillgå. ⟦f:B⟧Att visa andra vad man har sett stämmer inte heller, eftersom texten betonar att ”det viktiga är inte vad man ser utan att man har gjort resan”. ⟦f:D⟧Ordet kvitto används bildligt och har inget med betalning att göra."
+ },
+ "ovn-las-015": {
+  "fp": "1jmz0n5",
+  "text": "⟦t⟧Författaren skriver att ett falsarium förlorar det mesta av sitt värde när förfalskningen avslöjas, ”trots att ingenting i bilden har förändrats”; ⟦s⟧exemplet stöder alltså tanken att värdet inte avgörs enbart av utseendet. ⟦f:B⟧Att en fulländad kopia till slut skulle avslöja sig för den som tittar noga motsägs av just detta, och texten talar tvärtom om en kopia som aldrig kan ersätta originalet ”hur lik den än är”. ⟦f:C⟧Exemplet används för att visa något som båda förklaringarna gör begripligt, inte för att ge den ena företräde. ⟦f:D⟧Texten säger ingenting om att konstmarknaden värderar verk efter berömmelse snarare än efter kvalitet."
+ },
+ "ovn-las-016": {
+  "fp": "pnbfys",
+  "text": "⟦t⟧Meningen ställer två tolkningar mot varandra: trängseln visar inte att människor har slutat se på konst, utan att vi aldrig enbart har sett på den, eftersom vi enligt texten tillskriver konstverk ett värde som inte syns. ⟦f:A⟧Att det visuella skulle ha blivit mindre viktigt än förr beskriver just den förändring som meningen avvisar. ⟦f:C⟧Texten talar om originalets historia och om närvaron på platsen, inte om ett större intresse för konstnären än för verket. ⟦f:D⟧Att konst måste upplevas på plats för att kunna förstås sägs inte; texten handlar om vilket värde vi tillskriver originalet, inte om hur konst förstås."
+ },
+ "ovn-las-017": {
+  "fp": "95tfhe",
+  "text": "⟦t⟧Författaren menar att det historiska perspektivet har sin riktighet men skymmer en viktigare fråga, domänförlusten, och avslutar med att den som vill värna svenskan bör lägga mindre kraft på enskilda ord och mer på att svenskan förblir användbar på alla områden; ⟦s⟧oron riktas alltså om snarare än avfärdas. ⟦f:A⟧Texten förutspår inte att engelskan kommer att smälta in i svenskan så som lågtyskan och franskan gjorde. ⟦f:C⟧Att lånorden skulle vara ett problem, om än ett lättare, medger författaren aldrig; de beskrivs tvärtom som ett möjligt friskhetstecken. ⟦f:D⟧Att förklara varför lånord är ett tecken på livskraft är inte heller textens syfte: författaren säger bara att de ”kan” vara det, och poängen är att flytta uppmärksamheten till domänförlusten."
+ },
+ "ovn-las-018": {
+  "fp": "gde7lv",
+  "text": "⟦t⟧Domänförlust innebär enligt texten att svenskan slutar användas och utvecklas inom ett område, och det behövs inga lånord för att det ska ske; ⟦s⟧ett tekniskt område som helt har gått över till engelska och där inga nya svenska facktermer bildas är ett sådant fall. ⟦f:A⟧Ett fackområde med många engelska termer i svenska texter använder fortfarande svenska, och lånorden kan enligt författaren vara ett friskhetstecken. ⟦f:B⟧Ett engelskt verb som får svensk böjning motsvarar textens exempel ”streama”, som visar att man fortfarande talar svenska om saken. ⟦f:C⟧Ungdomar som blandar in engelska uttryck skriver också fortfarande på svenska."
+ },
+ "ovn-las-019": {
+  "fp": "nlgr4e",
+  "text": "⟦t⟧Författaren skriver att svenskan inom ett område kan vara helt fri från engelska ord ”just därför att ingen längre talar eller skriver svenska om det”, och att lånord tvärtom kan visa att svenskan fortfarande används; ⟦s⟧att lånord saknas säger alltså i sig lite om svenskans ställning. ⟦f:B⟧Att fler lånord skulle innebära större risk för att svenskan trängs undan vänder på resonemanget. ⟦f:C⟧Texten jämför inte hur väl lån från olika tider anpassas, och exemplet ”streama” visar att även dagens lån får svensk böjning. ⟦f:D⟧Domänförlust beskrivs inte som främst ett forskningsproblem; företag med engelska som arbetsspråk och högre utbildning på engelska nämns som lika tydliga exempel."
+ },
+ "ovn-las-020": {
+  "fp": "1jzn7oq",
+  "text": "⟦t⟧Stycket med exemplet inleds med konstaterandet att följderna inte märks genast: forskaren klarar sig utmärkt i sitt arbete, och problemet uppstår först när hon ska förklara, undervisa eller debattera på svenska och märker att hon saknar orden. ⟦f:A⟧Texten säger inte att hon förlorar förmågan att uttrycka sig på svenska i allmänhet, bara att hon saknar orden när hon ska tala om sitt ämne. ⟦f:B⟧Journalisten och gymnasieklassen nämns som exempel på sammanhang där bristen visar sig, men det är forskaren som saknar orden. ⟦f:D⟧Att avhandlingar på engelska sällan når utanför forskarvärlden sägs inte."
+ },
+ "ovn-las-021": {
+  "fp": "yztc4h",
+  "text": "⟦t⟧Författaren invänder att anhängarnas svar gör hypotesen förenlig med både många och få fynd: talrika slaktplatser skulle räknas som bevis och sällsynta som ett väntat utfall. ⟦t⟧En förklaring som ”klarar sig oavsett vad man hittar löper ingen risk” och säger därför mindre än den verkar göra; ⟦s⟧den blir mer informativ först om den pekar ut fynd som skulle tala emot den. ⟦f:A⟧Fler slaktplatser skulle bara räknas som stöd och ändrar inte detta. ⟦f:C,D⟧Dateringarnas osäkerhet tas upp i ett annat stycke som ett problem för båda sidor, och hypotesen förklarar enligt anhängarna redan varför så få arter försvann i Afrika; de räknar det som ett stöd."
+ },
+ "ovn-las-022": {
+  "fp": "1efzvuu",
+  "text": "⟦t⟧Överjaktshypotesen möter bristen på slaktplatser med antagandet att utrotningen gick snabbt, och klimatförklaringen möter mammutarnas överlevnad på Wrangelön med antagandet att ön var en tillflyktsort. ⟦t⟧Författaren markerar likheten genom att skriva att ”också klimatförklaringen” behöver ta hjälp av lokala särförhållanden för att gå ihop. ⟦f:A⟧Det är bara kritikerna som enligt texten framför allt pekar på det som saknas; överjaktens anhängare stöder sig på att utdöendena följer människans spridning. ⟦f:B,C⟧Afrika används som stöd enbart för överjaktshypotesen, och att djuren hade klarat tidigare skiften är ett argument mot klimatförklaringen, inte en svårighet för båda."
+ },
+ "ovn-las-023": {
+  "fp": "14drujd",
+  "text": "⟦t⟧Kritikerna påpekar att de säkra fynden nästan uteslutande gäller mammutar och mastodonter och att det för de flesta försvunna arter saknas säkra belägg för att de alls jagades; ⟦s⟧jakt är alltså säkert belagd bara för ett fåtal djurslag. ⟦f:B⟧Att fynden skulle tala emot att människor jagade mammutar motsägs av att det är just mammutar som fynden gäller. ⟦f:C⟧Att fynden skulle tyda på en snabb utrotning är inte författarens slutsats: det är överjaktens anhängare som menar att få spår är vad man ska vänta sig vid en snabb utrotning, och författaren påpekar att svaret gör hypotesen förenlig med både många och få fynd. ⟦f:D⟧Att jägarna föredrog vissa byten är en slutsats som texten inte drar; den säger bara vilka djur de säkra fynden gäller."
+ },
+ "ovn-las-024": {
+  "fp": "12lwf7",
+  "text": "⟦t⟧Formuleringen följs av ett ”men”: det låter som en försoning, men det är egentligen en tredje hypotes, som blir värd något först när den anger hur faktorerna samverkade och var den ena vägde tyngre. ⟦f:B⟧Att lägren skulle ha enats sägs inte; texten talar bara om vad många forskare säger. ⟦f:C⟧Att uppfattningen blir ett sätt att avsluta diskussionen är en risk som författaren pekar på för det fall att den inte preciseras, eftersom meningen inleds med ”Annars”; formuleringen slår inte fast att det redan är så. ⟦f:D⟧Texten säger inte att faktorerna skulle väga lika tungt; tvärtom efterlyser författaren besked om var den ena vägde tyngre än den andra."
+ },
+ "ovn-las-025": {
+  "fp": "1sv56ue",
+  "text": "⟦t⟧Temperamentet och uppfostran nämns sist i en uppräkning av det som skulle försvinna om man drog bort allt som ligger utanför en människas kontroll; inte heller dem har hon valt, och till slut återstår ”en tunn punkt som knappast liknar en människa”. ⟦f:A⟧Poängen är att visa hur lite som skulle finnas kvar att bedöma, inte att slarv faktiskt inte kan klandras; det är en följd av den lösning som författaren vänder sig mot. ⟦f:B⟧Sjuksköterskorna i exemplet var enligt texten lika ouppmärksamma, så ingen av dem beskrivs som mindre noggrann. ⟦f:D⟧Arbetsförhållandena, som de tolv patienterna, tas upp i meningen före som exempel på de situationer man ställs inför; temperamentet och uppfostran är ett nytt led i uppräkningen, inte ett exempel på arbetsförhållanden."
+ },
+ "ovn-las-026": {
+  "fp": "1y83v7m",
+  "text": "⟦t⟧Enligt författaren står sjuksköterskorna lika i frågan om klander, och en människa förväntas ta på sig sina handlingars följder ”inte för att hon är mer skyldig än andra, utan för att följderna är hennes”. ⟦s⟧Hennes påstående om lika skuld stämmer alltså med författarens syn; det märkliga är att hon tar avstånd från det som hennes handling har orsakat. ⟦f:A⟧Att hon skulle vara mer skyldig än andra är precis vad författaren förnekar. ⟦f:B,C⟧Att det gäller följder hon borde ha förutsett motsägs av att texten säger ”också dem hon inte kunde förutse”, och det ansvar som texten beskriver är att förklara sig, be om förlåtelse och bidra till gottgörelse, inte ett rättsligt ansvar."
+ },
+ "ovn-las-027": {
+  "fp": "my8cxf",
+  "text": "⟦t⟧Exemplet står direkt efter påståendet att nästan alla omfattar principen att man bara kan klandras för det man har kontroll över, och det visar hur självklar principen är när ingen skulle lägga skulden på föraren. ⟦f:A⟧Det är alltså inte ett exempel på moralisk tur, som enligt texten innebär att vår bedömning ändå påverkas av sådant som personen inte rår över. ⟦f:C⟧Att den som saknar kontroll inte heller har något ansvar för följderna går emot författarens senare resonemang om att man kan få svara för följder som man inte kunde förutse. ⟦f:D⟧Att vi i regel bedömer efter avsikt motsägs av att vi enligt texten ”ständigt” fäller omdömen som bryter mot principen."
+ },
+ "ovn-las-028": {
+  "fp": "xaaimh",
+  "text": "⟦t⟧Uttrycket står där författaren medger att frågan om klander och frågan om ansvar är svåra att hålla isär i praktiken: vreden innehåller oftast något mer än kravet att hon ska stå för det som har hänt, nämligen ett klander. ⟦t⟧Enligt femte stycket förtjänar hon inte mer klander än kollegan, eftersom de var lika ouppmärksamma. ⟦f:A⟧Kravet på att hon ska stå för det som har hänt beskrivs däremot som rimligt, så vreden är inte obefogad i sin helhet. ⟦f:B,D⟧Ordet ”sällan” gäller hur ofta vreden bara är ett sådant krav, inte vem den riktas mot, och texten säger inget om att vreden gäller vårdens rutiner."
+ },
+ "ovn-las-029": {
+  "fp": "1ebdq7y",
+  "text": "⟦t⟧Enligt texten pekar ekonomerna på arrangören: hade biljetterna från början haft ett pris som motsvarade efterfrågan hade andrahandsförsäljarna inte haft något att tjäna, och de håvar bara in den mellanskillnad som arrangören avstod från. ⟦f:A⟧Texten påstår inte att andrahandsförsäljarna ser till att biljetterna hamnar hos dem som vill ha dem mest; tvärtom framhålls i nästa stycke att betalningsviljan också beror på hur mycket pengar man har. ⟦f:C,D⟧Att andrahandsförsäljarna skulle ta en risk som vinsten ersätter, eller att andrahandspriset visar konsertens egentliga värde, sägs inte."
+ },
+ "ovn-las-030": {
+  "fp": "168v2gd",
+  "text": "⟦t⟧Författaren skriver att om vinnarna får sälja vidare återkommer priset, så att biljetten till slut hamnar hos den som betalar mest medan vinsten tillfaller den som hade tur; ⟦s⟧lotteriet avgör alltså vem som tjänar på varan men inte vem som till sist får den. ⟦f:A⟧Att kön är att föredra för nödvändigheter stöds inte: författaren säger bara att frågan skär djupare när det gäller bostäder och påpekar att tiden inte är så jämnt fördelad som den verkar. ⟦f:B⟧Att priset fördelar efter hur gärna man vill ha något motsägs av förbehållet att betalningsviljan också beror på hur mycket pengar man har. ⟦f:C⟧Ett viktat lotteri belönar enligt texten tid igen och ärver alltså en av köns nackdelar."
+ },
+ "ovn-las-031": {
+  "fp": "1tlmahp",
+  "text": "⟦t⟧Stycket beskriver hur det, när priset hålls under vad människor är beredda att betala, uppstår en andra marknad där någon annan tar ut mellanskillnaden; prismekanismen kommer tillbaka bakvägen, men mellanskillnaden hamnar hos andra än dem som skulle kunna öka utbudet. ⟦f:A⟧Kön håller alltså inte pengarna utanför frågan om vem som får varan; via andrahandsmarknaden avgör priset ändå. ⟦f:B⟧Att kön gynnar dem som vet hur systemet fungerar sägs i stycket före och är inte detta styckes poäng. ⟦f:D⟧Texten säger inte att svarthandel uppstår först när köerna har blivit orimligt långa."
+ },
+ "ovn-las-032": {
+  "fp": "yi8f1r",
+  "text": "⟦t⟧I femte stycket räknas pengar, tid och kontakter upp som de tillgångar lotteriet inte belönar, medan sista stycket säger att sätten belönar ”pengar, tid eller tur”. ⟦s⟧Tur är alltså inget som någon äger eller kan skaffa sig, men det är turen som avgör vem som vinner, och det är den som avses för lotteriets del. ⟦f:B⟧Att tur skulle vara en tillgång som vissa har mer av går emot att lotteriet enligt femte stycket inte belönar någon tillgång alls. ⟦f:C,D⟧Att ett viktat lotteri belönar tid och att priset återkommer om vinnarna får sälja vidare stämmer, men det gäller varianter av lotteriet och förklarar inte varför sista stycket nämner tur."
+ },
+ "ovn-las-033": {
+  "fp": "7z1sq3",
+  "text": "⟦t⟧Enligt sista stycket räcker det inte att visa att ett brott går att bevisa lång tid efteråt; man måste visa att preskriptionens skäl inte gäller för just det brottet, alltså inte bara skälet som rör bevisningen utan också skälen som rör straffets mening och att låta saker vila. ⟦t⟧Kravet är det enda som ”tar preskriptionens skäl på allvar”. ⟦f:A⟧Att kravet gör det svårare att utvidga undantagen stämmer, men författaren nämner det som en kostnad (”tyngre att uppfylla, men”), inte som skälet till att kravet är rätt, och texten säger inte att målet är att behålla preskriptionen. ⟦f:C⟧Att tekniken bara delvis gör tiden ofarlig för bevisningen är en del av författarens resonemang i fjärde stycket, men det är inte det som gör kravet rätt. ⟦f:D⟧Texten väger inte samhällets fördömande mot den misstänktes intresse av att lämnas i fred."
+ },
+ "ovn-las-034": {
+  "fp": "1163mju",
+  "text": "⟦t⟧Enligt fjärde stycket kan ett DNA-spår visa att någon har varit på en plats, men sällan när, vad som hände eller varför, och sådant måste fortfarande prövas med hjälp av minnen som bleknar. ⟦s⟧Ett starkt bevis i ett ”i övrigt urholkat material” kan därför ge ett sken av säkerhet som resten av bevisningen inte motsvarar. ⟦f:A⟧Att ett väl förvarat spår kan vara lika tillförlitligt efter trettio år stämmer, men det förklarar varför beviset är starkt, inte varför rättegången ändå kan se säkrare ut än den är. ⟦f:B,C⟧Texten drar inte slutsatsen att DNA-spår sällan bör användas, och den säger inget om hur domstolar väger teknisk bevisning mot vittnesmål."
+ },
+ "ovn-las-035": {
+  "fp": "1i9y03j",
+  "text": "⟦t⟧Författaren skriver att det bästa skälet för beslutet inte är tekniken, utan att samhällets fördömande av vissa gärningar inte avtar med tiden och att detsamma gäller de anhörigas behov; ⟦s⟧för just dessa brott består alltså straffets mening. ⟦f:B⟧Att tekniken har gjort tiden ofarlig för bevisningen är vad många utgår från i tredje stycket, men författaren visar att den invändningen bara träffar till hälften. ⟦f:C⟧Argumentet handlar om fördömandet och de anhörigas behov, inte om att mördare sällan förändras. ⟦f:D⟧Polisens resurser nämns bara som en del av skälet att låta saker vila, inte som ett skäl för beslutet om mord."
+ },
+ "ovn-las-036": {
+  "fp": "10f5v86",
+  "text": "⟦t⟧Invändningen gäller det första skälet, bevisningen, och i fjärde stycket förklarar författaren varför den bara träffar till hälften: ett DNA-spår kan visa att någon har varit på en plats, men sällan när, vad som hände eller varför, och sådant måste fortfarande styrkas eller bemötas med hjälp av minnen som bleknar som förr. ⟦f:A⟧Att de två andra skälen inte berörs stämmer, men det säger författaren först i femte stycket, och då om skäl som invändningen inte träffar ”alls”. ⟦f:B⟧Att spåret måste ha säkrats och förvarats rätt är en förutsättning för att det ska vara tillförlitligt, inte förklaringen till att invändningen bara träffar till hälften. ⟦f:D⟧Texten säger inget om hur stor del av de gamla brotten som har klarats upp."
+ },
+ "ovn-las-037": {
+  "fp": "njewpk",
+  "text": "⟦t⟧Jämförelsen står i stycket där författaren avvisar det antagande som båda synsätten delar, att läsningarna är samma sak under sämre eller bättre villkor. ⟦t⟧Att rangordna dem är som att rangordna ett första möte och en lång bekantskap: det rör sig om olika förhållanden, och vart och ett ger något som det andra inte kan ge. ⟦f:A⟧Tanken att den andra läsningen ger en överblick som den första saknar hör till den uppfattning i tredje stycket som jämförelsen riktar sig mot. ⟦f:B,D⟧Att läsaren förändras tas upp först i sjunde stycket, och att det första mötet präglar senare läsningar sägs inte."
+ },
+ "ovn-las-038": {
+  "fp": "1dy7kql",
+  "text": "⟦t⟧I inledningen används barnens önskan att höra samma saga för att visa hur vuxna ser på omläsning: som ett stadium man växer ifrån och något som behöver en ursäkt. ⟦t⟧I sjätte stycket återkommer exemplet: barnet är ”inte likgiltigt för spänning” utan njuter av att vänta på något som det vet ska komma, vilket motsäger tanken i andra stycket att spänningen förutsätter ovisshet. ⟦f:B⟧Texten påstår inte att barn läser på ett mer ursprungligt sätt än vuxna. ⟦f:C,D⟧Att den som bara läser om samma få böcker har gett upp ovetandet sägs i sista stycket om läsare i allmänhet och knyts inte till barnet, och att läsaren förändras visas i sjunde stycket med romanen som man läser som sjuttonåring och läser om som femtioåring."
+ },
+ "ovn-las-039": {
+  "fp": "4gvnvj",
+  "text": "⟦t⟧Femte stycket säger att ovetandet ”i regel” inte går att få tillbaka och att den som har glömt en bok kan läsa den nästan som för första gången, men att det är en lycka som inte låter sig planeras eftersom man inte kan bestämma sig för att glömma. ⟦s⟧Ovetandet kan alltså delvis återkomma, men bara genom att man glömmer, och det rår man inte över. ⟦f:A,C⟧Att det aldrig går att återfå bortser från undantaget med den glömda boken, och att man kan läsa den som för första gången om man låter tid gå gör det till något planerbart och bortser från ordet ”nästan”. ⟦f:D⟧Att rädslan bara kan upplevas en gång gäller enligt texten ”åtminstone när det gäller böcker som man minns”, inte oavsett om man minns boken."
+ },
+ "ovn-las-040": {
+  "fp": "pvsau6",
+  "text": "⟦t⟧Författaren menar att uppfattningen, liksom den motsatta, vilar på det felaktiga antagandet att läsningarna är samma sak under sämre eller bättre villkor, och att det därför är fel att rangordna dem. ⟦f:A⟧Författaren avvisar den alltså, men inte för att omläsningen skulle sakna spänning; sjätte stycket säger tvärtom att omläsningen har en egen spänning. ⟦f:B⟧Att omläsningen blir ett möte med ens tidigare jag är något som enligt författaren ingen av de båda hållningarna räknar med, och det används inte för att ge uppfattningen rätt. ⟦f:C⟧Texten skiljer inte mellan romaner och sagor i det här avseendet."
+ },
+ "ovn-las-041": {
+  "fp": "q0oryw",
+  "text": "⟦t⟧Enligt andra stycket når vatten sin största täthet vid ungefär fyra grader och utvidgar sig om det kyls ytterligare. ⟦t⟧När ytan på hösten kyls under fyra grader blir det kallare vattnet därför lättare än vattnet därunder och blir liggande överst, där det till slut fryser. ⟦f:A⟧Isen bildas först därefter, så den kan inte vara orsaken till att vattnet blir kvar vid ytan; texten nämner isen i stället som det som isolerar sjön efteråt. ⟦f:C,D⟧Språngskiktet hör till sommarens skiktning, och när hela vattenmassan har kylts till omkring fyra grader kan vinden enligt texten blanda om sjön från yta till botten, så något språngskikt hindrar då inte vattnet. Att vinden bara blandar om de översta metrarna när sjön har samma temperatur överallt motsägs av samma uppgift."
+ },
+ "ovn-las-042": {
+  "fp": "1pfi0zm",
+  "text": "⟦t⟧Texten beskriver att syrerikt vatten förs ned till djupet när sjön blandas om, att språngskiktet på sommaren skär av djupvattnet från ytan och att syre som förbrukas under isen inte ersätts förrän isen har gått upp; ⟦s⟧djupvattnet får alltså nytt syre främst vid vår- och höstcirkulationen. ⟦f:B⟧Syrebrist under isen kopplas i texten till grunda och näringsrika sjöar, inte till djupa. ⟦f:C⟧Att vinden för ned syre under sommaren går emot uppgiften att vinden sällan bryter igenom språngskiktet och att djupvattnet är avskuret från ytan hela sommaren. ⟦f:D⟧Att bottenvattnet skulle kylas ända till fryspunkten stämmer inte med att vattnet vid botten är omkring fyra grader och att vattnet under isen bara kyls långsamt."
+ },
+ "ovn-las-043": {
+  "fp": "1yxhned",
+  "text": "⟦t⟧Stycket instämmer först i att det ”ligger något i” bilden av en välsignelse, eftersom en sjö som frös underifrån kunde bottenfrysa, och visar sedan att skiktningen också har ett pris: syret under isen och i djupvattnet kan ta slut. ⟦f:A⟧Det ifrågasätter alltså inte att egenheten gör nytta, utan nyanserar bilden. ⟦f:B⟧Varför fiskarna klarar vintern har redan förklarats i de tidigare styckena, och det sjätte stycket handlar tvärtom om hur fisk kan dö av syrebrist. ⟦f:D⟧Klimatet tas upp först i sista stycket, och i det sjätte stycket förklaras syrebristen under isen med nedbrytning av organiskt material, inte med ett mildare klimat."
+ },
+ "ovn-las-044": {
+  "fp": "7l28u2",
+  "text": "⟦t⟧Meningen ställer vattnets oförändrade fysikaliska egenskaper mot de förhållanden som de verkar under, som senare isläggning och tidigare islossning, och säger att det är förhållandena som har börjat förändras. ⟦f:A⟧Att klimatförändringarna inte påverkar skiktningen motsägs av samma stycke, där det står att sommarens skiktning förlängs och att omblandningen i vissa djupa sjöar inte längre når till bottnen. ⟦f:B⟧Forskarna beskrivs som att de redan har iakttagit sådana förändringar, så texten uttrycker ingen osäkerhet om huruvida sjöarna har påverkats. ⟦f:C⟧Att sjöarna skulle anpassa sig utan större skador sägs ingenstans; stycket säger tvärtom att balansen blir mer känslig."
+ },
+ "ovn-las-045": {
+  "fp": "nqj9jb",
+  "text": "⟦t⟧Texten handlar om att ett mått som får styra lön, anslag eller anseende tenderar att sluta återspegla verksamheten, och slutsatsen är att skilja mellan att mäta för att förstå och att mäta för att styra. ⟦f:A⟧Att mätningar bör ersättas med professionellt omdöme går emot sista stycket, där författaren säger att slutsatsen inte är att sluta mäta och att det inte är självklart att omdömet är mindre godtyckligt. ⟦f:B⟧Att fusk är huvudorsaken avvisar författaren uttryckligen: den som anpassar sig behöver inte vara ohederlig, och siffrorna kan vara helt korrekta. ⟦f:D⟧Fler mått beskrivs som en vanlig reaktion som kan fungera en tid men har egna kostnader och lämnar det svårmätbara lika osynligt, så det framställs inte som en lösning."
+ },
+ "ovn-las-046": {
+  "fp": "mino6t",
+  "text": "⟦t⟧Exemplet står i stycket om mekanismen: när mycket hänger på en siffra lönar det sig att förbättra just det som räknas. ⟦t⟧Vårdcentralen kortar väntetiden till första besöket, medan patienterna får vänta längre på den behandling de behöver; måttet blir bättre samtidigt som det det skulle spegla blir sämre. ⟦f:A⟧Texten jämför inte väntetider med andelen godkända elever som mått; skolan är bara ett andra exempel på samma mekanism. ⟦f:B⟧Exemplet handlar inte heller om ohederlig rapportering, eftersom väntetiden faktiskt blir kortare, och författaren betonar senare att siffrorna kan vara korrekta. ⟦f:C⟧Frågan om fler mått tas upp först i ett senare stycke och har inget med exemplet att göra."
+ },
+ "ovn-las-047": {
+  "fp": "1uv42ff",
+  "text": "⟦t⟧Författaren skriver att anpassningen ofta sker genom små, försvarbara beslut och att siffrorna kan vara helt korrekta men ändå ha slutat säga något om det de skulle visa; ⟦s⟧en kontroll av rapporteringen träffar alltså inte problemet. ⟦f:B⟧Att rapporteringen tar tid från verksamheten sägs om att lägga till fler mått, inte om att skärpa kontrollen. ⟦f:C⟧Att granskarna skulle ha intresse av goda resultat nämns inte i texten. ⟦f:D⟧Påpekandet om det personliga omdömet hör till sista stycket och gäller vad som skulle ersätta siffrorna om man slutade mäta, inte varför en skärpt kontroll inte hjälper."
+ },
+ "ovn-las-048": {
+  "fp": "91lnzg",
+  "text": "⟦t⟧Författaren skriver att ett mått som används för att ställa frågor, som varför väntetiden är längre på ett ställe än ett annat, har betydligt lättare att förbli ett bra mått än ett som används för att dela ut belöningar; det motsvarar påståendet om att förstå skillnader kontra att avgöra anslag. ⟦f:A⟧Texten säger inget om att det som inte går att mäta inte bör finansieras, och författaren lyfter tvärtom fram omdöme och omsorg som värdefulla men svårmätbara. ⟦f:C⟧Att det svårmätbara blir synligt med fler mått motsägs av att det enligt texten förblir lika osynligt som förut. ⟦f:D⟧Författaren påstår inte heller att siffror är mer godtyckliga än omdöme, utan att det inte är självklart att omdömet är mindre godtyckligt."
+ },
+ "ovn-las-049": {
+  "fp": "1ibwpcq",
+  "text": "⟦t⟧Texten förklarar att barnet hör vanliga verb i sin oregelbundna form om och om igen så att formen fastnar, medan det fyller i luckan med det vanliga mönstret när det gäller ovanliga verb; ⟦s⟧det är användningen som skyddar de vanliga formerna. ⟦f:A⟧Att oregelbundenheterna ofta är gamla medger texten, men ålder framställs som otillräcklig förklaring, och texten säger inget om att de bildades före de regelbundna mönstren. ⟦f:B⟧Att barnens felaktiga former rättas till sägs gälla i de flesta fall, men inte att vuxna rättar oftare när det gäller vanliga verb. ⟦f:C⟧Någon förkärlek för korta former hos talarna nämns inte."
+ },
+ "ovn-las-050": {
+  "fp": "r96l6q",
+  "text": "⟦t⟧Forskarlaget fann att utvecklingen i engelskan under mer än tusen år följer ett tydligt mönster där ovanliga verb blir regelbundna snabbare än vanliga, vilket ger stöd åt textens tes att frekvensen avgör vilka oregelbundenheter som överlever. ⟦f:A⟧Texten jämför inte hur många oregelbundna verb engelskan och svenskan har förlorat. ⟦f:C⟧Förklaringen till former som ”springde” ges i stycket före, med hur barn hör ett begränsat urval av yttranden, och bygger inte på forskarlagets resultat. ⟦f:D⟧Att oregelbundna mönster ibland sprider sig tas upp i sista stycket med exemplet snuck och är snarare ett undantag från det mönster som forskarlaget beskriver."
+ },
  "ovn-las-051": {
   "fp": "1itxa9c",
   "text": "⟦t⟧Paradoxen formuleras i femte stycket: om språket strävade efter ordning borde oregelbundenheterna försvinna först där de vållar mest besvär, alltså i de ord som används oftast, men det är just där de överlever, eftersom användningen skyddar dem. ⟦s⟧Därför kunde man vänta sig att de mest använda orden skulle vara de första som fick regelbundna former. ⟦f:B⟧Texten säger inte att oregelbundna former i sig är svårare för barn att lära sig; enligt tredje stycket fastnar de former som barnet hör ofta, och den regelbundna formen tar över bara när barnet inte har hört den oregelbundna tillräckligt ofta. Det är inte heller det som texten pekar ut som paradoxalt. ⟦f:C⟧Att nya verb böjs regelbundet stämmer med texten men står i ett annat sammanhang och har inget motsägelsefullt i sig. ⟦f:D⟧Texten säger inte att de flesta oregelbundna verb redan har blivit regelbundna, utan att en rad svenska verb har gått den vägen."
+ },
+ "ovn-las-052": {
+  "fp": "83rc57",
+  "text": "⟦t⟧Texten argumenterar för att oregelbundenheterna samlas hos de vanligaste orden och att de är resultatet av ett urval där det som används ofta bevaras. ⟦f:A⟧Uppfattningen att de är rester som successivt städas bort beskrivs som en gissning som bara är ”halvt riktig”, och sista stycket säger uttryckligen att de inte bara är skräp som ännu inte har städats bort. ⟦f:B⟧Barns böjningar används för att visa hur mekanismen fungerar, men texten påstår inte att de är den främsta drivkraften bakom språkförändring i allmänhet. ⟦f:D⟧Att svenskan och engelskan är besläktade tas inte upp; engelskan nämns för att visa att samma samband går att mäta där."
+ },
+ "ovn-las-053": {
+  "fp": "8bd99t",
+  "text": "⟦t⟧Författaren menar att den förenklade bilden döljer det lärorika i fallet och går igenom flera skäl till det svaga genomslaget: Semmelweis publicerade sent och polemiskt, saknade en förklarande teori och utmanade en spridd uppfattning, och det var inte orimligt att begära mer underlag. ⟦f:B⟧Att Semmelweis hade fel går emot texten, som uttryckligen säger att han hade rätt. ⟦f:C⟧Den gängse berättelsen beskrivs som sann i sina huvuddrag, så författaren påstår inte att den är en efterhandskonstruktion. ⟦f:D⟧Pasteurs upptäckter nämns bara i förbigående som det som till slut gav iakttagelserna en förklaring, och syftet är inte att skildra hur Semmelweis fick erkännande."
+ },
+ "ovn-las-054": {
+  "fp": "1l11bzx",
+  "text": "⟦t⟧Om kvinnorna fördelades efter dag och inte efter till exempel hälsa eller bakgrund bör de två klinikerna ha fått ungefär likadana patienter, och därför ligger det nära till hands att söka orsaken till skillnaden i hur klinikerna arbetade, som i obduktionerna. ⟦f:A⟧Texten säger inget om hur mycket tid barnmorskorna eller läkarna hade för varje kvinna. ⟦f:B⟧Att kvinnorna själva kunde välja motsägs av att de enligt texten bönföll om att slippa bli intagna på läkarnas klinik, vilket visar att de inte kunde välja fritt. ⟦f:D⟧Att kvinnor flyttades mellan klinikerna nämns inte, och en sådan smittspridning skulle snarare ha utjämnat skillnaden."
+ },
+ "ovn-las-055": {
+  "fp": "bq2lfx",
+  "text": "⟦t⟧Påpekandet avslutar resonemanget om varför Semmelweis påstående var svårt att acceptera för samtiden och visar att en del av tvivlet var ett rimligt krav på mer belägg, i linje med textens poäng att skilja mellan dåliga och rimliga skäl att tvivla. ⟦f:A⟧Texten säger inte att resultaten senare inte gick att upprepa; Semmelweis beskrivs tvärtom som den som hade rätt och vars data höll. ⟦f:B⟧Det är inte heller en kritik av hur Semmelweis lade upp sina undersökningar, utan en förklaring av samtidens hållning. ⟦f:C⟧Läkarnas ovilja att se sig själva som smittbärare är den vanliga förklaringen som författaren menar inte räcker, och den hör inte ihop med kravet på mer underlag."
+ },
+ "ovn-las-056": {
+  "fp": "o30njz",
+  "text": "⟦t⟧Meningen följer på påpekandet att de flesta som har avvisats av sin samtid också hade fel, och att man inte bevisar att man har rätt genom att bli motsagd; det som avgör är om ens underlag håller. ⟦f:A⟧Texten säger inget om att Semmelweis hade fått gehör tidigare om han hade varit mindre envis, även om hans bok beskrivs som fylld av angrepp. ⟦f:C⟧Att motståndet var lika välgrundat som hans slutsatser går för långt, eftersom författaren skiljer mellan dåliga och rimliga skäl och slår fast att han hade rätt. ⟦f:D⟧Formuleringen ”inte bara mod och envishet” medger att dessa egenskaper fanns och spelade roll, men att de inte räckte."
+ },
+ "ovn-las-057": {
+  "fp": "44qxfn",
+  "text": "⟦t⟧I samma stycke som skillnaden beskrivs nämns att staten vid starten uppmanade till aktivt val i stora kampanjer, och det är den enda omständighet i texten som skiljer just startåret från de följande åren. ⟦f:A⟧Texten säger inget om att antalet fonder minskade. ⟦f:C⟧Att de nya spararna oftare fick hjälp av förmedlare stämmer inte med att de allra flesta inte gjorde något val alls; förmedlarna nämns i samband med skandaler som drabbade aktiva väljare. ⟦f:D⟧Texten anger inte när skandalerna inträffade, och den kopplar dem inte till varför de nya spararna avstod från att välja."
+ },
+ "ovn-las-058": {
+  "fp": "v7jslp",
+  "text": "⟦t⟧Uppgiften inleds med ”Samtidigt” och står som motvikt till det som talar för förespråkarna: beslutet kan ha varit klokt, men det fattades för miljontals människor som sannolikt aldrig märkte det, vilket knyter an till kritikernas invändning om att styra människor utan att de märker det. ⟦f:A⟧Texten kopplar inte de lånade pengarna till fondens goda utveckling. ⟦f:B⟧Författaren påstår inte heller att förvalsfonden var ett sämre alternativ, utan säger uttryckligen att beslutet mycket väl kan ha varit klokt. ⟦f:C⟧Någon jämförelse mellan risken i förvalet och risken i de fonder som spararna valde själva görs inte."
+ },
+ "ovn-las-059": {
+  "fp": "ga6tkj",
+  "text": "⟦t⟧Texten förklarar att den som lämnar förvalet och ser sitt val gå dåligt har sig själv att skylla, medan den som blev kvar kan skylla på omständigheterna; ⟦s⟧det är ansvaret för ett eventuellt misslyckande som gör det mindre lockande att lämna förvalet. ⟦f:A⟧Texten påstår inte att den som väljer själv i allmänhet riskerar större ekonomiska förluster. ⟦f:B,D⟧Att förvalet uppfattas som en rekommendation och att beslut skjuts upp är två andra förklaringar som texten räknar upp i samma stycke, men de har inget med hur förluster och vinster vägs att göra."
+ },
+ "ovn-las-060": {
+  "fp": "1xedj5f",
+  "text": "⟦t⟧Författaren skriver att den som har lagt ett förval redan styr, och att den intressanta frågan är vem som bestämmer förvalet, i vems intresse det utformas och hur lätt det är att lämna det; frågan om frihet mot styrning blir därmed mindre central. ⟦f:B⟧Att staten bör avstå från förval går emot tanken att något förval alltid gäller för den som inte väljer. ⟦f:C⟧Författaren väger inte samman sidorna till förespråkarnas fördel, utan säger att båda har en poäng och flyttar sedan fokus till en annan fråga. ⟦f:D⟧Att förval är acceptabla när den som utformar dem vet bättre är inte författarens kriterium, och kritikerna påpekar tvärtom att den som utformar förvalen inte alltid vet bättre."
+ },
+ "ovn-las-061": {
+  "fp": "1ncrhin",
+  "text": "⟦t⟧Textens poäng är att flickan skulle få ett annat barn om hon väntade; för det barn hon faktiskt får var alternativet inte ett bättre liv utan inget liv alls, och därför är det svårt att säga att just det barnet har blivit sämre ställt. ⟦f:A⟧Texten hävdar inte att beslut före födseln aldrig kan skada ett barn; svårigheten beror på att beslutet avgör vilket barn som blir till, inte på när det fattas. ⟦f:B⟧Texten utgår tvärtom från att barnet troligen får sämre förutsättningar och ifrågasätter inte det. ⟦f:C⟧Att flickan skulle kunna få stöd tas inte upp."
+ },
+ "ovn-las-062": {
+  "fp": "tkk59x",
+  "text": "⟦t⟧Exemplet inleds med att problemet kan verka som en filosofisk kuriositet men blir påtagligt så snart vi tänker på stora samhälleliga beslut; energipolitiken visar att även politiska val avgör vilka människor som kommer att leva, så problemet gäller inte bara en enskild flickas beslut. ⟦f:B⟧Resonemanget i exemplet leder visserligen fram till att ingen bestämd person tycks ha skadats, men det framställs inte som rimligt: direkt efteråt konstaterar texten att få är beredda att godta att det därför skulle vara moraliskt likgiltigt vilken politik vi väljer, och frågar vad som gick snett i resonemanget. ⟦f:C⟧Texten säger inget om att Parfit främst var intresserad av miljön; energipolitiken används bara som exempel på ett stort samhälleligt beslut. ⟦f:D⟧Exemplet förklarar inte heller varför flickan borde vänta, utan visar tvärtom att samma svårighet återkommer i större skala."
+ },
+ "ovn-las-063": {
+  "fp": "1b8xn05",
+  "text": "⟦t⟧Parfits lösning är att bedöma utfallen opersonligt, men då är det enligt texten inte självklart varför det inte också skulle vara bättre med fler människor så länge deras liv är värda att leva, vilket leder till den motbjudande slutsatsen. ⟦f:A⟧Antagandet att en handling bara kan vara fel om den är dålig för någon är just det som lösningen överger, så den förutsätter det inte. ⟦f:C⟧Lösningen gör det tvärtom möjligt att säga att flickan borde vänta, eftersom problemet då försvinner. ⟦f:D⟧Texten säger inget om att lösningen kräver kunskap om vilka som kommer att finnas; den bygger på att man jämför utfall oavsett vilka personerna är."
+ },
+ "ovn-las-064": {
+  "fp": "1hr27s3",
+  "text": "⟦t⟧I sista stycket säger författaren att det mest lärorika är att den intuition som tycktes mest självklar visade sig kräva en teori som ingen ännu har formulerat på ett övertygande sätt; ⟦s⟧intuitionen behålls, men dess grund är oklar. ⟦f:A⟧Att intuitionen skulle vara felaktig och borde överges säger författaren inte, och texten bygger på att de flesta delar den. ⟦f:B⟧Parfits lösning framställs inte som övertygande, eftersom den leder till en slutsats som Parfit själv inte ansåg sig ha lyckats ta sig runt. ⟦f:D⟧Författaren vänder sig inte heller mot att pröva intuitioner med filosofiska resonemang; det är tvärtom vad texten själv gör och framhåller som lärorikt."
+ },
+ "ovn-las-065": {
+  "fp": "1lft29y",
+  "text": "⟦t⟧Författaren håller fast vid att laboratorieexperimenten visar något verkligt men menar att det verkliga problemet är att effekten har förmedlats som bevis för att människor i grupp är passiva och likgiltiga, medan en mer rättvisande bild enligt författaren är att människor oftast hjälper. ⟦f:A⟧Att effekten skulle vara en myt avvisar författaren; det vore enligt texten att dra för stora växlar på resultaten. ⟦f:B⟧Texten rangordnar inte laboratorieexperiment framför studier av verkliga händelser, utan menar att båda kan stämma. ⟦f:D⟧Att det skulle vara farligare att drabbas när många är närvarande motsägs av kamerastudien, där sannolikheten att någon ingrep ökade med antalet åskådare."
+ },
+ "ovn-las-066": {
+  "fp": "169vnhp",
+  "text": "⟦t⟧Författaren förklarar att även om varje enskild åskådare blir något mindre benägen att hjälpa när andra är närvarande, kan sannolikheten att åtminstone någon ingriper öka med antalet, eftersom det finns fler som kan göra det. ⟦f:A⟧Att kamerastudien gällde konflikter och experimentet ett krampanfall stämmer med texten, men författaren använder inte den skillnaden för att förena resultaten. ⟦f:C⟧Att åskådarna i verkliga situationer känner varandra nämns inte. ⟦f:D⟧Inte heller påstår texten att människors beteende har förändrats sedan 1960-talet; författaren menar tvärtom att experimenten visar något verkligt."
+ },
+ "ovn-las-067": {
+  "fp": "atzbn6",
+  "text": "⟦t⟧Författaren förklarar själv uttrycket: den som tror att andra inte bryr sig har mindre anledning att ingripa, och den som är i nöd har mindre anledning att ropa på hjälp. ⟦s⟧Berättelsen om likgiltighet kan alltså bidra till just den likgiltighet som den beskriver. ⟦f:A⟧Texten säger inget om att forskare utformar experiment för att bekräfta effekten. ⟦f:B⟧Att fallet Genovese har fortsatt att användas som illustration nämns, men det är inte det som gör berättelsen självuppfyllande. ⟦f:C⟧Att läsare skulle bli mer benägna att ingripa vore motsatsen till en självuppfyllande effekt, och texten hävdar inget sådant."
+ },
+ "ovn-las-068": {
+  "fp": "ebyckc",
+  "text": "⟦t⟧Granskningarna visade att det knappast fanns 38 personer som såg överfallet, att de flesta bara hörde ett skrik eller ingenting alls och att åtminstone någon ringde polisen; ⟦s⟧historien om den likgiltiga grannskaran var i stora delar en efterhandskonstruktion. ⟦f:B⟧Det betyder inte att experimenten saknar värde, eftersom författaren senare framhåller att de visar något verkligt; experimenten bygger på egna försök och inte på uppgifterna om fallet. ⟦f:C⟧Att grannarna skulle ha förstått vad som hände men ändå valt att inte ingripa är just den bild som granskningarna motsäger, eftersom de flesta bara hörde ett skrik eller ingenting och någon faktiskt ringde polisen. ⟦f:D⟧Hur polisen hanterade samtalet tas inte upp i texten."
+ },
+ "ovn-las-069": {
+  "fp": "hbtbgd",
+  "text": "⟦t⟧Texten nyanserar bilden av allemansrätten som urgammal: begreppet och tanken på en samlad rätt till friluftsliv är förhållandevis nya, och rättens gränser bestäms i hög grad av andra lagar. ⟦f:B⟧Författaren föreslår inte någon uttömmande lag, utan lyfter tvärtom fram flexibiliteten som en fördel med den oskarpa konstruktionen. ⟦f:C⟧Att allemansrätten skulle ha förlorat sitt värde motsägs av sista stycket, där det står att den inte behöver bli mindre värdefull för att den är yngre än sitt rykte. ⟦f:D⟧Bondesamhällets bundenhet till byn förklarar enligt texten varför någon rätt till friluftsliv inte behövdes då; rätten växte fram först med industrialiseringen och urbaniseringen."
+ },
+ "ovn-las-070": {
+  "fp": "9000vq",
+  "text": "⟦t⟧Författaren förklarar själv vad som gjorde greppet effektivt: en rättighet som sägs ha funnits sedan urminnes tider är svårare att ifrågasätta än en nyinförd, och den kräver inga beslut om exakt var gränserna går. ⟦s⟧Rätten blev alltså svår att angripa, och ingen behövde avgöra hur långt den sträckte sig. ⟦f:A⟧Texten säger inget om att sedvanan var välkänd bland markägarna eller lätt att tillämpa i domstol. ⟦f:B⟧Att allemansrätten nämns i regeringsformen utan närmare definition beror enligt texten på att den är det utrymme som blir kvar när förbuden räknats bort, och grundlagsskrivningen kom först på 1990-talet, långt efter det skede som beskrivs. ⟦f:C⟧Någon känsla av samhörighet med bondesamhället nämns inte."
+ },
+ "ovn-las-071": {
+  "fp": "1700vjn",
+  "text": "⟦t⟧Formuleringen sammanfattar resonemanget före: rättens gränser bestäms i hög grad av andra lagar, som brottsbalken och naturvårdslagstiftningen. ⟦t⟧Enligt nästa mening är det därför som den inte definieras närmare ens i regeringsformen. ⟦f:A⟧Det betyder inte att den bara gäller utanför områden som omfattas av naturvårdslagstiftningen; texten säger bara att den lagstiftningen skyddar vissa arter och områden och därmed begränsar vad man får göra, inte att allemansrätten upphör att gälla där. ⟦f:B⟧Texten säger inte att markägaren avgör vad besökare får göra, och den nämner tvärtom att markägaren inte har något inflytande över verksamheter som åberopar allemansrätten. ⟦f:D⟧Att rätten har krympt med tiden påstås inte; texten beskriver tvärtom hur den har kunnat anpassas till nya förhållanden."
+ },
+ "ovn-las-072": {
+  "fp": "us4rs0",
+  "text": "⟦t⟧Författaren skriver att den som vill försvara allemansrätten gör klokt i att inte bara hänvisa till traditionen, eftersom en rättighet som vilar på att den alltid har funnits är svår att anpassa. ⟦f:A⟧Att kommersiella verksamheter inte bör få bedrivas på annans mark säger författaren inte; texten konstaterar bara att det är långt ifrån självklart var gränsen går. ⟦f:C⟧Att förtroendet mellan markägare och besökare har minskat påstås inte; det ömsesidiga förtroendet nämns som en av konstruktionens fördelar. ⟦f:D⟧Att regeringsformen saknar en närmare definition beskrivs som en följd av hur rätten är uppbyggd, inte som ett misstag."
+ },
+ "ovn-las-073": {
+  "fp": "vz3dk5",
+  "text": "⟦t⟧Texten förklarar att de sekelskifteshus vi ser i dag är de som har överlevt hundra år av förfall, rivningar för nya gator och bränder, medan husen från 1970-talet inte har sållats på samma sätt; ⟦s⟧vi jämför det bästa från en epok med nästan allt från en annan. ⟦f:A⟧Att material kan ha försämrats medger författaren som en möjlighet i sista stycket, men det är inte skälet till att jämförelsen är missvisande. ⟦f:C⟧Texten säger inget om att sekelskifteshusen har renoverats fler gånger. ⟦f:D⟧Att de äldre husen var av sten och de yngre av sämre material är en del av den förhastade slutsats som texten varnar för, inte författarens förklaring."
+ },
+ "ovn-las-074": {
+  "fp": "cjm46m",
+  "text": "⟦t⟧Textens poäng är att det vi ser i dag är det som har överlevt, och att det som har fallit bort är svårt att lägga märke till; om träkyrkor lättare brann eller ruttnade bort skulle stenkyrkorna vara överrepresenterade bland dem som finns kvar. ⟦f:A⟧Att stenkyrkorna kan ha byggts om gäller om de är medeltida, inte om urvalet är skevt, och invändningen skulle inte förklara varför träkyrkor saknas. ⟦f:B⟧Att underlaget är för litet är en annan sorts invändning; texten varnar för att även ett fullständigt underlag av det som finns kvar kan vara missvisande. ⟦f:D⟧Huruvida stenkyrkorna var bättre byggda är inte guidebokens påstående, som gäller vad man oftast byggde."
+ },
+ "ovn-las-075": {
+  "fp": "1u9j4b8",
+  "text": "⟦t⟧Författaren skriver att det är tveksamt om det gick till riktigt så, men att berättelsen har levt kvar för att den så tydligt fångar principen. ⟦f:B⟧Berättelsen används alltså som illustration och inte som bevis, och författaren betonar själv osäkerheten om dess riktighet. ⟦f:C⟧Att Walds rapporter är mer tekniska än anekdoten betyder inte att de visar att den är påhittad, och författaren uttrycker sig försiktigt med ordet ”tveksamt”. ⟦f:D⟧Att berättelsen skulle ge en missvisande bild av överlevnadsfel går emot påståendet att den tydligt fångar principen."
+ },
+ "ovn-las-076": {
+  "fp": "1hvy1jb",
+  "text": "⟦t⟧Författaren förklarar att varje enskild uppgift kan vara korrekt – husen står kvar, företagarna har lyckats, fonderna har gått bra – men att felet ligger i det som saknas. ⟦t⟧Helheten blir skev eftersom det som har fallit bort inte syns, och därför måste man fråga sig hur uppgifterna har hamnat framför en. ⟦f:A⟧Att uppgifterna om det som har överlevt skulle vara felaktiga eller överdrivna motsägs av att varje enskild uppgift enligt texten kan vara korrekt. ⟦f:B⟧Att jämförelser mellan förr och nu är omöjliga motsägs av sista stycket, där författaren skriver att de inte är meningslösa men kräver uppgifter om vad som byggdes. ⟦f:C⟧Att det skulle krävas statistisk utbildning sägs inte; Wald nämns bara i anekdoten."
+ },
+ "ovn-las-077": {
+  "fp": "12rak1h",
+  "text": "⟦t⟧Enligt texten gick normaltiden på västkusten före solen, det vill säga klockan låg före den lokala soltiden. ⟦s⟧När solen stod som högst, vilket motsvarar tolv i lokal soltid, hade klockan alltså redan hunnit en bit förbi tolv. ⟦f:A⟧Något före tolv gäller i stället för Stockholm och orter öster om normaltidens meridian, där klockan gick efter solen och solen alltså nådde sin högsta punkt innan klockan slog tolv. ⟦f:B⟧Exakt tolv vore det bara om staden fortfarande räknade efter solen, men normaltiden gällde i hela landet. ⟦f:C⟧Nästan en timme är skillnaden mellan Sveriges västligaste och östligaste städer i soltid, inte skillnaden mellan normaltid och soltid på en enskild ort."
+ },
+ "ovn-las-078": {
+  "fp": "1fxqghe",
+  "text": "⟦t⟧Uppgiften står direkt efter påpekandet att järnvägsbolagens beslut inte möttes med entusiasm överallt; klockan med en visare för den lokala tiden och en för järnvägens visar att de två tiderna levde sida vid sida. ⟦f:B⟧Texten säger inget om att Bristol var först med Londontid, och klockan tyder snarare på att staden höll fast vid sin lokala tid. ⟦f:C⟧Någon jämförelse med skillnaden i andra städer görs inte; tio minuter anges bara för att förklara varför två visare behövdes. ⟦f:D⟧Att staten tvingade städerna att använda järnvägens tid motsägs av texten, som säger att beslutet fattades av företag och att den gemensamma tiden fick laglig ställning först 1880."
+ },
+ "ovn-las-079": {
+  "fp": "vrxw1s",
+  "text": "⟦t⟧Författaren ställer soltiden, som man kunde iaktta genom att se var solen stod, mot normaltiden, som var en överenskommelse bestämd genom beslut och spridd med telegrafens tidssignaler; ⟦s⟧tiden måste alltså meddelas av någon annan i stället för att avläsas i naturen. ⟦f:A⟧Texten säger inget om att människor började bära egna klockor. ⟦f:C⟧Telegrafen nämns som det som spred exakta tidssignaler, inte som ett sätt att se klockan i andra städer. ⟦f:D⟧Att fabrikerna organiserade arbetet efter klockan i stället för efter dagsljuset nämns i nästa mening som en samtidig utveckling, men det är inte vad uttrycket betyder; uttrycket gäller hur man får reda på vad klockan är."
+ },
+ "ovn-las-080": {
+  "fp": "jy3sic",
+  "text": "⟦t⟧Författaren skriver att motståndet kan verka egendomligt i efterhand men ger det sedan skäl: för den som levde efter solen var det inte självklart varför stationens klocka skulle bestämma när det var middag, för bonden som sådde och skördade efter väder och dagsljus gjorde stationsklockan ingen skillnad, och normaltiden tjänade framför allt dem som rörde sig mellan orter eller samordnade verksamheter – långt ifrån alla. ⟦f:A⟧Att det skulle bero på en allmän misstro mot det moderna avvisar författaren uttryckligen med orden att det sällan handlade om ovilja mot det moderna i sig. ⟦f:B⟧Att alla i längden tjänade på en gemensam tid går emot påpekandet att fördelarna inte gällde alla. ⟦f:D⟧Att beslutet fattades av företag gäller Storbritannien, medan normaltiden i Sverige infördes genom ett statligt beslut, och texten kopplar inte motståndet till vem som fattade beslutet."
+ },
+ "ovn-las-081": {
+  "fp": "bc1uy6",
+  "text": "⟦t⟧Författaren menar att det säger ”en hel del om hur väl de efterlevdes” att lagarna utfärdades och förnyades gång på gång, och tillägger att en lag som fungerar sällan behöver upprepas; ⟦s⟧poängen är alltså att lönetaket knappast respekterades. ⟦f:A⟧Att lagarna under en tid lyckades hålla lönerna nere går emot detta, och texten säger tvärtom att reallönerna steg påtagligt under årtiondena efter pesten. ⟦f:C⟧Att jordägarna var eniga motsägs av att de enligt texten konkurrerade inbördes om arbetskraften. ⟦f:D⟧Texten säger inget om att kronan gav upp sina försök; att lagarna förnyades gång på gång visar tvärtom att försöken fortsatte under den tid då lönerna steg."
+ },
+ "ovn-las-082": {
+  "fp": "1h8dw9x",
+  "text": "⟦t⟧Enligt texten undergrävdes lönetaket av att jordägarna konkurrerade inbördes om samma knappa arbetskraft: den som höll sig till taket kunde bli utan folk medan grannen betalade mer. ⟦t⟧Maktförklaringen säger också att knappheten bara stärker böndernas läge om jordägarna är för splittrade för att agera tillsammans. ⟦s⟧Jordägare som gjorde gemensam sak hade alltså haft lättare att hålla lönerna nere. ⟦f:B⟧Fler städer som tog emot bönderna skulle enligt texten tvärtom stärka böndernas förhandlingsläge. ⟦f:C⟧En större efterfrågan på spannmål ger enligt författaren ett skäl att vilja binda bönderna, men det är maktförhållandena som avgör om man lyckas. ⟦f:D⟧Fler obrukade åkrar hade gjort arbetskraften ännu knappare och därmed ännu mer eftertraktad."
+ },
+ "ovn-las-083": {
+  "fp": "wwe2wv",
+  "text": "⟦t⟧Jämförelsen inleds med att en blick österut gör bilden ”mer komplicerad”: också i delar av Östeuropa var arbetskraften knapp, men där ledde knappheten till hårdare tvång i stället för högre löner och större frihet. ⟦s⟧Därmed visar den att knappheten i sig inte räcker som förklaring till utvecklingen i väst. ⟦f:A⟧Att pesten skulle ha drabbat Östeuropa lindrigare motsägs av att arbetskraften enligt texten var knapp också där. ⟦f:B⟧Lönetak nämns bara i samband med England, och i öst var det enligt maktförklaringen adelns starka ställning gentemot kungamakten som gjorde skillnad. ⟦f:C⟧Utvecklingen i öst gick ”i rakt motsatt riktning”, så det handlar inte om samma förlopp med fördröjning."
+ },
+ "ovn-las-084": {
+  "fp": "11mkbh6",
+  "text": "⟦t⟧Kritikerna menar enligt texten att förklaringen gör maktförhållandena till en restpost som kan förklara allt i efterhand: vann bönderna var de starka, förlorade de var de svaga. ⟦s⟧En förklaring som passar alla utfall går inte att pröva. ⟦f:B⟧Texten säger inte att förklaringen överskattar arbetskraftsbristen i öst; att arbetskraften var knapp också där framställs som givet. ⟦f:C⟧Att bönderna i öst saknade egna organisationer är en del av maktförklaringen själv och inget den bortser från. ⟦f:D⟧Kritikerna lyfter tvärtom fram godsägarnas ekonomiska motiv, spannmålsexporten, som ett alternativ till maktförhållandena, så invändningen är inte att förklaringen betonar vinsterna för mycket."
+ },
+ "ovn-las-085": {
+  "fp": "14f2oep",
+  "text": "⟦t⟧Författaren skriver att förklaringarna kanske inte är så oförenliga som debatten har fått dem att verka: efterfrågan på spannmål ger ett skäl att vilja binda bönderna, medan maktförhållandena avgör om man lyckas. ⟦s⟧De besvarar alltså olika delar av frågan och kan kombineras. ⟦f:A,B⟧Författaren förordar inte någon av förklaringarna framför den andra; invändningen om restposten återges som kritikernas och inte som författarens egen slutsats, och författaren väger inte förklaringarna mot varandra utifrån vad de kan förklara i väst. ⟦f:D⟧Att förklaringarna utesluter varandra är just det som författaren ifrågasätter."
  },
  "ovn-las-086": {
   "fp": "1m3l43c",
   "text": "⟦t⟧Sista meningen förklarar vad modellen tar för givet: att den som har något eftertraktat att sälja också är fri att sälja det. ⟦t⟧För arbetskraftens del betyder det att arbetarna kan flytta och ta det bästa erbjudandet, och det var just denna frihet som skilde väst från öst. ⟦f:A⟧Författaren menar inte att teorin är oanvändbar för arbetskraft; i väst stämde den, och problemet är att dess förutsättning inte gällde överallt. ⟦f:B⟧Texten säger inget om att modellen förutsätter en konstant befolkning; tvärtom används modellen just för att förklara följderna av en kraftig befolkningsminskning. ⟦f:C⟧Att jordägarna i väst sällan konkurrerade motsägs av andra stycket, där de konkurrerar inbördes om arbetskraften."
  },
+ "ovn-las-087": {
+  "fp": "pqp7nw",
+  "text": "⟦t⟧Enligt texten räknas i huvudsak det som säljs på en marknad eller betalas med skattepengar, och obetalt arbete i hemmet kommer i stort sett inte med. ⟦t⟧När hushållerskan fortsätter att laga mat och städa som förut, men utan lön, faller arbetet ur BNP trots att det som utförs är exakt detsamma. ⟦f:A⟧Att hon skulle arbeta mindre motsägs av att hon enligt exemplet fortsätter som förut. ⟦f:B⟧Texten säger inget om att hushållets inkomster eller inköp av andra varor förändras; minskningen förklaras enbart av att arbetet inte längre betalas. ⟦f:D⟧Satellitkonton är enligt texten skattningar som statistiker gör vid sidan av nationalräkenskaperna, och ingenting förs över från BNP till dem."
+ },
+ "ovn-las-088": {
+  "fp": "1gs7i90",
+  "text": "⟦t⟧Uttrycket syftar på att barnomsorg, äldrevård och matlagning som tidigare sköttes oavlönat i hemmet i stället köptes som tjänster. ⟦t⟧Arbetet var inte nytt, men eftersom det nu betalades syntes det i BNP som tillväxt. ⟦f:A⟧Det handlar alltså inte om att priserna steg; att arbetet ”hade fått ett pris” betyder att det över huvud taget började betalas. ⟦f:C⟧Texten säger inte att kvinnorna förvärvsarbetade med samma sorts sysslor som de gjort hemma, bara att sysslorna i stället köptes, ofta av offentlig sektor. ⟦f:D⟧Hur offentliga tjänster värderas i statistiken tar texten inte upp."
+ },
+ "ovn-las-089": {
+  "fp": "1uz8lil",
+  "text": "⟦t⟧Tredje stycket inleds med att förändringen inte saknade verkligt värde, och förskolan ges som exempel på hur arbetsdelning kan göra arbetet effektivare: färre arbetstimmar per barn än om varje förälder sköter sitt barn hemma. ⟦s⟧Exemplet stöder alltså att flytten från hemmet till marknaden kan ha inneburit en verklig vinst och inte bara att gammal produktion fick ett pris. ⟦f:A⟧Att BNP skulle överskatta värdet av barnomsorgen sägs inte; författaren påpekar bara att den verkliga vinsten inte kan utläsas ur siffrorna. ⟦f:B⟧Författaren rekommenderar inte att barnomsorg i hemmet ska ersättas, utan beskriver en möjlig effektivitetsvinst. ⟦f:C⟧Satellitkontona och värderingsmetoderna behandlas först i nästa stycke."
+ },
+ "ovn-las-090": {
+  "fp": "g6nb",
+  "text": "⟦t⟧Texten beskriver två sätt att värdera en timmes hemarbete: till vad det skulle kosta att anställa någon som gör samma sak, eller till vad den som utför arbetet hade kunnat tjäna på arbetsmarknaden under samma timme. ⟦t⟧Med det första sättet blir värdet oförändrat, eftersom både antalet timmar och kostnaden för att anställa någon är desamma. ⟦t⟧Med det andra sättet stiger värdet, eftersom varje timme hemarbete nu motsvarar en högre utebliven inkomst; det är av samma skäl som en advokats städtimme enligt texten blir mer värd än en undersköterskas. ⟦f:B⟧Att värdet skulle öka med båda sätten bortser från att det första sättet värderar en timmes arbete lika oavsett vem som utför det. ⟦f:C,D⟧Att det skulle öka bara med det första sättet vänder på metoderna, och att det skulle vara oförändrat med båda bortser från det andra sättet."
+ },
+ "ovn-las-091": {
+  "fp": "1q330sw",
+  "text": "⟦t⟧Författaren påpekar att den som jämför BNP mellan decennier inte bara jämför hur mycket som produceras utan också var det produceras, och att en del av tillväxten under 1900-talets andra hälft var gammal produktion som hade fått ett pris. ⟦s⟧En stigande BNP kan alltså delvis spegla att arbete har flyttat från hemmet till marknaden. ⟦f:A⟧Författaren föreslår inte att BNP ska ersättas; problemet uppstår enligt texten när måttet används för något annat än det var avsett för. ⟦f:C⟧Satellitkontona brukar enligt texten visa att det obetalda arbetet motsvarar en ansenlig andel av BNP. ⟦f:D⟧Att BNP skulle vara olämpligt för att följa den produktion som påverkas av den ekonomiska politiken motsägs av att måttet just konstruerades för det syftet."
+ },
+ "ovn-las-092": {
+  "fp": "4p00f6",
+  "text": "⟦t⟧Enligt texten fick var och en del av både bättre och sämre jord, så att en frostnatt eller en översvämning som slog ut en del av gärdet drabbade alla lite i stället för några helt; uppdelningen var ”ett slags försäkring”. ⟦f:B⟧Att bönderna skulle ha sluppit lägga tid på att förflytta sig motsägs av texten, som tvärtom räknar tidsåtgången som en nackdel: mycket tid gick åt till att ta sig mellan tegarna. ⟦f:C⟧Det gemensamma betet för dem som saknade jord nämns i sista stycket, men texten säger inte att det var den sämre jorden som användes till det. ⟦f:D⟧Att bönderna skulle ha turats om att bruka den bästa jorden sägs inte; varje gård hade sina tegar på både god och mager jord."
+ },
+ "ovn-las-093": {
+  "fp": "1a2medh",
+  "text": "⟦t⟧Stycket inleds med att systemet framstår som slösaktigt för en nutida betraktare och räknar upp nackdelarna, men vänder sedan med ”Men systemet hade sina skäl” och förklarar att uppdelningen fördelade risken. ⟦s⟧Stycket nyanserar alltså bilden av den gamla ordningen genom att visa att den hade ett syfte. ⟦f:A⟧Nackdelarna skulle kunna förklara varför vissa bönder ville ha skifte, men stycket nämner inte att bönder drev på, och dess poäng ligger i vändningen mot systemets skäl. ⟦f:C⟧Att den gamla byn var harmonisk motsägs i sista stycket, där författaren skriver att den inte var någon idyll och att samordningen var en källa till ändlösa tvister. ⟦f:D⟧Författaren menar inte att reformerna byggde på ett missförstånd; i fjärde stycket sägs att det finns goda skäl att se skiftet som en förutsättning för jordbrukets modernisering."
+ },
+ "ovn-las-094": {
+  "fp": "1up3v0q",
+  "text": "⟦t⟧Enligt texten kom samtidigt nya redskap, nya grödor som potatisen och en växande befolkning, och skiftena genomfördes ofta först i byar där bönderna själva drev på, sannolikt byar där förutsättningarna för att öka produktionen redan var goda. ⟦s⟧Båda sakerna gör det svårt att skilja skiftets egen effekt från annat. ⟦f:A⟧Texten säger inget om att avkastningen minskade i byar där skiftet genomfördes mot grannarnas vilja. ⟦f:B⟧Befolkningsökningen nämns som en av de samtidiga förändringarna, som ökade behovet av mat och gav mer arbetskraft, inte som något som dolde ökningen. ⟦f:D⟧Att skiftet kom först där bönderna var minst intresserade vänder på textens uppgift att det ofta kom först där de själva drev på."
+ },
+ "ovn-las-095": {
+  "fp": "l1eypb",
+  "text": "⟦t⟧Om byar som ännu inte hade skiftats ökade sin avkastning lika mycket under samma tid som de skiftade, kan ökningen inte gärna ha berott på skiftet; den måste ha haft andra orsaker, till exempel de nya redskapen och grödorna eller befolkningstillväxten som texten nämner. ⟦f:A⟧Att de skiftade byarna ökade snabbare än andra talar snarare för skiftets betydelse, även om skillnaden enligt texten delvis kan bero på att skiftet kom först där förutsättningarna redan var goda. ⟦f:B⟧Om potatisen spreds först långt efter skiftena skulle den inte kunna förklara en samtidig ökning, och det skulle därför stärka snarare än försvaga tanken att skiftet var viktigt. ⟦f:D⟧Att de jordlösa förlorade mest säger något om vem som drabbades av skiftet, men inget om vad som orsakade produktionsökningen."
+ },
+ "ovn-las-096": {
+  "fp": "5zbw4q",
+  "text": "⟦t⟧Meningen följer på konstaterandet att laga skiftet gjorde bonden friare och byn svagare. ⟦t⟧Friheten kom främst de jordägande bönderna till del, medan de som inte ägde någon jord ofta förlorade möjligheten att låta en ko beta på byns gemensamma mark. ⟦s⟧Hur man väger frihet mot gemenskap beror därför på vilken ställning man hade i byn. ⟦f:A⟧Det är inte motstridiga källor som gör frågan svår att avgöra, utan att olika grupper påverkades olika. ⟦f:B⟧Texten säger inget om att bönderna ångrade sig. ⟦f:C⟧Att de jordlösa vann mest motsägs av att de enligt texten ofta förlorade sin betesmöjlighet."
+ },
+ "ovn-las-097": {
+  "fp": "1pb71iu",
+  "text": "⟦t⟧Enligt andra stycket lastades fartygen styck för styck av stora arbetslag, ett fartyg kunde ligga i hamn lika länge som det var till sjöss, och godset måste lastas om varje gång det flyttades mellan båt, tåg och lastbil, med risk för skador och stölder. ⟦s⟧Det var alltså hanteringen och omlastningarna som drog kostnaderna, inte själva resan. ⟦f:A⟧Att fartygen låg längre till sjöss än i hamn går emot uppgiften att de kunde ligga i hamn lika länge som de var till sjöss. ⟦f:B⟧Att godset packades hos avsändaren och inte rördes beskriver containerns idé, alltså hur det blev efteråt. ⟦f:C⟧Olika mått är ett problem som texten tar upp för containrarna innan de standardiserades, inte för frakten dessförinnan."
+ },
+ "ovn-las-098": {
+  "fp": "f2z6n",
+  "text": "⟦t⟧Författaren skriver att idén att packa gods i lådor inte var ny, och att vinsterna blev stora först när måtten standardiserades så att lådan passade på fartyget, i kranen, på järnvägsvagnen och på lastbilen. ⟦s⟧Det nya var alltså att hela kedjan anpassades till samma lådor. ⟦f:B⟧Hamnarbetarna blev tvärtom få när containern slog igenom, och texten tillskriver inte dem förändringen. ⟦f:C⟧Att lådan var en ny uppfinning motsägs av att försök med samma idé hade gjorts långt tidigare. ⟦f:D⟧Texten säger inget om att de tidigare försöken stupade på att lådorna var för svaga; sammanhanget pekar snarare på att systemet runt lådan saknades."
+ },
+ "ovn-las-099": {
+  "fp": "ogxfqb",
+  "text": "⟦t⟧Enligt texten krävde standardiseringen att rederier, hamnar och tillverkare gav upp en del av den fördel de hade av sina egna lösningar, och förhandlingarna blev därför långa och infekterade. ⟦f:A⟧Texten säger inget om tekniska svårigheter; tvärtom betonas att lådan var enkel. ⟦f:C⟧Att hamnarbetarna blev få nämns som en följd av containern, men texten säger inte att de motsatte sig standardiseringen. ⟦f:D⟧Kravet på stora ytor och djupa farleder förklarar varför de nya terminalerna ofta anlades utanför stadskärnan eller i helt andra städer, inte varför standardiseringen var svår."
+ },
+ "ovn-las-100": {
+  "fp": "yrxnd0",
+  "text": "⟦t⟧I sista stycket skriver författaren att containerns historia kan läsas som ett exempel på hur lite en innovation betyder innan den omgivning den är beroende av har kommit på plats; det som tog tid var att få alla att använda samma låda. ⟦s⟧Ett betalsätt som blir användbart först när butiker och banker har enats om samma system har just den strukturen. ⟦f:A⟧En enkel uppfinning som genast får stor spridning motsvarar snarare den vanliga läsningen, att en enkel innovation kan få väldiga konsekvenser, och containerns genomslag dröjde dessutom. ⟦f:B⟧En dyr maskin som aldrig slår igenom handlar om kostnaden för själva uppfinningen, inte om den omgivning den kräver. ⟦f:D⟧Att hamnarbetarna blev få nämns i texten, men motstånd från yrkesgrupper är inte det som sista stycket handlar om."
+ },
+ "ovn-las-101": {
+  "fp": "k3dqyw",
+  "text": "⟦t⟧Den andra mekanismen beskrivs i texten som att den som sympatiserar med ett litet parti vet att rösten sannolikt inte avgör något och i stället kan välja det stora parti hon tycker minst illa om; på samma sätt söker sig blivande politiker till partier som har chans att vinna. ⟦f:A⟧Att små partier blir utan mandat för att de inte är störst någonstans är den första, aritmetiska mekanismen. ⟦f:C⟧Att politiker skulle söka sig till små partier vänder på textens påstående att de söker sig till partier som har chans att vinna. ⟦f:D⟧Texten säger inget om att väljare i proportionella system sprider sina röster med avsikt."
+ },
+ "ovn-las-102": {
+  "fp": "1yud1y8",
+  "text": "⟦t⟧Författaren förklarar att den aritmetiska mekanismen verkar valkrets för valkrets: ett parti som är litet i landet som helhet men har sina väljare samlade i en region kan bli störst där och vinna många mandat. ⟦s⟧Det som missgynnas är alltså ett stöd som är jämnt utspritt, inte litenhet i sig. ⟦f:A⟧Samarbete med stora partier nämns inte i texten. ⟦f:B⟧Att väljarna röstar efter sina verkliga sympatier går emot den andra mekanismen, enligt vilken anhängare av små partier ofta röstar på ett stort. ⟦f:D⟧Ett parti vars väljare är samlade i en region blir enligt texten tvärtom störst där och vinner mandat."
+ },
+ "ovn-las-103": {
+  "fp": "zo737f",
+  "text": "⟦t⟧Enligt texten beslutas valsystem av de partier som redan sitter i parlamentet, och två stora partier har sällan skäl att ändra ett system som gynnar dem båda. ⟦t⟧Eftersom det tredje partiet saknar mandat kan det inte självt driva igenom förändringen. ⟦f:B⟧Jämnt spritt stöd är enligt texten just det som majoritetsval straffar, så jämnt spridda väljare gör det svårare, inte lättare, att vinna mandat. ⟦f:C⟧Texten säger inte att proportionella val gynnar alla partier; de två stora partierna gynnas tvärtom av det system som redan finns. ⟦f:D⟧Texten ger inget stöd för att stora partier skulle ändra valsystemet för att vinna över andra partiers väljare."
+ },
  "ovn-las-104": {
   "fp": "3dhckk",
   "text": "⟦t⟧Texten redovisar sambandet mellan valsystem och antal partier och de mekanismer som kan förklara det, men visar sedan att det är svagare än det verkar och att det delvis kan gå åt andra hållet. ⟦t⟧Sista stycket sammanfattar: sambandet är inte ointressant, men valsystemet sätter ramar i samspel med var väljarna bor, vad de förväntar sig och vilka partier som redan finns. ⟦f:A⟧Att majoritetsval ger två partier utom där regionala partier är starka återger bara en av textens invändningar och missar att sambandet kan gå åt andra hållet. ⟦f:B⟧Att proportionella val snarare är en följd än en orsak är för starkt; författaren säger att det ”delvis” kan förhålla sig så. ⟦f:C⟧Att valsystemets betydelse skulle vara överdriven eftersom det är väljarna som avgör stämmer inte heller; författaren menar visserligen att sambandet är svagare än det kan verka, men valsystemet sätter enligt texten fortfarande ramar för partisystemet, och ingen av invändningarna gör sambandet ointressant."
+ },
+ "ovn-las-105": {
+  "fp": "1eykxhx",
+  "text": "⟦t⟧Som stöd för den kulturella förklaringen anför texten studier av ättlingar till invandrare i USA, vars svar i viss mån tycks spegla tilliten i de länder som förfäderna lämnade flera generationer tidigare. ⟦f:B⟧Att invandrare med tiden närmar sig sina nya grannars tillit anförs i stället som stöd för förklaringen som betonar institutionerna. ⟦f:C⟧Texten säger att de nordiska länderna regelbundet hamnar nära toppen, men inte hur länge de har gjort det, och uppgiften används inte som stöd för någon av förklaringarna. ⟦f:D⟧Några jämförelser mellan barns och föräldrars svar nämns inte; att tillit förs vidare från föräldrar till barn är förklaringens påstående, inte det belägg som anförs för den."
+ },
+ "ovn-las-106": {
+  "fp": "i1ep00",
+  "text": "⟦t⟧Författaren skriver att det att tillit kan föras vidare i generationer inte utesluter att den formas av erfarenheter; den kan helt enkelt förändras långsamt. ⟦s⟧Därmed kan båda förklaringarna stämma samtidigt. ⟦f:A⟧Texten påstår inte att kulturen är en följd av institutionerna eller att förklaringarna säger samma sak. ⟦f:B⟧Någon uppdelning mellan de nordiska länderna och övriga världen görs inte. ⟦f:C⟧Att institutioner och tillit kan påverka varandra tar författaren upp efteråt som en svårare fråga, nämligen vad som kommer först; det är inte skälet till att förklaringarna går att förena."
+ },
+ "ovn-las-107": {
+  "fp": "5ial09",
+  "text": "⟦t⟧Exemplet kommer efter påståendet att det kan vara lättare att bygga upp väl fungerande institutioner i ett samhälle där människor redan litar på varandra. ⟦t⟧En tjänsteman som tror att kollegerna är hederliga har mindre skäl att själv ta mutor, och därmed bidrar tilliten till att institutionen fungerar. ⟦s⟧Exemplet illustrerar alltså att sambandet kan gå från tillit till institutioner, och inte bara från institutioner till tillit. ⟦f:A⟧Att opartiska institutioner får tjänstemän att sluta ta mutor vänder på riktningen i exemplet. ⟦f:B,D⟧Exemplet säger inget om att tillit förs vidare inom yrken, och det handlar inte om hur tillit mäts."
+ },
+ "ovn-las-108": {
+  "fp": "1gp9oyc",
+  "text": "⟦t⟧Om tilliten bara vore ett kulturarv skulle det enligt författaren knappast finnas något att göra, och om den bara vore en följd av institutionerna skulle det räcka att reformera dem. ⟦t⟧Eftersom sanningen sannolikt ligger däremellan går tilliten att påverka, vilket gör uppgiften mindre hopplös, men reformerna måste genomföras i ett samhälle som saknar den tillit som skulle göra dem lätta, vilket gör den svårare. ⟦f:A⟧Texten diskuterar inte svårigheter att mäta tillit. ⟦f:C⟧Att reformer är lätta att genomföra motsägs av textens sista mening. ⟦f:D⟧Att kulturen inte går att ändra är den ståndpunkt som författaren avvisar genom att placera sanningen någonstans däremellan."
+ },
+ "ovn-las-109": {
+  "fp": "y5d08w",
+  "text": "⟦t⟧Enligt Hardins resonemang får varje herde hela vinsten av ytterligare ett djur, medan kostnaden i form av sämre bete delas av alla. ⟦t⟧Det lönar sig därför för var och en att utöka hjorden, och eftersom alla resonerar likadant förstörs marken. ⟦f:A⟧Resonemanget bygger inte på okunskap om hur mycket marken tål, utan på hur vinst och kostnad fördelas. ⟦f:B⟧Tävlan om anseende nämns inte. ⟦f:D⟧Att den som släpper ut djuret själv bär hela kostnaden vänder på resonemanget; då skulle herden inte ha något skäl att överbeta marken."
+ },
+ "ovn-las-110": {
+  "fp": "1qzpwg5",
+  "text": "⟦t⟧Författaren skriver att Hardins betesmark var en där ingen kunde stängas ute och där herdarna inte talade med varandra, och att resonemanget under de förutsättningarna mycket riktigt leder till förstörelse. ⟦t⟧Ostrom visade att förutsättningarna inte är naturgivna, eftersom de flesta historiska allmänningar var omgärdade av regler. ⟦s⟧Hardin hade alltså rätt under sina villkor, men de gäller inte alla gemensamma resurser. ⟦f:B⟧Att Ostrom inte kunde uttala sig om stora resurser är inte skälet som texten anger; i sista stycket är det hon själv som påpekar att iakttagelserna inte är något recept. ⟦f:C⟧Ostrom kom inte till samma slutsats som Hardin, och statlig förvaltning kunde enligt hennes forskning tvärtom ge sämre resultat. ⟦f:D⟧Fiskbestånden i öppet hav nämns som exempel på att Hardins resonemang stämmer under hans förutsättningar, inte som något som motsäger Ostrom."
+ },
+ "ovn-las-111": {
+  "fp": "pth28z",
+  "text": "⟦t⟧Stycket inleds med att Ostroms forskning hade en udd mot de lösningar Hardin förordade. ⟦t⟧När staten tog över upphävdes de lokala reglerna, men staten kunde inte övervaka efterlevnaden, och resursen blev i praktiken fri för alla, alltså just den situation som Hardin hade varnat för. ⟦f:A⟧Stycket jämför inte statlig förvaltning med privat ägo, som är Hardins andra lösning. ⟦f:B⟧Det var inte de lokala reglerna som slutade följas; de upphävdes, och det var staten som saknade resurser för övervakningen. ⟦f:C⟧Att iakttagelserna inte är något recept tas upp i sista stycket och motiveras där med skillnaden mellan små och stora resurser."
+ },
+ "ovn-las-112": {
+  "fp": "146xakg",
+  "text": "⟦t⟧Enligt texten var det i framgångsrika allmänningar tydligt vilka som fick använda resursen, reglerna var anpassade efter lokala förhållanden och utformade av användarna själva, någon övervakade efterlevnaden, och straffen var först milda och blev hårdare vid upprepade överträdelser. ⟦s⟧Ordningen där fiskarna själva har satt reglerna och straffen trappas upp stämmer med detta. ⟦f:A⟧Att alla som vill får fiska strider mot att det ska vara tydligt vilka som har rätt att använda resursen, och en omedelbar avstängning för gott är inte ett straff som börjar milt. ⟦f:C⟧Regler som fastställs av myndigheter är inte utformade av användarna själva. ⟦f:D⟧Att ingen kontrollerar att reglerna följs går emot att det i de framgångsrika fallen fanns någon som övervakade."
+ },
+ "ovn-las-113": {
+  "fp": "obphti",
+  "text": "⟦t⟧Enligt texten kostade resan pengar, och den som saknade både egendom och sparpengar hade svårt att betala biljetten; de som reste kom oftare från familjer med små men inte obefintliga resurser. ⟦f:A⟧Texten säger att utvandrarna ofta var unga, men inte att de fattigaste var för gamla. ⟦f:B⟧Breven gick enligt texten ofta runt bland grannarna, och inget sägs om att de fattigaste stängdes ute från dem. ⟦f:C⟧Skillnaderna mellan socknar förklaras i texten med om det redan fanns någon därifrån i Amerika, inte med att de fattigaste bodde i vissa socknar."
+ },
+ "ovn-las-114": {
+  "fp": "1dr077k",
+  "text": "⟦t⟧Författaren påpekar att socknarna hade likartade förhållanden och att skillnaderna i utvandring borde vara svåra att förklara om fattigdomen hade varit den avgörande drivkraften. ⟦s⟧Iakttagelsen används alltså för att visa att fattigdomen inte räcker som förklaring. ⟦f:A⟧Att förhållandena skilde sig mer åt än man tror går emot att socknarna enligt texten hade likartade förhållanden. ⟦f:C⟧Texten säger inte att utvandringen var störst där jorden var minst. ⟦f:D⟧Breven gick enligt texten tvärtom ofta runt bland grannarna."
+ },
+ "ovn-las-115": {
+  "fp": "1uqpv07",
+  "text": "⟦t⟧Enligt textens förklaring kunde utvandringen från en socken, sedan den väl hade kommit igång, fortsätta av egen kraft genom brev, förbetalda biljetter och hjälp på plats. ⟦t⟧Om socknar med många tidiga utvandrare inte fick fler utvandrare senare än andra socknar, skulle de tidiga utvandrarna inte ha dragit med sig andra, och förklaringen skulle försvagas. ⟦f:B⟧Att de som reste oftare kom från familjer med små resurser än från de allra fattigaste är något texten själv konstaterar. ⟦f:C⟧Att utvandringen ökade efter missväxtår stämmer med att fattigdomen enligt texten var en förutsättning för utvandringen och säger inget om vilka som reste. ⟦f:D⟧Att svenskan levde kvar i Mellanvästern stämmer med att utvandrare från samma trakter bosatte sig tillsammans."
+ },
+ "ovn-las-116": {
+  "fp": "h17pyb",
+  "text": "⟦t⟧Texten avslutas med att fattigdomen var en förutsättning för utvandringen men förklarar bättre varför människor ville resa än varför just vissa gjorde det; för det senare måste utvandringen ses som något som spreds mellan människor som kände varandra. ⟦f:A⟧Att utvandringen främst var ett sätt för unga att slippa fattigdomen ligger nära den vanliga förklaring som texten menar inte räcker. ⟦f:B⟧Texten säger inte att breven gav en alltför ljus bild; de berättade om löner, priser och arbetsvillkor och gjorde det okända mindre skrämmande. ⟦f:D⟧Att utvandrarna bosatte sig tillsammans förklaras i texten med kedjan av kontakter, och språket nämns bara som något som kunde leva kvar."
+ },
+ "ovn-las-117": {
+  "fp": "35iuhc",
+  "text": "⟦t⟧Mörkertalet är enligt texten den del av brottsligheten som aldrig når polisen. ⟦t⟧Eftersom den som får sin bil stulen nästan alltid anmäler det, medan den som blir slagen av en bekant ofta avstår, bör mörkertalet vara mindre för bilstölder. ⟦f:B⟧Att det skulle vara lika stort för alla brott motsägs av att benägenheten att anmäla enligt texten skiljer sig mycket mellan olika brott. ⟦f:C⟧En bredare definition av ett brott får enligt texten statistiken att öka även om ingen har ändrat sitt beteende; det beskrivs inte som en minskning av mörkertalet. ⟦f:D⟧Brott som har anmälts men inte klarats upp ingår inte i mörkertalet, eftersom de har nått polisen."
+ },
+ "ovn-las-118": {
+  "fp": "cz2b6p",
+  "text": "⟦t⟧Texten tar upp kampanjer som uppmanar drabbade att anmäla. ⟦t⟧Om anmälningarna ökar utan att fler brott har begåtts är det mörkertalet som har minskat, det vill säga fler av dem som drabbas vänder sig till polisen, vilket var precis vad kampanjerna ville uppnå. ⟦f:A⟧Texten säger inget om att fler anmälningar leder till att polisen klarar upp fler brott. ⟦f:B⟧Ändrad lagstiftning nämns som en annan orsak till att statistiken kan öka, men den är inget tecken på att kampanjerna fungerade. ⟦f:D⟧Att mörkertalet skulle ha blivit större vänder på resonemanget: när fler brott anmäls minskar den del som aldrig når polisen."
+ },
+ "ovn-las-119": {
+  "fp": "11tatnr",
+  "text": "⟦t⟧Intervjuundersökningarna bygger enligt texten på att ett urval av befolkningen får svara på om de har utsatts för brott, och de kan inte fånga brott där det saknas ett enskilt offer som kan tillfrågas. ⟦t⟧Vid skattefusk finns ingen enskild person som har drabbats på det sättet, så brottet syns inte alls i sådana undersökningar. ⟦f:A,B⟧Vid inbrott i fritidshus och hot mellan grannar finns ett offer som kan svara på frågorna, även om brottet aldrig har anmälts. ⟦f:C⟧Misshandel i nära relationer kan vara svår att fånga eftersom undersökningarna bygger på att människor vill berätta, men det finns ändå ett offer som kan tillfrågas, så den är inte lika svår att följa som ett brott där ingen enskild har drabbats."
+ },
+ "ovn-las-120": {
+  "fp": "18lnblf",
+  "text": "⟦t⟧Enligt sista stycket finns det goda skäl att tro att en ökning är verklig när både anmälningarna och de utsatta själva vittnar om den, men när bara anmälningarna ökar bör man först fråga sig vad som har hänt med viljan att anmäla. ⟦t⟧Texten nämner också ändrad lagstiftning som en orsak till att statistiken kan öka utan att någon har ändrat sitt beteende. ⟦s⟧Ökningen säger alltså troligen mer om vad som anmäls och registreras än om hur vanligt brottet är. ⟦f:A⟧Att de drabbade inte skulle vilja berätta i intervjuerna är en svaghet som texten nämner, men i just denna situation pekar texten på viljan att anmäla som det man först bör undersöka. ⟦f:C⟧Undersökningarna fångar enligt texten en del av mörkertalet. ⟦f:D⟧Om anmälningarna ökar medan brottet är lika vanligt har mörkertalet snarare minskat."
+ },
+ "ovn-las-121": {
+  "fp": "42r8g4",
+  "text": "⟦t⟧Enligt texten höjs börvärdet vid feber, så att kroppen strävar mot en högre temperatur; det är ”regleringen själv som har ställts om”. ⟦f:A⟧Att kroppens kylning inte räcker till är tvärtom det som enligt texten kännetecknar överhettning, så det beskriver fel tillstånd. ⟦f:C⟧Texten säger inte att börvärdet höjs vid överhettning, utan att kylningen då är otillräcklig medan regleringen är oförändrad. ⟦f:D⟧Att frysa och huttra beskrivs i texten som det som händer när febern stiger, och svettningen som det som händer när febern klingar av, så båda hör till feberns förlopp."
+ },
+ "ovn-las-122": {
+  "fp": "ike095",
+  "text": "⟦t⟧Ödlorna nämns direkt efter påståendet att företeelsen är mycket gammal och att en så kostsam reaktion knappast hade bevarats om den saknade nytta. ⟦t⟧Att även växelvarma djur söker värme vid infektion, och att fler av de infekterade ödlorna överlevde när de fick det varmt, stöder alltså både att reaktionen är gammal och att den gör nytta. ⟦f:A⟧Texten säger ingenting om att ödlorna saknar immunförsvar, bara att de inte kan bilda nämnvärd värme själva. ⟦f:B⟧Hur signalämnena höjer börvärdet förklaras i stycket före och har inget med ödlorna att göra. ⟦f:C⟧Att värmen skulle vara farlig för ödlorna går emot uppgiften att en större andel av de infekterade ödlorna överlevde när de hölls varmt."
+ },
+ "ovn-las-123": {
+  "fp": "a8junn",
+  "text": "⟦t⟧Författaren avslutar med att frågan inte är om feber är bra eller dålig, utan för vem och i vilken situation, och jämför den som tar en tablett för att sova med den som tar den för att orka gå till arbetet. ⟦s⟧Samma medel kan alltså vara rimligt eller olämpligt beroende på syftet och på vem som är sjuk, till exempel den som har ett sjukt hjärta. ⟦f:B⟧Att medlen bör undvikas går emot textens uppgift att studierna ger en splittrad bild och att medlen har ett eget värde eftersom man mår bättre. ⟦f:C⟧Texten säger att förhöjd temperatur hämmar många mikroorganismer, men aldrig att högre feber alltid är bättre; den påpekar tvärtom att febern kan vara en belastning. ⟦f:D⟧Texten ger inga råd om att hålla sig varm, och försöken där djur hölls varmt gällde ödlor, som inte kan bilda nämnvärd värme själva."
+ },
+ "ovn-las-124": {
+  "fp": "1vfppxu",
+  "text": "⟦t⟧Författaren förklarar själv uttrycket: det som gör en sjuk person olämplig på en arbetsplats är smittan, inte febern, och smittan finns kvar även när termometern visar normal temperatur. ⟦s⟧Tabletten tar alltså bort det synliga tecknet på sjukdom utan att påverka det som borde avgöra om man går dit. ⟦f:A⟧Texten säger ingenting om att tabletten skulle lämna kvar en trötthet som gör det svårt att arbeta. ⟦f:B⟧Att febern aldrig borde lindras går emot textens uppfattning att den som tar en tablett för att kunna sova sannolikt inte gör någon skada. ⟦f:D⟧Texten ställer inte smärta mot feber; poängen gäller smittan."
+ },
+ "ovn-las-125": {
+  "fp": "1rt8e1s",
+  "text": "⟦t⟧Enligt första stycket finns det i en stor bakteriepopulation nästan alltid enstaka individer som av en slump är mindre känsliga, och när läkemedlet dödar de känsliga tar de motståndskraftigas ättlingar över. ⟦s⟧Läkemedlet ger alltså inte upphov till förändringen, utan gynnar de bakterier som redan bär på den. ⟦f:A⟧Att bakterierna gradvis anpassar sig är just den föreställning som texten kallar missvisande, eftersom en enskild bakterie inte lär sig något. ⟦f:B⟧Texten säger att en resistensgen kan uppstå i en ofarlig tarmbakterie och föras över till en sjukdomsframkallande bakterie, men inte att resistensen oftast uppstår i andra bakterier än den som orsakar infektionen, och det är inte heller vad uttrycket handlar om. ⟦f:D⟧Att resistens främst uppstår när patienter avbryter behandlingen sägs inte; tanken bakom det gamla rådet om hela kuren har tvärtom ifrågasatts."
+ },
+ "ovn-las-126": {
+  "fp": "qa2u02",
+  "text": "⟦t⟧Texten säger att varje kur också träffar bakterierna i tarmen, munnen och på huden, och att förkylningar orsakas av virus som inte påverkas av läkemedlet; då får man ”hela urvalet utan någon nytta”. ⟦s⟧Det är alltså kombinationen av urval och utebliven nytta som gör behandlingen olämplig. ⟦f:B⟧Texten säger inget om att virus blir resistenta eller för över resistens; det som förs över mellan arter är plasmider mellan bakterier. ⟦f:C⟧Att förkylningen skulle bli mer långvarig nämns inte. ⟦f:D⟧Texten säger inte heller att förkylningar kräver längre kurer; resonemanget om kurens längd gäller infektioner där antibiotika gör nytta."
+ },
+ "ovn-las-127": {
+  "fp": "e5exvy",
+  "text": "⟦t⟧Texten förklarar att kroppens ofarliga bakterier utsätts för läkemedlet så länge behandlingen pågår, och att en onödigt lång kur därför kan öka risken för resistens om den i stor utsträckning uppstår bland dem. ⟦s⟧Det går alltså inte att utgå från att en längre kur är säkrare. ⟦f:A⟧Att rådet byggde på en felaktig bild och bör överges är för starkt: texten säger att rådet har ifrågasatts och att frågan om kurens längd ännu inte är avgjord. ⟦f:B⟧Att patienter själva ska avbryta kuren går emot uppgiften att rådet att följa läkarens ordination står sig. ⟦f:C⟧Resonemanget om kortare kurer gäller risken bland kroppens ofarliga bakterier, inte den bakterie som orsakar infektionen."
+ },
+ "ovn-las-128": {
+  "fp": "pb5amg",
+  "text": "⟦t⟧Enligt sista stycket bör ett nytt medel mot resistenta bakterier användas så lite som möjligt och sparas till de fall där inget annat hjälper, vilket gör det till en dålig affär för företaget: ⟦s⟧det som samhället behöver mest ska säljas minst. ⟦f:A⟧Spridningen av resistensgener mellan arter tas upp i andra stycket, men inte som ett hinder för att ta fram nya läkemedel. ⟦f:C⟧Att nya medel förlorar sin verkan är den risk som skälet till sparsam användning bygger på, men texten beskriver det inte som något som sker; problemet är tvärtom att medlen ska användas så lite. ⟦f:D⟧Att nya medel skulle vara särskilt skadliga för kroppens ofarliga bakterier sägs inte."
+ },
+ "ovn-las-129": {
+  "fp": "xe0je5",
+  "text": "⟦t⟧I exemplet dör patienten efter tio år i båda fallen, men med screening ställs diagnosen tidigare, så att tiden efter diagnosen ökar från tre till sju år. ⟦s⟧Poängen är att överlevnaden räknad från diagnosen kan öka utan att någon lever längre; ”det enda som har förändrats är när klockan börjar ticka”. ⟦f:B⟧Exemplet säger ingenting om spridning i kroppen. ⟦f:C⟧Att den som får diagnos tidigt lever längre är just den slutsats som exemplet varnar för, eftersom döden inträffar vid samma tidpunkt. ⟦f:D⟧Fördubblingen gäller bara det påhittade exemplet och är inte en allmän uppgift om vad som händer när screening införs."
+ },
+ "ovn-las-130": {
+  "fp": "1vg72v6",
+  "text": "⟦t⟧Enligt tredje stycket hinner en aggressiv cancer ofta ge symtom mellan två undersökningar och upptäcks då på vanligt sätt, medan de långsamt växande ligger kvar till nästa undersökning. ⟦s⟧Därför består de fall som screeningen hittar i större utsträckning av tumörer med goda utsikter. ⟦f:A⟧Att behandlingen fungerar bättre vid tidig upptäckt är den vanliga föreställning som texten inleder med, men det är inte den förklaring som ges här; poängen är tvärtom att urvalet får screeningen att se mer framgångsrik ut än den är. ⟦f:B⟧Texten säger inte att långsamma tumörer är lättare att se, utan att de finns kvar länge nog för att hittas. ⟦f:D⟧Tumörernas storlek nämns inte."
+ },
+ "ovn-las-131": {
+  "fp": "2jd5ui",
+  "text": "⟦t⟧Texten förklarar att den som har behandlats för en förändring som aldrig skulle ha blivit farlig upplever att screeningen räddade hennes liv och därför ofta blir en av dess varmaste förespråkare. ⟦s⟧Överdiagnostiken ger alltså upphov till människor som vittnar för screeningen, inte mot den. ⟦f:A⟧Texten säger ingenting om att läkare ogärna medger misstag. ⟦f:C⟧Att de överdiagnostiserade skulle vittna om skadorna vänder på poängen, eftersom de själva inte vet att behandlingen var onödig. ⟦f:D⟧Texten säger inte heller att överdiagnostiken upptäcks genom patienternas berättelser; den menar tvärtom att berättelserna döljer den."
+ },
+ "ovn-las-132": {
+  "fp": "fhryub",
+  "text": "⟦t⟧Texten anger en lottad jämförelse av hur många som dör av sjukdomen som det säkraste sättet att avgöra nyttan, eftersom ett sådant mått varken påverkas av när diagnosen ställs eller av vilka tumörer som hittas. ⟦f:A⟧Ökad överlevnad räknad från diagnosen kan enligt texten bero på ledtidsbias, alltså enbart på att diagnosen ställs tidigare. ⟦f:B⟧Att tumörerna som hittas är mindre aggressiva är just det urval som enligt tredje stycket får screeningen att se bättre ut än den är. ⟦f:C⟧Att patienter anser sig räddade är enligt fjärde stycket något som även överdiagnostik ger upphov till, så det visar inte att programmet gör nytta."
+ },
+ "ovn-las-133": {
+  "fp": "1s5cep7",
+  "text": "⟦t⟧Enligt texten menade Jevons att effektivare maskiner gjorde det lönsamt att använda dem till fler saker, så att den samlade förbrukningen av kol ökade; att sparsam användning skulle minska förbrukningen var enligt honom en sammanblandning av begrepp. ⟦f:A⟧Att effektivare maskiner skulle skjuta upp den tidpunkt då kolet blev för dyrt är den lugnande tanke som han enligt texten avfärdade. ⟦f:B⟧Texten säger inte att han trodde att maskinerna skulle göra kolet dyrare; hans oro för stigande kostnader gällde brytningen. ⟦f:C⟧Att den totala förbrukningen skulle lämnas oförändrad stämmer inte heller, eftersom han menade att den ökade."
+ },
+ "ovn-las-134": {
+  "fp": "1gu72mm",
+  "text": "⟦t⟧Den indirekta formen innebär enligt texten att pengar som sparas på en sak läggs på något annat som också kräver energi. ⟦t⟧Företaget sparar på uppvärmningen och använder pengarna till servrar, alltså något annat som drar energi. ⟦f:A,C,D⟧I de övriga exemplen är det samma sak som har blivit billigare att använda som används mer: bilen körs mer, lamporna lyser i fler rum och belysningen sprids till nya gångvägar. Det är den direkta formen, som texten beskriver med just exemplen bilen och lamporna."
+ },
+ "ovn-las-135": {
+  "fp": "1nchdv9",
+  "text": "⟦t⟧Texten säger att effektens storlek beror på hur mycket mer av en nytta människor vill ha när den blir billigare, och illustrerar med att den som har tjugo grader inomhus sällan vill ha tjugofem, medan billigt ljus kan användas till trädgårdar, fasader och skyltar. ⟦f:A⟧Energins andel av kostnaden nämns som en faktor, men texten påstår inte att uppvärmningen utgör en mindre del än belysningen. ⟦f:B⟧Texten säger inte heller att effektivare uppvärmning sänker kostnaden mindre. ⟦f:D⟧Att de sparade pengarna läggs på annat är den indirekta formen av reboundeffekt, och den skulle öka den samlade effekten snarare än minska den."
+ },
+ "ovn-las-136": {
+  "fp": "1lqi3pk",
+  "text": "⟦t⟧Författaren skriver att den som vill att energianvändningen ska minska inte kan förlita sig på effektivare teknik ensam, och föreslår som exempel att energin beskattas så att priset inte sjunker lika snabbt som tekniken förbättras. ⟦f:B⟧Att effektivisering i regel leder till ökad förbrukning motsägs av tredje stycket, där Jevons paradox beskrivs som ett extremfall. ⟦f:C⟧Att reboundeffekten kan bortses från stämmer inte heller, eftersom texten säger att en del av besparingen äts upp även för hushållsapparater. ⟦f:D⟧Texten säger att effekten blir mindre när människor inte vill ha mer av en nytta, men inte att effektivisering bara lönar sig i sådana fall."
+ },
+ "ovn-las-137": {
+  "fp": "11p00g1",
+  "text": "⟦t⟧Texten nämner att bilarna har fått en annan form och att folk kör på andra vägar och vid andra tider; sådana förändringar kan i sig förklara att vindrutorna blir mindre insektsfläckiga. ⟦f:A⟧Att mätningarna började sent tas upp i tredje stycket som ett skäl till att det är svårt att veta hur naturen såg ut, inte som invändningen mot vindruteeffekten. ⟦f:C⟧Fjärilarna nämns bara i andra stycket som en bild av hur förskjutna referenspunkter verkar, och texten säger inte att de har minskat mer än andra insekter. ⟦f:D⟧Uppgiften om tider gäller när människor kör bil, inte när insekterna flyger."
+ },
+ "ovn-las-138": {
+  "fp": "1h6ioh5",
+  "text": "⟦t⟧Enligt andra stycket tenderar varje generation att betrakta tillståndet när den själv började som det normala och mäta förändringar mot det, vilket gör att den samlade förlusten över flera generationer blir osynlig. ⟦f:B⟧Texten säger inget om att generationer mäter på olika sätt; problemet är vilken utgångspunkt mätningarna jämförs med. ⟦f:C⟧Att minnet förskönar beskrivs i fjärde stycket som en motsatt fallgrop, som leder till att förluster överdrivs snarare än döljs. ⟦f:D⟧Att bestånd flyttar nämns inte."
+ },
+ "ovn-las-139": {
+  "fp": "1v9q5lp",
+  "text": "⟦t⟧Författaren räknar äldre människors minnen till de källor man måste ty sig till när mätningar saknas och menar att det inte är något neutralt val att avstå från dem, men varnar samtidigt för att minnet förskönar och att en rikare natur i minnet inte i sig bevisar en rikare natur. ⟦f:A⟧Att minnena inte bör användas går emot uppfattningen att det inte är neutralt att avstå från sådana källor, även om texten medger att de är svåra att jämföra med moderna mätningar. ⟦f:B⟧Texten säger aldrig att minnen ger en säkrare bild än mätningar. ⟦f:C⟧Att flera personers samstämmiga beskrivningar skulle göra dem tillförlitliga stämmer inte med att texten efterlyser källor som inte påverkas av betraktarens ålder."
+ },
+ "ovn-las-140": {
+  "fp": "1gez5ln",
+  "text": "⟦t⟧Sista stycket säger att målen med förskjutna referenspunkter riskerar att bli blygsammare för varje generation, ”utan att någon någonsin har bestämt det”. ⟦s⟧Poängen är alltså att ambitionerna kan sjunka smygande. ⟦f:A⟧Att valet av mål aldrig är enbart vetenskapligt betyder inte att författaren vill att forskare ska bestämma; det säger snarare att valet inte kan överlåtas åt vetenskapen ensam. ⟦f:B⟧Texten säger att det är svårt att veta hur naturen såg ut förr, men inte att det är omöjligt, och den pekar ut källor som kan användas. ⟦f:D⟧Att varje generation ska välja egna mål är tvärtom det som enligt författaren riskerar att leda till allt lägre ambitioner."
  },
  "ovn-las-141": {
   "fp": "1606k1d",
   "text": "⟦t⟧Texten säger att telefonens klocka är för enkel för att hålla exakt tid och att den fjärde satelliten gör det möjligt att räkna ut även klockans fel. ⟦f:A⟧De relativistiska effekterna gäller satelliternas klockor och hanteras enligt texten genom att klockorna ställs in före uppskjutningen, inte med hjälp av en extra satellit. ⟦f:B⟧Texten beskriver tvärtom att varje satellit sänder både tidpunkt och position, så den delar inte upp informationen mellan satelliterna. ⟦f:D⟧Att signalerna fördröjs av gravitationen sägs inte; gravitationen nämns bara som orsak till att klockorna går olika fort."
  },
+ "ovn-las-142": {
+  "fp": "17hb0b1",
+  "text": "⟦t⟧Enligt texten gör satelliternas fart att klockorna kommer efter med omkring sju miljondels sekunder per dygn, medan den svagare gravitationen får dem att gå fortare med omkring 45 miljondelar. ⟦s⟧Effekterna verkar alltså åt olika håll, och den som påskyndar klockorna är störst, så att de sammantaget går ungefär 38 miljondels sekunder fortare per dygn. ⟦f:A⟧Att båda effekterna skulle få klockorna att gå fortare går emot uppgiften att de verkar i motsatta riktningar. ⟦f:B⟧De tar inte heller ut varandra, eftersom den ena är mer än sex gånger så stor som den andra. ⟦f:C⟧Att farten påskyndar klockorna och gravitationen saktar ned dem vänder på textens uppgifter."
+ },
+ "ovn-las-143": {
+  "fp": "1rprhvk",
+  "text": "⟦t⟧Enligt texten går satellitklockorna sammantaget ungefär 38 miljondels sekunder fortare per dygn, och ett fel på en miljondels sekund motsvarar ungefär 300 meter. ⟦s⟧Det ger 38 · 300 = 11 400 meter, alltså ungefär 11,4 kilometer. ⟦f:B,C⟧2,1 kilometer får den som bara räknar med de 7 miljondelar som farten ger, och 13,5 kilometer den som bara räknar med de 45 miljondelar som gravitationen ger. ⟦f:D⟧15,6 kilometer får den som lägger ihop de två effekterna, 7 + 45 = 52 miljondelar, trots att de verkar i motsatta riktningar och därför ska dras från varandra."
+ },
+ "ovn-las-144": {
+  "fp": "1p50ie0",
+  "text": "⟦t⟧Författaren förklarar att systemet konstruerades med teorin som förutsättning och därför snarare visar hur väl teorin redan var bekräftad än utgör ett nytt prov på den. ⟦f:A⟧Texten säger ingenting om äldre navigationssystem. ⟦f:C⟧Att effekterna skulle vara för små för att spela roll går emot textens huvudpoäng att GPS inte skulle fungera om man bortsåg från relativitetsteorin. ⟦f:D⟧Att klockorna ställs in före uppskjutningen är visserligen sant enligt texten, men det är inte skälet till förbehållet, och inställningen görs just för att effekterna annars skulle märkas."
+ },
  "ovn-las-145": {
   "fp": "16wy2sv",
   "text": "⟦t⟧Direkt efter påståendet att namnet är olyckligt förklarar texten att forskningen inte har gett starkt stöd för att barnsjukdomar skyddar, och att det i stället är den mikrobiella miljön i stort – jord, djur, vatten och tarmens bakterier – som tycks ha betydelse. ⟦s⟧Namnet pekar alltså ut fel orsak. ⟦f:A⟧Den ursprungliga iakttagelsen gällde visserligen hösnuva, men texten anger inte det som skälet till att namnet är olyckligt. ⟦f:B⟧Texten ifrågasätter aldrig sambandet mellan syskon och hösnuva, bara förklaringen till det. ⟦f:C⟧Att renlighet skulle skydda mot allergi sägs ingenstans; handtvätt beskrivs som skydd mot infektioner, inte mot allergi."
+ },
+ "ovn-las-146": {
+  "fp": "1fcmzhs",
+  "text": "⟦t⟧Mässling nämns som en av de sjukdomar som spreds när människor började bo tätt och som är alltför unga i evolutionärt perspektiv för att ha fått en roll i immunförsvarets normala inställning. Den ställs alltså mot de gamla vännerna. ⟦f:A⟧Texten säger att vissa infektioner tycks öka risken för allergi, men pekar inte ut mässling som en av dem. ⟦f:B⟧Texten säger inget om att mässling har blivit ovanligare. ⟦f:D⟧Att immunförsvaret har utvecklats i kontakt med mässling vänder på poängen, eftersom de mikrober som har funnits i hundratusentals år ställs mot just sådana unga sjukdomar."
+ },
+ "ovn-las-147": {
+  "fp": "13mblms",
+  "text": "⟦t⟧Författaren skriver att handtvätt knappast påverkar den breda kontakt med naturens mikrober som forskningen pekar på, och att den som tvättar händerna mer sällan riskerar att få det sämsta av två världar, alltså mer smitta utan skydd mot allergi. ⟦f:A⟧Att mindre handtvätt skulle minska allergirisken är just den slutsats som författaren varnar för. ⟦f:C⟧Hypotesen om de gamla vännerna beskrivs som ett alternativ med egna osäkerheter, så författaren påstår inte att den är bevisad. ⟦f:D⟧Att bristen på infektioner skulle ligga bakom ökningen är den ursprungliga förklaringen, som texten säger saknar starkt stöd."
+ },
+ "ovn-las-148": {
+  "fp": "xbvm15",
+  "text": "⟦t⟧I sista stycket skriver författaren att sambanden till stor del bygger på jämförelser mellan grupper som skiljer sig åt i många avseenden; ⟦s⟧en skillnad i allergi kan alltså bero på annat än mikrobkontakten. ⟦f:B⟧Texten säger att skillnaden för gårdsbarnen tycks hänga samman med kontakten med djur och stalldamm snarare än med hur ofta de är sjuka, men inte att de är sjuka oftare. ⟦f:C⟧Osäkerheten gäller vilka mikrober som har varit viktiga, inte om immunförsvaret påverkas alls; att det har formats av mikroorganismer är hypotesens utgångspunkt. ⟦f:D⟧Texten anklagar inte hypotesen för att sakna förklaring till ökningen under 1900-talet, och de förändringar som nämns i fjärde stycket ger tvärtom en sådan förklaring."
+ },
+ "ovn-las-149": {
+  "fp": "1psd2bm",
+  "text": "⟦t⟧I exemplet når varje smittad i genomsnitt en ny person när tre av fyra är immuna, och först när andelen blir ännu högre börjar utbrottet klinga av, alltså när varje smittad i snitt smittar färre än en. ⟦f:B⟧Med hälften immuna sprids smittan enligt texten fortfarande, bara långsammare. ⟦f:C⟧Med fyra av fem immuna skulle varje smittad i snitt nå 4 · 1/5 = 0,8 personer, men gränsen i exemplet ligger redan vid tre av fyra. ⟦f:D⟧Spridningen halveras inte för varje fjärdedel: antalet nya fall per smittad går från fyra till tre, två och en när en, två och tre fjärdedelar är immuna, och minskar alltså med en person per fjärdedel."
+ },
+ "ovn-las-150": {
+  "fp": "26p0ar",
+  "text": "⟦t⟧Texten förklarar att räkningen förutsätter att människor blandas slumpmässigt, och att smittan kan spridas fritt bland ovaccinerade som är samlade på vissa platser även när andelen vaccinerade i landet ligger över gränsen. ⟦s⟧Ett nationellt genomsnitt på 96 procent kan alltså dölja lokala luckor. ⟦f:A⟧Gränsen för mässling anges till omkring 95 procent, inte till att samtliga måste vara vaccinerade. ⟦f:B⟧Texten säger inget om att vaccinet inte skulle hindra spridning; hela resonemanget om flockimmunitet bygger tvärtom på att immuna personer inte för smittan vidare. ⟦f:C⟧96 procent ligger över gränsen på omkring 95 procent, och enligt räkneexemplet börjar utbrott då klinga av, så länge människor blandas slumpmässigt."
+ },
+ "ovn-las-151": {
+  "fp": "sxow4n",
+  "text": "⟦t⟧Meningen kommer direkt efter påståendet att det är flockimmuniteten som gör att det kan verka riskfritt att avstå, eftersom den ovaccinerade i en välvaccinerad omgivning ofta klarar sig utmärkt. ⟦s⟧Vaccinets framgång skapar alltså själv skälet att avstå. ⟦f:A⟧Texten säger inte att sjukdomen blir mindre smittsam; smittsamheten beskrivs som en egenskap hos sjukdomen. ⟦f:C⟧Att de som inte kan vaccineras skulle bli mer utsatta när fler vaccinerar sig vänder på textens uppgift att andras vaccinationer utgör deras skydd. ⟦f:D⟧Att ett nationellt genomsnitt kan dölja lokala luckor tas upp i tredje stycket, men det är inte vad uttrycket syftar på."
+ },
+ "ovn-las-152": {
+  "fp": "1k3zfhj",
+  "text": "⟦t⟧Jämförelsen ställer en behandling där den som avstår i huvudsak tar en risk för egen räkning mot ett vaccin, där den som avstår gör det delvis på andras bekostnad. ⟦s⟧Poängen är alltså att vaccinationsbeslutet också påverkar andra. ⟦f:A⟧Texten jämför inte säkerheten hos vacciner och andra läkemedel. ⟦f:B⟧Att den ovaccinerade ofta klarar sig utmärkt gäller den som lever i en välvaccinerad omgivning, och texten säger inget om att den som avstår från blodtrycksmedicin sällan märker följder. ⟦f:D⟧Texten påstår inte heller något om hur benägna människor är att ta risker med sin egen hälsa jämfört med andras."
+ },
+ "ovn-las-153": {
+  "fp": "gxvq10",
+  "text": "⟦t⟧Texten förklarar att en del av förbättringen i placebogruppen beror på att besvär går över av sig själva eller varierar, och att det alltså hade hänt ändå; för att skilja detta från en verklig placeboeffekt måste placebogruppen jämföras med en grupp utan behandling. ⟦f:A⟧Skillnaden mellan läkemedel och placebo mäts genom jämförelsen med placebogruppen, inte med en obehandlad grupp. ⟦f:B⟧Texten säger ingenting om att deltagarna skulle kunna ana vad de får. ⟦f:D⟧Viljan att vara till lags nämns som en av de saker som gör förbättringen i placebogruppen svårtolkad, men texten säger inte att en obehandlad grupp skulle få deltagarna att sluta vilja vara till lags."
+ },
+ "ovn-las-154": {
+  "fp": "zoj2kz",
+  "text": "⟦t⟧Enligt tredje stycket påverkar placebo främst det patienten själv upplever, som smärta och illamående, men i betydligt mindre grad sådant som kan mätas objektivt, som blodvärden och tumörers storlek. ⟦s⟧Lindringen kan vara verklig utan att sjukdomen i sig påverkas. ⟦f:A⟧Att lindringen skulle vara inbillad säger texten uttryckligen att den inte är. ⟦f:C⟧Att placebo bara verkar om patienten luras är en äldre uppfattning som ifrågasätts i sista stycket och har inget med meningen att göra. ⟦f:D⟧Att besvär går över av sig själva förklarar enligt texten en del av förbättringen i placebogruppen, men det är just den del som inte är någon placeboeffekt, medan meningen handlar om den effekt som finns kvar."
+ },
+ "ovn-las-155": {
+  "fp": "1pchn5m",
+  "text": "⟦t⟧Texten säger att patienter har rätt att få veta vilka biverkningar ett läkemedel kan ha, men att den som får veta det också kan bli mer benägen att känna av dem. ⟦s⟧Dilemmat ligger alltså i att information som patienten har rätt till kan förstärka obehaget. ⟦f:A⟧Texten kopplar inte biverkningar till hur stor effekt läkemedlet har. ⟦f:B⟧Att patienter inte kan få veta att de får placebo utan att lindringen försvinner är den äldre uppfattning som sista stycket ifrågasätter, och den gäller inte nocebo. ⟦f:C⟧Texten säger att deltagare som får sockerpiller rapporterar biverkningar, men tar inte upp hur det påverkar bedömningen av läkemedlets säkerhet."
+ },
+ "ovn-las-156": {
+  "fp": "1b6w11m",
+  "text": "⟦t⟧Texten inleder med att den populära bilden av placebo som en nästan magisk kraft rymmer en kärna av sanning men också missförstånd, och visar sedan att effekten gäller främst upplevda besvär, att den inte är inbillad men inte heller botande, och att förväntningar även kan förstärka obehag. ⟦f:B⟧Att effekten i stort sett beror på brister i prövningarna är för starkt: texten säger att en del av förbättringen i placebogruppen hade kommit ändå, men också att en verklig effekt finns kvar. ⟦f:C⟧Att placebo bör användas oftare drar texten inte som slutsats; resultaten om öppet placebo beskrivs som osäkra. ⟦f:D⟧Texten jämför aldrig förväntningarnas verkan med läkemedlens."
+ },
+ "ovn-las-157": {
+  "fp": "1fn46sq",
+  "text": "⟦t⟧Texten pekar på att en helt plan skiva, som vingen på ett pappersflygplan, också kan ge lyftkraft trots att vägarna ovanför och nedanför är lika långa; ⟦s⟧då kan lyftet inte bero på att luften ovanför har längre väg. ⟦f:A⟧Att luften skulle röra sig långsammare ovanför vingen motsägs av tredje stycket, där det står att luften faktiskt rör sig fortare över vingen. ⟦f:C,D⟧Samma stycke säger att trycket där faktiskt är lägre och att Bernoullis princip varken är fel eller ovidkommande, så felet i läroboksförklaringen ligger inte där."
+ },
+ "ovn-las-158": {
+  "fp": "12am3oe",
+  "text": "⟦t⟧Texten säger uttryckligen att felet ligger i förklaringen till varför luften rör sig fortare, alltså i antagandet att luften ovanför och nedanför måste mötas vid bakkanten samtidigt, ”inte i sambandet mellan hastighet och tryck”. ⟦f:B⟧Sambandet mellan hastighet och tryck är just det som texten säger inte är fel. ⟦f:C⟧Att trycket ovanför vingen är lägre bekräftas också i texten. ⟦f:D⟧Att förklaringen bortser från att vingen trycker luften nedåt anges inte som felet; enligt fjärde stycket beskriver förklaringen med tryckskillnader och den med luft som trycks nedåt samma sak från olika håll."
+ },
+ "ovn-las-159": {
+  "fp": "1m15rg3",
+  "text": "⟦t⟧Författaren skriver att förklaringarna beskriver samma sak från olika håll, att kraften som böjer av luftströmmen uppstår genom just tryckskillnaderna och att den som räknar rätt med den ena får samma lyftkraft som den som räknar rätt med den andra. ⟦f:A⟧Att bara Newtonförklaringen skulle vara riktig är den rivalitet som texten tar avstånd från; felet i läroboksförklaringen gäller varför luften rör sig fortare, inte tryckskillnaderna. ⟦f:B⟧Att de ger olika resultat motsägs av uppgiften att de ger samma lyftkraft. ⟦f:D⟧Texten delar inte upp förklaringarna mellan välvda vingar och plana skivor."
+ },
+ "ovn-las-160": {
+  "fp": "gzawv7",
+  "text": "⟦t⟧Sista stycket säger att en berättelse som är begriplig och känns rimlig kan leva vidare i årtionden, långt efter att fackfolket har övergett den, just därför att den är lätt att återberätta. ⟦s⟧Spridningen beror alltså på enkelheten, inte på att förklaringen är korrekt. ⟦f:A⟧Texten säger att en korrekt förklaring av lyftkraften snabbt blir matematisk, men drar ingen slutsats om naturfenomen i allmänhet eller om vad som kan läras ut i skolan. ⟦f:B⟧Att en långlivad förklaring skulle vara pålitlig går emot hela textens exempel, där läroboksförklaringen har överlevt trots att den haltar. ⟦f:C⟧Texten försvarar inte felaktiga förenklingar; den konstaterar bara att de sprids."
+ },
+ "ovn-las-161": {
+  "fp": "axceak",
+  "text": "⟦t⟧Texten anför båda orden som exempel på pejorisering: ”silly” har gått från ’salig’ till ’fånig’, och ”fruntimmer” har fått en nedsättande klang som det inte hade från början. ⟦f:A⟧Bara ”fruntimmer” beskrivs som ett ord med utländskt ursprung, och texten säger inget om att det bytte betydelse just när det lånades in. ⟦f:B⟧Att ord börjar som mildare omskrivningar sägs om eufemismer, men inget av de två orden beskrivs som en eufemism. ⟦f:D⟧Övergången från en plats till människor gäller bara ”fruntimmer”, som går tillbaka på ett ord för de rum där kvinnorna vistades; ”silly” har aldrig betecknat en plats enligt texten."
  },
  "ovn-las-162": {
   "fp": "ajgqe0",
   "text": "⟦t⟧Författaren resonerar att om orden i sig vore stötande skulle ett nytt ord lösa problemet för gott; eftersom så inte sker kommer laddningen från det orden syftar på och från människors attityder till det. ⟦f:B⟧Tanken att vissa ord till sin form är mer benägna att bli stötande är just den förklaring som resonemanget avvisar, eftersom det är det nya ordet som efter en tid fylls med samma innehåll. ⟦f:C⟧Att ordbyten skulle vara meningslösa säger författaren uttryckligen nej till; ett nytt ord kan under en period ha ett signalvärde. ⟦f:D⟧Texten säger tvärtom att laddningen växer med tiden, inte att den avtar."
  },
+ "ovn-las-163": {
+  "fp": "7o87wt",
+  "text": "⟦t⟧”Toalett” syftade enligt texten först på påklädning och kroppsvård och användes som en diskret omskrivning, men är i dag helt enkelt ordet för saken, så att den som vill vara diskret väljer något annat. ⟦s⟧Det är alltså ett exempel på hur en eufemism förlorar sin mildhet. ⟦f:A⟧Ordet har inte stigit i anseende utan tvärtom förlorat sin diskreta prägel. ⟦f:B⟧Texten jämför inte lånord med inhemska ord. ⟦f:C⟧Exemplet visar heller inte att ett lånord behåller sin mildhet, utan just att det inte gör det."
+ },
+ "ovn-las-164": {
+  "fp": "10h8gjm",
+  "text": "⟦t⟧Författaren återger Pinkers slutsats att löpbandet stannar när attityderna ändras och avslutar med att bemötandet först måste ändras – först då får ett ord en chans att behålla sin betydelse. ⟦f:A⟧Att en ny benämning i sig skulle förbättra bemötandet är det som författaren kallar en förväxling av symtom och orsak. ⟦f:C⟧Författaren förordar inte att man behåller de gamla orden, utan säger att ordbyten inte är meningslösa eftersom de kan ha ett signalvärde. ⟦f:D⟧Enligt texten brukar den rörelse där ett ord stiger i anseende beskrivas som betydligt ovanligare än den motsatta."
+ },
+ "ovn-las-165": {
+  "fp": "mff2de",
+  "text": "⟦t⟧Texten säger att det kan bero på att berättaren medvetet vilseleder, ”men oftare är skälet ett annat: berättaren förstår inte själv vad han berättar”. ⟦f:A⟧Att berättaren medvetet döljer något är alltså enligt texten det mindre vanliga fallet. ⟦f:C⟧Ett misstag av författaren nämns bara som en av de förklaringar läsaren kan välja när något inte stämmer, inte som ett skäl till att en berättare är opålitlig. ⟦f:D⟧Föråldrade värderingar tas upp senare som ett exempel på hur olika läsare kan uppfatta samma berättare, och texten lämnar öppet om berättaren då ens är opålitlig."
+ },
+ "ovn-las-166": {
+  "fp": "2ekawd",
+  "text": "⟦t⟧Texten säger att inget sägs rakt ut, utan att det framgår av glappet mellan det Stevens berättar och de slutsatser han drar, av ämnen han hastigt lämnar och av repliker som han återger utan att kommentera. ⟦f:A⟧Att andra personer öppet skulle kritisera honom stämmer inte med att ingenting sägs rakt ut; repliker förekommer, men det är Stevens okommenterade återgivning av dem som avslöjar något. ⟦f:B⟧Texten säger inget om att Stevens till sist inser och erkänner sina misstag. ⟦f:C⟧Inte heller sägs att läsaren behöver förkunskaper om 1930-talets politik; det som avslöjar Stevens finns enligt texten i själva berättandet."
+ },
+ "ovn-las-167": {
+  "fp": "xi84iw",
+  "text": "⟦t⟧Enligt texten har en del senare forskare hävdat att opålitligheten inte är en egenskap hos texten utan något läsaren tillskriver berättaren för att få ihop motsägelser i berättelsen. ⟦f:B⟧Att en berättare bara bör kallas opålitlig om han medvetet vilseleder säger ingen i texten; tvärtom framhålls att den vanligaste opålitliga berättaren inte förstår vad han berättar. ⟦f:C⟧Ett misstag av författaren är bara en av flera tolkningar som läsaren kan välja, och texten säger inte att det är den vanligaste förklaringen. ⟦f:D⟧Hur vanliga opålitliga berättare är diskuteras inte, och forskarnas tveksamhet gäller hur man ska avgöra ett verks värderingar."
+ },
+ "ovn-las-168": {
+  "fp": "3vibqo",
+  "text": "⟦t⟧I sista stycket varnar författaren för att begreppet förlorar sin skärpa om varje läsare kan kalla en berättare opålitlig så snart hon inte delar hans värderingar, och framhåller att Stevens är ett tydligt exempel just för att romanen själv ger läsaren verktygen att genomskåda honom. ⟦f:A⟧Att läsarens värderingar skulle vara avgörande är alltså det författaren vänder sig mot. ⟦f:B⟧Texten säger inget om att begreppet bara gäller jagberättelser. ⟦f:D⟧Att en berättare kan framstå som opålitlig för en senare generation tas upp i stycket innan, men författaren använder inte Stevens som exempel på det; opålitligheten hos honom beskrivs som något läsaren upptäcker i boken."
+ },
+ "ovn-las-169": {
+  "fp": "19kmllz",
+  "text": "⟦t⟧Enligt texten hade van Meegeren gripits misstänkt för att ha sålt en nationalskatt till Göring, och han hävdade att målningen var hans egen för att undgå anklagelsen om samröre med fienden. ⟦f:B⟧Att han hade haft svårt att vinna kritikernas gillande nämns, men texten anger inte det som skälet till att han avslöjade sig. ⟦f:C⟧Ingenting sägs om att experterna hade börjat tvivla; bedrägeriet avslöjades av van Meegeren själv. ⟦f:D⟧Den nya bilden målade han först efter att han hade gjort sitt påstående och inte blivit trodd, så målningen var en följd av avslöjandet och inte orsaken till det."
+ },
+ "ovn-las-170": {
+  "fp": "15yb1d5",
+  "text": "⟦t⟧I andra stycket framförs tanken att värdet, om det rasar trots att det man ser är detsamma, inte tycks ha suttit i det man ser utan i något annat, kanske i namnet, i sällsyntheten eller i ren snobbism. ⟦t⟧Tredje stycket inleds med att det finns skäl att inte nöja sig med den förklaringen, och resten av texten ger två sådana skäl. ⟦f:A⟧Texten diskuterar inte om experterna saknade kunskaper om Vermeer; deras misstag förklaras med att de var präglade av sin tids smak. ⟦f:B⟧Någon uppfattning om att van Meegeren var underskattad som konstnär prövas inte. ⟦f:D⟧Att prisskillnaden kan vara orimligt stor ifrågasätter författaren inte, utan medger det uttryckligen i sista stycket."
+ },
+ "ovn-las-171": {
+  "fp": "1jw0gso",
+  "text": "⟦t⟧Författaren konstaterar att samtiden inte såg dragen från sin egen tid, men att skillnaderna blev synliga när förfalskningarna kunde jämföras med äkta verk utan förutfattade meningar, och drar slutsatsen att det inte är någon garanti att det inte finns en skillnad bara för att vi inte ser den. ⟦f:A⟧Texten säger inget om att van Meegeren lade in dragen med avsikt. ⟦f:C⟧Den säger inte heller att 1600-talets och 1930-talets smak låg nära varandra; poängen är att 1930-talets smak var det som gjorde samtiden blind. ⟦f:D⟧Att dagens betraktare ser skillnaden förklaras inte med ett skarpare öga, utan med att de inte delar 1930-talets smak och kan jämföra utan förutfattade meningar."
+ },
+ "ovn-las-172": {
+  "fp": "k6ovzn",
+  "text": "⟦t⟧Författaren skriver att den som först löste ett måleriskt problem har gjort något annat än den som senare upprepar lösningen, och att vi när vi beundrar en målning ofta också beundrar det som krävdes för att den skulle bli till. ⟦f:A⟧Texten säger inte att förfalskaren är mindre tekniskt skicklig; van Meegeren lurade tvärtom en av sin tids främsta kännare. ⟦f:B⟧Att en kopia alltid avslöjas hävdas inte; i tredje stycket säger författaren bara att en skillnad kan finnas fast vi inte ser den. ⟦f:C⟧Prestationen handlar inte om hur mycket arbete målningen kräver, utan om att originalet var en ny lösning medan kopian upprepar den."
+ },
+ "ovn-las-173": {
+  "fp": "bdq52r",
+  "text": "⟦t⟧I sista stycket skriver författaren att det inte nödvändigtvis är ett tecken på att vi har blivit lurade när upplevelsen förändras av att vi får veta vem som har målat en tavla, utan att det lika gärna kan visa att vi har förstått något. ⟦f:B⟧Författaren säger uttryckligen att detta inte betyder att marknadens värdering är rimlig, och att prisskillnaden kan vara orimligt stor. ⟦f:C⟧Att en expert borde kunna avgöra äktheten bara genom att titta säger texten inget om, och exemplet med van Meegeren visar snarare hur svårt det kan vara. ⟦f:D⟧Att vi borde bortse från upphovet är den hållning som texten argumenterar emot, eftersom det vi beundrar också omfattar prestationen."
+ },
  "ovn-las-174": {
   "fp": "z8e0zr",
   "text": "⟦t⟧Forskarna förutsade enligt texten att åtminstone de mest engagerade medlemmarna skulle bli ännu mer övertygade och börja värva nya anhängare. ⟦f:A⟧Att gruppen skulle upplösas är den förväntan som forskarna uttryckligen inte delade; det är därför deras förutsägelse kallas bakvänd. ⟦f:B⟧Ledarens nya budskap beskrivs som något som hände, inte som något forskarna hade förutsagt. ⟦f:C⟧Förutsägelsen gällde de mest engagerade medlemmarna, inte de minst engagerade."
  },
+ "ovn-las-175": {
+  "fp": "d8gdj8",
+  "text": "⟦t⟧Enligt texten har den som har offrat arbete och egendom för en tro mycket att förlora på att erkänna att offret var förgäves, och därför är det inte alltid enklast att ändra den åsikt som har visat sig fel. ⟦f:A⟧Texten säger inget om att medlemmarna saknade andra förklaringar; teorin handlar om att de hade skäl att inte vilja godta den uppenbara. ⟦f:C⟧Rädsla för uteslutning tas inte upp. ⟦f:D⟧Det nya budskapet sade inte att profetian hade slagit in, utan att jorden hade skonats tack vare gruppens tro. Det var gruppens omtolkning av det som hänt, inte teorins förklaring; enligt teorin är omtolkningen ett sätt att minska dissonansen."
+ },
+ "ovn-las-176": {
+  "fp": "pluk2q",
+  "text": "⟦t⟧Texten påpekar att forskarna inte bara var iakttagare: deras närvaro kan ha stärkt gruppens tro, eftersom nya medlemmar i en sådan stund lätt tolkas som ett tecken. Det är just den starkare tron som studien ville förklara. ⟦f:A⟧Forskarna gick med i gruppen före katastrofen för att kunna följa förloppet, inte efter. ⟦f:B⟧Teorin fick enligt texten tvärtom stöd i senare laboratorieexperiment. ⟦f:D⟧Det som skilde dem som började tvivla från de andra var enligt texten att de befann sig på annat håll, inte när de hade gått med."
+ },
+ "ovn-las-177": {
+  "fp": "nco33w",
+  "text": "⟦t⟧Enligt texten menade Festinger att socialt stöd var en förutsättning för att tron skulle överleva ett sådant bakslag; den som saknade andra som bekräftade tron hade inget som vägde upp den uteblivna översvämningen. ⟦s⟧Att de isolerade medlemmarna tvivlade stämmer därför med teorin. ⟦f:B⟧Texten knyter inte iakttagelsen till hur stora uppoffringar medlemmarna hade gjort. ⟦f:C⟧Den säger heller inget om att forskarnas närvaro saknade betydelse; den invändningen lämnas obesvarad. ⟦f:D⟧Ingenting sägs om att de som började tvivla var mindre övertygade från början, utan skillnaden förklaras med att de saknade kontakt med de andra."
+ },
+ "ovn-las-178": {
+  "fp": "2dac6k",
+  "text": "⟦t⟧Texten säger att den nyseende borde kunna känna igen kuben direkt om vi har en gemensam föreställning om form som inte är bunden till något särskilt sinne. ⟦f:A⟧Att röra vid föremålen samtidigt strider mot själva frågan, som gäller om hon kan avgöra saken enbart genom att se och innan hon har rört vid dem. ⟦f:B⟧En skarp syn nämns som ett villkor för att ett försök ska vara meningsfullt, inte som något som avgör om hon kan känna igen kuben. ⟦f:D⟧Materialet ska enligt frågan vara detsamma, och texten resonerar inte om vad olika material skulle innebära."
+ },
+ "ovn-las-179": {
+  "fp": "4argxw",
+  "text": "⟦t⟧Enligt texten hade många av patienterna inte varit helt blinda före ingreppet, och efter operationen dröjde det ofta länge innan synen blev tillräckligt skarp för ett meningsfullt försök. ⟦f:A⟧Texten säger inte att operationerna sällan gav någon syn, bara att det tog tid innan den blev skarp. ⟦f:B⟧Svårigheter att skilja former med känseln nämns inte om de tidigare fallen; i studien från 2011 klarade deltagarna tvärtom detta utan problem. ⟦f:C⟧Att frågan förblev ett tankeexperiment var enligt texten en följd av att fallen var svåra att tolka, inte orsaken till det."
+ },
+ "ovn-las-180": {
+  "fp": "v4mcbk",
+  "text": "⟦t⟧Eftersom deltagarna klarade uppgiften när de bara kände och när de bara såg, drar texten slutsatsen att bristen inte gällde förmågan att uppfatta formerna utan förbindelsen mellan sinnena. ⟦f:A⟧Deltagarna var enligt texten blinda sedan födseln, och resultatet säger inget om syn före operationen. ⟦f:C⟧Att förmågan förbättrades inom några dagar stämmer, men det framgår av de senare försöken och inte av att de klarade uppgifterna inom ett sinne. ⟦f:D⟧Att sinnena förmedlade samma föreställning om form stämmer inte med att deltagarna låg nära slumpnivå när de skulle gå från känsel till syn."
+ },
+ "ovn-las-181": {
+  "fp": "152mmi3",
+  "text": "⟦t⟧Författaren resonerar att en förbindelse som kan etableras på några dagar knappast byggs upp helt från grunden, och att det kanske finns en medfödd beredskap som bara behöver sättas i gång. ⟦f:B⟧Författaren säger inte att svaret egentligen är ja, utan att både ja- och nejsägarna i så fall hade delvis rätt, eftersom det inte fanns någon färdig förbindelse. ⟦f:C⟧Att förbindelsen skulle byggas helt genom erfarenhet är just det som författaren tvivlar på. ⟦f:D⟧Oskarp syn nämns som ett problem med äldre fall, men texten förklarar inte resultatet i studien från 2011 på det sättet."
+ },
+ "ovn-las-182": {
+  "fp": "1tgsu2b",
+  "text": "⟦t⟧Enligt texten förändras uttalet ständigt, medan stavningen, som är bunden till texter, ordböcker och skolundervisning, rör sig långsamt; ⟦s⟧därför växer glappet så länge ingen ingriper. ⟦f:B⟧Texten tar inte upp lånord i det här sammanhanget. ⟦f:C⟧Skillnaderna mellan landsdelar nämns senare som ett skäl till att en helt ljudenlig stavning är svår att genomföra, inte som orsaken till att glappet växer. ⟦f:D⟧Att stavningen skulle ha förändrats snabbare än uttalet är motsatsen till vad texten säger."
+ },
+ "ovn-las-183": {
+  "fp": "19g90wa",
+  "text": "⟦t⟧Anhängarna framhöll enligt texten att det var orimligt att barn skulle lägga år på att lära sig stavningar som inte motsvarade något i deras eget tal. ⟦f:A⟧Den äldre litteraturen nämns av kritikerna, som tvärtom menade att reformen bröt sambandet med den. ⟦f:C⟧Att anpassa stavningen till olika landsdelars uttal är något texten senare tar upp som en svårighet, inte som anhängarnas argument; reformen undvek tvärtom att knyta skriften till ett dialektalt uttal. ⟦f:D⟧Det var kritikerna som talade om fulhet, och det gällde den nya stavningen, inte den gamla."
+ },
  "ovn-las-184": {
   "fp": "vv65ed",
   "text": "⟦t⟧Exemplet ingår i stycket om nackdelarna med en stavning som följer uttalet i minsta detalj: att ”röd” och ”rött” skrivs med samma vokal trots olika uttal hjälper läsaren att känna igen ordet i båda formerna. ⟦f:A⟧Skillnaden i uttal gäller vokalens längd i två former av samma ord, inte skillnader mellan landsdelar. ⟦f:B⟧Texten säger visserligen att reformen lät vissa stavningar stå kvar, men exemplet används för att visa en fördel, inte för att påpeka en brist i reformen. ⟦f:C⟧Texten jämför inte hur snabbt uttalet av vanliga och ovanliga ord förändras."
+ },
+ "ovn-las-185": {
+  "fp": "1gjrhnr",
+  "text": "⟦t⟧Författaren skriver att reformen kanske inte var lyckad för att den förde stavningen närmare uttalet, utan för att den gjorde det med måtta: den tog bort stavningar som inte fyllde någon funktion men lät andra stå kvar. ⟦f:A⟧Att den förde stavningen så nära uttalet som möjligt strider mot detta, och texten kallar ändringarna måttliga. ⟦f:B⟧Texten säger inget om att kritikerna ändrade uppfattning om stavningens skönhet. ⟦f:D⟧Vuxna som lär sig svenska nämns som en grupp som betalar priset för en stavning som har dragit ifrån talet, men reformen beskrivs inte som inriktad på dem; den gällde först skolorna."
+ },
+ "ovn-las-186": {
+  "fp": "4k529",
+  "text": "⟦t⟧Schleiermacher förordade enligt texten den första vägen, där översättaren för läsaren mot författaren och läsaren ska känna att texten kommer från ett annat språk och en annan tankevärld. ⟦f:A⟧Att anpassa texten så att den blir lättläst motsvarar den andra vägen, där författaren förs mot läsaren. ⟦f:B⟧Att blanda vägarna menade Schleiermacher tvärtom att man riskerar att misslyckas med. ⟦f:C⟧Ord-för-ord-översättning nämns först i fjärde stycket som en möjlig följd av främmandegöring som författaren kritiserar; det är inte så texten definierar Schleiermachers väg."
+ },
+ "ovn-las-187": {
+  "fp": "13ouc3p",
+  "text": "⟦t⟧Bilden sammanfattar Venutis kritik: när allt främmande slipas bort blir den utländska litteraturen lik den inhemska, så att läsaren i stället för en annan kultur ser något som liknar den egna. ⟦f:B⟧Venuti talar om översättarens osynlighet, och texten säger inget om att översättaren lägger in egna åsikter. ⟦f:C⟧Kritiken gäller hur översättningar utformas, inte vilka böcker läsare väljer. ⟦f:D⟧Att ingen översättning kan vara helt korrekt är ett allmänt påstående som bilden inte handlar om; poängen är att just den flytande översättningen ger en bild som liknar läsarens egen kultur."
+ },
+ "ovn-las-188": {
+  "fp": "1aindlg",
+  "text": "⟦t⟧Författaren skriver att en vardaglig rysk mening kan låta konstlad om den förs över ord för ord, så att läsaren får en upplevelse som den ryske läsaren aldrig hade; ⟦s⟧främmandegöringen kan alltså förfalska åt andra hållet. ⟦f:A⟧Att läsaren skulle bli förvirrad av namnformerna är det skäl som enligt texten brukar anföras för att ta bort dem, och författaren delar det inte. ⟦f:B⟧Texten säger inget om att metoden bara fungerar för språk som liknar svenskan. ⟦f:D⟧Att läsaren skulle behöva kunna originalspråkets grammatik hävdas inte heller; författaren föreslår tvärtom att läsaren kan lära sig namnformerna under läsningen."
+ },
+ "ovn-las-189": {
+  "fp": "bubyu7",
+  "text": "⟦t⟧Schleiermacher menade att den som blandar vägarna riskerar att inte nå fram med någon av dem, medan författaren ser vägarna som ytterpunkter och ger exempel på en översättare som behåller namnformerna men väljer en ledig meningsbyggnad. ⟦f:A⟧Författaren förordar inte den första vägen; fjärde stycket visar tvärtom att den också kan förfalska. ⟦f:C⟧Texten säger inte att vägarna leder till samma resultat, utan att de förfalskar åt olika håll. ⟦f:D⟧Författaren instämmer inte i att blandformer misslyckas och förordar inte heller den andra vägen, som texten kritiserar med Venutis argument."
+ },
+ "ovn-las-190": {
+  "fp": "hhv1pi",
+  "text": "⟦t⟧Enligt Viollet-le-Duc var restaurering att återställa en byggnad i ett fullständigt skick som kanske aldrig hade funnits vid någon bestämd tidpunkt, och han lade ofta till det han menade att byggmästarna borde ha gjort. ⟦f:A⟧Han tog uttryckligen avstånd från att restaurering bara skulle vara att underhålla eller reparera. ⟦f:C⟧Att återställa byggnaden som den såg ut när den var ny är något annat än hans idé, eftersom det fullständiga skick han eftersträvade inte behövde ha funnits vid någon tidpunkt. ⟦f:D⟧Att vårda byggnaderna så att de aldrig behövde restaureras var Ruskins hållning, inte Viollet-le-Ducs."
+ },
+ "ovn-las-191": {
+  "fp": "9mp4li",
+  "text": "⟦t⟧För Ruskin låg en gammal byggnads värde i spåren av de människor som hade huggit stenen och av de århundraden som hade passerat; en kopia, hur skicklig den än var, kunde inte återge den döde stenhuggarens hand. ⟦s⟧Restaureringen satte alltså något nytt i stället för det äkta. ⟦f:A,B⟧Texten säger tvärtom att Viollet-le-Duc hade stora kunskaper om gotisk arkitektur och att resultatet ofta var övertygande, så bristande kunskap eller skönhet är inte Ruskins invändning. ⟦f:D⟧Ruskin förordade att byggnaderna skulle vårdas; förfall med värdighet var bara hans andrahandsval när vården inte räckte, och det är inte skälet till att han kallade restaurering en lögn."
+ },
+ "ovn-las-192": {
+  "fp": "1kmwbev",
+  "text": "⟦t⟧Texten säger att dagens kulturmiljövård står närmare Ruskin i den meningen att man helst bevarar det som finns och undviker att gissa sig till det som saknas. ⟦f:B⟧Att hellre låta en byggnad förfalla än göra tillägg sägs inte; texten nämner tvärtom att nya ingrepp görs, men att de ska kunna skiljas från det ursprungliga. ⟦f:C⟧Att medeltida delar skulle värderas högre motsägs av beslutet om Notre-Dames spira, där ett 1800-talstillägg byggdes upp igen. ⟦f:D⟧Ingreppen ska enligt texten kunna skiljas från det ursprungliga, alltså inte vara omöjliga att upptäcka."
+ },
+ "ovn-las-193": {
+  "fp": "8ywl8m",
+  "text": "⟦t⟧Enligt författaren visar beslutet att det som en generation ser som ett förfalskande ingrepp kan bli en del av byggnadens historia för en senare generation och bevaras på samma villkor som det medeltida. ⟦f:A⟧Det betyder inte att Viollet-le-Duc fick rätt i sin syn på restaurering; man beslöt att bygga upp spiran igen efter branden för att den hade blivit historisk, inte för att hans metod godtogs. ⟦f:B⟧Ruskins princip, att varje tids spår har ett eget värde, har tvärtom inflytande; enligt författaren kom den att skydda just den sortens ingrepp som Ruskin själv hade fördömt. ⟦f:C⟧Att ingrepp helst ska gå att ta bort är en av dagens principer, men det är inte vad beslutet om spiran visar."
+ },
+ "ovn-las-194": {
+  "fp": "1tx7ggx",
+  "text": "⟦t⟧Vid det stora utbudet stannade omkring 60 procent och av dem köpte omkring 3 procent, alltså omkring 0,6 · 0,03 = 0,018, knappt 2 procent av alla förbipasserande. ⟦t⟧Vid det lilla stannade omkring 40 procent och av dem köpte omkring 30 procent, alltså omkring 0,4 · 0,30 = 0,12, eller 12 procent. ⟦s⟧Andelen som köpte var därmed mindre vid det stora utbudet, trots att fler stannade där. ⟦f:A,B⟧Att fler stannade vid det stora utbudet uppvägde inte alls den mycket lägre köpbenägenheten, så andelen var varken större eller ungefär densamma. ⟦f:D⟧Tio gånger så stor var andelen vid det lilla utbudet bara bland dem som stannade; räknat på alla förbipasserande blir kvoten ungefär 12 / 1,8 ≈ 7, eftersom fler stannade vid det stora utbudet."
+ },
+ "ovn-las-195": {
+  "fp": "1xhwviq",
+  "text": "⟦t⟧Författaren skriver att ett genomsnitt nära noll inte nödvändigtvis betyder att fenomenet saknas, utan att det kan uppträda under vissa förutsättningar och inte under andra, så att resultat som pekar åt olika håll tar ut varandra. ⟦f:A⟧Texten säger inget om att det ursprungliga försöket var felaktigt genomfört; den kritiserar snarare att ett enda resultat fick så stor spridning. ⟦f:B⟧Att utbudet sällan skulle påverka valen är just den slutsats som författaren varnar för att dra av ett genomsnitt nära noll. ⟦f:C⟧Livsmedel pekas inte ut som en förutsättning; de förutsättningar texten nämner gäller hur svåra alternativen är att jämföra, om man vet vad man föredrar och hur viktigt valet känns."
+ },
+ "ovn-las-196": {
+  "fp": "1bebqdh",
+  "text": "⟦t⟧Enligt texten tycks effekten vara starkare när alternativen är svåra att jämföra, när den som väljer inte vet vad hon själv föredrar och när det känns viktigt att välja rätt, och den som för första gången ska välja något obekant tappar lättare orienteringen. ⟦t⟧Den som ska välja sin första hemförsäkring utan att veta vad hon behöver uppfyller flera av dessa villkor. ⟦f:A⟧Kaffekunden vet redan vad hon vill ha och liknar den syltköpare som enligt texten knappast blir förvirrad av ett stort utbud. ⟦f:C⟧Vinkännaren har kunskaper och troligen klara preferenser inom området. ⟦f:D⟧Den som inte bryr sig om vilken vara hon får saknar känslan av att det är viktigt att välja rätt."
+ },
+ "ovn-las-197": {
+  "fp": "1x5chxk",
+  "text": "⟦t⟧Exemplet används för att visa att det inte räcker att tro något som råkar vara sant; enligt analysen krävs också goda skäl, och en gissning saknar sådana. ⟦f:B⟧Texten säger inget om att en gissning inte kan vara sann före dragningen; exemplet förutsätter tvärtom att gissningen blev rätt. ⟦f:C⟧Den som gissar beskrivs inte som någon som saknar tro på sin gissning; analysen pekar ut bristen på skäl, inte på tro. ⟦f:D⟧Ingenting sägs om att gissningen bygger på en felaktig uppfattning om slumpen."
+ },
+ "ovn-las-198": {
+  "fp": "c67sxn",
+  "text": "⟦t⟧Texten säger att Karins uppfattning är sann och välgrundad men att det är en tillfällighet att den är sann: Erik är hemma för att han är sjuk, medan Karin tror det för att hon såg någon i hans jacka. ⟦f:A⟧Hennes skäl beskrivs uttryckligen som goda, så det är inte bristande underbyggnad som är problemet. ⟦f:C⟧Att hon inte kunde se Erik i sängen nämns inte som förklaringen; texten pekar på att sanningen och skälen saknar samband. ⟦f:D⟧Hennes uppfattning var att Erik är hemma, och den var sann; det var bara hennes antagande om vem mannen var som var fel."
+ },
+ "ovn-las-199": {
+  "fp": "6p8ucy",
+  "text": "⟦t⟧Texten säger att det visade sig möjligt att konstruera fall utan något falskt mellanled där intuitionen ändå säger att personen inte vet; ⟦s⟧kravet räckte alltså inte för att utesluta alla motexempel. ⟦f:A⟧Karins slutsats byggde enligt texten tvärtom på något falskt, nämligen att mannen var Erik. ⟦f:B⟧Svårigheten med allmänna sanningar och framtiden hör till förslaget att uppfattningen ska ha orsakats av det som gör den sann, inte till kravet på att skälen inte får bygga på något falskt. ⟦f:C⟧Texten säger inget om att nästan alla skäl bygger på något falskt."
+ },
+ "ovn-las-200": {
+  "fp": "1wxqwc1",
+  "text": "⟦t⟧Författaren skriver att Gettiers artikel visade att ett begrepp som vi använder hela tiden inte låter sig fångas i en enkel definition, och att det att vi kan använda ett ord säkert inte betyder att vi kan säga vad det betyder. ⟦f:A⟧Att fallen är för konstruerade för att vara viktiga är den invändning som författaren menar missar poängen. ⟦f:B⟧Texten beskriver tvärtom hur varje nytt villkor tycktes möta ett nytt motexempel, och författaren säger inget om att rätt villkor skulle kunna rädda analysen. ⟦f:D⟧Författaren säger att samma sak sannolikt gäller fler begrepp än kunskap, alltså inte att kunskap är ovanligt oklart."
  }
 }

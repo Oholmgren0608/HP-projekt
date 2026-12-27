@@ -16,7 +16,7 @@ function Part({ part }: { part: ExplanationPart }) {
     return (
       <View style={{ borderRadius: 12, paddingHorizontal: 14, paddingVertical: 10, gap: 2, backgroundColor: c.mist }}>
         {calcLines(part.text).map((line, i) => (
-          <Txt key={i} variant="bold" selectable style={{ fontSize: 17, lineHeight: 26, paddingLeft: i > 0 ? 14 : 0 }}>
+          <Txt key={i} variant="bold" selectable style={{ fontSize: 17, lineHeight: 26, paddingLeft: /^[=≈]/.test(line) ? 14 : 0 }}>
             {line}
           </Txt>
         ))}

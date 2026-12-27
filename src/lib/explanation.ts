@@ -98,14 +98,14 @@ export function solutionSections(kind: string, solution: ExplanationPart[]): Sol
       if (title && !leaves && !restated) {
         sections.push({ title, enough: null, parts: [] });
         // Rubriken säger redan vilket påstående det gäller.
-        const text = part.text.replace(/^(\([12]\)|Tillsammans:) (?=\S)/, "");
+        const text = part.text.replace(/^(\([12]\)|Tillsammans:)( |$)/, "");
         shown = /^och\b/.test(text) ? part : { ...part, text };
       } else if (leaves && current.title) sections.push({ title: null, enough: null, parts: [] });
       current = sections[sections.length - 1];
       const says = /\((\d)\) räcker( inte)?(?=[.,;: ]|$)/.exec(part.text);
       if (says && current.title === `Påstående (${says[1]})`) current.enough = !says[2];
     }
-    current.parts.push(shown);
+    if (shown.text) current.parts.push(shown);
   }
   return sections.filter((s) => s.parts.length > 0);
 }
@@ -113,11 +113,30 @@ export function solutionSections(kind: string, solution: ExplanationPart[]): Sol
 /** Ungefär så många tecken av en uträkning får plats på en rad på en liten iPhone. */
 const LINE = 30;
 
+/** En uppräkning av uträkningar ("Region A … = 2, Region B … = 3 och …") delas i en rad per uträkning. */
+function listRows(text: string): string[] {
+  const rows: string[] = [];
+  let row = "";
+  for (const piece of text.split(/(?<=[,;]) | (?=och )/)) {
+    row = row ? `${row} ${piece}` : piece;
+    // "vård och omsorg 8 − 5 = 3" är en enda uträkning: raden är klar först när den har ett likhetstecken.
+    if (/[=≈<>]/.test(piece)) {
+      rows.push(row);
+      row = "";
+    }
+  }
+  if (row) rows.push(rows.length > 0 ? `${rows.pop()} ${row}` : row);
+  return rows;
+}
+
 /** En uträkning på egna rader: skiljetecknet efter hör till meningen, och långa kedjor bryts vid likhetstecknen. */
 export function calcLines(text: string): string[] {
   const bare = text.replace(/[.,;:]$/, "");
+  if (bare.length <= LINE) return [bare];
+  const rows = listRows(bare);
+  if (rows.length > 1) return rows;
   const signs = [...bare.matchAll(/ (?=[=≈] )/g)];
-  if (bare.length <= LINE || signs.length < 1 || /[,;]\s| och /.test(bare)) return [bare];
+  if (signs.length < 1) return [bare];
   // Vänsterledet och första steget delar rad om de får plats.
   const together = (signs[1]?.index ?? bare.length) <= LINE;
   const cuts = [0, ...signs.slice(together ? 1 : 0).map((m) => m.index), bare.length];

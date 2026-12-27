@@ -1,15 +1,263 @@
 {
+ "ovn-xyz-001": {
+  "fp": "19keqh0",
+  "text": "⟦t⟧Multiplikation utförs före subtraktion. Först 2/3 · 3/4 = 6/12 = 1/2, sedan ⟦m⟧5/6 − 1/2 = 5/6 − 3/6 = 2/6 = 1/3. ⟦f:B⟧1/8 får man om man räknar från vänster till höger: (5/6 − 2/3) · 3/4 = 1/6 · 3/4 = 1/8. ⟦f:A⟧−1/18 får man om man dividerar i stället för att multiplicera: 2/3 delat med 3/4 är 8/9, och 5/6 − 8/9 = 15/18 − 16/18 = −1/18. ⟦f:D⟧1 får man om man subtraherar täljare och nämnare var för sig: 5/6 − 1/2 blir då (5 − 1)/(6 − 2) = 4/4."
+ },
+ "ovn-xyz-002": {
+  "fp": "1fjcbb9",
+  "text": "⟦t⟧(2³)² = 2³ · 2³ = 2^6 = 64, och 4^(−2) = 1/4² = 1/16. ⟦s⟧Uttrycket blir 64 · 1/16 = 4. ⟦t⟧Med potenslagar: 4^(−2) = (2²)^(−2) = 2^(−4), så ⟦m⟧2^6 · 2^(−4) = 2² = 4. ⟦f:A⟧2 får man om man adderar exponenterna i (2³)² och får 2^5 = 32 i stället för 2^6; 32/16 = 2. ⟦f:D⟧32 får man om man tolkar (2³)² som 2 upphöjt till 3² = 9; 2^9/16 = 512/16 = 32. ⟦f:C⟧16 får man om man glömmer att 4 = 2² och räknar 4^(−2) som 2^(−2) = 1/4; 64 · 1/4 = 16."
+ },
+ "ovn-xyz-003": {
+  "fp": "160npyc",
+  "text": "⟦t⟧Multiplicera båda leden med 12, den minsta gemensamma nämnaren: ⟦m⟧4(x + 4) − 3(x − 3) = 36. ⟦t⟧Det ger 4x + 16 − 3x + 9 = 36, ⟦s⟧alltså x + 25 = 36 och x = 11. ⟦t⟧Kontroll: 15/3 − 8/4 = 5 − 2 = 3. ⟦f:C⟧29 får man med ett teckenfel när parentesen löses upp: skriver man −3(x − 3) som −3x − 9 i stället för −3x + 9 blir det x + 7 = 36. ⟦f:B⟧23 får man om man bara multiplicerar x-termen med 4 och skriver 4(x + 4) som 4x + 4. ⟦f:D⟧61 får man om man flyttar 25 till högerledet utan att byta tecken och räknar 36 + 25."
+ },
+ "ovn-xyz-004": {
+  "fp": "is44db",
+  "text": "⟦t⟧Förenkla varje rot genom att bryta ut en kvadrat: √50 = √(25 · 2) = 5√2, √18 = √(9 · 2) = 3√2 och √8 = √(4 · 2) = 2√2. ⟦t⟧Uttrycket blir ⟦m⟧5√2 − 3√2 + 2√2 = 4√2. ⟦f:B⟧2√10 = √40 får man om man slår ihop allt under ett rottecken, √(50 − 18 + 8); rötter kan inte adderas eller subtraheras på det sättet. ⟦f:C⟧6√2 får man om man bryter ut 4 i stället för √4 = 2 ur √8 och skriver √8 som 4√2. ⟦f:D⟧10√2 får man om man missar minustecknet och adderar alla tre termerna."
+ },
+ "ovn-xyz-005": {
+  "fp": "6oarwv",
+  "text": "⟦t⟧Arean πr² = 49π ger r = 7 cm. ⟦t⟧Den nya radien är 10 cm, så den nya arean är π · 10² = 100π cm². ⟦s⟧Ökningen är 100π − 49π = 51π cm². ⟦f:B⟧9π cm² får man om man räknar (7 + 3)² som 7² + 3² och glömmer den dubbla produkten 2 · 7 · 3 = 42. ⟦f:D⟧100π cm² är den nya arean, inte ökningen. ⟦f:A⟧6π får man om man räknar ut hur mycket omkretsen ökar (från 14π cm till 20π cm) i stället för arean."
+ },
+ "ovn-xyz-006": {
+  "fp": "qgosua",
+  "text": "⟦t⟧Subtrahera 5 i alla led: ⟦m⟧−12 ≤ −3x < 6. ⟦t⟧Dela alla led med −3 och vänd olikhetstecknen: ⟦m⟧4 ≥ x > −2, ⟦t⟧alltså −2 < x ≤ 4. ⟦s⟧Heltalen −1, 0, 1, 2, 3 och 4 uppfyller detta, det vill säga 6 stycken. ⟦f:A⟧0 får man om man glömmer att vända olikhetstecknen vid division med ett negativt tal; då står det 4 ≤ x < −2, och det uppfyller inget tal. ⟦f:D⟧7 får man om man räknar med −2, men x = −2 ger 5 − 3x = 11, som inte är mindre än 11. ⟦f:B⟧5 får man om man utesluter 4, men x = 4 ger 5 − 3x = −7, och −7 ≤ −7 gäller."
+ },
+ "ovn-xyz-007": {
+  "fp": "w7kx54",
+  "text": "⟦t⟧Att a är 60 % större än b betyder att a = 1,6b. ⟦t⟧Då är ⟦m⟧b = a/1,6 = 0,625a, ⟦s⟧så b är 62,5 % av a och alltså 100 − 62,5 = 37,5 % mindre än a. ⟦t⟧Med siffror: b = 100 ger a = 160, och skillnaden 60 är 60/160 = 0,375 av a. ⟦f:C⟧60 % får man om man tror att procentskillnaden är densamma åt båda hållen, men de 60 procenten är räknade på b och inte på a. ⟦f:D⟧62,5 % är hur stor andel av a som b utgör, inte hur mycket mindre b är. ⟦f:B⟧40 % får man om man tror att b = 0,6a, till exempel genom att räkna 1/1,6 som 0,6."
+ },
+ "ovn-xyz-008": {
+  "fp": "1ab0guc",
+  "text": "⟦t⟧Högerledet är 2(x − 3). ⟦t⟧Flytta över och bryt ut x − 3: (x − 3)² − 2(x − 3) = 0 ger ⟦m⟧(x − 3)(x − 3 − 2) = 0, ⟦t⟧alltså (x − 3)(x − 5) = 0. ⟦s⟧Lösningarna är x = 3 och x = 5, och båda stämmer vid insättning (0 = 0 och 4 = 4). ⟦f:B⟧Bara x = 5 får man om man dividerar båda leden med x − 3; då tappar man x = 3, eftersom x − 3 är 0 just där. ⟦f:C⟧x = −1 eller x = 3 får man om man felaktigt utvecklar (x − 3)² till x² − 9 i stället för x² − 6x + 9. ⟦f:D⟧x = −5 eller x = −3 får man om man utvecklar rätt till x² − 8x + 15 = 0 men gör teckenfel i pq-formeln och räknar −4 ± 1 i stället för 4 ± 1."
+ },
+ "ovn-xyz-009": {
+  "fp": "1kczn9y",
+  "text": "⟦t⟧Addera ekvationerna: 7x + 7y = 49, så x + y = 7. ⟦t⟧Subtrahera den andra ekvationen från den första: x − y = 3. ⟦t⟧Konjugatregeln ger ⟦m⟧x² − y² = (x + y)(x − y) = 7 · 3 = 21. ⟦t⟧Kontroll: systemet har lösningen x = 5 och y = 2, och 5² − 2² = 25 − 4 = 21. ⟦f:A,D⟧49 = (x + y)² och 9 = (x − y)² får man om man behandlar x² − y² som en kvadrat. ⟦f:C⟧29 = 5² + 2² får man om man adderar kvadraterna i stället för att subtrahera dem."
+ },
+ "ovn-xyz-010": {
+  "fp": "9j8c5k",
+  "text": "⟦t⟧Faktorisera täljare och nämnare. ⟦t⟧Konjugatregeln ger ⟦m⟧x² − 4 = (x + 2)(x − 2). ⟦t⟧Nämnaren blir ⟦m⟧x² + x − 6 = (x + 3)(x − 2), ⟦t⟧eftersom 3 · (−2) = −6 och 3 + (−2) = 1. ⟦s⟧Förkorta med den gemensamma faktorn x − 2: (x + 2)/(x + 3). ⟦f:A⟧(x − 2)/(x − 3) får man om man faktoriserar nämnaren med fel tecken, som (x − 3)(x + 2), och förkortar med x + 2. ⟦f:B⟧(x − 2)/(x + 3) får man om man tror att x² − 4 = (x − 2)². ⟦f:C⟧−4/(x − 6) får man om man stryker x² i täljare och nämnare, men man får bara förkorta med faktorer, inte med termer."
+ },
+ "ovn-xyz-011": {
+  "fp": "1q19bwm",
+  "text": "⟦t⟧Lutningen är ⟦m⟧k = (−1 − 7)/(3 − (−1)) = −8/4 = −2. ⟦t⟧Sätt in punkten (−1, 7) i y = −2x + m: 7 = 2 + m, så m = 5 och linjen är y = −2x + 5. ⟦s⟧Linjen skär x-axeln där y = 0: −2x + 5 = 0 ger x = 2,5. ⟦f:C⟧5 är m-värdet, alltså där linjen skär y-axeln. ⟦f:A⟧−4,5 får man med teckenfel i lutningen: k = 2 ger m = 9 och y = 2x + 9, som är 0 för x = −4,5. ⟦f:D⟧13 får man om man beräknar lutningen som förändringen i x delat med förändringen i y, k = −1/2; då blir m = 6,5 och linjen är 0 för x = 13."
+ },
+ "ovn-xyz-012": {
+  "fp": "mjnag",
+  "text": "⟦t⟧Kalla sidorna a och b. ⟦t⟧Omkretsen ger 2(a + b) = 34, alltså a + b = 17, och arean ger ab = 60. ⟦t⟧Diagonalen d uppfyller enligt Pythagoras sats ⟦m⟧d² = a² + b² = (a + b)² − 2ab = 289 − 120 = 169, ⟦s⟧så d = 13 cm. ⟦t⟧Man kan också hitta sidorna: 12 och 5 har summan 17 och produkten 60, och √(144 + 25) = 13. ⟦f:A,D⟧17 cm är a + b, halva omkretsen, och 7 cm är skillnaden mellan sidorna. ⟦f:B⟧12 cm är bara den längre sidan; diagonalen måste vara längre än båda sidorna."
+ },
+ "ovn-xyz-013": {
+  "fp": "uyy62m",
+  "text": "⟦t⟧Olika färg kan fås på två sätt. ⟦t⟧Röd och sedan blå: ⟦m⟧4/10 · 6/9 = 24/90. ⟦t⟧Blå och sedan röd: ⟦m⟧6/10 · 4/9 = 24/90. ⟦s⟧Totalt 48/90 = 8/15. ⟦f:A⟧4/15 = 24/90 får man om man bara räknar med ordningen röd–blå. ⟦f:C⟧12/25 = 2 · 4/10 · 6/10 får man om man räknar som om den första kulan lades tillbaka, så att det fortfarande fanns 10 kulor vid andra dragningen. ⟦f:B⟧7/15 är sannolikheten för samma färg, (4 · 3 + 6 · 5)/90 = 42/90, alltså motsatsen till det som efterfrågas."
+ },
+ "ovn-xyz-014": {
+  "fp": "1h43hhf",
+  "text": "⟦t⟧Den första siffran får inte vara 0 och kan därför väljas på 4 sätt. ⟦t⟧Den andra siffran kan väljas bland de 4 siffror som är kvar, nu även 0, och den tredje bland de 3 som återstår. ⟦s⟧Antalet blir 4 · 4 · 3 = 48. ⟦f:C⟧60 = 5 · 4 · 3 får man om man glömmer att ett tresiffrigt tal inte kan börja med 0. ⟦f:A⟧24 = 4 · 3 · 2 får man om man inte använder siffran 0 alls. ⟦f:D⟧100 = 4 · 5 · 5 får man om man tillåter att samma siffra används flera gånger."
+ },
+ "ovn-xyz-015": {
+  "fp": "gnqzre",
+  "text": "⟦t⟧Skriv 9 som 3²: ⟦m⟧9^(x + 1) = 9^x · 9 = (3²)^x · 9 = (3^x)² · 9 = 4² · 9 = 16 · 9 = 144. ⟦f:B⟧36 = 4 · 9 får man om man glömmer att 9^x = (3^x)² och räknar 9^x som 4. ⟦f:C⟧48 = 16 · 3 får man om man skriver 9^(x + 1) som 3^(2x + 1) och alltså bara multiplicerar x med 2 i exponenten; rätt exponent är 2(x + 1) = 2x + 2. ⟦f:A⟧17 = 16 + 1 får man om man tror att 9^(x + 1) = 9^x + 1."
+ },
+ "ovn-xyz-016": {
+  "fp": "19bxvl7",
+  "text": "⟦t⟧Kvadratens diagonal är en diameter i cirkeln. ⟦t⟧Med sidan s är s² = 50, och Pythagoras sats ger diagonalen ⟦m⟧d² = s² + s² = 100, ⟦t⟧alltså d = 10 cm. ⟦s⟧Radien är 5 cm och cirkelns area π · 5² = 25π cm². ⟦f:D⟧100π cm² får man om man använder diagonalen 10 cm som radie i stället för diameter. ⟦f:C⟧50π cm² får man om man använder kvadratens sida som radie, så att r² = 50. ⟦f:A⟧12,5π cm² är arean av den cirkel som ryms inuti kvadraten, med radien halva sidan."
+ },
+ "ovn-xyz-017": {
+  "fp": "j0wawk",
+  "text": "⟦m⟧f(a + 2) = (a + 2)² − 3(a + 2) = a² + 4a + 4 − 3a − 6 = a² + a − 2. ⟦t⟧Då blir ⟦m⟧f(a + 2) − f(a) = (a² + a − 2) − (a² − 3a) = a² + a − 2 − a² + 3a = 4a − 2. ⟦t⟧Kontroll med a = 1: f(3) − f(1) = 0 − (−2) = 2, och 4 · 1 − 2 = 2. ⟦f:A⟧−2 får man om man utvecklar (a + 2)² som a² + 4 utan den dubbla produkten 4a, eller om man tror att f(a + 2) = f(a) + f(2). ⟦f:C⟧4a + 10 får man med teckenfel i −3(a + 2), som blir −3a − 6 och inte −3a + 6. ⟦f:B⟧−2a − 2 får man om man glömmer att minustecknet framför f(a) gäller båda termerna, så att −(a² − 3a) blir −a² − 3a i stället för −a² + 3a."
+ },
+ "ovn-xyz-018": {
+  "fp": "zeh467",
+  "text": "⟦t⟧Volymen är V = πr²h. ⟦t⟧Radien multipliceras med 1,2 och höjden med 0,8, så volymen multipliceras med ⟦m⟧1,2² · 0,8 = 1,44 · 0,8 = 1,152. ⟦s⟧Volymen ökar alltså med 15,2 %. ⟦f:A⟧En minskning med 4 % får man om man glömmer att radien ska kvadreras och räknar 1,2 · 0,8 = 0,96. ⟦f:B⟧Att volymen skulle vara oförändrad bygger på tanken att +20 % och −20 % tar ut varandra. ⟦f:C⟧En ökning med 12 % får man om man tror att r² ökar med 2 · 20 % = 40 % och räknar 1,4 · 0,8 = 1,12, men 1,2² = 1,44, inte 1,4."
+ },
+ "ovn-xyz-019": {
+  "fp": "yo1ouh",
+  "text": "⟦t⟧Den lilla pumpen tömmer 1/6 av bassängen per timme och den stora 1/4. ⟦t⟧Efter den första timmen återstår 1 − 1/6 = 5/6. ⟦t⟧Tillsammans tömmer pumparna ⟦m⟧1/6 + 1/4 = 5/12 per timme, ⟦t⟧så resten tar (5/6)/(5/12) = 2 timmar. ⟦s⟧Totalt tar det 1 + 2 = 3 timmar. ⟦f:A⟧2 timmar är bara tiden efter att den stora pumpen startats; den första timmen saknas. ⟦f:B⟧2,4 timmar = 1/(5/12) är tiden om båda pumparna går från början. ⟦f:D⟧3,4 timmar får man om man lägger den första timmen till 2,4 timmar och glömmer att den lilla pumpen redan har tömt 1/6 av bassängen."
+ },
+ "ovn-xyz-020": {
+  "fp": "4bdzqi",
+  "text": "⟦t⟧Summan av talen är 5 · 6 = 30. I storleksordning är det mittersta talet medianen, alltså 7. ⟦t⟧Det största talet blir så stort som möjligt när de andra är så små som möjligt. ⟦t⟧De två minsta ska vara olika positiva heltal under 7, minst 1 och 2, och det fjärde talet ska vara större än 7, minst 8. ⟦s⟧Det största talet blir då 30 − 1 − 2 − 7 − 8 = 12, och talen 1, 2, 7, 8 och 12 uppfyller alla villkor. ⟦f:B⟧13 får man om man låter det fjärde talet vara 7 (1, 2, 7, 7, 13), men då är två av talen lika. ⟦f:C⟧14 får man om man tillåter lika tal både under och över medianen (1, 1, 7, 7, 14). ⟦f:D⟧20 = 30 − 1 − 2 − 7 får man om man glömmer bort det fjärde talet."
+ },
+ "ovn-xyz-021": {
+  "fp": "14a1drb",
+  "text": "⟦t⟧Eftersom n är positivt kan man multiplicera bort nämnarna utan att vända olikhetstecknen. ⟦t⟧Villkoret 1/4 < 3/n ger n < 12, och villkoret 3/n < 2/5 ger 15 < 2n, alltså n > 7,5. ⟦s⟧Talen 8, 9, 10 och 11 uppfyller båda villkoren, så det finns 4 sådana tal. ⟦t⟧Kontroll: 3/8 = 0,375 ligger mellan 1/4 = 0,25 och 2/5 = 0,4. ⟦f:C⟧5 får man om man tar med en ändpunkt, men n = 12 ger 3/12 = 1/4, som inte är större än 1/4, och n = 7 ger 3/7, som är större än 2/5 eftersom 3 · 5 = 15 är större än 2 · 7 = 14. ⟦f:A⟧3 får man om man räknar ut 11 − 8 i stället för att räkna talen 8, 9, 10 och 11. ⟦f:D⟧7 får man om man tror att 3/n < 2/5 betyder n < 7,5 och tar talen 1 till 7; en mindre kvot kräver i själva verket en större nämnare."
+ },
+ "ovn-xyz-022": {
+  "fp": "154z7ws",
+  "text": "⟦t⟧Skriv båda baserna som potenser av 2: 4 = 2² och 8 = 2³. ⟦t⟧Då blir vänsterledet 2^(2(x + 1)) = 2^(2x + 2) och högerledet 2^(3(x − 1)) = 2^(3x − 3). ⟦t⟧Två potenser med samma bas är lika när exponenterna är lika: ⟦m⟧2x + 2 = 3x − 3, ⟦s⟧alltså x = 5. ⟦t⟧Kontroll: 4^6 = 4 096 och 8^4 = 4 096. ⟦f:B⟧2 får man om man bara multiplicerar x med 2 respektive 3 och skriver exponenterna som 2x + 1 och 3x − 1. ⟦f:C⟧3 får man om man behandlar potenserna som produkter och löser 4(x + 1) = 8(x − 1). ⟦f:A⟧−5 får man om man byter plats på faktorerna 2 och 3 och löser 3(x + 1) = 2(x − 1), som om 4 vore 2³ och 8 vore 2²."
+ },
+ "ovn-xyz-023": {
+  "fp": "efq1t0",
+  "text": "⟦t⟧Vinkelsumman i en månghörning med n hörn är (n − 2) · 180°, så i en femhörning är den ⟦m⟧3 · 180° = 540°. ⟦t⟧De tre räta vinklarna är tillsammans 270°, så de två övriga är tillsammans ⟦m⟧540° − 270° = 270°, ⟦s⟧alltså 135° var. ⟦t⟧En sådan femhörning får man till exempel om man klipper av ett hörn på en kvadrat med ett rakt snitt som går lika långt in längs båda sidorna. ⟦f:A⟧45° får man om man tror att vinkelsumman är 360° som i en fyrhörning: (360° − 270°)/2 = 45°. ⟦f:C⟧225° får man om man räknar vinkelsumman som (5 − 1) · 180° = 720°: (720° − 270°)/2 = 225°. ⟦f:D⟧270° är de två vinklarnas sammanlagda storlek; man har glömt att dela med 2."
+ },
+ "ovn-xyz-024": {
+  "fp": "1q6sc2z",
+  "text": "⟦t⟧Att värdet minskar med 20 % betyder att det multipliceras med 0,8 varje år. ⟦t⟧Efter två år har startvärdet V multiplicerats med 0,8 · 0,8 = 0,64, så 0,64V = 160 000 och ⟦m⟧V = 160 000/0,64 = 250 000 kr. ⟦t⟧Kontroll: 250 000 · 0,8 = 200 000 och 200 000 · 0,8 = 160 000. ⟦f:A⟧200 000 kr är värdet efter ett år; man har bara räknat tillbaka ett år. ⟦f:B⟧224 000 kr = 160 000 · 1,4 får man om man tror att två minskningar med 20 % är en minskning med 40 % och tar tillbaka den genom att lägga på 40 %. ⟦f:C⟧230 400 kr = 160 000 · 1,2 · 1,2 får man om man räknar tillbaka genom att öka med 20 % två gånger, men en minskning med 20 % tas inte ut av en ökning med 20 %, eftersom procenten räknas på olika belopp."
+ },
+ "ovn-xyz-025": {
+  "fp": "rskbeo",
+  "text": "⟦t⟧Mittpunktens koordinater är medelvärdena av ändpunkternas koordinater. ⟦t⟧Med B = (x, y) ger (−3 + x)/2 = 2 att x = 7, och (5 + y)/2 = −1 ger y = −7. ⟦s⟧Alltså är B = (7, −7). ⟦t⟧Man kan också tänka i steg: från A till M ökar x med 5 och y minskar med 6, och tar man ett lika stort steg till från M hamnar man i (2 + 5, −1 − 6) = (7, −7). ⟦f:C⟧(5, −6) är steget från A till M, inte punkten B. ⟦f:B⟧(1, 3) får man med ett teckenfel: B:s koordinater är 2 · 2 − (−3) = 7 och 2 · (−1) − 5 = −7, men adderar man A:s koordinater i stället för att subtrahera dem får man 2 · 2 + (−3) = 1 och 2 · (−1) + 5 = 3. ⟦f:D⟧(−8, 11) får man om man tar steget åt fel håll, från A bort från M; då blir A mittpunkt i stället för M."
+ },
+ "ovn-xyz-026": {
+  "fp": "1cpvl76",
+  "text": "⟦t⟧Låt antalet röda kulor vara 5k och antalet gröna 3k. ⟦t⟧Efter att 6 röda tagits bort gäller ⟦m⟧5k − 6 = 3k, ⟦t⟧alltså 2k = 6 och k = 3. ⟦s⟧Från början fanns 15 röda och 9 gröna kulor och inga andra, totalt 24. ⟦t⟧Kontroll: 15 − 6 = 9, lika många som de gröna. ⟦f:A⟧15 är bara antalet röda kulor från början. ⟦f:B⟧18 är antalet kulor som finns kvar efter att de 6 röda tagits bort. ⟦f:D⟧48 får man om man tror att de 6 borttagna kulorna motsvarar en del i förhållandet; skillnaden mellan röda och gröna är 5 − 3 = 2 delar, så en del är 3 kulor och inte 6."
+ },
+ "ovn-xyz-027": {
+  "fp": "13gho5o",
+  "text": "⟦t⟧Ett absolutbelopp är aldrig negativt, så en lösning måste uppfylla 2x + 1 ≥ 0. ⟦t⟧Dela upp i två fall. ⟦t⟧Om x ≥ 4 är |x − 4| = x − 4, och x − 4 = 2x + 1 ger x = −5, vilket strider mot villkoret x ≥ 4. ⟦t⟧Om x < 4 är |x − 4| = 4 − x, och 4 − x = 2x + 1 ger 3x = 3, alltså x = 1. ⟦t⟧Kontroll: |1 − 4| = 3 och 2 · 1 + 1 = 3. ⟦s⟧Ekvationen har alltså bara lösningen x = 1. ⟦f:D⟧x = −5 eller x = 1 får man om man löser båda fallen men inte prövar lösningarna; x = −5 ger vänsterledet |−9| = 9 men högerledet −9. ⟦f:B⟧Bara x = −5 får man om man tar bort beloppstecknen direkt och löser x − 4 = 2x + 1. ⟦f:C⟧x = 3 får man om man tror att beloppstecknen gör alla tal positiva och skriver |x − 4| som x + 4; men |3 − 4| = 1 medan 2 · 3 + 1 = 7."
+ },
+ "ovn-xyz-028": {
+  "fp": "1tpolf9",
+  "text": "⟦t⟧Använd Pythagoras sats två gånger. ⟦t⟧Bottenytan är en rektangel med sidorna 2 cm och 3 cm, och dess diagonal är ⟦m⟧√(2² + 3²) = √13 cm. ⟦t⟧Den diagonalen, höjden 6 cm och rymddiagonalen bildar en rätvinklig triangel, så rymddiagonalen är ⟦m⟧√(13 + 6²) = √49 = 7 cm. ⟦t⟧Kortare: ⟦m⟧d² = 2² + 3² + 6² = 4 + 9 + 36 = 49. ⟦f:A⟧√11 cm får man om man adderar kantlängderna utan att kvadrera dem: √(2 + 3 + 6). ⟦f:B⟧√13 cm är bara bottenytans diagonal; höjden saknas. ⟦f:C⟧3√5 cm = √45 cm är diagonalen i den största sidoytan, som har sidorna 3 cm och 6 cm: √(3² + 6²) = √45. Den diagonalen går längs ytan och inte genom rätblocket."
+ },
+ "ovn-xyz-029": {
+  "fp": "1ofsk0e",
+  "text": "⟦t⟧Beloppen 200, 250, 300, … bildar en aritmetisk talföljd med differensen 50. ⟦t⟧Mellan den första och den tolfte månaden ökar beloppet 11 gånger, så den tolfte månaden lägger hon undan ⟦m⟧200 + 11 · 50 = 750 kr. ⟦t⟧Summan är antalet termer gånger medelvärdet av den första och den sista termen: ⟦m⟧12 · (200 + 750)/2 = 12 · 475 = 5 700 kr. ⟦f:B⟧6 000 kr får man om man räknar det sista beloppet som 200 + 12 · 50 = 800 kr: 12 · (200 + 800)/2 = 6 000. ⟦f:D⟧11 400 kr får man om man glömmer att dela med 2 och räknar 12 · (200 + 750). ⟦f:C⟧9 000 kr = 12 · 750 får man om man räknar som om varje månad vore lika stor som den sista."
+ },
+ "ovn-xyz-030": {
+  "fp": "d5iugn",
+  "text": "⟦t⟧Medelpunktsvinkeln 120° är en tredjedel av ett helt varv, 360°. ⟦t⟧Sektorn är alltså en tredjedel av cirkeln, och ⟦m⟧πr²/3 = 27π ⟦t⟧ger r² = 81, så radien är 9 cm. ⟦s⟧Bågen är en tredjedel av omkretsen: 2π · 9/3 = 6π cm. ⟦f:C⟧18π cm är hela cirkelns omkrets, 2π · 9; man har glömt att bara ta en tredjedel. ⟦f:A⟧3π cm får man om man räknar omkretsen som πr i stället för 2πr, eller tar 9 cm som diameter: π · 9/3 = 3π. ⟦f:D⟧54π cm får man om man glömmer att dra roten ur 81 och använder 81 cm som radie: 2π · 81/3 = 54π."
+ },
+ "ovn-xyz-031": {
+  "fp": "dojaa4",
+  "text": "⟦t⟧Räkna med summan av åldrarna. ⟦t⟧Från början är summan 12 · 30 = 360 år, och de tre som lämnar gruppen är tillsammans 3 · 42 = 126 år. ⟦t⟧Kvar är 9 personer med summan ⟦m⟧360 − 126 = 234 år, ⟦s⟧och medelåldern blir 234/9 = 26 år. ⟦f:B⟧19,5 år = 234/12 får man om man delar med 12 i stället för med 9, men bara 9 personer är kvar. ⟦f:D⟧27 år får man om man fördelar de tre personernas sammanlagda överskott över medelåldern, 3 · 12 = 36 år, på alla 12 i stället för på de 9 som är kvar: 30 − 36/12 = 27. Rätt är 30 − 36/9 = 26. ⟦f:A⟧18 år får man om man drar av skillnaden 42 − 30 = 12 år direkt från medelåldern."
+ },
+ "ovn-xyz-032": {
+  "fp": "1kqn7ui",
+  "text": "⟦t⟧Vinkeln AOB är en medelpunktsvinkel och vinkeln ACB en randvinkel, och båda står på den mindre bågen AB. ⟦s⟧Enligt randvinkelsatsen är randvinkeln hälften så stor som medelpunktsvinkeln på samma båge: 110°/2 = 55°. ⟦f:C⟧110° får man om man tror att randvinkeln är lika stor som medelpunktsvinkeln. ⟦f:D⟧125° är randvinkeln om C i stället hade legat på den mindre bågen; då står vinkeln på den större bågen, som har medelpunktsvinkeln 360° − 110° = 250°, och 250°/2 = 125°. ⟦f:A⟧35° = (180° − 110°)/2 är basvinkeln vid A eller B i den likbenta triangeln AOB, inte vinkeln vid C."
+ },
+ "ovn-xyz-033": {
+  "fp": "1sn413n",
+  "text": "⟦t⟧Primtalsfaktorisera: ⟦m⟧540 = 2² · 3³ · 5. ⟦t⟧I kvadraten av ett heltal förekommer varje primtalsfaktor ett jämnt antal gånger. ⟦t⟧Faktorn 2 förekommer redan två gånger, men 3 förekommer tre gånger och 5 en gång, så det behövs ytterligare en faktor 3 och en faktor 5: ⟦m⟧n = 3 · 5 = 15. ⟦t⟧Kontroll: 540 · 15 = 8 100 = 90². ⟦f:A⟧5 får man om man missar att faktorn 3 förekommer ett udda antal gånger; 540 · 5 = 2 700 är inte en kvadrat. ⟦f:C⟧30 = 2 · 3 · 5 får man om man multiplicerar med varje primtalsfaktor en gång, fast 2² redan är en kvadrat; 540 · 30 = 16 200 är inte en kvadrat. ⟦f:D⟧135 får man om man skriver 540 = 4 · 135 och multiplicerar med 135; 540 · 135 = 72 900 = 270² är visserligen en kvadrat, men 135 är inte det minsta talet som fungerar."
+ },
+ "ovn-xyz-034": {
+  "fp": "1jmwaol",
+  "text": "⟦t⟧Prismat begränsas av två trianglar (botten och topp) och tre rektanglar. ⟦t⟧Varje triangel har arean 3 · 4/2 = 6 cm². ⟦t⟧Triangelns tredje sida, hypotenusan, är √(3² + 4²) = 5 cm, så rektanglarna är 10 cm höga och 3, 4 och 5 cm breda, med den sammanlagda arean ⟦m⟧(3 + 4 + 5) · 10 = 120 cm². ⟦s⟧Totalt blir det 2 · 6 + 120 = 132 cm². ⟦f:A⟧82 cm² får man om man glömmer rektangeln vid hypotenusan: 2 · 6 + (3 + 4) · 10. ⟦f:B⟧126 cm² får man om man bara räknar med en triangel: 6 + 120. ⟦f:D⟧144 cm² får man om man glömmer att dela med 2 i triangelns area och räknar 3 · 4 = 12 cm² per triangel: 2 · 12 + 120."
+ },
+ "ovn-xyz-035": {
+  "fp": "e1mx4i",
+  "text": "⟦t⟧Skriv utfallen som (första tärningen, andra tärningen). Av de 36 lika sannolika utfallen ger fem summan 8: (2, 6), (3, 5), (4, 4), (5, 3) och (6, 2). ⟦t⟧När man vet att summan är 8 är det bara dessa fem utfall som är möjliga, och de är lika sannolika. ⟦s⟧Två av dem innehåller en femma, (3, 5) och (5, 3), så sannolikheten är 2/5. ⟦f:A⟧1/18 = 2/36 får man om man räknar de två gynnsamma utfallen bland alla 36 och bortser från att man vet att summan är 8. ⟦f:B⟧11/36 är sannolikheten för minst en femma utan villkoret: 36 − 5 · 5 = 11 utfall. ⟦f:C⟧1/3 får man om man räknar de tre kombinationerna 2 och 6, 3 och 5 samt 4 och 4 som lika sannolika; men 2 och 6 samt 3 och 5 kan komma på två sätt var, medan 4 och 4 bara kan komma på ett."
+ },
+ "ovn-xyz-036": {
+  "fp": "d6aona",
+  "text": "⟦t⟧Entalssiffran i en produkt beror bara på faktorernas entalssiffror, så det räcker att följa entalssiffran: 7, 7² = 49, 7³ = 343 och 7^4 = 2 401 slutar på 7, 9, 3 och 1. ⟦t⟧Därefter upprepas mönstret 7, 9, 3, 1 med period 4. ⟦s⟧Eftersom 2026 = 4 · 506 + 2 har 7^2026 samma entalssiffra som 7², alltså 9. ⟦f:A⟧1 får man om man räknar som om 2026 vore delbart med 4; det är 2024 som är det, och 7^2024 slutar mycket riktigt på 1. ⟦f:B⟧3 får man om man går ett steg för långt i mönstret och tar entalssiffran för 7³. ⟦f:C⟧7 får man om man tror att alla potenser av 7 slutar på 7, eller går ett steg för kort i mönstret."
+ },
+ "ovn-xyz-037": {
+  "fp": "9x0v9q",
+  "text": "⟦t⟧Eftersom DE är parallell med BC är trianglarna ADE och ABC likformiga. ⟦t⟧Längdskalan är AB/AD = (4 + 6)/4 = 2,5, och areor förändras med kvadraten av längdskalan: 2,5² = 6,25. ⟦s⟧Triangeln ABC har därför arean 8 · 6,25 = 50 cm², och fyrhörningen DBCE har arean 50 − 8 = 42 cm². ⟦f:D⟧50 cm² är arean av hela triangeln ABC; man har glömt att dra bort triangeln ADE. ⟦f:A⟧12 cm² får man om man använder längdskalan 2,5 direkt på arean: 8 · 2,5 = 20 och 20 − 8 = 12. ⟦f:B⟧18 cm² = 8 · (6/4)² får man om man behandlar fyrhörningen som en figur likformig med triangeln ADE med skalan DB/AD; en fyrhörning kan inte vara likformig med en triangel."
+ },
  "ovn-xyz-038": {
   "fp": "1t889zp",
   "text": "⟦t⟧Utan villkor kan de fem ställa sig på ⟦m⟧5 · 4 · 3 · 2 · 1 = 120 sätt. ⟦t⟧Räkna sedan bort de ordningar där Ada och Bo står bredvid varandra. ⟦t⟧Se dem som ett block: blocket och de tre andra kan ordnas på 4 · 3 · 2 · 1 = 24 sätt, och inom blocket kan Ada och Bo stå på 2 sätt, så det blir 48 ordningar. ⟦s⟧Kvar blir 120 − 48 = 72. ⟦f:B⟧48 är antalet ordningar där Ada och Bo står bredvid varandra, alltså motsatsen. ⟦f:D⟧96 = 120 − 24 får man om man glömmer att Ada och Bo kan stå i två ordningar inom blocket. ⟦f:A⟧36 får man om man räknar platser: av de 10 möjliga paren av platser för Ada och Bo ligger 6 inte bredvid varandra, och de tre andra kan ordnas på 6 sätt, men 6 · 6 = 36 missar att Ada och Bo dessutom kan byta plats med varandra; rätt är 6 · 2 · 6 = 72."
+ },
+ "ovn-xyz-039": {
+  "fp": "ag82ko",
+  "text": "⟦t⟧Vattnet bildar en mindre kon med spetsen nedåt som är likformig med hela struten, med längdskalan 2/3; både höjden och radien är två tredjedelar av strutens. ⟦t⟧Volymer förändras med kuben av längdskalan: ⟦m⟧(2/3)³ = 8/27. ⟦s⟧Vattnet är alltså 2,7 · 8/27 = 0,8 dl. ⟦f:C⟧1,8 dl = 2,7 · 2/3 får man om man använder längdskalan direkt. ⟦f:B⟧1,2 dl = 2,7 · 4/9 får man om man använder areaskalan (2/3)². ⟦f:D⟧2,6 dl får man om man tror att det tomma utrymmet överst är en liten kon med skalan 1/3 och räknar 2,7 − 2,7/27. Men eftersom spetsen pekar nedåt är det tomma utrymmet ingen kon, utan det som återstår av struten ovanför vattenytan."
  },
  "ovn-xyz-040": {
   "fp": "1535xft",
   "text": "⟦t⟧En andragradsfunktion med nollställena −1 och 7 kan skrivas ⟦m⟧f(x) = a(x + 1)(x − 7). ⟦t⟧Villkoret f(0) = a · 1 · (−7) = −7a = −14 ger a = 2. ⟦t⟧Grafen är symmetrisk kring linjen mitt emellan nollställena, x = (−1 + 7)/2 = 3, och eftersom a > 0 har den sin minimipunkt där: ⟦m⟧f(3) = 2 · 4 · (−4) = −32. ⟦f:D⟧−14 är f(0), där grafen skär y-axeln, inte det minsta värdet. ⟦f:C⟧−16 får man om man glömmer faktorn a och räknar (3 + 1)(3 − 7) = −16. ⟦f:B⟧−30 får man om man tar halva avståndet mellan nollställena, (7 − (−1))/2 = 4, som symmetrilinje i stället för mittpunkten: f(4) = 2 · 5 · (−3) = −30."
  },
+ "ovn-xyz-041": {
+  "fp": "1ogdeat",
+  "text": "⟦t⟧Kvadreringsregeln ger (2x − 3)² = 4x² − 12x + 9, och konjugatregeln ger (2x + 3)(2x − 3) = 4x² − 9. ⟦t⟧Skillnaden blir ⟦m⟧4x² − 12x + 9 − (4x² − 9) = 4x² − 12x + 9 − 4x² + 9 = −12x + 18. ⟦f:A⟧18 får man om man glömmer dubbla produkten och skriver (2x − 3)² som 4x² + 9. ⟦f:B⟧−6x + 18 får man om man tar med produkten 2x · 3 = 6x men glömmer att den ska dubbleras. ⟦f:C⟧−12x får man med ett teckenfel när parentesen tas bort: −(4x² − 9) skrivs som −4x² − 9, så att 9 och −9 tar ut varandra."
+ },
+ "ovn-xyz-042": {
+  "fp": "1m8pw6x",
+  "text": "⟦t⟧Multiplicera båda leden med (x − 2)(x + 2): ⟦m⟧3(x + 2) = 5(x − 2). ⟦t⟧Det ger 3x + 6 = 5x − 10, ⟦s⟧alltså 2x = 16 och x = 8. ⟦t⟧Kontroll: 3/6 = 1/2 och 5/10 = 1/2. ⟦f:A⟧−8 får man om man korsmultiplicerar fel och skriver 3(x − 2) = 5(x + 2), vilket ger 3x − 6 = 5x + 10 och 2x = −16. ⟦f:B⟧−2 får man med ett teckenfel när 5(x − 2) skrivs som 5x + 10; då blir 3x + 6 = 5x + 10 och 2x = −4. ⟦f:C⟧2 får man om man bara multiplicerar x-termerna och skriver 3x + 2 = 5x − 2; dessutom är x = 2 omöjligt, eftersom nämnaren x − 2 då blir 0."
+ },
+ "ovn-xyz-043": {
+  "fp": "16uhioy",
+  "text": "⟦t⟧Skriv olikheten som x² − 5x < 0, det vill säga ⟦m⟧x(x − 5) < 0. ⟦t⟧En produkt av två faktorer är negativ när faktorerna har olika tecken, och det sker när x > 0 och x − 5 < 0, ⟦s⟧alltså 0 < x < 5. ⟦t⟧(Fallet x < 0 och x > 5 samtidigt är omöjligt.) ⟦f:B⟧x < 5 får man om man delar båda leden med x utan att tänka på att x kan vara negativt eller noll; men till exempel x = −1 ger 1 < −5, vilket är falskt. ⟦f:D⟧x < 0 eller x > 5 är lösningen till den motsatta olikheten x² > 5x; den får man om man blandar ihop när produkten x(x − 5) är positiv och när den är negativ. ⟦f:C⟧x > 5 får man om man delar båda leden med x och samtidigt vänder olikhetstecknet; men till exempel x = 6 ger 36 < 30, vilket är falskt."
+ },
+ "ovn-xyz-044": {
+  "fp": "1l3wjv2",
+  "text": "⟦t⟧Multiplicera båda leden med (b − r): ⟦m⟧T(b − r) = 2a. ⟦t⟧Dela med T: ⟦m⟧b − r = 2a/T. ⟦s⟧Flytta över: r = b − 2a/T. ⟦f:A⟧2a/T − b får man om man i sista steget skriver −r = 2a/T − b och sedan bara stryker minustecknet framför r, utan att byta tecken på högerledet. ⟦f:B⟧(b − 2a)/T får man om man bara multiplicerar r med T och skriver b − Tr = 2a. ⟦f:C⟧b − T/(2a) får man om man vänder på bråket när man löser ut b − r och skriver b − r = T/(2a)."
+ },
+ "ovn-xyz-045": {
+  "fp": "154zg2g",
+  "text": "⟦t⟧Bryt ut 2^n i täljaren: ⟦m⟧2^(n + 2) − 2^n = 2^n · 2² − 2^n = 2^n(4 − 1) = 3 · 2^n. ⟦t⟧I nämnaren är 2^(n − 1) = 2^n/2, så nämnaren är 3 · 2^n/2. ⟦s⟧Kvoten blir 3 · 2^n · 2/(3 · 2^n) = 2. ⟦f:D⟧8/3 får man om man glömmer subtraktionen och räknar med täljaren 4 · 2^n: 4 · 2/3 = 8/3. ⟦f:B⟧1 får man om man behandlar 2^(n − 1) som 2^n, så att täljare och nämnare blir lika. ⟦f:A⟧1/2 får man om man tror att 2^(n − 1) är 2 · 2^n, alltså dubbelt så stort som 2^n i stället för hälften så stort."
+ },
+ "ovn-xyz-046": {
+  "fp": "14u6jbh",
+  "text": "⟦t⟧Förläng med konjugatet √5 + √2. ⟦t⟧Nämnaren blir ⟦m⟧(√5 − √2)(√5 + √2) = 5 − 2 = 3, ⟦t⟧och täljaren blir 6(√5 + √2). ⟦t⟧Kvoten är ⟦m⟧6(√5 + √2)/3 = 2(√5 + √2) = 2√5 + 2√2. ⟦f:B⟧6(√5 + √2)/7 får man om man räknar nämnaren som 5 + 2 i stället för 5 − 2. ⟦f:A⟧2√5 − 2√2 får man om man räknar ut nämnaren 3 rätt men glömmer att byta tecken i täljaren och skriver 6(√5 − √2). ⟦f:C⟧2√3 får man om man tror att √5 − √2 = √(5 − 2) = √3, så att uttrycket blir 6/√3 = 2√3; rötter kan inte subtraheras på det sättet."
+ },
+ "ovn-xyz-047": {
+  "fp": "spr8ia",
+  "text": "⟦t⟧Kvadrera båda leden: ⟦m⟧2x + 7 = (x + 2)² = x² + 4x + 4. ⟦t⟧Det ger x² + 2x − 3 = 0, alltså (x + 3)(x − 1) = 0 med lösningarna x = −3 och x = 1. ⟦t⟧Kvadrering kan ge falska rötter, så båda måste prövas. ⟦t⟧x = 1 ger √9 = 3 och 1 + 2 = 3, vilket stämmer. ⟦t⟧x = −3 ger √1 = 1 men −3 + 2 = −1, och en kvadratrot är aldrig negativ, så x = −3 är en falsk rot. ⟦s⟧Den enda lösningen är x = 1. ⟦f:C⟧x = −3 och x = 1 får man om man glömmer att pröva rötterna. ⟦f:A,B⟧x = −1 och x = 3 får man om man kvadrerar högerledet fel som x² + 4 och löser x² − 2x − 3 = 0 utan prövning. Ekvationen saknar lösning får man med samma kvadreringsfel om man sedan prövar rötterna, eftersom varken −1 eller 3 uppfyller den ursprungliga ekvationen."
+ },
+ "ovn-xyz-048": {
+  "fp": "1r07izb",
+  "text": "⟦t⟧Förändringsfaktorerna multipliceras: ⟦m⟧1,10 · 1,20 · 0,75 = 1,32 · 0,75 = 0,99. ⟦s⟧Priset är alltså 99 % av det ursprungliga och har minskat med 1 %. ⟦f:C⟧Ökat med 5 % får man om man adderar procentsatserna: 10 + 20 − 25 = 5. ⟦f:D⟧Ökat med 7 % får man om man drar 25 % av det ursprungliga priset från 1,32 i stället för 25 % av det höjda priset: 1,32 − 0,25 = 1,07. ⟦f:A⟧Minskat med 10 % får man om man glömmer den första höjningen: 1,20 · 0,75 = 0,90."
+ },
+ "ovn-xyz-049": {
+  "fp": "zjs6td",
+  "text": "⟦t⟧Lösningen innehåller 0,12 · 300 = 36 g salt, och saltmängden ändras inte när vatten avdunstar. ⟦t⟧Om 36 g ska vara 20 % måste lösningen väga ⟦m⟧36/0,20 = 180 g. ⟦s⟧Det betyder att 300 − 180 = 120 g vatten måste avdunsta. ⟦f:C⟧180 g är lösningens nya vikt, inte mängden vatten som avdunstar. ⟦f:A⟧24 g = 8 % av 300 g får man om man tror att andelen som ska avdunsta är skillnaden mellan halterna, 20 − 12 = 8 procentenheter. ⟦f:D⟧200 g får man om man tror att lösningen ska minska lika mycket i procent som halten ska öka: 20 är 2/3 större än 12, och 2/3 av 300 g är 200 g."
+ },
+ "ovn-xyz-050": {
+  "fp": "1rkrpkv",
+  "text": "⟦t⟧Kalla det ursprungliga priset 1. Efter sänkningen är priset 0,75, och det ska bli 1,20. ⟦t⟧Förändringsfaktorn är ⟦m⟧1,20/0,75 = 1,6, ⟦s⟧alltså en höjning med 60 %. ⟦f:B⟧45 % får man om man adderar procentsatserna 25 och 20. ⟦f:C⟧50 % får man om man tror att en höjning med 25 % tar ut sänkningen med 25 % och sedan räknar 1,25 · 1,20 = 1,5. ⟦f:A⟧37,5 % får man om man beräknar ökningen 1,20 − 0,75 = 0,45 rätt men delar den med slutpriset 1,20 i stället för med det sänkta priset 0,75."
+ },
+ "ovn-xyz-051": {
+  "fp": "15aq0cv",
+  "text": "⟦t⟧Efter den första dagen återstår 2/3 av boken. ⟦t⟧Den andra dagen läser Sara 2/5 av det, så 3/5 av resten återstår: ⟦m⟧3/5 · 2/3 = 2/5 av boken. ⟦s⟧Om 2/5 av boken är 120 sidor har boken 120 · 5/2 = 300 sidor. ⟦f:D⟧450 får man om man räknar 2/5 av hela boken i stället för av resten: 1 − 1/3 − 2/5 = 4/15, och 120 · 15/4 = 450. ⟦f:A⟧180 = 120 · 3/2 får man om man glömmer den andra dagen och tror att 120 sidor är 2/3 av boken. ⟦f:B⟧200 = 120 · 5/3 får man om man glömmer den första dagen och tror att 120 sidor är 3/5 av boken."
+ },
+ "ovn-xyz-052": {
+  "fp": "fv3zae",
+  "text": "⟦t⟧Räkna inifrån och ut. ⟦t⟧1 + 1/2 = 3/2, och 1/(3/2) = 2/3. ⟦t⟧Sedan är ⟦m⟧1 + 2/3 = 5/3, ⟦s⟧och 1/(5/3) = 3/5. ⟦f:D⟧5/3 får man om man glömmer det sista steget och stannar vid nämnaren 1 + 2/3. ⟦f:C⟧2/3 får man om man bara räknar ut det inre bråket 1/(1 + 1/2) och glömmer resten av uttrycket. ⟦f:A⟧2/5 får man om man inte inverterar 3/2 i det inre steget: 1 + 3/2 = 5/2 och 1/(5/2) = 2/5."
+ },
+ "ovn-xyz-053": {
+  "fp": "czq94k",
+  "text": "⟦t⟧Flickorna som spelar fotboll utgör 1/4 · 3/5 = 3/20 av klassen. ⟦t⟧Pojkarna är 2/5 av klassen, och de som spelar utgör 1/2 · 2/5 = 1/5 = 4/20 av klassen. ⟦s⟧Totalt spelar 3/20 + 4/20 = 7/20 av eleverna fotboll. ⟦f:B⟧3/8 är medelvärdet av 1/4 och 1/2, vilket bara stämmer om det finns lika många flickor som pojkar. ⟦f:C⟧2/5 får man om man blandar ihop grupperna och räknar 1/4 av pojkarna och 1/2 av flickorna: 1/4 · 2/5 + 1/2 · 3/5 = 1/10 + 3/10. ⟦f:D⟧3/4 får man om man adderar 1/4 och 1/2 utan att ta hänsyn till hur stora grupperna är."
+ },
+ "ovn-xyz-054": {
+  "fp": "5nap5a",
+  "text": "⟦t⟧Lutningen är ⟦m⟧(16 − 7)/(5 − 2) = 9/3 = 3. ⟦t⟧Från x = 5 till x = 10 ökar x med 5, så funktionsvärdet ökar med 5 · 3 = 15: ⟦m⟧f(10) = 16 + 15 = 31. ⟦t⟧Det stämmer med f(x) = 3x + 1. ⟦f:B,C⟧32 = 2 · f(5) får man om man tror att funktionen är proportionell, men grafen går inte genom origo. 35 = 5 · f(2) är samma fel med f(2) som utgångspunkt. ⟦f:D⟧46 = 16 + 3 · 10 får man om man lägger till 3 för varje steg från 0 till 10 i stället för från 5 till 10."
+ },
+ "ovn-xyz-055": {
+  "fp": "fssyds",
+  "text": "⟦t⟧Grafen har exakt en gemensam punkt med x-axeln när ekvationen x² − 6x + k = 0 har exakt en lösning, det vill säga när grafens minimipunkt ligger på x-axeln. ⟦t⟧Kvadratkomplettering ger ⟦m⟧x² − 6x + k = (x − 3)² + k − 9, ⟦s⟧och minsta värdet k − 9 ska vara 0, så k = 9. ⟦t⟧Då är f(x) = (x − 3)². ⟦f:D⟧36 får man om man glömmer att halvera 6 och kräver att 6² − k = 0. ⟦f:B⟧3 är x-koordinaten för minimipunkten, inte värdet på k. ⟦f:A⟧−9 får man med ett teckenfel, om man kräver att k + 9 = 0 i stället för k − 9 = 0."
+ },
+ "ovn-xyz-056": {
+  "fp": "32lr5m",
+  "text": "⟦t⟧Lös ut y ur 2x − 3y = 6: ⟦m⟧−3y = −2x + 6, ⟦t⟧så y = (2/3)x − 2. ⟦t⟧Lutningen är 2/3, och parallella linjer har samma lutning. ⟦t⟧Den sökta linjen är y = (2/3)x + m, och punkten (3, 1) ger ⟦m⟧1 = 2 + m, ⟦s⟧så m = −1. ⟦f:D⟧3 får man med ett teckenfel när man löser ut y, så att lutningen blir −2/3: 1 = −2 + m ger m = 3. ⟦f:A⟧−5 får man om man tar koefficienten 2 framför x som lutning: 1 = 6 + m. ⟦f:B⟧−3,5 får man om man vänder på bråket och använder lutningen 3/2: 1 = 4,5 + m."
+ },
+ "ovn-xyz-057": {
+  "fp": "11e3cn7",
+  "text": "⟦t⟧Dela f(3) med f(1): ⟦m⟧a · b³/(a · b) = b² = 54/6 = 9, ⟦t⟧och eftersom b > 0 är b = 3. ⟦s⟧Då ger f(1) = 3a = 6 att a = 2, och f(0) = a · b^0 = a = 2. ⟦f:A⟧−18 får man om man behandlar funktionen som linjär: från 6 till 54 på två steg är 24 per steg, och 6 − 24 = −18. ⟦f:B⟧2/3 får man om man glömmer att x ökar med 2 från 1 till 3 och sätter b = 9; då blir a = 6/9 = 2/3. ⟦f:D⟧3 är värdet på b, inte på f(0)."
+ },
+ "ovn-xyz-058": {
+  "fp": "19oba0c",
+  "text": "⟦t⟧Dra höjderna från den kortare parallella sidans ändpunkter. Den längre sidan delas då i 6 + 10 + 6 cm, eftersom (22 − 10)/2 = 6. ⟦t⟧Höjden är kateten i en rätvinklig triangel med hypotenusan 10 och den andra kateten 6: ⟦m⟧√(10² − 6²) = √64 = 8 cm. ⟦t⟧Arean är ⟦m⟧(10 + 22)/2 · 8 = 16 · 8 = 128 cm². ⟦f:B⟧160 cm² = 16 · 10 får man om man använder den sneda sidan 10 cm som höjd. ⟦f:D⟧256 cm² = 32 · 8 får man om man glömmer att dela summan av de parallella sidorna med 2. ⟦f:C⟧176 cm² = 22 · 8 får man om man räknar som om figuren vore en rektangel med den längre sidan som bas."
+ },
  "ovn-xyz-059": {
   "fp": "ep5e1b",
   "text": "⟦t⟧Kalla varje basvinkel v. Toppvinkeln är v + 30°, och vinkelsumman ger ⟦m⟧v + v + (v + 30°) = 180°, ⟦t⟧alltså 3v = 150° och v = 50°. ⟦s⟧Toppvinkeln är 50° + 30° = 80°. ⟦t⟧Kontroll: 50° + 50° + 80° = 180°. ⟦f:A⟧50° är basvinkeln, inte toppvinkeln. ⟦f:D⟧105° får man om man bara räknar med en basvinkel: v + (v + 30°) = 180° ger v = 75°. ⟦f:C⟧100° får man om man flyttar 30° till högerledet utan att byta tecken: 3v = 210° ger v = 70° och toppvinkeln 100°."
+ },
+ "ovn-xyz-060": {
+  "fp": "ajhjfw",
+  "text": "⟦t⟧Kalla den kortare kateten a. ⟦t⟧Pythagoras sats ger ⟦m⟧a² + (a + 2)² = 100, ⟦t⟧alltså 2a² + 4a + 4 = 100 och a² + 2a − 48 = 0. ⟦t⟧Faktorisering ger (a + 8)(a − 6) = 0, och eftersom a > 0 är a = 6. ⟦s⟧Kateterna är 6 och 8 cm, och arean är 6 · 8/2 = 24 cm². ⟦f:D⟧48 cm² får man om man glömmer att dela med 2. ⟦f:B,C⟧30 cm² = 6 · 10/2 och 40 cm² = 8 · 10/2 får man om man använder hypotenusan som den ena av sidorna i areaformeln; men i en rätvinklig triangel är det kateterna som är bas och höjd."
+ },
+ "ovn-xyz-061": {
+  "fp": "1u7r85q",
+  "text": "⟦t⟧Kulans radie är 3 cm, och dess volym är ⟦m⟧(4/3)π · 3³ = 36π cm³. ⟦t⟧Kulan är 6 cm hög och hamnar helt under vattenytan, så vattnet stiger med kulans volym delad med burkens bottenarea π · 6² = 36π cm². ⟦s⟧Höjningen är 36π/36π = 1 cm, och vattnet står 11 cm högt. ⟦f:B⟧13 cm får man om man glömmer faktorn 1/3 i klotets volym: 4π · 27 = 108π ger höjningen 3 cm. ⟦f:C⟧16 cm får man om man tror att vattnet stiger lika mycket som kulans höjd. ⟦f:D⟧18 cm får man om man använder diametern 6 cm som radie: (4/3)π · 6³ = 288π ger höjningen 8 cm."
+ },
+ "ovn-xyz-062": {
+  "fp": "xw8r5b",
+  "text": "⟦t⟧Höjden mot hypotenusan delar triangeln i två trianglar, ADC och CDB, som båda är likformiga med ABC och därmed med varandra. ⟦t⟧Likformigheten ger AD/CD = CD/DB, alltså ⟦m⟧CD² = AD · DB = 4 · 9 = 36 ⟦s⟧och CD = 6 cm. ⟦f:B⟧6,5 cm är medelvärdet av 4 och 9, men höjden är det geometriska medelvärdet √(4 · 9), inte det aritmetiska. ⟦f:C⟧13 cm = 4 + 9 är hypotenusans längd. ⟦f:D⟧36 cm får man om man glömmer att dra roten ur CD²."
+ },
+ "ovn-xyz-063": {
+  "fp": "18vf1qt",
+  "text": "⟦t⟧Den vinkelräta sträckan från medelpunkten till kordan delar kordan mitt itu. ⟦t⟧Radien till kordans ena ändpunkt, avståndet 5 cm och halva kordan bildar en rätvinklig triangel med hypotenusan 13 cm. ⟦t⟧Halva kordan är ⟦m⟧√(13² − 5²) = √144 = 12 cm, ⟦s⟧så kordan är 24 cm. ⟦f:B⟧12 cm är bara halva kordan. ⟦f:A,C⟧8 cm = 13 − 5 får man om man subtraherar sidorna i stället för deras kvadrater, och 16 cm = 2 · 8 får man om man dessutom fördubblar."
+ },
+ "ovn-xyz-064": {
+  "fp": "1fbvkpx",
+  "text": "⟦t⟧Dra bort de tre rätvinkliga trianglarna runt AEF från kvadratens area 64 cm². ⟦t⟧Triangeln ABE har kateterna AB = 8 och BE = 2, area 8. ⟦t⟧Triangeln ECF har kateterna EC = 8 − 2 = 6 och CF = 3, area 9. ⟦t⟧Triangeln FDA har kateterna DF = 8 − 3 = 5 och DA = 8, area 20. ⟦s⟧Triangeln AEF har arean 64 − 8 − 9 − 20 = 27 cm². ⟦f:D⟧32 cm² är halva kvadraten, vilket bara gäller om F ligger i hörnet D. ⟦f:C⟧29 cm² får man om man blandar ihop CF och DF och räknar triangeln ECF med kateterna 6 och 5 (area 15) och FDA med 3 och 8 (area 12). ⟦f:A⟧18 cm² får man om man glömmer att dela med 2 för triangeln ECF och drar bort 18 i stället för 9."
+ },
+ "ovn-xyz-065": {
+  "fp": "1jsz5y5",
+  "text": "⟦t⟧Den stora kuben har sidan 4 cm (4³ = 64) och begränsningsarean 6 · 4² = 96 cm². ⟦t⟧Varje liten kub har sidan 2 cm och begränsningsarean 6 · 2² = 24 cm², så de åtta har tillsammans 8 · 24 = 192 cm². ⟦s⟧Ökningen är 192 − 96 = 96 cm². ⟦t⟧Det stämmer också med att tre snitt behövs, och varje snitt ger två nya ytor på 4 · 4 = 16 cm²: 3 · 2 · 16 = 96. ⟦f:C⟧192 cm² är de små kubernas sammanlagda area, inte ökningen. ⟦f:A⟧48 cm² = 3 · 16 får man om man glömmer att varje snitt ger två nya ytor. ⟦f:D⟧672 cm² = 8 · 96 − 96 får man om man tror att varje liten kub har samma begränsningsarea som den stora."
  },
  "ovn-xyz-066": {
   "fp": "7sxtpb",
@@ -23,20 +271,532 @@
   "fp": "tz37dk",
   "text": "⟦t⟧Utan villkor kan gruppen väljas på ⟦m⟧(9 · 8 · 7)/(3 · 2 · 1) = 84 sätt. ⟦t⟧Grupper utan någon man består av tre av de fem kvinnorna, och sådana kan väljas på ⟦m⟧(5 · 4 · 3)/(3 · 2 · 1) = 10 sätt. ⟦s⟧Med minst en man finns 84 − 10 = 74 sätt. ⟦f:C⟧84 är antalet grupper utan villkoret. ⟦f:B⟧80 får man om man i stället drar bort de 4 grupper som bara består av män. ⟦f:D⟧112 = 4 · 28 får man om man först väljer en man och sedan två valfria av de övriga åtta; då räknas grupper med två eller tre män flera gånger."
  },
+ "ovn-xyz-069": {
+  "fp": "1wjvrke",
+  "text": "⟦t⟧Ordet har sex bokstäver: tre A, två N och ett S. ⟦t⟧Om alla bokstäver vore olika skulle det finnas 6! = 720 ordningar, men byten mellan de tre A:na (3! = 6 sätt) och de två N:en (2! = 2 sätt) ger samma ord. ⟦s⟧Antalet olika ordningar är 720/(6 · 2) = 60. ⟦f:D⟧720 får man om man inte tar hänsyn till att bokstäver upprepas. ⟦f:B⟧120 = 720/6 får man om man bara tar hänsyn till de tre A:na. ⟦f:C⟧360 = 720/2 får man om man bara tar hänsyn till de två N:en."
+ },
+ "ovn-xyz-070": {
+  "fp": "w0wl87",
+  "text": "⟦t⟧De två första lamporna ska vara hela och den tredje trasig. ⟦t⟧Sannolikheten är ⟦m⟧7/10 · 6/9 · 3/8 = 126/720 = 7/40. ⟦f:A⟧147/1000 = 7/10 · 7/10 · 3/10 får man om man räknar som om lamporna lades tillbaka. ⟦f:D⟧7/15 = 7/10 · 6/9 är bara sannolikheten att de två första lamporna är hela; den tredje lampan måste också vara trasig. ⟦f:C⟧3/8 är sannolikheten att den tredje lampan är trasig givet att de två första var hela, men man måste också multiplicera med sannolikheten för att de två första är hela."
+ },
+ "ovn-xyz-071": {
+  "fp": "z9h1oi",
+  "text": "⟦t⟧Det sammanlagda antalet syskon är ⟦m⟧5 · 0 + 8 · 1 + 4 · 2 + 3 · 3 = 0 + 8 + 8 + 9 = 25. ⟦s⟧Medelvärdet är 25/20 = 1,25. ⟦f:B⟧1,5 är medelvärdet av svarsalternativen 0, 1, 2 och 3, vilket bortser från hur många som gav varje svar. ⟦f:C⟧5 = 20/4 är medelvärdet av antalet personer per svarsalternativ. ⟦f:D⟧6,25 = 25/4 får man om man räknar ut summan rätt men delar med antalet svarsalternativ i stället för antalet personer."
+ },
+ "ovn-xyz-072": {
+  "fp": "1mp24kl",
+  "text": "⟦t⟧Summan av talen är ⟦m⟧7 · 10 = 70. ⟦t⟧När det största talet ökas med 14 blir summan 84 och medelvärdet ⟦m⟧84/7 = 12. ⟦t⟧Medianen är det mittersta talet i storleksordning, och det ändras inte: det största talet blir bara ännu större och stannar sist, ⟦s⟧så det fjärde talet är fortfarande 8. ⟦f:B⟧Medelvärdet 24 får man om man lägger 14 direkt till medelvärdet i stället för till summan. ⟦f:A⟧Medianen 10 får man om man tror att medianen ökar lika mycket som medelvärdet. ⟦f:C⟧Medelvärdet 24 och medianen 22 får man om man lägger 14 till båda måtten, som om alla talen hade ökats."
+ },
+ "ovn-xyz-073": {
+  "fp": "fz8ut1",
+  "text": "⟦t⟧Medelvärdena ger a + b = 14, b + c = 20 och a + c = 26. ⟦t⟧Adderar man ekvationerna får man 2(a + b + c) = 60, så a + b + c = 30. ⟦t⟧Då är c = 30 − 14 = 16, a = 30 − 20 = 10 och b = 30 − 26 = 4. ⟦s⟧Det största talet är 16. ⟦f:A⟧10 är medelvärdet av alla tre talen (30/3), och det råkar också vara värdet på a, men det är inte det största talet. ⟦f:B⟧13 är det största av de givna medelvärdena; eftersom a och c har medelvärdet 13 och inte är lika stora, måste det större av dem vara större än 13. ⟦f:D⟧26 är summan a + c, inte ett av talen."
+ },
+ "ovn-xyz-074": {
+  "fp": "1ejfss2",
+  "text": "⟦t⟧Primtalsfaktoriseringen är ⟦m⟧72 = 2³ · 3². ⟦t⟧En delare har formen 2^i · 3^j, där i kan vara 0, 1, 2 eller 3 (fyra val) och j kan vara 0, 1 eller 2 (tre val). ⟦s⟧Det ger 4 · 3 = 12 delare: 1, 2, 3, 4, 6, 8, 9, 12, 18, 24, 36 och 72. ⟦f:B⟧6 = 3 · 2 får man om man multiplicerar exponenterna utan att lägga till 1 till var och en. ⟦f:A⟧5 = 3 + 2 får man om man adderar exponenterna. ⟦f:C⟧10 får man om man inte räknar 1 och 72 som delare."
+ },
+ "ovn-xyz-075": {
+  "fp": "h4auo8",
+  "text": "⟦t⟧Talet minus 1 måste vara delbart med 2, 3, 4, 5 och 6. ⟦t⟧Den minsta gemensamma multipeln är ⟦m⟧2² · 3 · 5 = 60, ⟦t⟧eftersom 4 kräver faktorn 2² och 6 = 2 · 3 redan täcks. ⟦s⟧Det sökta talet är 60 + 1 = 61. ⟦f:A⟧31 = 2 · 3 · 5 + 1 får man om man glömmer att 4 kräver två faktorer 2; 31 ger resten 3 vid division med 4. ⟦f:C⟧121 = 4 · 5 · 6 + 1 får man om man multiplicerar de tre största talen utan att ta hänsyn till gemensamma faktorer. ⟦f:D⟧721 = 2 · 3 · 4 · 5 · 6 + 1 ger visserligen resten 1, men är inte det minsta sådana talet."
+ },
+ "ovn-xyz-076": {
+  "fp": "6s4niw",
+  "text": "⟦t⟧Talet kan skrivas n = 7k + 2, där k är ett heltal. ⟦t⟧Då är ⟦m⟧3n + 6 = 21k + 6 + 6 = 21k + 12 = 7(3k + 1) + 5, ⟦s⟧så resten är 5. ⟦t⟧Kontroll med n = 2: 3 · 2 + 6 = 12 = 7 + 5. ⟦f:B⟧2 får man om man tror att 3n + 6 ger samma rest som n. ⟦f:D⟧6 får man om man glömmer att lägga till 6: 3 · 2 = 6 ger resten 6. ⟦f:A⟧1 får man om man glömmer att multiplicera med 3: 2 + 6 = 8 ger resten 1."
+ },
+ "ovn-xyz-077": {
+  "fp": "1agt1kg",
+  "text": "⟦t⟧Konjugatregeln ger ⟦m⟧2^8 − 1 = (2^4 − 1)(2^4 + 1) = 15 · 17 = 255 = 3 · 5 · 17. ⟦s⟧Primtalsdelarna är 3, 5 och 17, så det största är 17. ⟦f:A⟧5 är en primtalsdelare till 255, men inte den största; den får man om man bara delar upp faktorn 15 och missar att 17 också är ett primtal. ⟦f:C⟧73 får man om man räknar 2^8 som 512: 512 − 1 = 511 = 7 · 73, men 73 delar inte 255. ⟦f:D⟧127 får man om man räknar 2^8 som 128: 128 − 1 = 127 är ett primtal, men det delar inte 255."
+ },
+ "ovn-xyz-078": {
+  "fp": "1eddnb1",
+  "text": "⟦t⟧Medelhastigheten är hela sträckan delad med hela tiden. ⟦t⟧Anta att vägen är 36 km. ⟦t⟧Dit tar det 36/18 = 2 timmar och hem 36/12 = 3 timmar. ⟦t⟧Hela sträckan är 72 km och hela tiden 5 timmar, så medelhastigheten är ⟦m⟧72/5 = 14,4 km/h. ⟦f:C⟧15 km/h är medelvärdet av hastigheterna, men Lisa cyklar längre tid med den lägre hastigheten. ⟦f:A⟧7,2 km/h = 36/5 får man om man delar enkelvägen med den totala tiden. ⟦f:D⟧30 km/h får man om man adderar hastigheterna."
+ },
+ "ovn-xyz-079": {
+  "fp": "1ud8wk",
+  "text": "⟦t⟧Sex maskiner gör ⟦m⟧300/5 = 60 detaljer per timme, ⟦t⟧alltså gör en maskin 10 detaljer per timme. ⟦t⟧Tre maskiner gör 30 detaljer per timme, och 450 detaljer tar ⟦m⟧450/30 = 15 timmar. ⟦f:B⟧7,5 timmar = 5 · 450/300 får man om man bara tar hänsyn till den större mängden och glömmer att maskinerna är färre. ⟦f:C⟧10 timmar = 5 · 6/3 får man om man bara tar hänsyn till antalet maskiner och glömmer den större mängden. ⟦f:A⟧3,75 timmar = 5 · 3/6 · 450/300 får man om man tror att färre maskiner ger kortare tid."
+ },
+ "ovn-xyz-080": {
+  "fp": "gyobdk",
+  "text": "⟦t⟧Under den första halvtimmen kör tåg A 40 km, så 260 km återstår mellan tågen. ⟦t⟧Därefter närmar de sig varandra med 80 + 120 = 200 km/h och möts efter 260/200 = 1,3 timmar. ⟦t⟧Tåg A har då kört totalt 0,5 + 1,3 = 1,8 timmar och ⟦m⟧80 · 1,8 = 144 km. ⟦t⟧Kontroll: tåg B har kört 120 · 1,3 = 156 km, och 144 + 156 = 300. ⟦f:B⟧120 km = 80 · 1,5 får man om man låter båda tågen starta samtidigt. ⟦f:A⟧104 km = 80 · 1,3 får man om man glömmer tåg A:s första halvtimme. ⟦f:D⟧156 km är avståndet från staden där tåg B startade."
+ },
+ "ovn-xyz-081": {
+  "fp": "r1w7wo",
+  "text": "⟦t⟧Lös upp parenteserna: ⟦m⟧10x − 15 − 3x + 12 = 2x + 7, ⟦t⟧alltså 7x − 3 = 2x + 7. ⟦s⟧Det ger 5x = 10 och x = 2. ⟦t⟧Kontroll: 5 · 1 − 3 · (−2) = 5 + 6 = 11 och 2 · 2 + 7 = 11. ⟦f:D⟧6,8 får man med ett teckenfel när den andra parentesen löses upp: skriver man −3(x − 4) som −3x − 12 blir det 7x − 27 = 2x + 7 och 5x = 34. ⟦f:C⟧3,6 får man om man glömmer att multiplicera −4 med 3 och skriver −3x + 4; då blir det 7x − 11 = 2x + 7 och 5x = 18. ⟦f:A⟧0,8 får man om man flyttar −3 till högerledet utan att byta tecken: 5x = 7 − 3 = 4."
+ },
+ "ovn-xyz-082": {
+  "fp": "1lj3mk9",
+  "text": "⟦t⟧Täljaren blir (a³b^(−2))² = a^6 · b^(−4) och nämnaren (a^(−1)b)³ = a^(−3) · b³. ⟦t⟧Vid division subtraheras exponenterna: a^(6 − (−3)) = a^9 och b^(−4 − 3) = b^(−7). ⟦s⟧Uttrycket är alltså a^9 · b^(−7) = a^9/b^7. ⟦f:A⟧a³/b^7 får man om man räknar 6 − 3 i stället för 6 − (−3) för a. ⟦f:B⟧a^8/b^7 får man om man adderar exponenterna i (a³)² och får a^5 i stället för a^6. ⟦f:C⟧a^9/b^5 får man om man bara upphöjer a^(−1) till 3 och glömmer att b i nämnaren också ska upphöjas till 3; då blir det b^(−4)/b = b^(−5)."
+ },
+ "ovn-xyz-083": {
+  "fp": "e1l279",
+  "text": "⟦t⟧Uttrycket är en skillnad mellan två kvadrater: ⟦m⟧x^4 − 16 = (x²)² − 4² = (x² − 4)(x² + 4) enligt konjugatregeln. ⟦t⟧Faktorn x² − 4 är också en skillnad mellan kvadrater, ⟦m⟧x² − 4 = (x − 2)(x + 2). ⟦s⟧Alltså är x^4 − 16 = (x − 2)(x + 2)(x² + 4). ⟦f:B⟧(x² − 4)² får man om man tror att a² − b² = (a − b)²; det uttrycket är x^4 − 8x² + 16. ⟦f:C⟧(x − 2)²(x² + 4) får man om man skriver x² − 4 som (x − 2)², men (x − 2)² = x² − 4x + 4. ⟦f:D⟧(x − 2)(x + 2)(x² + 2) får man om man felaktigt drar roten ur 4 i faktorn x² + 4; den faktorn går inte att dela upp vidare."
+ },
+ "ovn-xyz-084": {
+  "fp": "w4fpb2",
+  "text": "⟦t⟧Multiplicera båda leden med 6, som är positivt, så att olikhetstecknet behålls: ⟦m⟧2(2x − 1) − 3(x + 2) > 6. ⟦t⟧Det ger 4x − 2 − 3x − 6 > 6, ⟦s⟧alltså x − 8 > 6 och x > 14. ⟦f:A⟧x > 2 får man med ett teckenfel: skriver man −3(x + 2) som −3x + 6 blir det x + 4 > 6. ⟦f:B⟧x > 9 får man om man glömmer att multiplicera högerledet med 6 och får x − 8 > 1. ⟦f:C⟧x > 13 får man om man bara multiplicerar x-termen med 2 och skriver 2(2x − 1) som 4x − 1; då blir det x − 7 > 6."
+ },
+ "ovn-xyz-085": {
+  "fp": "1iybg70",
+  "text": "⟦t⟧Eftersom √12 = √(4 · 3) = 2√3 är √3 + √12 = 3√3, ⟦s⟧och (3√3)² = 9 · 3 = 27. ⟦t⟧Med kvadreringsregeln blir det samma sak: ⟦m⟧3 + 2 · √3 · √12 + 12 = 3 + 2 · 6 + 12 = 27. ⟦f:B⟧15 får man om man glömmer mittentermen och bara adderar kvadraterna, 3 + 12. ⟦f:C⟧21 får man om man tar med mittentermen men glömmer faktorn 2: 3 + 6 + 12. ⟦f:A⟧9 får man om man bara kvadrerar √3 i 3√3 och glömmer att också kvadrera faktorn 3: 3 · 3 = 9."
+ },
+ "ovn-xyz-086": {
+  "fp": "1olwqg9",
+  "text": "⟦t⟧Sätt in x = 3: ⟦m⟧9 + 3b − 12 = 0, ⟦t⟧så b = 1. ⟦t⟧Ekvationen är x² + x − 12 = 0, och x² + x − 12 = (x − 3)(x + 4). ⟦s⟧Den andra lösningen är x = −4. ⟦t⟧Snabbare: produkten av lösningarna är −12, och 3 · (−4) = −12. ⟦f:D⟧4 får man om man tror att produkten av lösningarna ska vara 12 i stället för −12. ⟦f:B⟧−3 får man om man tror att lösningarna alltid ligger symmetriskt kring 0, vilket bara gäller när b = 0. ⟦f:C⟧−1 är summan av lösningarna (3 + (−4) = −1), inte den andra lösningen."
+ },
+ "ovn-xyz-087": {
+  "fp": "tyo0hs",
+  "text": "⟦t⟧Räkna inifrån och ut. ⟦t⟧g(2) = 4 + 1 = 5, så f(g(2)) = f(5) = 15 − 2 = 13. ⟦t⟧f(2) = 6 − 2 = 4, så g(f(2)) = g(4) = 16 + 1 = 17. ⟦s⟧Skillnaden är 13 − 17 = −4. ⟦f:C⟧0 får man om man tror att det inte spelar någon roll i vilken ordning funktionerna används; det gör det inte. ⟦f:D⟧4 får man om man blandar ihop ordningen och räknar g(f(2)) − f(g(2)). ⟦f:A⟧−20 får man om man först tar fram g(f(x)) = (3x − 2)² + 1 och kvadrerar fel, (3x − 2)² = 9x² − 4; då blir g(f(2)) = 36 − 4 + 1 = 33 och skillnaden 13 − 33."
+ },
+ "ovn-xyz-088": {
+  "fp": "2yolwy",
+  "text": "⟦t⟧Lös ut 1/b: ⟦m⟧1/b = 1/c − 1/a. ⟦t⟧Med gemensam nämnare ac blir högerledet ⟦m⟧a/(ac) − c/(ac) = (a − c)/(ac). ⟦s⟧Alltså är 1/b = (a − c)/(ac), och när man inverterar båda leden blir b = ac/(a − c). ⟦f:A⟧c − a får man om man inverterar varje term för sig, men 1/b = 1/c − 1/a betyder inte att b = c − a. ⟦f:B⟧(a − c)/(ac) är 1/b, inte b; man har glömt att invertera i sista steget. ⟦f:D⟧ac/(c − a) får man om man förlänger bråken fel och räknar c/(ac) − a/(ac) i stället för a/(ac) − c/(ac); det uttrycket är negativt, eftersom c < a när b är positivt."
+ },
+ "ovn-xyz-089": {
+  "fp": "1u5p07i",
+  "text": "⟦t⟧Kvadratkomplettera: ⟦m⟧f(x) = −(x² − 6x + 5) = −((x − 3)² − 4) = −(x − 3)² + 4. ⟦s⟧Största värdet 4 antas när x = 3, så maximipunkten är (3, 4). ⟦t⟧Kontroll: f(3) = −9 + 18 − 5 = 4. ⟦f:B⟧(3, −4) får man om man glömmer att minustecknet framför parentesen också byter tecken på −4. ⟦f:D⟧(3, 22) får man om man räknar −3² som +9: 9 + 18 − 5 = 22. ⟦f:A⟧(−3, −32) får man med ett teckenfel i symmetrilinjen x = −6/(2 · (−1)) = 3; med x = −3 blir f(−3) = −9 − 18 − 5 = −32."
+ },
+ "ovn-xyz-090": {
+  "fp": "m9xnc",
+  "text": "⟦t⟧Omvänd proportionalitet mot x² betyder att y = k/x² för någon konstant k, alltså att y · x² är konstant. ⟦t⟧Här är k = 8 · 3² = 72, ⟦s⟧och när x = 6 blir y = 72/6² = 72/36 = 2. ⟦t⟧Att x fördubblas gör alltså att y blir 2² = 4 gånger så litet. ⟦f:B⟧4 får man om man räknar som om y vore omvänt proportionellt mot x, så att y bara halveras. ⟦f:C⟧16 får man om man räknar som om y vore proportionellt mot x. ⟦f:D⟧32 får man om man räknar som om y vore proportionellt mot x², så att y blir fyra gånger så stort."
+ },
+ "ovn-xyz-091": {
+  "fp": "hd5rqw",
+  "text": "⟦t⟧Faktorisera: ⟦m⟧x² − 2x − 15 = (x − 5)(x + 3). ⟦t⟧Produkten är negativ när faktorerna har olika tecken, det vill säga när −3 < x < 5. ⟦s⟧Heltalen i intervallet är −2, −1, 0, 1, 2, 3 och 4, alltså 7 stycken. ⟦f:B⟧8 får man om man bara räknar avståndet 5 − (−3) mellan nollställena. ⟦f:C⟧9 får man om man tar med ändpunkterna −3 och 5, men där är uttrycket 0 och alltså inte mindre än 0. ⟦f:D⟧Oändligt många får man om man tror att olikheten gäller utanför nollställena, x < −3 eller x > 5; där är uttrycket positivt."
+ },
+ "ovn-xyz-092": {
+  "fp": "1x7z9ru",
+  "text": "⟦t⟧Den gemensamma nämnaren är (x − 1)(x + 1) = x² − 1. ⟦t⟧Täljaren blir ⟦m⟧2(x + 1) − 2(x − 1) = 2x + 2 − 2x + 2 = 4, ⟦s⟧så uttrycket är 4/(x² − 1). ⟦t⟧Kontroll med x = 3: 2/2 − 2/4 = 1/2 och 4/8 = 1/2. ⟦f:D⟧0 får man med ett teckenfel när den andra parentesen löses upp: −2(x − 1) skrivs som −2x − 2, och då tar allt ut varandra. ⟦f:B⟧4x/(x² − 1) får man om man adderar bråken i stället för att subtrahera dem: 2(x + 1) + 2(x − 1) = 4x. ⟦f:C⟧−4/(x² − 1) får man om man subtraherar i fel ordning och räknar 2(x − 1) − 2(x + 1)."
+ },
+ "ovn-xyz-093": {
+  "fp": "1q9rr9l",
+  "text": "⟦t⟧Den negativa exponenten betyder att man inverterar bråket: ⟦m⟧(8/27)^(−2/3) = (27/8)^(2/3). ⟦t⟧Exponenten 2/3 betyder att man först drar tredjeroten och sedan kvadrerar: tredjeroten ur 27/8 är 3/2, ⟦s⟧och (3/2)² = 9/4. ⟦f:B⟧4/9 får man om man bortser från minustecknet i exponenten och räknar (8/27)^(2/3). ⟦f:A⟧−4/9 får man om man tror att en negativ exponent gör talet negativt. ⟦f:C⟧3/2 får man om man bara drar tredjeroten och glömmer att kvadrera."
+ },
+ "ovn-xyz-094": {
+  "fp": "jnyjhx",
+  "text": "⟦t⟧Eftersom x/y = 3/4 är x = 3y/4. ⟦t⟧Då är 2x + y = 6y/4 + 4y/4 = 10y/4 och x − y = 3y/4 − 4y/4 = −y/4. ⟦s⟧Kvoten blir (10y/4)/(−y/4) = −10. ⟦t⟧Man kan också sätta in x = 3 och y = 4: (6 + 4)/(3 − 4) = 10/(−1) = −10. ⟦f:D⟧10 får man om man räknar nämnaren som y − x i stället för x − y. ⟦f:C⟧−1/10 får man om man vänder på kvoten. ⟦f:A⟧−14 får man om man läser täljaren som 2(x + y) = 2 · 7 = 14 i stället för 2x + y."
+ },
+ "ovn-xyz-095": {
+  "fp": "1b6cjsl",
+  "text": "⟦t⟧Enligt konjugatregeln är a² − b² = (a − b)(a + b). ⟦t⟧Här blir det ⟦m⟧(2026 − 2024)(2026 + 2024) = 2 · 4050 = 8100. ⟦f:A⟧4 får man om man tror att a² − b² = (a − b)² och räknar 2². ⟦f:B⟧4050 får man om man glömmer faktorn a − b = 2 och bara tar summan. ⟦f:C⟧8096 får man om man skriver 2026² = (2024 + 2)² men glömmer termen 2² = 4 i kvadreringsregeln; då blir skillnaden bara 2 · 2 · 2024 = 8096 i stället för 8096 + 4 = 8100."
+ },
+ "ovn-xyz-096": {
+  "fp": "19v5s1r",
+  "text": "⟦t⟧Flytta över allt till ena ledet och faktorisera: ⟦m⟧x^4 − 9x² = x²(x² − 9) = x²(x − 3)(x + 3) = 0. ⟦t⟧Produkten är noll när x = 0, x = 3 eller x = −3, ⟦s⟧alltså tre olika lösningar. ⟦f:A,B⟧2 får man om man dividerar båda leden med x² och får x² = 9; då förlorar man lösningen x = 0. 1 får man om man dessutom bara tar den positiva roten x = 3. ⟦f:D⟧4 får man om man tror att en ekvation av fjärde graden alltid har fyra olika lösningar, men x = 0 är en dubbelrot och räknas bara en gång."
+ },
+ "ovn-xyz-097": {
+  "fp": "aq5m1j",
+  "text": "⟦t⟧Kalla det jämna talet mellan de två udda talen för m. ⟦t⟧Då är talen m − 1 och m + 1, och produkten är ⟦m⟧(m − 1)(m + 1) = m² − 1 = 323. ⟦t⟧Det ger m² = 324 och m = 18 (m är positivt). ⟦t⟧Talen är 17 och 19. ⟦t⟧Kontroll: 17 · 19 = 323. ⟦s⟧Summan är 17 + 19 = 36. ⟦f:A⟧18 får man om man svarar med m i stället för summan 2m. ⟦f:B,D⟧32 och 40 får man om man väljer fel par udda tal kring √323 ≈ 18: 15 + 17 = 32 och 19 + 21 = 40, men 15 · 17 = 255 och 19 · 21 = 399."
+ },
+ "ovn-xyz-098": {
+  "fp": "dz95rx",
+  "text": "⟦t⟧Summan av tre lika termer är 3 · 3^20 = 3^21. ⟦t⟧Då blir kvoten ⟦m⟧3^21/3^19 = 3^(21 − 19) = 3² = 9. ⟦f:A⟧3 får man om man glömmer att det är tre termer i täljaren och bara räknar 3^20/3^19. ⟦f:D⟧3^41 får man om man tror att 3^20 + 3^20 + 3^20 = 3^60, alltså multiplicerar exponenten med 3; då blir det 3^(60 − 19). ⟦f:C⟧3^21 får man om man adderar baserna och skriver täljaren som 9^20 = 3^40; då blir det 3^(40 − 19)."
+ },
+ "ovn-xyz-099": {
+  "fp": "2rwkvo",
+  "text": "⟦t⟧Lös upp parenteserna: ⟦m⟧3x − 12 − 4x + 2 > x − 26, ⟦t⟧alltså −x − 10 > x − 26. ⟦t⟧Addera x + 26 till båda leden: ⟦m⟧16 > 2x, ⟦t⟧så x < 8. ⟦s⟧Det största heltalet som är mindre än 8 är 7. ⟦f:D⟧8 får man om man tror att gränsen 8 själv uppfyller olikheten, men för x = 8 är båda leden −18. ⟦f:A⟧5 får man med ett teckenfel: skriver man −2(2x − 1) som −4x − 2 blir det −x − 14 > x − 26 och x < 6. ⟦f:B⟧6 får man om man glömmer att multiplicera −1 med −2 och skriver −4x − 1; då blir det −x − 13 > x − 26 och x < 6,5."
+ },
+ "ovn-xyz-100": {
+  "fp": "1tkcluq",
+  "text": "⟦t⟧f(3) = 9 + 3a + 4 = 13 + 3a och f(−1) = 1 − a + 4 = 5 − a. ⟦s⟧Likheten 13 + 3a = 5 − a ger 4a = −8 och a = −2. ⟦t⟧Man kan också se att grafen är symmetrisk kring x = 1, mitt emellan 3 och −1, och symmetrilinjen är x = −a/2, så a = −2. ⟦f:D⟧2 får man med ett teckenfel, till exempel om man tror att symmetrilinjen är x = a/2. ⟦f:A⟧−4 får man om man räknar 3a + a som 2a i stället för 4a och får 2a = −8. ⟦f:C⟧−1 får man om man glömmer att dela med 2 och tror att symmetrilinjen är x = −a."
+ },
+ "ovn-xyz-101": {
+  "fp": "1oz6sfr",
+  "text": "⟦t⟧Jämför talens kvadrater, eftersom alla talen är positiva: (2√7)² = 4 · 7 = 28, (3√3)² = 9 · 3 = 27, (√26)² = 26 och 5,2² = 27,04. ⟦s⟧Störst är 28, så 2√7 är störst. ⟦f:B⟧3√3 kan se störst ut eftersom faktorn framför roten är större än i 2√7, men det som avgör är hela produkten. ⟦f:C⟧√26 har det största talet under rottecknet, men det saknar faktor framför roten. ⟦f:D⟧5,2 ligger nära, men 5,2² = 27,04 är mindre än 28."
+ },
+ "ovn-xyz-102": {
+  "fp": "1wjnv0u",
+  "text": "⟦t⟧Den nya hastigheten är 1,5v, och eftersom v är kvadrerad blir den nya energin ⟦m⟧m(1,5v)²/2 = 1,5² · mv²/2 = 2,25E. ⟦s⟧Energin blir alltså 2,25 gånger så stor, vilket är en ökning med 125 %. ⟦f:D⟧225 % får man om man glömmer att dra bort den ursprungliga energin; 225 % är den nya energin som andel av den gamla. ⟦f:B⟧100 % får man om man fördubblar procentsatsen i stället för att kvadrera förändringsfaktorn. ⟦f:A⟧50 % får man om man bortser från kvadraten och räknar som om energin vore proportionell mot hastigheten."
+ },
+ "ovn-xyz-103": {
+  "fp": "r2f6nd",
+  "text": "⟦t⟧Multiplicera båda leden med 3: ⟦m⟧3V = πr²h. ⟦t⟧Dividera med πh: ⟦m⟧r² = 3V/(πh). ⟦s⟧Eftersom r är positivt är r = √(3V/(πh)). ⟦f:B⟧√(V/(3πh)) får man om man dividerar med 3 i stället för att multiplicera, alltså flyttar 3:an till fel plats. ⟦f:C⟧3V/(πh) är r², inte r; där har man glömt att dra roten ur. ⟦f:D⟧√(3V)/(πh) får man om man bara drar roten ur täljaren, men roten ska dras ur hela kvoten."
+ },
+ "ovn-xyz-104": {
+  "fp": "1rpyoav",
+  "text": "⟦t⟧Kvadrera båda leden: ⟦m⟧(x + 1/x)² = x² + 2 · x · 1/x + 1/x² = x² + 2 + 1/x². ⟦t⟧Alltså är x² + 2 + 1/x² = 25, ⟦s⟧och x² + 1/x² = 25 − 2 = 23. ⟦f:C⟧25 får man om man tror att (x + 1/x)² = x² + 1/x² och glömmer mittentermen 2 · x · 1/x = 2. ⟦f:D⟧27 får man om man tar med mittentermen men adderar 2 i stället för att subtrahera den. ⟦f:A⟧10 får man om man multiplicerar 5 med 2 i stället för att kvadrera."
+ },
+ "ovn-xyz-105": {
+  "fp": "1tgwkor",
+  "text": "⟦t⟧Ekvationen (x + 1)/(x − 2) = 4 ger, efter multiplikation med x − 2, ⟦m⟧x + 1 = 4(x − 2) = 4x − 8. ⟦s⟧Då är 3x = 9 och x = 3. ⟦t⟧Kontroll: f(3) = 4/1 = 4. ⟦f:B⟧1 får man om man bara multiplicerar x med 4 och skriver 4(x − 2) som 4x − 2; då blir 3x = 3. ⟦f:A⟧−7/3 får man med ett teckenfel, 4(x − 2) = 4x + 8, som ger −3x = 7. ⟦f:C⟧5/2 är f(4), alltså funktionsvärdet när x = 4, inte det x som ger funktionsvärdet 4."
+ },
+ "ovn-xyz-106": {
+  "fp": "1mv5ltw",
+  "text": "⟦t⟧I skärningspunkterna är ⟦m⟧x + 1 = x² − 2x − 3, ⟦t⟧alltså x² − 3x − 4 = 0, som kan skrivas (x − 4)(x + 1) = 0. ⟦t⟧Då är x = 4 eller x = −1, och y-koordinaterna blir 4 + 1 = 5 och −1 + 1 = 0. ⟦s⟧Summan är 5. ⟦f:B⟧3 är summan av x-koordinaterna, inte y-koordinaterna. ⟦f:C⟧4 får man om man i stället använder parabelns nollställen, x = 3 och x = −1, och sätter in dem i linjens ekvation: 4 + 0. ⟦f:A⟧−1 får man med ett teckenfel i faktoriseringen, (x + 4)(x − 1), som ger x = −4 och x = 1 och y-koordinaterna −3 och 2."
+ },
+ "ovn-xyz-107": {
+  "fp": "il6yvp",
+  "text": "⟦t⟧Om x − 2 är en faktor är polynomet 0 när x = 2. ⟦t⟧Det ger ⟦m⟧4 + 2k − 10 = 0, ⟦s⟧alltså 2k = 6 och k = 3. ⟦t⟧Kontroll: x² + 3x − 10 = (x − 2)(x + 5). ⟦f:A⟧−3 får man om man sätter in x = −2 i stället för x = 2; då är det x + 2 som blir en faktor. ⟦f:C⟧5 får man om man blandar ihop k med konstanten i den andra faktorn, x + 5. ⟦f:D⟧7 får man om man adderar 5 och 2 utan att ta hänsyn till tecknet; koefficienten för x är 5 + (−2) = 3."
+ },
+ "ovn-xyz-108": {
+  "fp": "1s4j7v1",
+  "text": "⟦t⟧Efter t timmar har antalet multiplicerats med 2^(t/3). ⟦s⟧Eftersom 32 = 2^5 behövs 5 fördubblingar, och 5 · 3 = 15 timmar. ⟦t⟧Steg för steg: 1, 2, 4, 8, 16, 32 efter 0, 3, 6, 9, 12 och 15 timmar. ⟦f:B⟧18 får man om man räknar de sex talen i den raden som sex fördubblingar, men det första talet är utgångsläget. ⟦f:C⟧93 får man om man tror att det var tredje timme tillkommer lika många bakterier som det fanns från början; då behövs 31 sådana perioder, 31 · 3 = 93. ⟦f:D⟧96 får man om man tror att det behövs 32 perioder om tre timmar, alltså räknar 32 · 3."
+ },
+ "ovn-xyz-109": {
+  "fp": "17293ul",
+  "text": "⟦m⟧x^(−1) + y^(−1) = 1/x + 1/y = y/(xy) + x/(xy) = (x + y)/(xy). ⟦t⟧Exponenten −1 utanför parentesen betyder att man inverterar summan: ⟦m⟧((x + y)/(xy))^(−1) = xy/(x + y). ⟦t⟧Kontroll med x = 1 och y = 2: (1 + 1/2)^(−1) = (3/2)^(−1) = 2/3, och xy/(x + y) = 2/3. ⟦f:A⟧x + y får man om man tror att man kan invertera varje term för sig, som om (a + b)^(−1) vore a^(−1) + b^(−1). ⟦f:C⟧(x + y)/(xy) får man om man glömmer den yttre exponenten −1. ⟦f:B⟧xy får man om man tror att 1/x + 1/y = 1/(xy) och sedan inverterar det."
+ },
+ "ovn-xyz-110": {
+  "fp": "f05xal",
+  "text": "⟦t⟧En andragradsfunktion med minimipunkten (2, −3) kan skrivas ⟦m⟧f(x) = a(x − 2)² − 3, ⟦t⟧där a > 0. ⟦t⟧Villkoret f(0) = 5 ger 4a − 3 = 5, alltså a = 2. ⟦t⟧Då är ⟦m⟧f(5) = 2 · 3² − 3 = 18 − 3 = 15. ⟦f:A⟧6 får man om man glömmer att bestämma a och räknar med a = 1: 9 − 3. ⟦f:C⟧21 får man om man tar fel tecken på minimivärdet i sista steget och räknar 18 + 3. ⟦f:D⟧95 får man om man skriver funktionen som a(x + 2)² − 3; f(0) ger då också a = 2, men f(5) blir 2 · 7² − 3 = 95."
+ },
+ "ovn-xyz-111": {
+  "fp": "rmc8z7",
+  "text": "⟦t⟧Eftersom 4^x = (2²)^x = (2^x)² kan man sätta t = 2^x. ⟦t⟧Ekvationen blir ⟦m⟧t² − 6t + 8 = 0, ⟦t⟧alltså (t − 2)(t − 4) = 0, så t = 2 eller t = 4. ⟦t⟧2^x = 2 ger x = 1 och 2^x = 4 ger x = 2. ⟦s⟧Summan av lösningarna är 1 + 2 = 3. ⟦f:C⟧6 är summan av t-värdena, 2 + 4; där har man glömt att gå tillbaka från t till x. ⟦f:D⟧8 är produkten av t-värdena, 2 · 4, som man kan läsa av som konstanttermen. ⟦f:A⟧1 får man om man skriver 4^x som 2 · 2^x i stället för (2^x)²; då blir ekvationen 2t − 6t + 8 = 0 med den enda lösningen t = 2, alltså x = 1."
+ },
+ "ovn-xyz-112": {
+  "fp": "1bxr7rp",
+  "text": "⟦t⟧Kvadreringsreglerna ger (x + y)² = x² + 2xy + y² och (x − y)² = x² − 2xy + y². ⟦t⟧Skillnaden mellan dem är 4xy, så ⟦m⟧(x − y)² = (x + y)² − 4xy = 49 − 40 = 9. ⟦t⟧Kontroll: talen 5 och 2 uppfyller villkoren, och (5 − 2)² = 9. ⟦f:B⟧29 får man om man bara drar bort 2xy och därmed räknar ut x² + y² = 49 − 20 i stället för (x − y)². ⟦f:C⟧39 får man om man drar bort xy en gång: 49 − 10. ⟦f:D⟧89 får man om man adderar 4xy i stället för att subtrahera."
+ },
+ "ovn-xyz-113": {
+  "fp": "kqqh05",
+  "text": "⟦t⟧Att flytta grafen 3 steg åt höger innebär att x byts mot x − 3, och att flytta den 2 steg nedåt innebär att man drar bort 2. ⟦t⟧Den nya ekvationen är ⟦m⟧y = (x − 3)² − 2 = x² − 6x + 9 − 2 = x² − 6x + 7. ⟦t⟧Kontroll: den nya minimipunkten ska vara (3, −2), och 9 − 18 + 7 = −2. ⟦f:A⟧y = x² + 6x + 7 kommer från (x + 3)² − 2, som flyttar grafen 3 steg åt vänster. ⟦f:B⟧y = x² − 6x + 11 kommer från (x − 3)² + 2, som flyttar grafen uppåt i stället för nedåt. ⟦f:D⟧y = x² + 7 får man om man skriver (x − 3)² som x² + 9 och glömmer mittentermen −6x."
+ },
+ "ovn-xyz-114": {
+  "fp": "1jlwqlh",
+  "text": "⟦t⟧Uttrycken är bara definierade när x ≠ 2. ⟦t⟧Multiplicera båda leden med x − 2: ⟦m⟧x = 2 + 3(x − 2) = 3x − 4, ⟦t⟧vilket ger x = 2. ⟦t⟧Men x = 2 gör nämnarna noll och är därför ingen lösning. ⟦t⟧Man ser det också om man flyttar över bråket: (x − 2)/(x − 2) = 3. Vänsterledet är 1 för alla tillåtna x, och 1 = 3 är omöjligt. ⟦s⟧Ekvationen saknar alltså lösning. ⟦f:C⟧x = 2 får man om man glömmer att pröva svaret mot villkoret x ≠ 2. ⟦f:D⟧x = 5 får man om man glömmer att multiplicera 3 med x − 2 och skriver x = 2 + 3. ⟦f:B⟧x = 0 får man om man bara multiplicerar x-termen med 3 och skriver 3(x − 2) som 3x − 2; då blir x = 3x."
+ },
+ "ovn-xyz-115": {
+  "fp": "1bs07x7",
+  "text": "⟦t⟧Lös ut y ur den andra ekvationen: ⟦m⟧y = 5 − 3x. ⟦t⟧Insättning i den första ger ⟦m⟧ax + 10 − 6x = 4, ⟦t⟧alltså (a − 6)x = −6. ⟦s⟧Om a = 6 blir vänsterledet 0 för alla x, och 0 = −6 är omöjligt, så systemet saknar lösning. ⟦t⟧För alla andra a finns exakt en lösning. ⟦t⟧Geometriskt är linjerna då parallella: 6x + 2y = 4 är samma sak som 3x + y = 2, som aldrig kan gälla samtidigt som 3x + y = 5. ⟦f:A⟧−6 får man med ett teckenfel när man flyttar 6x. ⟦f:C⟧3/2 får man om man ställer upp proportionen mellan koefficienterna fel, a/3 = 1/2 i stället för a/3 = 2/1. ⟦f:B⟧2/3 får man om man jämför koefficienterna korsvis fel och räknar 3a = 2 i stället för a · 1 = 2 · 3."
+ },
+ "ovn-xyz-116": {
+  "fp": "9lxopr",
+  "text": "⟦m⟧2^10 + 2^10 = 2 · 2^10 = 2^11. ⟦t⟧Då är ⟦m⟧√(2^11) = √(2^10 · 2) = √(2^10) · √2 = 2^5 · √2 = 32√2. ⟦f:D⟧1024 får man om man adderar exponenterna och tror att 2^10 + 2^10 = 2^20; roten ur det är 2^10 = 1024. ⟦f:C⟧64 får man om man flyttar ut faktorn 2 ur roten utan att dra roten ur den: 2 · 2^5. ⟦f:A⟧32 får man om man bara drar roten ur den ena termen, √(2^10) = 2^5."
+ },
+ "ovn-xyz-117": {
+  "fp": "1bu90vu",
+  "text": "⟦m⟧f(x + 1) · f(x − 1) = 3^(x + 1) · 3^(x − 1). ⟦t⟧Vid multiplikation av potenser med samma bas adderas exponenterna: ⟦m⟧(x + 1) + (x − 1) = 2x. ⟦s⟧Produkten är alltså 3^(2x) = f(2x). ⟦t⟧Kontroll med x = 1: f(2) · f(0) = 9 · 1 = 9 och f(2) = 9. ⟦f:A⟧f(x) får man om man tror att +1 och −1 tar ut varandra utan att man tar hänsyn till att det finns två faktorer 3^x. ⟦f:B⟧2 · f(x) får man om man tror att 3^x · 3^x = 2 · 3^x. ⟦f:D⟧f(x² − 1) får man om man multiplicerar exponenterna i stället för att addera dem: (x + 1)(x − 1) = x² − 1."
+ },
+ "ovn-xyz-118": {
+  "fp": "18ai2wv",
+  "text": "⟦t⟧Räkna potenserna exakt: (2/3)^5 = 32/243, som är större än 1/10 eftersom 320 > 243. ⟦t⟧(2/3)^6 = 64/729, som är mindre än 1/10 eftersom 640 < 729. ⟦s⟧Det minsta n är alltså 6. ⟦f:A,B,D⟧De andra svaren får man om man avrundar 2/3 för grovt. ⟦f:A⟧Med 0,5 blir 0,5^4 = 0,0625 < 0,1, vilket ger 4. ⟦f:B⟧Med 0,6 blir 0,6^5 = 0,07776 < 0,1 men 0,6^4 = 0,1296, vilket ger 5. ⟦f:D⟧Med 0,7 blir 0,7^6 ≈ 0,118 men 0,7^7 ≈ 0,082, vilket ger 7."
+ },
+ "ovn-xyz-119": {
+  "fp": "1i5avbc",
+  "text": "⟦t⟧Konjugatregeln ger ⟦m⟧(a − b)(a + b) = 21. ⟦t⟧Eftersom a och b är positiva heltal är a + b ett positivt heltal som är större än a − b, och 21 kan skrivas som 1 · 21 eller 3 · 7. ⟦t⟧a − b = 1 och a + b = 21 ger a = 11 och b = 10. ⟦t⟧a − b = 3 och a + b = 7 ger a = 5 och b = 2. ⟦t⟧Kontroll: 121 − 100 = 21 och 25 − 4 = 21. ⟦s⟧Summan av de möjliga värdena på a är 11 + 5 = 16. ⟦f:A,B⟧11 får man om man bara hittar uppdelningen 1 · 21 och 5 om man bara hittar 3 · 7. ⟦f:C⟧12 är summan av de möjliga värdena på b, 10 + 2, inte på a."
+ },
+ "ovn-xyz-120": {
+  "fp": "7cy3z8",
+  "text": "⟦t⟧Sätt y = f(x). ⟦t⟧Ekvationen f(y) = 3 blir ⟦m⟧y² − 2y − 3 = 0, ⟦t⟧alltså (y − 3)(y + 1) = 0, så y = 3 eller y = −1. ⟦t⟧Fall 1: x² − 2x = 3 ger (x − 3)(x + 1) = 0, alltså x = 3 eller x = −1. ⟦t⟧Fall 2: x² − 2x = −1 ger (x − 1)² = 0, alltså bara x = 1. ⟦s⟧Sammanlagt finns tre olika lösningar: −1, 1 och 3. ⟦f:D⟧4 får man om man tror att varje fall ger två olika lösningar, men x = 1 är en dubbelrot. ⟦f:B⟧2 får man om man bara löser fall 1, till exempel för att man tror att f(x) inte kan bli negativt. ⟦f:A⟧1 får man om man bara löser fall 2."
+ },
+ "ovn-xyz-121": {
+  "fp": "qu7dfu",
+  "text": "⟦t⟧Vinkelsumman i en n-hörning är (n − 2) · 180°. ⟦t⟧Ekvationen ⟦m⟧(n − 2) · 180 = 1 440 ⟦t⟧ger n − 2 = 8, alltså n = 10. ⟦s⟧Yttervinklarna i en månghörning har alltid summan 360°, så varje yttervinkel är 360°/10 = 36°. ⟦t⟧Kontroll: varje inre vinkel är 1 440°/10 = 144°, och 180° − 144° = 36°. ⟦f:B⟧45° får man om man glömmer −2 i formeln och tror att månghörningen har 1 440/180 = 8 hörn. ⟦f:C⟧60° får man om man drar ifrån 2 i stället för att lägga till 2 och får n = 6. ⟦f:D⟧144° är storleken på varje inre vinkel, inte på yttervinkeln."
+ },
+ "ovn-xyz-122": {
+  "fp": "14asl4",
+  "text": "⟦t⟧Vinkeln C är 180° − 50° − 70° = 60°, och bisektrisen delar den i två vinklar på 30°. ⟦t⟧I triangeln ADC är alltså vinkeln A 50° och vinkeln ACD 30°, ⟦s⟧så vinkeln ADC är 180° − 50° − 30° = 100°. ⟦f:B⟧80° är vinkeln BDC i den andra deltriangeln (180° − 70° − 30°). ⟦f:A⟧70° får man om man glömmer att halvera vinkeln C och räknar 180° − 50° − 60°. ⟦f:D⟧130° får man om man använder att vinkeln ADC är yttervinkel till triangeln BDC men lägger ihop vinkeln B med hela vinkeln C, 70° + 60°, i stället för med halva, 70° + 30°."
+ },
+ "ovn-xyz-123": {
+  "fp": "12x9q54",
+  "text": "⟦t⟧Vattnet står 3/4 · 40 = 30 cm högt, ⟦t⟧så vattnets volym är ⟦m⟧60 · 30 · 30 = 54 000 cm³. ⟦s⟧Eftersom 1 liter = 1 dm³ = 1 000 cm³ är det 54 liter. ⟦f:D⟧72 liter är hela akvariets volym, 60 · 30 · 40 = 72 000 cm³; man har glömt att det bara är fyllt till tre fjärdedelar. ⟦f:B⟧18 liter är volymen av den tomma delen överst, alltså en fjärdedel av akvariet. ⟦f:A⟧5,4 liter får man om man tror att 1 liter är 10 000 cm³."
+ },
+ "ovn-xyz-124": {
+  "fp": "rt5rz4",
+  "text": "⟦t⟧Med radien r är arean πr² och omkretsen 2πr. ⟦t⟧Villkoret πr² = 2πr ger, efter division med πr (r > 0), att r = 2 cm. ⟦s⟧Diametern är 2r = 4 cm. ⟦f:B⟧2 cm är radien, inte diametern. ⟦f:A⟧1 cm får man om man skriver arean som πd² i stället för πr² = πd²/4: då ger πd² = πd att d = 1. ⟦f:D⟧8 cm får man om man blandar ihop radie och diameter i omkretsformeln och skriver omkretsen som 2πd = 4πr: då ger πr² = 4πr att r = 4 och d = 8."
+ },
+ "ovn-xyz-125": {
+  "fp": "t39b77",
+  "text": "⟦t⟧Skillnaden i x-led är 4 − (−2) = 6 och skillnaden i y-led är −5 − 3 = −8. ⟦t⟧Enligt Pythagoras sats är avståndet ⟦m⟧√(6² + 8²) = √(36 + 64) = √100 = 10. ⟦f:C⟧2√17 = √68 får man med ett teckenfel i x-led, 4 − 2 = 2, så att avståndet blir √(2² + 8²). ⟦f:B⟧2√10 = √40 får man med ett teckenfel i y-led, −5 + 3 = −2, så att avståndet blir √(6² + 2²). ⟦f:A⟧2√2 = √8 får man med teckenfel i båda leden, √(2² + 2²)."
+ },
  "ovn-xyz-126": {
   "fp": "11ee06s",
   "text": "⟦t⟧Rita en rektangel med hörnen (0, 0), (6, 0), (6, 5) och (0, 5) runt triangeln. Rektangeln har arean 6 · 5 = 30. ⟦t⟧Utanför triangeln men inuti rektangeln finns tre rätvinkliga trianglar: en under sidan från (0, 0) till (6, 2) med arean 6 · 2/2 = 6, en till höger om sidan från (6, 2) till (2, 5) med arean 4 · 3/2 = 6 och en till vänster om sidan från (2, 5) till (0, 0) med arean 2 · 5/2 = 5. ⟦t⟧Triangelns area är ⟦m⟧30 − 6 − 6 − 5 = 13. ⟦f:D⟧18 får man om man bara drar bort två av de tre trianglarna; den smala triangeln vid y-axeln är lätt att missa eftersom ett hörn ligger i origo. ⟦f:C⟧17 är summan av de tre bortskurna trianglarna, inte triangelns egen area. ⟦f:B⟧15 får man om man räknar som om basen 6 låg längs x-axeln och höjden var 5, alltså 6 · 5/2, men ingen av triangelns sidor ligger längs en axel."
+ },
+ "ovn-xyz-127": {
+  "fp": "l68xee",
+  "text": "⟦t⟧Om kateterna är 3x och 4x är hypotenusan √(9x² + 16x²) = 5x. ⟦t⟧Omkretsen blir ⟦m⟧3x + 4x + 5x = 12x = 36, ⟦t⟧alltså x = 3. ⟦s⟧Kateterna är 9 cm och 12 cm, och arean är 9 · 12/2 = 54 cm². ⟦f:A⟧18 cm² får man om man utgår från triangeln med sidorna 3, 4 och 5, som har omkretsen 12 och arean 6, och multiplicerar arean med längdskalan 3 i stället för med 3² = 9. ⟦f:D⟧108 cm² får man om man glömmer att dela med 2. ⟦f:C⟧90 cm² = 12 · 15/2 får man om man använder hypotenusan 15 cm som om den vore en katet."
+ },
+ "ovn-xyz-128": {
+  "fp": "ejo1tq",
+  "text": "⟦t⟧Figurens kant består av tre av kvadratens sidor, 3 · 4 = 12 cm, och halvcirkelbågen. ⟦t⟧En hel cirkel med diametern 4 cm har omkretsen π · 4 = 4π cm, så halvcirkelbågen är 2π cm. ⟦s⟧Omkretsen blir (12 + 2π) cm. ⟦f:B,C,D⟧(16 + 2π) cm får man om man räknar med alla fyra kvadratsidorna, men den sida som är halvcirkelns diameter ligger inuti figuren. (12 + 4π) cm får man om man använder 4 cm som radie, så att halvcirkelbågen blir π · 4. (16 + 4π) cm får man om man gör båda misstagen."
+ },
+ "ovn-xyz-129": {
+  "fp": "2v7wv1",
+  "text": "⟦t⟧Radien är 30 cm, så volymen är ⟦m⟧π · 30² · 80 = π · 900 · 80 = 72 000π cm³. ⟦s⟧Eftersom 1 liter = 1 000 cm³ rymmer tunnan 72π liter. ⟦f:D⟧288π liter får man om man använder diametern 60 cm som radie: π · 3 600 · 80 = 288 000π cm³. ⟦f:B⟧24π liter får man om man delar med 3 som i formeln för en kons volym; en cylinder ska inte delas med 3. ⟦f:A⟧7,2π liter får man om man tror att 1 liter är 10 000 cm³."
+ },
+ "ovn-xyz-130": {
+  "fp": "mqrs2c",
+  "text": "⟦t⟧Kalla skuggans längd s. ⟦t⟧Ljusstrålen från lampan över personens huvud till skuggans spets bildar två likformiga rätvinkliga trianglar: en med stolpen (6 m) och sträckan från stolpen till skuggans spets (3 + s) som kateter, och en med personen (1,5 m) och skuggan (s). ⟦t⟧Det ger ⟦m⟧1,5/6 = s/(3 + s), ⟦s⟧alltså 6s = 1,5s + 4,5 och s = 1 m. ⟦t⟧Kontroll: 1,5/1 = 6/4. ⟦f:D⟧4 m är avståndet från stolpen till skuggans spets, inte skuggans längd. ⟦f:B⟧0,75 m får man om man jämför med sträckan 3 m i stället för 3 + s, alltså s/3 = 1,5/6. ⟦f:A⟧0,6 m får man om man använder den lilla triangeln ovanför personens huvud men lägger ihop höjderna i stället för att ta skillnaden: 1,5/s = (6 + 1,5)/3 i stället för 1,5/s = (6 − 1,5)/3."
+ },
+ "ovn-xyz-131": {
+  "fp": "17il0x",
+  "text": "⟦t⟧Två linjer är vinkelräta när produkten av deras riktningskoefficienter är −1, så L har riktningskoefficienten −1/2. ⟦t⟧Genom (2, 3) ger det ⟦m⟧y = 3 − (x − 2)/2. ⟦t⟧Sätt y = 0: ⟦m⟧(x − 2)/2 = 3, ⟦s⟧alltså x − 2 = 6 och x = 8. ⟦f:A⟧−4 får man om man glömmer teckenbytet och använder riktningskoefficienten 1/2: då ger 0 = 3 + (x − 2)/2 att x = −4. ⟦f:C⟧3,5 får man om man byter tecken men inte inverterar och använder −2: 0 = 3 − 2(x − 2) ger x = 3,5. ⟦f:B⟧0,5 får man om man använder samma riktningskoefficient 2 som den givna linjen, men då blir linjerna parallella i stället för vinkelräta."
+ },
+ "ovn-xyz-132": {
+  "fp": "1dfdqua",
+  "text": "⟦t⟧1 cm på kartan motsvarar 25 000 cm = 250 m i verkligheten. ⟦t⟧Då motsvarar 1 cm² på kartan 250 m · 250 m = 62 500 m², ⟦t⟧och 8 cm² motsvarar ⟦m⟧8 · 62 500 = 500 000 m² = 50 hektar. ⟦t⟧Areor skalas med kvadraten av längdskalan. ⟦f:A⟧0,2 hektar får man om man bara multiplicerar med längdskalan en gång: 8 · 250 = 2 000 m². ⟦f:B⟧0,5 hektar får man om man gör fel i omvandlingen och tror att 25 000 cm är 25 m; då motsvarar 1 cm² bara 625 m², och 8 · 625 = 5 000 m². ⟦f:D⟧500 hektar får man om man räknar rätt till 500 000 m² men tror att 1 hektar är 1 000 m²."
  },
  "ovn-xyz-133": {
   "fp": "1iysgo6",
   "text": "⟦t⟧Höjden, radien och sträckan från spetsen till bottenytans kant bildar en rätvinklig triangel med hypotenusan 10 cm. Höjden är ⟦m⟧√(10² − 6²) = √64 = 8 cm. ⟦t⟧Volymen är ⟦m⟧πr²h/3 = π · 36 · 8/3 = 96π cm³. ⟦f:C⟧120π cm³ får man om man använder sträckan 10 cm som höjd: π · 36 · 10/3. ⟦f:A⟧48π cm³ får man om man räknar höjden som 10 − 6 = 4 cm i stället för att använda Pythagoras sats. ⟦f:D⟧288π cm³ får man om man glömmer att dela med 3 och räknar som för en cylinder."
  },
+ "ovn-xyz-134": {
+  "fp": "1t7uih",
+  "text": "⟦t⟧Diagonalerna i en romb halverar varandra under rät vinkel. ⟦t⟧Varje sida är därför hypotenusa i en rätvinklig triangel med kateterna 5 cm och 12 cm, och sidan är ⟦m⟧√(25 + 144) = 13 cm. ⟦t⟧Rombens area är diagonalernas produkt delad med 2: ⟦m⟧10 · 24/2 = 120 cm². ⟦s⟧Romben är en parallellogram, så arean är också sida gånger höjd: 13h = 120, och höjden är h = 120/13 cm, ungefär 9,2 cm. ⟦f:C⟧13 cm är sidans längd; avståndet mellan två motstående sidor är kortare än sidan eftersom sidorna inte står vinkelrätt mot varandra. ⟦f:B⟧10 cm är den kortare diagonalen, som inte är vinkelrät mot sidorna. ⟦f:D⟧240/13 cm får man om man glömmer att dela diagonalernas produkt med 2 när man räknar ut arean."
+ },
+ "ovn-xyz-135": {
+  "fp": "1v3nei4",
+  "text": "⟦t⟧Dra sträckor från cirkelns medelpunkt till triangelns tre hörn. ⟦t⟧Triangeln delas då i tre trianglar som alla har höjden r mot var sin sida av den stora triangeln. ⟦t⟧Deras areor blir tillsammans ⟦m⟧6r/2 + 8r/2 + 10r/2 = 12r, ⟦t⟧och det ska vara lika med triangelns area 6 · 8/2 = 24 cm². ⟦s⟧Alltså är r = 2 cm. ⟦f:A⟧1 cm får man om man delar arean med hela omkretsen, 24/24, i stället för med halva omkretsen. ⟦f:C⟧2,4 cm är halva höjden mot hypotenusan (höjden är 6 · 8/10 = 4,8 cm), men den inskrivna cirkelns diameter är inte lika med den höjden. ⟦f:D⟧5 cm är radien i den omskrivna cirkeln, som går genom triangelns hörn och har hypotenusan som diameter."
+ },
+ "ovn-xyz-136": {
+  "fp": "1y7mrnz",
+  "text": "⟦t⟧Minutvisaren rör sig 360°/60 = 6° per minut och pekar efter 40 minuter 240° från tolvan. ⟦t⟧Timvisaren rör sig 360°/12 = 30° per timme, alltså 0,5° per minut. ⟦t⟧Klockan 3.40 har den rört sig ⟦m⟧3 · 30° + 40 · 0,5° = 110° från tolvan. ⟦s⟧Vinkeln mellan visarna är 240° − 110° = 130°, och den andra vinkeln runt urtavlan är 230°, så den minsta är 130°. ⟦f:D⟧150° får man om man låter timvisaren stå kvar exakt på trean (90°). ⟦f:B⟧120° får man om man i stället låter timvisaren peka rakt på fyran (120°); den har bara hunnit två tredjedelar av vägen dit. ⟦f:A⟧110° är timvisarens vinkel från tolvan, inte vinkeln mellan visarna."
+ },
+ "ovn-xyz-137": {
+  "fp": "1io5it9",
+  "text": "⟦t⟧Den kortaste vägen går över två intilliggande sidoytor. ⟦t⟧Viker man ut de två ytorna så att de ligger i samma plan bildar de en rektangel som är 3 cm bred och 6 cm lång, och de två hörnen hamnar i rektangelns motstående hörn. ⟦t⟧Den kortaste vägen är rektangelns diagonal: ⟦m⟧√(3² + 6²) = √45 = 3√5 cm, ungefär 6,7 cm. ⟦f:B⟧3√3 cm är rymddiagonalen, som går rakt genom kuben, och den vägen kan myran inte ta. ⟦f:A⟧3√2 cm är diagonalen i en sidoyta, men den leder till ett hörn på samma sidoyta, inte till det motsatta hörnet. ⟦f:C⟧6 cm är bara den utvikta rektangelns långsida; man har glömt att vägen samtidigt går 3 cm i sidled."
+ },
+ "ovn-xyz-138": {
+  "fp": "1rzvnbr",
+  "text": "⟦t⟧I en triangel är varje sida kortare än summan av de två andra (triangelolikheten). ⟦t⟧Det ger x < 4 + 9 = 13 och 9 < 4 + x, alltså x > 5. ⟦s⟧Heltalen som uppfyller 5 < x < 13 är 6, 7, 8, 9, 10, 11 och 12, sju stycken. ⟦f:D⟧9 får man om man tar med båda gränsvärdena 5 och 13; då ligger de tre punkterna på en rät linje och bildar ingen triangel. ⟦f:C⟧8 får man om man tar med det ena gränsvärdet. ⟦f:A⟧6 får man om man räknar antalet som 12 − 6 och glömmer att båda ändpunkterna ingår."
+ },
+ "ovn-xyz-139": {
+  "fp": "o2bx81",
+  "text": "⟦t⟧Låt P = (x, 0). ⟦t⟧Kvadraterna på avstånden ska vara lika: ⟦m⟧(x − 1)² + 4² = (x − 7)² + 2². ⟦t⟧Det ger x² − 2x + 17 = x² − 14x + 53, ⟦s⟧alltså 12x = 36 och x = 3. ⟦t⟧Kontroll: avståndet i kvadrat till A är 2² + 4² = 20 och till B är 4² + 2² = 20. ⟦f:C⟧4 är x-koordinaten för mittpunkten på AB, men den punkten ligger inte på x-axeln, och punkten (4, 0) ligger närmare B än A. ⟦t⟧P ligger på mittpunktsnormalen till AB, som går genom (4, 3) och har riktningskoefficienten 3 eftersom AB har riktningskoefficienten −1/3. ⟦f:D⟧5 får man om man använder −3 i stället för 3: 0 − 3 = −3(x − 4) ger x = 5. ⟦f:A⟧−5 får man om man bara byter tecken och använder 1/3: 0 − 3 = (x − 4)/3 ger x = −5."
+ },
+ "ovn-xyz-140": {
+  "fp": "16wrrzn",
+  "text": "⟦t⟧Från varje sida klipps en kvadrat bort i båda ändarna, så lådans botten blir 30 − 2 · 4 = 22 cm lång och 20 − 2 · 4 = 12 cm bred. ⟦t⟧Höjden är 4 cm, och volymen är ⟦m⟧22 · 12 · 4 = 1 056 cm³. ⟦f:B⟧1 664 cm³ = 26 · 16 · 4 får man om man bara drar bort 4 cm från längden och bredden, alltså bara en kvadrat per sida. ⟦f:C⟧2 144 cm³ får man om man drar bort de fyra kvadraternas area från arket, 600 − 4 · 16 = 536 cm², och multiplicerar med höjden; men kanterna som viks upp blir lådans väggar och inte en del av botten. ⟦f:D⟧2 400 cm³ = 30 · 20 · 4 får man om man inte drar bort något alls."
+ },
+ "ovn-xyz-141": {
+  "fp": "ppict7",
+  "text": "⟦t⟧En tangent är vinkelrät mot radien i tangeringspunkten, så trianglarna OAP och OBP är rätvinkliga med hypotenusan OP = 13 cm och kateten 5 cm. ⟦t⟧Den andra kateten, tangentsträckan, är ⟦m⟧√(13² − 5²) = √144 = 12 cm. ⟦s⟧Varje triangel har arean 5 · 12/2 = 30 cm², och fyrhörningen består av två sådana trianglar: 60 cm². ⟦f:A⟧30 cm² är arean av bara den ena triangeln. ⟦f:D⟧120 cm² får man om man glömmer att dela med 2 i triangelarean. ⟦f:C⟧65 cm² får man om man använder formeln för en drake, diagonalernas produkt delad med 2, med diagonalerna 13 cm och 10 cm; men diagonalen AB är en korda och inte en diameter, så den är kortare än 10 cm."
+ },
+ "ovn-xyz-142": {
+  "fp": "ml4m1s",
+  "text": "⟦t⟧Avståndet mellan medelpunkterna är 6 cm, eftersom varje medelpunkt ligger på den andra cirkeln. ⟦t⟧En skärningspunkt ligger 6 cm från båda medelpunkterna, så den bildar tillsammans med medelpunkterna en liksidig triangel med sidan 6 cm. ⟦t⟧Höjden i en sådan triangel är ⟦m⟧√(6² − 3²) = √27 = 3√3 cm. ⟦s⟧Skärningspunkterna ligger symmetriskt på var sin sida om sträckan mellan medelpunkterna, så avståndet mellan dem är 2 · 3√3 = 6√3 cm. ⟦f:A⟧3√3 cm är bara den ena triangelns höjd. ⟦f:B⟧6 cm får man om man tror att avståndet är lika med radien. ⟦f:C⟧6√2 cm får man om man antar att radierna till en skärningspunkt bildar rät vinkel, men vinkeln är 60°."
+ },
+ "ovn-xyz-143": {
+  "fp": "1l29wjr",
+  "text": "⟦t⟧En triangel med ena sidan som diameter och tredje hörnet på cirkeln är rätvinklig, med den räta vinkeln vid C (Thales sats). ⟦t⟧Då är ⟦m⟧BC = √(10² − 6²) = 8 cm, ⟦t⟧och triangeln har arean 6 · 8/2 = 24 cm². ⟦t⟧Halvcirkeln har radien 5 cm och arean π · 5²/2 = 12,5π cm². ⟦s⟧Den del som ligger utanför triangeln är (12,5π − 24) cm². ⟦f:A⟧(12,5π − 30) cm² får man om man räknar triangelns area som 6 · 10/2, som om AC och AB vore vinkelräta. ⟦f:C⟧(25π − 24) cm² får man om man drar triangeln från hela cirkelns area. ⟦f:D⟧(50π − 24) cm² får man om man använder diametern 10 cm som radie i halvcirkelns area."
+ },
+ "ovn-xyz-144": {
+  "fp": "1eef6a9",
+  "text": "⟦t⟧Linjerna skär varandra där x = −2x + 6, alltså i punkten (2, 2). ⟦t⟧Linjen y = x skär x-axeln i origo och linjen y = −2x + 6 skär x-axeln i (3, 0). ⟦t⟧Triangeln har hörnen (0, 0), (3, 0) och (2, 2), så basen längs x-axeln är 3 och höjden är 2. ⟦s⟧Arean är 3 · 2/2 = 3. ⟦f:A⟧2 får man om man tar skärningspunktens x-koordinat 2 som bas i stället för avståndet 3 mellan linjernas skärningar med x-axeln. ⟦f:C⟧6 får man om man glömmer att dela med 2. ⟦f:D⟧9 = 3 · 6/2 får man om man använder den andra linjens skärning med y-axeln, 6, som höjd, men den punkten är inte ett hörn i triangeln."
+ },
+ "ovn-xyz-145": {
+  "fp": "1l6ze3w",
+  "text": "⟦t⟧Trianglarna ABC och NBC har samma bas BC. ⟦t⟧Eftersom N ligger mitt på sträckan från A till punkten M på BC, ligger N på halva höjden över BC jämfört med A. ⟦s⟧Triangeln NBC har alltså samma bas och halva höjden, och därmed halva arean: 48/2 = 24 cm². ⟦f:B⟧12 cm² är arean av triangeln ABN: triangeln ABM är halva ABC, alltså 24 cm², och N halverar den. ⟦f:C⟧16 cm² är en tredjedel av arean, vilket gäller om N är tyngdpunkten, men tyngdpunkten ligger två tredjedelar av vägen från A till M, inte halvvägs. ⟦f:A⟧8 cm² är en sjättedel av arean, storleken på var och en av de sex delar som triangelns tre medianer tillsammans delar den i."
+ },
+ "ovn-xyz-146": {
+  "fp": "ns06yf",
+  "text": "⟦t⟧Sträckor från mittpunkten till hörnen delar en regelbunden sexhörning i sex liksidiga trianglar med sidan 4 cm. ⟦t⟧Höjden i en sådan triangel är √(4² − 2²) = √12 = 2√3 cm, så varje triangel har arean 4 · 2√3/2 = 4√3 cm². ⟦s⟧Sexhörningens area är 6 · 4√3 = 24√3 cm². ⟦f:C⟧16√3 cm² är arean av bara rektangeln i mitten, 4 cm gånger 4√3 cm; man har glömt de två trianglarna på sidorna, som har arean 4√3 cm² vardera. ⟦f:B⟧24 cm² får man om man tar halva sidan, 2 cm, som höjd i varje triangel. ⟦f:A⟧12√3 cm² får man om man tror att sexhörningen består av tre liksidiga trianglar i stället för sex."
+ },
+ "ovn-xyz-147": {
+  "fp": "1ld1i32",
+  "text": "⟦t⟧Kvadratkomplettera: x² − 6x = (x − 3)² − 9 och y² + 8y = (y + 4)² − 16. ⟦t⟧Ekvationen blir ⟦m⟧(x − 3)² + (y + 4)² = 25, ⟦s⟧alltså en cirkel med medelpunkten (3, −4) och radien √25 = 5. ⟦f:D⟧25 är kvadraten på radien; man har glömt att dra roten ur. ⟦f:B⟧7 får man om man lägger ihop 3 och 4 i stället för att använda Pythagoras sats på 3 och 4. ⟦f:C⟧10 = √(6² + 8²) får man om man använder koefficienterna 6 och 8 direkt utan att halvera dem; 10 är cirkelns diameter."
+ },
+ "ovn-xyz-148": {
+  "fp": "wkwje8",
+  "text": "⟦t⟧Radien OA är vinkelrät mot tangenten, så vinkeln OAB är 90° − 35° = 55°. ⟦t⟧Triangeln OAB är likbent eftersom OA och OB är radier, så även vinkeln OBA är 55°. ⟦t⟧Medelpunktsvinkeln blir ⟦m⟧AOB = 180° − 2 · 55° = 70°. ⟦t⟧Det stämmer med regeln att vinkeln mellan en tangent och en korda är hälften av medelpunktsvinkeln. ⟦f:B⟧55° är basvinkeln OAB, inte vinkeln vid O. ⟦f:D⟧110° är summan av de två basvinklarna, 2 · 55°, som man glömt att dra från 180°. ⟦f:A⟧35° får man om man tror att medelpunktsvinkeln är lika stor som vinkeln mot tangenten; det är i stället en randvinkel mot samma båge som är 35°."
+ },
+ "ovn-xyz-149": {
+  "fp": "18m8fb9",
+  "text": "⟦t⟧Rabatten och gången bildar tillsammans en cirkel med radien 4 + 1 = 5 m. ⟦t⟧Gångens area är skillnaden mellan de två cirklarnas areor: ⟦m⟧π · 5² − π · 4² = 25π − 16π = 9π m². ⟦f:C⟧8π m² får man om man multiplicerar rabattens omkrets, 2π · 4 = 8π m, med gångens bredd; det ger för lite eftersom gångens yttre kant är längre än den inre. ⟦f:B⟧4,25π m² får man om man tror att den yttre radien bara blir 4,5 m, som om gångens bredd lades till diametern i stället för till radien. ⟦f:A⟧π m² = π · 1² får man om man räknar som om gången vore en cirkel med radien 1 m."
+ },
+ "ovn-xyz-150": {
+  "fp": "odq1l0",
+  "text": "⟦t⟧En kvadrat med sidan s har diagonalen s√2, så kvadratens sida är 6 cm och omkretsen 24 cm. ⟦t⟧Triangeln har då sidan 24/3 = 8 cm. ⟦t⟧Höjden i triangeln är ⟦m⟧√(8² − 4²) = √48 = 4√3 cm, ⟦s⟧och arean är 8 · 4√3/2 = 16√3 cm². ⟦f:A⟧8√3 cm² får man om man tror att kvadratens sida är halva diagonalen, 3√2 cm; då blir omkretsen 12√2 cm, triangelns sida 4√2 cm och arean 8√3 cm². ⟦f:B⟧9√3 cm² är arean av en liksidig triangel med sidan 6 cm, alltså samma sida som kvadraten i stället för samma omkrets. ⟦f:C⟧16 cm² får man om man använder halva sidan, 4 cm, som höjd i triangeln."
+ },
+ "ovn-xyz-151": {
+  "fp": "1f6vb0n",
+  "text": "⟦t⟧Triangeln ABC är likbent med AB = AC, så basvinklarna B och C är lika stora: (180° − 40°)/2 = 70° vardera. ⟦t⟧Triangeln BCD är också likbent, med BD = BC, så vinkeln BDC är lika stor som vinkeln BCD, alltså 70°. ⟦s⟧Då är vinkeln DBC = 180° − 70° − 70° = 40°, och vinkeln ABD = 70° − 40° = 30°. ⟦f:C⟧40° är vinkeln DBC, den andra delen av vinkeln B. ⟦f:B⟧35° får man om man antar att BD delar vinkeln B mitt itu, men det framgår inte av uppgiften och stämmer inte. ⟦f:D⟧70° är hela vinkeln ABC."
+ },
+ "ovn-xyz-152": {
+  "fp": "m112s2",
+  "text": "⟦t⟧Bottenytan är en cirkel med arean π · 3² = 9π cm². ⟦t⟧Mantelytan är en rektangel med höjden 10 cm och bredden lika med bottenytans omkrets, 2π · 3 = 6π cm, så den har arean 60π cm². ⟦s⟧Tillsammans blir det 9π + 60π = 69π cm². ⟦f:D⟧78π cm² får man om man även räknar med ett lock, 9π cm² till, men burken saknar lock. ⟦f:B⟧60π cm² är bara mantelytan. ⟦f:A⟧39π cm² får man om man räknar mantelytan som πrh = 30π cm² i stället för 2πrh."
+ },
+ "ovn-xyz-153": {
+  "fp": "aupow2",
+  "text": "⟦t⟧Spegling i linjen y = x byter plats på koordinaterna: (3, −2) blir (−2, 3). ⟦s⟧Spegling i y-axeln byter tecken på x-koordinaten: (−2, 3) blir (2, 3). ⟦f:C⟧(−2, 3) är punkten efter den första speglingen; man har glömt den andra. ⟦f:B⟧(−2, −3) får man om man speglar i x-axeln i stället för i y-axeln i det andra steget. ⟦f:A⟧(−3, −2) får man om man bara speglar den ursprungliga punkten i y-axeln och hoppar över speglingen i linjen y = x."
+ },
+ "ovn-xyz-154": {
+  "fp": "alc93j",
+  "text": "⟦t⟧Använd sidan 10 cm som bas. ⟦t⟧Höjden från det motstående hörnet är kateten mitt emot 30°-vinkeln i en rätvinklig triangel med hypotenusan 8 cm. ⟦t⟧I en sådan triangel med vinklarna 30°, 60° och 90° är kateten mot 30°-vinkeln halva hypotenusan, så höjden är 4 cm. ⟦s⟧Arean blir 10 · 4/2 = 20 cm². ⟦f:B,C,D⟧20√3 cm² får man om man i stället tar den längre kateten, 4√3 cm, som höjd; den ligger mot 60°-vinkeln och är inte höjden mot basen. 40 cm² får man om man glömmer att dela med 2. 40√3 cm² får man om man gör båda misstagen."
+ },
+ "ovn-xyz-155": {
+  "fp": "10mydxc",
+  "text": "⟦t⟧Cirkelbågen är en fjärdedel av omkretsen 2π · 12 = 24π cm, alltså 6π cm. ⟦t⟧Den blir omkretsen på konens bottenyta: ⟦m⟧2πr = 6π, ⟦t⟧så bottenradien är r = 3 cm. ⟦t⟧Sektorns radie, 12 cm, blir avståndet från spetsen till bottenytans kant. ⟦t⟧Höjden är kateten i en rätvinklig triangel med hypotenusan 12 cm och den andra kateten 3 cm: ⟦m⟧√(12² − 3²) = √135 = 3√15 cm, ungefär 11,6 cm. ⟦f:D⟧12 cm får man om man tror att sektorns radie blir konens höjd. ⟦f:A⟧9 cm = 12 − 3 får man om man subtraherar längderna i stället för att använda Pythagoras sats. ⟦f:B⟧6√3 cm = √(144 − 36) får man om man räknar omkretsen som πr i stället för 2πr och därför får bottenradien 6 cm."
+ },
+ "ovn-xyz-156": {
+  "fp": "1w2z4fs",
+  "text": "⟦t⟧Vinkelsumman i en femhörning är 3 · 180° = 540°, så varje inre vinkel är 108°. ⟦t⟧Triangeln ABC är likbent eftersom AB = BC, och vinkeln B är 108°, så vinkeln BAC är (180° − 108°)/2 = 36°. ⟦t⟧På samma sätt är vinkeln DAE 36°. ⟦t⟧Vinkeln CAD är det som återstår av vinkeln A: ⟦m⟧108° − 36° − 36° = 36°. ⟦f:D⟧72° får man om man bara drar bort den ena av de två vinklarna på 36°. ⟦f:B⟧54° är halva vinkeln A, som om bara en diagonal delade vinkeln mitt itu. ⟦f:C⟧60° får man om man antar att triangeln ACD är liksidig; den är likbent med två diagonaler som ben, men basen CD är en sida och är kortare än diagonalerna."
+ },
+ "ovn-xyz-157": {
+  "fp": "1ibjy8",
+  "text": "⟦t⟧Pyramidens höjd går från toppen rakt ned till bottenytans mittpunkt, som ligger 3 cm från mitten av varje bottenkant. ⟦t⟧Höjden, de 3 cm och sidoytans höjd 5 cm bildar en rätvinklig triangel, så pyramidens höjd är √(5² − 3²) = 4 cm. ⟦s⟧Volymen är bottenarean gånger höjden delat med 3: 36 · 4/3 = 48 cm³. ⟦f:B,C,D⟧60 cm³ = 36 · 5/3 får man om man använder sidoytans höjd som pyramidens höjd. 144 cm³ får man om man glömmer att dela med 3. 180 cm³ får man om man gör båda misstagen."
+ },
+ "ovn-xyz-158": {
+  "fp": "1rq96tg",
+  "text": "⟦t⟧Höjden delar triangeln i två rätvinkliga trianglar med vinklarna 30°, 60° och 90°, där halva sidan s/2 ligger mot 30°-vinkeln. ⟦t⟧Pythagoras sats ger ⟦m⟧s² = (s/2)² + 6², ⟦t⟧alltså 3s²/4 = 36, s² = 48 och s = 4√3 cm. ⟦t⟧Arean är bas gånger höjd delat med 2: ⟦m⟧4√3 · 6/2 = 12√3 cm², ungefär 20,8 cm². ⟦f:B,C⟧18 cm² får man om man tror att sidan också är 6 cm och räknar 6 · 6/2. 9√3 cm² är arean av en liksidig triangel med sidan 6 cm, alltså samma misstag med formeln s²√3/4. ⟦f:A⟧6√3 cm² får man om man tror att sidan är 6/√3 = 2√3 cm i stället för 2 · 6/√3."
+ },
+ "ovn-xyz-159": {
+  "fp": "1jrkrn5",
+  "text": "⟦t⟧Kalla kantlängderna a, b och c, så att ab = 12, ac = 15 och bc = 20. ⟦t⟧Multipliceras de tre ekvationerna får man ⟦m⟧(abc)² = 12 · 15 · 20 = 3 600, ⟦s⟧och volymen är abc = √3 600 = 60 cm³. ⟦t⟧Kanterna är 3, 4 och 5 cm, och 3 · 4 · 5 = 60. ⟦f:D⟧3 600 cm³ får man om man glömmer att dra roten ur produkten av areorna. ⟦f:A⟧47 cm³ är bara summan av de tre areorna, 12 + 15 + 20. ⟦f:C⟧94 cm³ får man om man räknar ut rätblockets hela begränsningsarea, 2 · 47 = 94 cm², i stället för volymen."
+ },
  "ovn-xyz-160": {
   "fp": "1or5rh0",
   "text": "⟦t⟧Placera triangeln så att kateten 6 cm är vågrät och kateten 3 cm lodrät, och låt kvadratens sida vara s. ⟦t⟧Ovanför kvadraten bildas en liten rätvinklig triangel med den vågräta kateten s och den lodräta kateten 3 − s. ⟦t⟧Den är likformig med hela triangeln, så dess lodräta katet är hälften av den vågräta, precis som 3 är hälften av 6: ⟦m⟧3 − s = s/2, ⟦t⟧alltså s = 2 cm. ⟦s⟧Kvadratens area är 4 cm². ⟦f:A⟧1 cm² får man om man vänder på förhållandet och sätter 3 − s = 2s; då blir s = 1 cm. ⟦f:C⟧4,5 cm² är halva triangelns area, 6 · 3/2 = 9 cm², men det finns ingen regel om att kvadraten täcker halva triangeln. ⟦f:D⟧7,2 cm² får man om man tror att kvadratens sida är lika med höjden mot hypotenusan, 6 · 3/√45 = 6/√5 cm, så att arean blir 36/5 = 7,2 cm²; men med den sidan skulle kvadratens motstående hörn hamna utanför triangeln."
  },
+ "ovn-xyz-161": {
+  "fp": "1dkquup",
+  "text": "⟦t⟧0,02 % = 0,02/100 = 0,0002, och 3 · 10^5 = 300 000. ⟦s⟧Alltså är 0,02 % av talet 0,0002 · 300 000 = 60. ⟦f:B⟧600 får man om man flyttar decimalkommat bara ett steg och räknar med 0,002. ⟦f:C⟧6 000 får man om man glömmer att dela med 100 och räknar med 0,02. ⟦f:D⟧60 000 får man om man räknar med 0,2, det vill säga 20 %."
+ },
+ "ovn-xyz-162": {
+  "fp": "kk8cln",
+  "text": "⟦t⟧Talet mitt emellan är medelvärdet av de två talen. ⟦t⟧Med den gemensamma nämnaren 15 är 2/3 = 10/15 och 4/5 = 12/15, så medelvärdet är ⟦m⟧(10/15 + 12/15)/2 = 22/30 = 11/15. ⟦f:D⟧22/15 är summan av talen; då har man glömt att dela med 2. ⟦f:C⟧3/4 får man om man adderar täljarna och nämnarna var för sig: (2 + 4)/(3 + 5) = 6/8. ⟦f:A⟧1/15 är halva avståndet mellan talen, (12/15 − 10/15)/2, alltså hur långt det är från vart och ett av talen till mittpunkten, inte själva mittpunkten."
+ },
+ "ovn-xyz-163": {
+  "fp": "6ti1i9",
+  "text": "⟦t⟧Andelen ökade med 25 − 20 = 5 procentenheter. ⟦s⟧Jämfört med den ursprungliga andelen är ökningen 5/20 = 0,25, alltså 25 %. ⟦f:A⟧5 % blandar ihop procentenheter och procent. ⟦f:B⟧20 % får man om man jämför ökningen med den nya andelen, 5/25; det anger hur många procent lägre den gamla andelen är än den nya. ⟦f:D⟧125 % är den nya andelen uttryckt i procent av den gamla (25/20 = 1,25), inte ökningen."
+ },
+ "ovn-xyz-164": {
+  "fp": "2gand",
+  "text": "⟦t⟧Priset med moms är 125 % av priset utan moms. ⟦t⟧Priset utan moms är därför 750/1,25 = 600 kr, ⟦s⟧och momsen är 750 − 600 = 150 kr. ⟦t⟧Kontroll: 25 % av 600 kr är 150 kr. ⟦f:B⟧187,50 kr får man om man räknar 25 % av 750 kr, alltså av priset med moms. ⟦f:C⟧562,50 kr får man om man drar av den felaktiga momsen 187,50 kr från 750 kr. ⟦f:D⟧600 kr är priset utan moms, inte momsen."
+ },
+ "ovn-xyz-165": {
+  "fp": "1lfsji2",
+  "text": "⟦t⟧Andelen av alla invånare som både är yngre än 30 år och studerar är ⟦m⟧0,40 · 0,15 = 0,06. ⟦t⟧Andelen som är 30 år eller äldre och studerar är ⟦m⟧0,60 · 0,05 = 0,03. ⟦s⟧De som studerar utgör alltså 0,09 av invånarna, och av dem är 0,06/0,09 = 2/3 yngre än 30 år. ⟦f:D⟧3/4 får man om man jämför 15 % och 5 % direkt, 15/(15 + 5), utan att ta hänsyn till att den äldre gruppen är större. ⟦f:B⟧2/5 är andelen av alla invånare som är yngre än 30 år, inte andelen av dem som studerar. ⟦f:A⟧1/3 är andelen av dem som studerar som är 30 år eller äldre."
+ },
+ "ovn-xyz-166": {
+  "fp": "1c9sdel",
+  "text": "⟦m⟧a/c = (a/b) · (b/c) = 2/3 · 4/5 = 8/15. ⟦t⟧Man kan också skriva om förhållandena så att b får samma tal i båda: a : b = 8 : 12 och b : c = 12 : 15, alltså a : b : c = 8 : 12 : 15. ⟦f:A⟧2 : 5 får man om man tar a:s tal från det första förhållandet och c:s tal från det andra, trots att b motsvaras av olika tal i dem (3 respektive 4). ⟦f:C⟧5 : 6 får man om man dividerar förhållandena i stället för att multiplicera dem: (2/3)/(4/5) = 10/12. ⟦f:B⟧15 : 8 är rätt förhållande i omvänd ordning, alltså c : a."
+ },
+ "ovn-xyz-167": {
+  "fp": "1f3p0uf",
+  "text": "⟦t⟧I blandningen är 1/5 koncentrat och 4/5 vatten, alltså 0,6 liter koncentrat och 2,4 liter vatten. ⟦t⟧Vattenmängden ändras inte. ⟦t⟧För förhållandet 1 : 3 ska koncentratet vara en tredjedel av vattenmängden, 2,4/3 = 0,8 liter. ⟦s⟧Man ska alltså hälla i 0,8 − 0,6 = 0,2 liter = 2 dl. ⟦f:D⟧8 dl är den mängd koncentrat som blandningen ska innehålla efteråt; då har man glömt att 0,6 liter redan finns i den. ⟦f:B,C⟧6 dl får man om man tolkar 1 : 3 som att koncentratet ska vara 1/3 av hela blandningen: (0,6 + x)/(3 + x) = 1/3 ger x = 0,6 liter. 4 dl får man om man dessutom glömmer att blandningen blir större och kräver att koncentratet ska vara 1/3 av 3 liter, alltså 1 liter."
+ },
+ "ovn-xyz-168": {
+  "fp": "1m6vzhq",
+  "text": "⟦t⟧Bland talen 1–100 är 33 delbara med 3 (3, 6, …, 99). ⟦t⟧Ett tal som är delbart med både 3 och 5 är delbart med 15, och sådana tal är 15, 30, 45, 60, 75 och 90, alltså 6 stycken. ⟦s⟧Svaret är 33 − 6 = 27. ⟦f:C⟧26 får man om man avrundar 100/15 ≈ 6,7 uppåt och drar bort 7 tal. ⟦f:B⟧13 får man om man drar bort alla 20 tal som är delbara med 5, 33 − 20, fast de flesta av dem inte är delbara med 3. ⟦f:A⟧6 är antalet tal som är delbara med både 3 och 5, alltså de tal som ska dras bort."
+ },
+ "ovn-xyz-169": {
+  "fp": "1v1vs2q",
+  "text": "⟦t⟧Linjerna avgår samtidigt med ett intervall som är den minsta gemensamma multipeln av 12 och 18, alltså 36 minuter. ⟦t⟧Från 7.00 till 13.00 är det 6 timmar = 360 minuter, och 360/36 = 10. ⟦s⟧Samtidiga avgångar sker alltså 0, 36, 72, …, 360 minuter efter kl. 7.00, vilket är 10 + 1 = 11 gånger. ⟦f:B⟧10 får man om man glömmer avgången kl. 7.00. ⟦f:A⟧2 får man om man använder produkten 12 · 18 = 216 minuter som intervall; då blir det bara avgångarna 0 och 216 minuter efter kl. 7.00. ⟦f:D⟧61 får man om man använder den största gemensamma delaren 6 i stället för den minsta gemensamma multipeln: 360/6 + 1 = 61."
+ },
+ "ovn-xyz-170": {
+  "fp": "18gurku",
+  "text": "⟦t⟧Ett tal är delbart med 9 om dess siffersumma är delbar med 9. ⟦t⟧Siffersumman är ⟦m⟧4 + a + 7 + a + 2 = 13 + 2a. ⟦t⟧Eftersom a är en siffra ligger 13 + 2a mellan 13 och 31, och de multipler av 9 som finns där är 18 och 27. ⟦s⟧13 + 2a = 18 ger inget heltal, medan 13 + 2a = 27 ger a = 7. ⟦t⟧Kontroll: 47 772 = 9 · 5 308. ⟦f:C⟧5 får man om man räknar med a bara en gång: 13 + a = 18. ⟦f:A,B⟧1 och 4 ger siffersummorna 15 och 21, som är delbara med 3 men inte med 9."
+ },
+ "ovn-xyz-171": {
+  "fp": "17rl3u9",
+  "text": "⟦t⟧Varje nolla i slutet kommer från en faktor 10 = 2 · 5. ⟦t⟧Produkten innehåller många fler faktorer 2 än 5, så antalet nollor bestäms av antalet faktorer 5. ⟦t⟧Talen 5, 10, 15, 20 och 25 är delbara med 5, och 25 = 5 · 5 bidrar med en extra femma. ⟦s⟧Det ger 5 + 1 = 6 faktorer 5 och därmed 6 nollor. ⟦f:B⟧5 får man om man missar att 25 innehåller två femmor. ⟦f:A⟧2 får man om man bara räknar talen 10 och 20, som själva slutar på 0. ⟦f:D⟧7 får man om man räknar de fem multiplerna av 5 och sedan dessutom räknar 10 och 20 en gång till, fast deras femmor redan är medräknade."
+ },
+ "ovn-xyz-172": {
+  "fp": "1gatklh",
+  "text": "⟦t⟧De fem talen ligger symmetriskt kring det mittersta talet, så det mittersta talet är medelvärdet ⟦m⟧135/5 = 27. ⟦s⟧Talen är 23, 25, 27, 29 och 31, och 23 + 25 + 27 + 29 + 31 = 135. ⟦f:B⟧25 får man om man räknar med fem på varandra följande heltal, 25, 26, 27, 28 och 29, i stället för udda tal. ⟦f:C,D⟧27 är det mittersta talet och 31 det största."
+ },
+ "ovn-xyz-173": {
+  "fp": "1081owx",
+  "text": "⟦t⟧För två positiva heltal är produkten av talen lika med produkten av deras största gemensamma delare och minsta gemensamma multipel. ⟦s⟧Det andra talet är därför 6 · 180/36 = 30. ⟦t⟧Kontroll: 36 = 2² · 3² och 30 = 2 · 3 · 5, så den största gemensamma delaren är 2 · 3 = 6 och den minsta gemensamma multipeln är 2² · 3² · 5 = 180. ⟦f:B,C,D⟧Också 45, 60 och 90 har den minsta gemensamma multipeln 180 tillsammans med 36, men deras största gemensamma delare med 36 är 9, 12 respektive 18. Den som bara kontrollerar villkoret om multipeln kan därför välja något av dem."
+ },
+ "ovn-xyz-174": {
+  "fp": "xa7s2x",
+  "text": "⟦t⟧Totalt finns 10^4 = 10 000 koder. ⟦t⟧En kod utan sjua har 9 möjliga siffror på varje plats, så det finns 9^4 = 6 561 sådana koder. ⟦s⟧Koderna med minst en sjua är 10 000 − 6 561 = 3 439. ⟦f:D⟧6 561 är antalet koder utan sjua. ⟦f:A⟧2 916 = 4 · 9³ är antalet koder med exakt en sjua; då saknas koderna med två eller fler sjuor. ⟦f:C⟧4 000 = 4 · 1 000 får man om man placerar en sjua på en av de fyra platserna och låter de tre andra siffrorna vara valfria; då räknas koder med flera sjuor flera gånger."
+ },
+ "ovn-xyz-175": {
+  "fp": "pnzqhx",
+  "text": "⟦t⟧Till varmrätten kan man välja bara en förrätt (4 sätt), bara en efterrätt (3 sätt) eller både förrätt och efterrätt (4 · 3 = 12 sätt), totalt 4 + 3 + 12 = 19 sätt. ⟦s⟧Med 5 varmrätter blir det 5 · 19 = 95 middagar. ⟦f:B⟧60 = 4 · 5 · 3 räknar bara middagarna med alla tre rätterna. ⟦f:A⟧35 = 5 · (4 + 3) missar middagarna med både förrätt och efterrätt. ⟦f:D⟧100 = 5 · (4 + 1) · (3 + 1) får man om man räknar med möjligheten att avstå både förrätt och efterrätt; då kommer även de 5 middagarna med bara en varmrätt med."
+ },
+ "ovn-xyz-176": {
+  "fp": "15wkkm5",
+  "text": "⟦t⟧Ordförande, kassör och sekreterare är olika poster, så ordningen spelar roll: ⟦m⟧8 · 7 · 6 = 336 sätt. ⟦t⟧Revisorerna väljs bland de 5 som är kvar, och eftersom deras uppdrag är likadana spelar ordningen ingen roll: ⟦m⟧5 · 4/2 = 10 sätt. ⟦s⟧Totalt blir det 336 · 10 = 3 360 sätt. ⟦f:A⟧336 får man om man glömmer revisorerna. ⟦f:C⟧6 720 = 336 · 5 · 4 får man om man väljer revisorerna i ordning, som om de vore två olika poster. ⟦f:D⟧9 408 = 336 · 28 får man om man väljer revisorerna bland alla 8 medlemmarna (8 · 7/2 = 28 sätt), trots att ingen får ha två uppdrag."
+ },
+ "ovn-xyz-177": {
+  "fp": "kji4ru",
+  "text": "⟦t⟧Ta en bestämd person. Hen kan bilda par med 5 olika personer. ⟦t⟧Bland de 4 som återstår tar man åter en bestämd person, som kan bilda par med 3 olika personer. ⟦t⟧De två sista bildar det tredje paret. ⟦s⟧Det ger 5 · 3 · 1 = 15 sätt. ⟦f:D⟧90 får man om man väljer det första paret på 6 · 5/2 = 15 sätt, det andra på 4 · 3/2 = 6 sätt och det tredje på 1 sätt; då räknas varje uppdelning en gång för varje ordning som de tre paren kan väljas i, och eftersom det finns 3 · 2 · 1 = 6 sådana ordningar måste 90 delas med 6. ⟦f:B,C⟧45 får man om man bara delar 90 med 2, och 30 om man delar med antalet par, 3, i stället för med antalet ordningar, 6."
+ },
+ "ovn-xyz-178": {
+  "fp": "1prou4w",
+  "text": "⟦t⟧Den första personen kan välja vilket tal som helst. ⟦t⟧Sannolikheten att den andra väljer ett annat tal är 4/5, och sannolikheten att den tredje sedan väljer ett tal som skiljer sig från båda de första är 3/5. ⟦s⟧Sannolikheten blir 4/5 · 3/5 = 12/25. ⟦f:C⟧16/25 = 4/5 · 4/5 får man om man bara kräver att den tredje väljer ett annat tal än den andra. ⟦f:D⟧24/25 = 1 − 1/25 är sannolikheten att inte alla tre väljer samma tal, vilket är något annat än att alla väljer olika tal. ⟦f:A⟧2/25 får man om man delar de 10 möjliga uppsättningarna av tre olika tal med alla 5³ = 125 utfall; då har man glömt att varje uppsättning kan väljas i 3 · 2 · 1 = 6 ordningar."
+ },
+ "ovn-xyz-179": {
+  "fp": "dg5rsu",
+  "text": "⟦t⟧Tänk dig 1 000 personer. 100 av dem har sjukdomen, och 90 av dessa får positivt utslag. ⟦t⟧Av de 900 som inte har sjukdomen får 10 %, alltså 90 personer, också positivt utslag. ⟦s⟧Av de 90 + 90 = 180 som får positivt utslag har 90 sjukdomen, och 90/180 = 50 %. ⟦f:D⟧90 % är andelen av de sjuka som får positivt utslag; den som väljer det blandar ihop sannolikheten för positivt utslag hos en sjuk med sannolikheten för sjukdom hos en person med positivt utslag. ⟦f:A,B⟧10 % är andelen sjuka i hela gruppen, och 9 % (90 av 1 000) är andelen av alla som både har sjukdomen och får positivt utslag."
+ },
+ "ovn-xyz-180": {
+  "fp": "1nvhizh",
+  "text": "⟦t⟧Om klass B har n elever är den sammanlagda poängen 20 · 14 + 16n = 280 + 16n. ⟦t⟧Den ska vara lika med ⟦m⟧15,2(20 + n) = 304 + 15,2n. ⟦s⟧Det ger 0,8n = 24 och n = 30. ⟦t⟧Kontroll: (280 + 30 · 16)/50 = 760/50 = 15,2. ⟦f:A⟧20 får man om man antar att klasserna är lika stora, men då skulle medelpoängen ha blivit 15. ⟦f:B⟧24 är högerledet i 0,8n = 24; då har man glömt att dela med 0,8. ⟦f:D⟧50 är antalet elever i båda klasserna tillsammans."
+ },
+ "ovn-xyz-181": {
+  "fp": "zi6255",
+  "text": "⟦t⟧Sannolikheten att det inte regnar någon av dagarna är ⟦m⟧0,7 · 0,6 = 0,42. ⟦s⟧Sannolikheten att det regnar minst en av dagarna är därför 1 − 0,42 = 0,58. ⟦f:D⟧0,70 = 0,3 + 0,4 får man om man adderar sannolikheterna; då räknas fallet med regn båda dagarna (0,3 · 0,4 = 0,12) två gånger. ⟦f:A,B⟧0,12 är sannolikheten för regn båda dagarna, och 0,46 = 0,3 · 0,6 + 0,7 · 0,4 är sannolikheten för regn exakt en av dagarna."
+ },
+ "ovn-xyz-182": {
+  "fp": "f7uh9g",
+  "text": "⟦t⟧Sannolikheten för en bestämd ordning med två träffar och en miss, till exempel träff, träff, miss, är ⟦m⟧0,6 · 0,6 · 0,4 = 0,144. ⟦t⟧Missen kan komma i det första, det andra eller det tredje kastet, så det finns 3 sådana ordningar, ⟦s⟧och sannolikheten är 3 · 0,144 = 0,432. ⟦f:A,B⟧0,144 får man om man bara räknar med en av ordningarna, och 0,288 om man räknar med två ordningar i stället för tre. ⟦f:C⟧0,36 = 0,6 · 0,6 får man om man glömmer att det tredje kastet måste vara en miss."
+ },
+ "ovn-xyz-183": {
+  "fp": "rkyr4x",
+  "text": "⟦t⟧Med 25 matcher är medianen det 13:e värdet när målantalen ordnas i storleksordning. ⟦t⟧De 9 första värdena är 0, och värde nummer 10–13 är 1. ⟦s⟧Medianen är alltså 1. ⟦f:B⟧1,68 är medelvärdet, (9 · 0 + 4 · 1 + 2 · 2 + 6 · 3 + 4 · 4)/25 = 42/25. ⟦f:C⟧2 är det mittersta av de fem möjliga målantalen 0–4, men det tar ingen hänsyn till hur många matcher som har varje målantal. ⟦f:D⟧4 är medianen av antalen matcher (2, 4, 4, 6 och 9), alltså av fel tal."
+ },
+ "ovn-xyz-184": {
+  "fp": "e7jkqx",
+  "text": "⟦t⟧Den första lösningen innehåller 0,30 · 2 = 0,6 kg socker och den andra 0,10 · 3 = 0,3 kg. ⟦s⟧Blandningen väger 5 kg och innehåller 0,9 kg socker, och 0,9/5 = 0,18 = 18 %. ⟦f:C⟧20 % är medelvärdet av 30 % och 10 %, men det tar ingen hänsyn till att det finns mer av den svagare lösningen. ⟦f:D⟧22 % får man om man byter plats på vikterna: (3 · 30 + 2 · 10)/5 = 22. ⟦f:A⟧12 % får man om man glömmer sockret i den svagare lösningen och bara räknar 0,6/5."
+ },
+ "ovn-xyz-185": {
+  "fp": "l3ql34",
+  "text": "⟦t⟧Med det ordinarie styckpriset p betalar man 2p för tre exemplar i butik A och 3 · 0,7p = 2,1p i butik B. ⟦s⟧Skillnaden 0,1p är 0,1p/2p = 5 % av priset i butik A. ⟦f:B⟧Ungefär 4,8 % får man om man jämför skillnaden med priset i butik B, 0,1p/2,1p; det anger hur många procent mindre man betalar i butik A. ⟦f:A⟧Ungefär 3,3 % är skillnaden mellan rabatterna, cirka 33,3 % och 30 %, men det är en skillnad i procentenheter och inte hur mycket mer man betalar. ⟦f:D⟧10 % får man om man jämför skillnaden 0,1p med ordinarie pris för ett enda exemplar, p."
+ },
+ "ovn-xyz-186": {
+  "fp": "5vpog1",
+  "text": "⟦t⟧Om Alva är a år och Kim k år nu gäller ⟦m⟧k − 5 = 3(a − 5) ⟦t⟧och ⟦m⟧k + 5 = 2(a + 5). ⟦t⟧Den första ekvationen ger k = 3a − 10, och insatt i den andra ger den 3a − 5 = 2a + 10, ⟦s⟧alltså a = 15 och k = 35. ⟦t⟧Kontroll: för fem år sedan var de 30 och 10 år, och om fem år blir de 40 och 20 år. ⟦f:C⟧30 år är Kims ålder för fem år sedan. ⟦f:A⟧15 år får man om man bortser från de fem åren i det första villkoret och skriver k = 3a; då blir 3a + 5 = 2a + 10, a = 5 och k = 15. ⟦f:B⟧20 år får man om man bara multiplicerar a med 2 i det andra villkoret och skriver k + 5 = 2a + 5; då blir 3a − 5 = 2a + 5, a = 10 och k = 20."
+ },
+ "ovn-xyz-187": {
+  "fp": "1jtarok",
+  "text": "⟦t⟧Varje term kan skrivas som en differens: ⟦m⟧1/(n(n + 1)) = 1/n − 1/(n + 1), ⟦t⟧till exempel 1/(2 · 3) = 1/2 − 1/3. ⟦t⟧Summan blir ⟦m⟧(1 − 1/2) + (1/2 − 1/3) + … + (1/9 − 1/10), ⟦t⟧där alla termer utom den första och den sista tar ut varandra. ⟦s⟧Kvar blir 1 − 1/10 = 9/10. ⟦f:A,C⟧8/9 får man om man slutar ett steg för tidigt, vid 1 − 1/9, och 10/11 om man fortsätter ett steg för långt, till 1 − 1/11. ⟦f:D⟧1 är det värde som summan närmar sig om den fortsätter med allt fler termer, men med nio termer är summan mindre än 1."
+ },
+ "ovn-xyz-188": {
+  "fp": "asy8px",
+  "text": "⟦t⟧Delarna till ett positivt heltal n kan paras ihop två och två som d och n/d. ⟦t⟧Bara när d = n/d, alltså när n är kvadraten av ett heltal, blir en delare utan partner, och då blir antalet delare udda. ⟦s⟧Kvadraterna bland 1–50 är 1, 4, 9, 16, 25, 36 och 49, alltså 7 stycken. ⟦f:A⟧6 får man om man glömmer att 1 = 1² också är en kvadrat; 1 har en enda delare, och 1 är ett udda antal. ⟦f:D⟧25 är antalet udda tal, men till exempel 3 har två delare. ⟦f:C⟧15 är antalet primtal till och med 50, men ett primtal har två delare."
+ },
+ "ovn-xyz-189": {
+  "fp": "qfh9rg",
+  "text": "⟦t⟧Bland fyra på varandra följande heltal finns alltid ett som är delbart med 4 och ytterligare ett som är jämnt, så produkten innehåller faktorn 4 · 2 = 8. ⟦t⟧Det finns också alltid ett tal som är delbart med 3. ⟦s⟧Produkten är därför alltid delbar med 8 · 3 = 24. ⟦t⟧Någon större delare kan det inte finnas, eftersom n = 1 ger produkten 1 · 2 · 3 · 4 = 24. ⟦f:C⟧12 = 4 · 3 får man om man missar att det finns två jämna tal bland de fyra. ⟦f:B⟧6 är det största tal som säkert delar en produkt av tre på varandra följande heltal. ⟦f:A⟧4 får man om man bara tar hänsyn till att ett av talen är delbart med 4."
+ },
+ "ovn-xyz-190": {
+  "fp": "a3y9a2",
+  "text": "⟦t⟧Summan av alla fyra talen är 4 · 15 = 60. ⟦t⟧De tre första har summan 3 · 13 = 39, så det fjärde talet är ⟦m⟧60 − 39 = 21. ⟦t⟧De tre sista har summan 3 · 16 = 48, så det första talet är ⟦m⟧60 − 48 = 12. ⟦s⟧Skillnaden är 21 − 12 = 9. ⟦t⟧Det går också att se direkt: summorna 48 och 39 innehåller samma två mellersta tal, så skillnaden mellan det fjärde och det första talet är 48 − 39 = 9. ⟦f:A⟧3 = 16 − 13 är skillnaden mellan medelvärdena; den måste multipliceras med 3 eftersom varje medelvärde gäller tre tal. ⟦f:D⟧12 är det första talet, inte skillnaden. ⟦f:B⟧6 = 21 − 15 får man om man jämför det fjärde talet med medelvärdet av alla fyra tal i stället för med det första talet."
+ },
+ "ovn-xyz-191": {
+  "fp": "mem10q",
+  "text": "⟦t⟧10^20 är en etta följd av 20 nollor. ⟦t⟧10^20 − 20 = (10^20 − 100) + 80, och 10^20 − 100 skrivs med 18 nior följda av två nollor. ⟦s⟧Talet 10^20 − 20 består alltså av 18 nior, en åtta och en nolla, totalt 20 siffror, och siffersumman är 18 · 9 + 8 = 170. ⟦f:D⟧180 = 20 · 9 är siffersumman i 10^20 − 1. ⟦f:C⟧179 = 19 · 9 + 8 får man om man tar med en nia för mycket. ⟦f:B⟧171 = 19 · 9 är siffersumman i 10^20 − 10, som består av 19 nior och en nolla; då har man dragit bort 10 i stället för 20."
+ },
+ "ovn-xyz-192": {
+  "fp": "fm2b1m",
+  "text": "⟦t⟧Om man tar x kg av det billigare och y kg av det dyrare kaffet gäller ⟦m⟧70x + 120y = 90(x + y), ⟦s⟧alltså 30y = 20x och x : y = 30 : 20 = 3 : 2. ⟦t⟧Kontroll: 3 kg för 210 kr och 2 kg för 240 kr ger 5 kg för 450 kr, alltså 90 kr/kg. ⟦f:A⟧2 : 3 får man om man kastar om skillnaderna 20 kr och 30 kr; det ska vara mer av det billigare kaffet, eftersom blandningens pris ligger närmare dess pris. ⟦f:B⟧3 : 5 kommer av att det billigare kaffet ska utgöra 3/5 av blandningen, men det är en andel av hela blandningen och inte förhållandet mellan de två sorterna. ⟦f:C⟧7 : 12 är förhållandet mellan kilopriserna."
+ },
  "ovn-xyz-193": {
   "fp": "1cof3a9",
   "text": "⟦m⟧2 2/3 = 6/3 + 2/3 = 8/3, ⟦t⟧så 3/8 av talet är ⟦m⟧3/8 · 8/3 = 24/24 = 1. ⟦f:C⟧3/4 = 3/8 · 2 får man om man bara multiplicerar med heltalsdelen 2. ⟦f:A⟧1/4 = 3/8 · 2/3 får man om man bara multiplicerar med bråkdelen 2/3. ⟦f:B⟧1/2 får man om man läser 2 2/3 som 2 · 2/3 = 4/3; då blir det 3/8 · 4/3 = 12/24."
+ },
+ "ovn-xyz-194": {
+  "fp": "66ojg0",
+  "text": "⟦t⟧3/7 = 0,428571428571…, där de sex siffrorna 428571 upprepas. ⟦s⟧Eftersom 50 = 6 · 8 + 2 avslutar siffra nummer 48 den åttonde perioden, och siffra nummer 50 är den andra siffran i nästa period, alltså 2. ⟦f:A⟧1 är siffra nummer 48; den får man om man stannar vid den sista hela perioden och glömmer resten 2. ⟦f:C,D⟧4 får man om man räknar ett steg för kort (siffra nummer 49) och 8 om man räknar ett steg för långt (siffra nummer 51)."
+ },
+ "ovn-xyz-195": {
+  "fp": "1dmhuxw",
+  "text": "⟦t⟧Primtalen till och med 30 är 2, 3, 5, 7, 11, 13, 17, 19, 23 och 29, alltså 10 stycken. ⟦s⟧Sannolikheten är 10/30 = 1/3. ⟦f:A⟧3/10 får man om man glömmer att 2 är ett primtal; 2 är det enda jämna primtalet. ⟦f:C⟧11/30 får man om man räknar 1 som primtal, men ett primtal ska ha exakt två positiva delare och 1 har bara en. ⟦f:D⟧1/2 är sannolikheten för ett udda tal, men många udda tal, till exempel 9, 15 och 21, är inte primtal."
+ },
+ "ovn-xyz-196": {
+  "fp": "ugoe75",
+  "text": "⟦t⟧Varje väg består av 6 steg, varav 4 åt höger och 2 uppåt. ⟦s⟧En väg bestäms helt av vilka 2 av de 6 stegen som går uppåt, och de kan väljas på 6 · 5/2 = 15 sätt. ⟦f:B⟧30 = 6 · 5 får man om man glömmer att dela med 2; de två uppåtstegen är likadana, så det spelar ingen roll vilket av dem man väljer först. ⟦f:C⟧64 = 2^6 räknar alla följder av 6 steg med två val i varje steg, även de som inte slutar i (4, 2). ⟦f:D⟧720 = 6 · 5 · 4 · 3 · 2 · 1 behandlar alla sex stegen som olika."
+ },
+ "ovn-xyz-197": {
+  "fp": "1toa5ig",
+  "text": "⟦t⟧Varje person skakar hand med alla utom sig själv och sin partner, alltså med 8 personer. ⟦t⟧10 · 8 = 80 räknar varje handskakning två gånger, en gång för var och en av de två personerna, ⟦s⟧så antalet är 80/2 = 40. ⟦t⟧Man kan också räkna alla möjliga par av personer, 10 · 9/2 = 45, och dra bort de 5 paren: 45 − 5 = 40. ⟦f:B,C,D⟧45 får man om man glömmer att partnerna inte skakar hand. 80 får man om man glömmer att dela med 2. 90 = 10 · 9 får man om man gör båda misstagen."
+ },
+ "ovn-xyz-198": {
+  "fp": "tjs5zc",
+  "text": "⟦m⟧2^12 · 5^10 = 2² · 2^10 · 5^10 = 4 · 10^10, ⟦t⟧alltså en fyra följd av 10 nollor. ⟦s⟧Talet har 11 siffror. ⟦f:A⟧10 är antalet nollor; då har man glömt fyran. ⟦f:C⟧13 är antalet siffror i 10^12, och det får man om man parar ihop alla tolv tvåor med femmor, fast det bara finns tio femmor. ⟦f:D⟧22 får man om man adderar exponenterna 12 och 10."
+ },
+ "ovn-xyz-199": {
+  "fp": "14ylzjy",
+  "text": "⟦t⟧12 äpplen är dubbelt så många som 6 äpplen och kostar därför lika mycket som 2 · 4 = 8 päron. ⟦s⟧Eftersom 3 päron kostar lika mycket som 6 apelsiner kostar ett päron som 2 apelsiner, och 8 päron kostar som 16 apelsiner. ⟦f:B⟧8 är antalet päron; då har man glömt det sista steget. ⟦f:A⟧4 får man om man vänder på det andra förhållandet och tror att ett päron kostar som en halv apelsin. ⟦f:C⟧9 får man om man vänder på båda förhållandena: 12 äpplen blir då 12 · 6/4 = 18 päron, och 18 päron blir 18 · 3/6 = 9 apelsiner."
+ },
+ "ovn-xyz-200": {
+  "fp": "r8ioml",
+  "text": "⟦t⟧Mira vinner i sitt första kast med sannolikheten 1/6. ⟦t⟧Om varken Mira eller Sam får en sexa i sina första kast, vilket har sannolikheten 5/6 · 5/6 = 25/36, är läget detsamma som från början. ⟦t⟧Om p är sannolikheten att Mira vinner gäller därför ⟦m⟧p = 1/6 + 25/36 · p, ⟦s⟧alltså 11/36 · p = 1/6 och p = 36/66 = 6/11. ⟦f:C⟧1/2 får man om man tror att spelet är rättvist, men den som börjar har ett försprång. ⟦f:B⟧5/11 = 1 − 6/11 är sannolikheten att Sam vinner. ⟦f:A⟧1/6 är bara sannolikheten att Mira vinner redan i sitt första kast."
  }
 }
