@@ -77,5 +77,26 @@ export function trailPath(points: readonly Point[]): string {
 export function progressAt(samples: readonly Point[], y: number): number {
   if (samples.length < 2 || y <= samples[0][1]) return 0;
   const i = samples.findIndex((point) => point[1] >= y);
-  return i < 0 ? 1 : i / (samples.length - 1);
+  if (i < 0) return 1;
+  const above = samples[i - 1][1];
+  return (i - 1 + (y - above) / (samples[i][1] - above)) / (samples.length - 1);
+}
+
+/** Punkten vid `progress` (0–1), även mellan två mätpunkter. */
+export function pointAt(samples: readonly Point[], progress: number): Point {
+  const position = progress * (samples.length - 1);
+  const i = Math.min(Math.floor(position), samples.length - 2);
+  const [x, y] = samples[i];
+  const [nextX, nextY] = samples[i + 1];
+  return [x + (nextX - x) * (position - i), y + (nextY - y) * (position - i)];
+}
+
+/**
+ * Nästa läge på väg mot `goal` efter `ms` millisekunder. I kurvorna går leden nästan vågrätt, så några pixlars skroll
+ * flyttar målet långt. Tiden styr farten, så att den är lika på 60 och 120 Hz, och efter cirka en tredjedels sekund är
+ * markören framme.
+ */
+export function follow(current: number, goal: number, ms: number): number {
+  const next = goal + (current - goal) * Math.exp(-ms / 70);
+  return Math.abs(goal - next) < 0.0001 ? goal : next;
 }

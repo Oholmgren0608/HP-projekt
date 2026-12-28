@@ -5,7 +5,7 @@ import { useEffect, useRef, type ReactNode } from "react";
 import { BarChart3, BookOpen, FileText, RotateCcw, Sparkles, type LucideIcon } from "lucide-react";
 import { Goat, GoatPortrait } from "@/components/fjall/goat";
 import { Scene, SummitPeak, type SceneSky } from "@/components/fjall/landscape";
-import { progressAt, trailPath, trailPoints, type Point } from "@/components/fjall/trail-geometry";
+import { follow, pointAt, progressAt, trailPath, trailPoints, type Point } from "@/components/fjall/trail-geometry";
 
 /** Ett föremål framför fjället i ledens kort. */
 function Item({ children }: { children: ReactNode }) {
@@ -158,22 +158,34 @@ export function SummitTrail() {
     let nodeHeights: number[] = [];
     let length = 0;
     let frame = 0;
+    let progress = 0;
+    let lastTime = 0;
+    const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 
-    const update = () => {
-      frame = 0;
-      if (samples.length === 0) return;
-      const rect = root.getBoundingClientRect();
+    const goal = () => {
       const atBottom = window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 60;
-      const progress = atBottom ? 1 : progressAt(samples, window.innerHeight * 0.6 - rect.top);
-      const [x, y] = samples[Math.round(progress * SAMPLES)];
+      return atBottom ? 1 : progressAt(samples, window.innerHeight * 0.6 - root.getBoundingClientRect().top);
+    };
+    const draw = () => {
+      const [x, y] = pointAt(samples, progress);
       marker.style.transform = `translate(${x}px, ${y}px)`;
       for (const path of [walked, glow]) path.style.strokeDashoffset = String(length * (1 - progress));
       nodes.forEach((node, i) => {
         node.dataset.reached = String(y >= nodeHeights[i] - 4);
       });
     };
+    const step = (time: number) => {
+      frame = 0;
+      if (samples.length === 0) return;
+      const next = goal();
+      // Efter en paus är förra bildrutan gammal, och då ska markören ändå börja mjukt.
+      progress = reducedMotion.matches ? next : follow(progress, next, Math.min(time - lastTime, 34));
+      lastTime = time;
+      draw();
+      if (progress !== next) schedule();
+    };
     const schedule = () => {
-      frame ||= requestAnimationFrame(update);
+      frame ||= requestAnimationFrame(step);
     };
 
     const measure = () => {
@@ -201,7 +213,8 @@ export function SummitTrail() {
         node.style.transform = `translate(${x}px, ${y}px)`;
       });
       root.dataset.measured = "true";
-      update();
+      progress = goal();
+      draw();
     };
 
     const observer = new ResizeObserver(measure);

@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { progressAt, trailPath, trailPoints, type Point } from "./trail-geometry";
+import { follow, pointAt, progressAt, trailPath, trailPoints, type Point } from "./trail-geometry";
 
 const steps = [0, 1, 2].map((i) => ({ top: 200 + i * 400, height: 260 }));
 const input = { width: 1000, start: 60, end: 1500, steps };
@@ -45,5 +45,26 @@ describe("markörens läge", () => {
   });
   it("klarar en led som inte har mätts än", () => {
     expect(progressAt([], 300)).toBe(0);
+  });
+  it("flyttar sig för varje pixel man skrollar, även mellan mätpunkterna", () => {
+    const heights = [201, 202, 203, 204].map((y) => pointAt(samples, progressAt(samples, y))[1]);
+    heights.forEach((height, i) => expect(height).toBeCloseTo(201 + i));
+  });
+  it("når ledens båda ändar", () => {
+    expect(pointAt(samples, 0)).toEqual(samples[0]);
+    expect(pointAt(samples, 1)).toEqual(samples.at(-1));
+  });
+});
+
+describe("markörens väg till nytt läge", () => {
+  const walk = (hz: number, frames: number) =>
+    Array.from({ length: frames }).reduce<number>((progress) => follow(progress, 1, 1000 / hz), 0);
+  it("är lika snabb på 60 och 120 Hz", () => {
+    expect(walk(60, 6)).toBeCloseTo(walk(120, 12), 5);
+  });
+  it("delar upp ett långt hopp, passerar aldrig målet och kommer fram", () => {
+    expect(walk(60, 1)).toBeLessThan(0.25);
+    expect(walk(60, 21)).toBeGreaterThan(0.99);
+    expect(walk(60, 60)).toBe(1);
   });
 });
