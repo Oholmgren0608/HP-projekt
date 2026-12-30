@@ -9,17 +9,17 @@ import {
   DEFAULT_PRACTICE_MODE,
   loadPracticeModeSettings,
   savePracticeModeSettings,
-  timeLimitSeconds,
   type PracticeModeSettings,
   type RevealMode,
 } from "@/lib/practice-modes";
-import { PRACTICE_OPTIONS, type SubTestInfo } from "@/lib/practice-options";
+import { chosenCount, PRACTICE_OPTIONS, questionCounts, type SubTestInfo } from "@/lib/practice-options";
 import { FreePracticeSession } from "./free-practice-session";
+import { OrdModeSwitch } from "./ord-mode-switch";
 
-/** Rättningen kan visas direkt per fråga eller först efter hela passet. */
+/** Rättningen kan visas direkt per fråga eller först när övningen är klar. */
 const REVEAL_OPTIONS: { value: RevealMode; label: string }[] = [
   { value: "immediate", label: "Direkt efter varje fråga" },
-  { value: "after", label: "Efter provpasset" },
+  { value: "after", label: "När övningen är klar" },
 ];
 
 type Props = {
@@ -30,22 +30,13 @@ function getSubtestInfo(subtest: PracticeKind): SubTestInfo | null {
   return PRACTICE_OPTIONS.find((s) => s.id === subtest) ?? null;
 }
 
-/** Valbart antal frågor — taket får aldrig överstiga delprovsbanken. */
-function getQuestionCountRange(subtest: PracticeKind, poolSize: number): { min: number; max: number } {
-  const info = getSubtestInfo(subtest);
-  if (!info) return { min: 1, max: 1 };
-  const cap = info.isReading ? 5 : 20;
-  const max = Math.max(1, Math.min(cap, poolSize));
-  return { min: Math.min(info.isReading ? 1 : 5, max), max };
-}
-
 export function PracticeSubtestSelector({ subtest }: Props) {
-    const info = getSubtestInfo(subtest);
-    const { ready, questions } = useQuestions();
+  const info = getSubtestInfo(subtest);
+  const { ready, questions } = useQuestions();
   const poolSize = questions.filter((q) => q.kind === subtest).length;
-  const range = getQuestionCountRange(subtest, poolSize);
+  const counts = questionCounts(info?.isReading ?? false, poolSize);
   const [questionCount, setQuestionCount] = useState(10);
-  const effectiveCount = Math.min(Math.max(questionCount, range.min), range.max);
+  const effectiveCount = chosenCount(counts, questionCount);
   const [sessionActive, setSessionActive] = useState(false);
 
   // Inställningarna (tid och rättning) läses efter hydrering och sparas lokalt.
@@ -62,12 +53,7 @@ export function PracticeSubtestSelector({ subtest }: Props) {
     savePracticeModeSettings(next);
   }
 
-  const limitText =
-    settings.timeLimit === "extended"
-      ? "80 minuter (förlängd tid)"
-      : settings.timeLimit === "normal"
-        ? "55 minuter"
-        : "ingen tidsgräns";
+  const timerText = settings.timed ? "med timer" : "utan timer";
 
   if (!info) {
     return (
@@ -82,7 +68,7 @@ export function PracticeSubtestSelector({ subtest }: Props) {
       <FreePracticeSession
         subtest={subtest}
         questionCount={effectiveCount}
-        timeLimitSeconds={timeLimitSeconds(settings.timeLimit)}
+        timed={settings.timed}
         reveal={settings.reveal}
         onClose={() => setSessionActive(false)}
       />
@@ -95,6 +81,8 @@ export function PracticeSubtestSelector({ subtest }: Props) {
       <PageTop title={info.title}>
           {info.description}
         </PageTop>
+
+      {subtest === "ord" ? <OrdModeSwitch current="flerval" /> : null}
 
       {/* Question Count Selector */}
       <div className="kort p-6 sm:p-8">
@@ -112,23 +100,21 @@ export function PracticeSubtestSelector({ subtest }: Props) {
               </p>
             ) : (
             <div className="flex flex-wrap gap-2">
-              {Array.from({ length: range.max - range.min + 1 }, (_, i) => range.min + i).map(
-                (count) => (
-                  <button
-                    key={count}
-                    type="button"
-                    onClick={() => setQuestionCount(count)}
-                                        aria-pressed={effectiveCount === count}
-                    className={`min-w-12 rounded-lg border px-4 py-2 font-medium transition ${
-                                            effectiveCount === count
-                        ? "border-[var(--brand)] bg-[var(--accent-soft)] text-[var(--ink)]"
-                        : "border-[var(--line-strong)] bg-card text-[var(--ink-muted)] hover:border-[var(--ink-soft)]"
-                    }`}
-                  >
-                    {count}
-                  </button>
-                ),
-              )}
+              {counts.map((count) => (
+                <button
+                  key={count}
+                  type="button"
+                  onClick={() => setQuestionCount(count)}
+                  aria-pressed={effectiveCount === count}
+                  className={`min-h-11 min-w-12 rounded-lg border px-4 py-2 font-medium transition ${
+                    effectiveCount === count
+                      ? "border-[var(--brand)] bg-[var(--accent-soft)] text-[var(--ink)]"
+                      : "border-[var(--line-strong)] bg-card text-[var(--ink-muted)] hover:border-[var(--ink-soft)]"
+                  }`}
+                >
+                  {count}
+                </button>
+              ))}
             </div>
             )}
           </div>
@@ -146,18 +132,13 @@ export function PracticeSubtestSelector({ subtest }: Props) {
               <p className="text-sm font-medium text-[var(--ink)]">Tid</p>
               <label className="flex cursor-pointer items-center gap-2.5">
                 <span className="text-sm font-medium text-[var(--ink-muted)]">
-                  {settings.timeLimit === "off" ? "Av" : "På"}
+                  {settings.timed ? "På" : "Av"}
                 </span>
                 <input
                   type="checkbox"
-                  checked={settings.timeLimit !== "off"}
-                  onChange={(e) =>
-                    updateSettings({
-                      ...settings,
-                      timeLimit: e.target.checked ? "normal" : "off",
-                    })
-                  }
-                  aria-label="Tidsgräns för övningen"
+                  checked={settings.timed}
+                  onChange={(e) => updateSettings({ ...settings, timed: e.target.checked })}
+                  aria-label="Timer för övningen"
                   className="peer sr-only"
                 />
                 <span
@@ -167,22 +148,11 @@ export function PracticeSubtestSelector({ subtest }: Props) {
               </label>
             </div>
 
-            {settings.timeLimit !== "off" ? (
-              <label className="mt-3 flex cursor-pointer items-center gap-2.5 text-sm text-[var(--ink)]">
-                <input
-                  type="checkbox"
-                  checked={settings.timeLimit === "extended"}
-                  onChange={(e) =>
-                    updateSettings({
-                      ...settings,
-                      timeLimit: e.target.checked ? "extended" : "normal",
-                    })
-                  }
-                  className="size-4 accent-[var(--brand)]"
-                />
-                Förlängd provtid (dyslexi) — 80 minuter
-              </label>
-            ) : null}
+            <p className="mt-2 text-sm text-[var(--ink-muted)]">
+              {settings.timed
+                ? "En timer räknar uppåt medan du svarar. Efteråt ser du snittet per fråga. Det finns ingen tidsgräns."
+                : "Ingen klocka. Slå på för att se hur lång tid du tar per fråga."}
+            </p>
 
             <div className="mt-4">
               <p className="text-sm font-medium text-[var(--ink)]">Rättning</p>
@@ -207,15 +177,15 @@ export function PracticeSubtestSelector({ subtest }: Props) {
 
             <p className="mt-4 font-[family-name:var(--font-display)] font-semibold text-lg tabular-nums text-[var(--ink)]">
               {ready
-                ? `${effectiveCount} ${effectiveCount === 1 ? "fråga" : "frågor"} · ${limitText}`
-                : limitText}
+                ? `${effectiveCount} ${effectiveCount === 1 ? "fråga" : "frågor"} ${timerText}`
+                : "Laddar frågor…"}
             </p>
           </div>
 
           <button
             type="button"
             onClick={() => setSessionActive(true)}
-            disabled={!ready}
+            disabled={!ready || effectiveCount === 0}
             className="fjall-btn fjall-btn-primary"
           >
             Starta övning

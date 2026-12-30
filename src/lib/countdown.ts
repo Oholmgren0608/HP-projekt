@@ -1,5 +1,5 @@
 /**
- * Delade hjälpare för nedräkningen i övningen och provpasset. Ren logik utan
+ * Delade hjälpare för provpassets nedräkning. Ren logik utan
  * React så att den kan återanvändas och testas.
  */
 

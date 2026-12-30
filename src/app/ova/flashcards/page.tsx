@@ -1,6 +1,7 @@
 import { PageTop } from "@/components/fjall/page-top";
 import type { Metadata } from "next";
 import { Flashcards } from "@/components/flashcards";
+import { OrdModeSwitch } from "@/components/ord-mode-switch";
 
 export const metadata: Metadata = {
   title: "Flashcards",
@@ -14,6 +15,8 @@ export default function FlashcardsPage() {
       <PageTop title="ORD-Flashcards">
           Se ordet, säg betydelsen, vänd kortet. Fel kort kommer oftare tillbaka.
         </PageTop>
+
+      <OrdModeSwitch current="flashcards" />
 
       <Flashcards />
     </div>

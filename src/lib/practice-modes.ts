@@ -10,10 +10,10 @@ import { loadJson } from "@/lib/storage";
 /**
  * Lägena "Övning" och "Simulera provpass".
  *
- * Båda använder provets riktiga passlängd: 40 frågor på 55 minuter, eller 80
- * minuter med förlängd provtid (dyslexi). Övning kan köras utan tidsgräns och
- * väljer själv om rättningen visas direkt eller efter passet; provpasset är
- * alltid tidtaget och rättas först efteråt.
+ * Provpasset har provets riktiga längd: 40 frågor på 55 minuter, eller 80
+ * minuter med förlängd provtid (dyslexi), och rättas först efteråt. Övning har
+ * aldrig någon tidsgräns: tiden kan mätas med en timer som räknar uppåt, och
+ * rättningen visas direkt eller efter passet.
  */
 
 export const PASS_QUESTIONS = 40;
@@ -22,7 +22,6 @@ export const PASS_SECONDS = 55 * 60;
 export const EXTENDED_PASS_SECONDS = 80 * 60;
 
 export type RevealMode = "immediate" | "after";
-export type PracticeTimeLimit = "off" | "normal" | "extended";
 export type ProvpassBlock = "verbal" | "kvant";
 
 /** HP:s fördelning per pass — används så långt frågebanken räcker. */
@@ -40,7 +39,8 @@ export const BLOCK_LABELS: Record<ProvpassBlock, string> = {
 };
 
 export type PracticeModeSettings = {
-  timeLimit: PracticeTimeLimit;
+  /** Timern räknar uppåt och resultatet visar snittet per fråga. */
+  timed: boolean;
   reveal: RevealMode;
 };
 
@@ -54,7 +54,7 @@ export const PROVPASS_MODE_STORAGE_KEY = "hp-lift-provpass-mode-v1";
 
 /** Egen takt och rättning direkt är utgångsläget för övning. */
 export const DEFAULT_PRACTICE_MODE: PracticeModeSettings = {
-  timeLimit: "off",
+  timed: false,
   reveal: "immediate",
 };
 
@@ -62,13 +62,6 @@ export const DEFAULT_PROVPASS_MODE: ProvpassSettings = {
   block: "verbal",
   extendedTime: false,
 };
-
-/** Sekunder för ett tidsval (null = ingen tidsgräns). */
-export function timeLimitSeconds(limit: PracticeTimeLimit): number | null {
-  if (limit === "extended") return EXTENDED_PASS_SECONDS;
-  if (limit === "normal") return PASS_SECONDS;
-  return null;
-}
 
 /** Antal frågor ett pass får plats med, givet hur många banken har per delprov. */
 export function provpassQuestionCount(
@@ -105,16 +98,16 @@ export function buildProvpass(
 }
 
 export function loadPracticeModeSettings(): PracticeModeSettings {
-  const parsed = loadJson<Partial<PracticeModeSettings> | null>(
+  // Före timern sparades en tidsgräns (timeLimit): "off", "normal" eller "extended".
+  const parsed = loadJson<(Partial<PracticeModeSettings> & { timeLimit?: unknown }) | null>(
     PRACTICE_MODE_STORAGE_KEY,
     null,
   );
-  const limit = parsed?.timeLimit;
   const reveal = parsed?.reveal;
   return {
-    timeLimit: limit === "off" || limit === "normal" || limit === "extended"
-      ? limit
-      : DEFAULT_PRACTICE_MODE.timeLimit,
+    timed: typeof parsed?.timed === "boolean"
+      ? parsed.timed
+      : parsed?.timeLimit === "normal" || parsed?.timeLimit === "extended",
     reveal: reveal === "immediate" || reveal === "after"
       ? reveal
       : DEFAULT_PRACTICE_MODE.reveal,

@@ -5,19 +5,16 @@ import { useQuestions } from "@/lib/content/use-questions";
 import {
   loadPracticeModeSettings,
   savePracticeModeSettings,
-  timeLimitSeconds,
   type PracticeModeSettings,
-  type PracticeTimeLimit,
   type RevealMode,
 } from "@/lib/practice-modes";
-import { PRACTICE_OPTIONS } from "@/lib/practice-options";
+import { chosenCount, PRACTICE_OPTIONS, questionCounts } from "@/lib/practice-options";
 import { PracticeSession } from "~/components/practice-session";
 import { Button, Card, Chip, Chips, Loading, Screen, Txt } from "~/components/ui";
 
-const TIME: { value: PracticeTimeLimit; label: string }[] = [
-  { value: "off", label: "Ingen gräns" },
-  { value: "normal", label: "55 minuter" },
-  { value: "extended", label: "80 minuter" },
+const TIMER: { value: boolean; label: string }[] = [
+  { value: false, label: "Av" },
+  { value: true, label: "På" },
 ];
 const REVEAL: { value: RevealMode; label: string }[] = [
   { value: "immediate", label: "Efter varje fråga" },
@@ -44,15 +41,15 @@ export default function PracticeSetup() {
   }
 
   const available = questions.filter((q) => q.kind === option.id).length;
-  const counts = (option.isReading ? [1, 2, 3, 4, 5] : [5, 10, 15, 20]).filter((n) => n <= available);
-  const chosen = counts.includes(count) ? count : (counts[counts.length - 1] ?? 0);
+  const counts = questionCounts(option.isReading, available);
+  const chosen = chosenCount(counts, count);
 
   if (running) {
     return (
       <PracticeSession
         subtest={option.id}
         count={chosen}
-        seconds={timeLimitSeconds(settings.timeLimit)}
+        timed={settings.timed}
         reveal={settings.reveal}
         onClose={() => setRunning(false)}
       />
@@ -90,12 +87,15 @@ export default function PracticeSetup() {
             </Chips>
           </View>
           <View style={{ gap: 8 }}>
-            <Txt variant="bold">Tid</Txt>
-            <Chips label="Tid">
-              {TIME.map((t) => (
-                <Chip key={t.value} label={t.label} selected={settings.timeLimit === t.value} onPress={() => update({ ...settings, timeLimit: t.value })} />
+            <Txt variant="bold">Timer</Txt>
+            <Chips label="Timer">
+              {TIMER.map((t) => (
+                <Chip key={t.label} label={t.label} selected={settings.timed === t.value} onPress={() => update({ ...settings, timed: t.value })} />
               ))}
             </Chips>
+            <Txt variant="small" tone="inkMuted">
+              {settings.timed ? "Räknar uppåt medan du svarar. Efteråt ser du snittet per fråga." : "Ingen klocka visas."}
+            </Txt>
           </View>
           <View style={{ gap: 8 }}>
             <Txt variant="bold">Visa rätt svar</Txt>

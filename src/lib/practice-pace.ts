@@ -67,6 +67,11 @@ export type PaceVerdict = {
   over: boolean;
 };
 
+/** Snittet bredvid provets tempo, t.ex. "Snitt 0:42 per fråga, provtempo 0:50". */
+export function paceText({ secPerQ, cap }: PaceVerdict): string {
+  return `Snitt ${formatSecondsPerQuestion(secPerQ)} per fråga, provtempo ${formatSecondsPerQuestion(cap)}`;
+}
+
 export function paceVerdict(
   durationMs: number,
   total: number,

@@ -1,7 +1,7 @@
 import Link from "next/link";
 import {
-  formatSecondsPerQuestion,
   kindToSection,
+  paceText,
   type PaceVerdict,
 } from "@/lib/practice-pace";
 import { sectionShort } from "@/lib/subtests";
@@ -14,9 +14,7 @@ export function PaceNotice({
   kinds?: string[];
 }) {
   if (!verdict) return null;
-  const you = formatSecondsPerQuestion(verdict.secPerQ);
-  const cap = formatSecondsPerQuestion(verdict.cap);
-  const paceLine = `${you}/fråga (tak ${cap})`;
+  const paceLine = paceText(verdict);
 
   if (!verdict.over) {
     return <p className="text-sm tabular-nums text-[var(--ink-muted)]">{paceLine}</p>;

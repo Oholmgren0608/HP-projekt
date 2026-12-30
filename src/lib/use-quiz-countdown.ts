@@ -5,8 +5,8 @@ import { countdownWarning, type CountdownWarning } from "@/lib/countdown";
 
 /**
  * Räknar ned mot en deadline medan quizet pågår och anropar `onExpire` exakt en
- * gång när tiden tar slut. Delas av övningen och provpasset så att tick,
- * varningar och avslut beter sig likadant i båda.
+ * gång när tiden tar slut. Delas av provpasset på webben och i iOS-appen så att
+ * tick, varningar och avslut beter sig likadant i båda.
  *
  * Klockan uppdateras bara inifrån timers (aldrig synkront i en effekt eller
  * under render), och första ticket sker direkt så att en ny omgång visar rätt
@@ -17,7 +17,7 @@ export function useQuizCountdown({
   active,
   onExpire,
 }: {
-  /** Tidpunkten då tiden tar slut, eller null för att köra utan tidsgräns. */
+  /** Tidpunkten då tiden tar slut, eller null innan passet har startat. */
   deadline: number | null;
   /** Tickar bara medan quizet pågår (inte i intro-/genomgångslägen). */
   active: boolean;

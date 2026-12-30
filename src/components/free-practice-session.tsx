@@ -1,18 +1,19 @@
 "use client";
 
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useMemo, useRef, useState } from "react";
 import { recordEvent } from "@/lib/gamification/engine";
 import type { ChoiceQuestion, PracticeKind } from "@/lib/practice";
 import { buildMixedQuiz, tally, kindBadge } from "@/lib/practice";
 import type { RevealMode } from "@/lib/practice-modes";
 import { useQuestions } from "@/lib/content/use-questions";
+import { PaceNotice } from "@/components/pace-notice";
 import { QuestionReviewList } from "@/components/question-review";
 import { formatClock } from "@/lib/practice-timer";
-import { formatCountdown } from "@/lib/countdown";
-import { useQuizCountdown } from "@/lib/use-quiz-countdown";
+import { paceVerdict } from "@/lib/practice-pace";
+import { useAnswerTimer } from "@/lib/use-answer-timer";
 import { recordQuizOutcome } from "@/lib/quiz-outcome";
 import { useQuiz } from "@/lib/use-quiz";
-import { primaryLabel, sessionSeconds } from "@/lib/practice-flow";
+import { primaryLabel } from "@/lib/practice-flow";
 import { useHoldReload } from "@/lib/sync/use-hold-reload";
 import { QuizOptions } from "@/components/quiz/quiz-options";
 import { QuizProgress } from "@/components/quiz/quiz-progress";
@@ -23,8 +24,8 @@ import { AnswerFeedback } from "@/components/answer-feedback";
 type Props = {
   subtest: PracticeKind;
   questionCount: number;
-  /** Tidsgräns i sekunder, eller null för att öva utan klocka. */
-  timeLimitSeconds?: number | null;
+  /** Mät tiden med en timer som räknar uppåt. Övningen har aldrig någon tidsgräns. */
+  timed?: boolean;
   /** "immediate" visar rätt/fel direkt efter varje besvarad fråga. */
   reveal?: RevealMode;
   onClose: () => void;
@@ -33,19 +34,13 @@ type Props = {
 export function FreePracticeSession({
   subtest,
   questionCount,
-  timeLimitSeconds = null,
+  timed = false,
   reveal = "after",
   onClose,
 }: Props) {
   useHoldReload(true);
   const [sessionStartTime] = useState(() => Date.now());
-  const [now, setNow] = useState(() => Date.now());
-  // Tidsgränsen räknas från det att övningen startar.
-  const [deadline] = useState(() =>
-    timeLimitSeconds && timeLimitSeconds > 0 ? Date.now() + timeLimitSeconds * 1000 : null,
-  );
-  const [finishedAt, setFinishedAt] = useState<number | null>(null);
-  const [timedOut, setTimedOut] = useState(false);
+  const [durationMs, setDurationMs] = useState<number | null>(null);
   const topRef = useRef<HTMLDivElement>(null);
 
   const seed = `free:${subtest}:${sessionStartTime}`;
@@ -61,12 +56,14 @@ export function FreePracticeSession({
   function logQuizOnce(locked: Record<string, number>) {
     if (loggedRef.current) return;
     loggedRef.current = true;
-    setFinishedAt(Date.now());
+    const duration = timed ? timer.readMs() : null;
+    setDurationMs(duration);
     recordQuizOutcome({
       source: "free",
       questions,
       answers: locked,
       kinds: [subtest],
+      durationMs: duration ?? undefined,
     });
     const result = tally(questions, locked);
     recordEvent({
@@ -97,18 +94,10 @@ export function FreePracticeSession({
     goPrevious,
   } = quiz;
 
-  // Nedräkning, varningar och avslut delas med provpasset.
-  const { remainingSeconds, warning } = useQuizCountdown({
-    deadline,
-    active: phase === "quiz",
-    onExpire: () => {
-      setTimedOut(true);
-      quiz.finish();
-    },
-  });
-
   /** Registrerat svar på aktuell fråga (visas bara när rättningen sker direkt). */
   const committed = reveal === "immediate" && current ? answers[current.id] : undefined;
+  // Timern står still medan rättningen läses, så att snittet visar hur snabbt eleven svarar.
+  const timer = useAnswerTimer(timed && phase === "quiz" && current !== undefined && committed === undefined);
   // En fråga rapporteras högst en gång per pass: annars dubbelräknas XP,
   // statistik och dagliga uppdrag när man går tillbaka och skickar samma svar igen.
   const reportedRef = useRef<Set<string>>(new Set());
@@ -134,15 +123,6 @@ export function FreePracticeSession({
     () => tally(questions, finalAnswers ?? {}),
     [finalAnswers, questions],
   );
-
-  const elapsedSeconds = sessionSeconds(sessionStartTime, now, finishedAt);
-
-  // Klockan för "Tid:"-märket; när en tidsgräns finns sköter nedräkningen ticken.
-  useEffect(() => {
-    if (phase !== "quiz" || deadline !== null) return;
-    const id = window.setInterval(() => setNow(Date.now()), 1000);
-    return () => window.clearInterval(id);
-  }, [phase, deadline]);
 
   function handleRestart() {
     onClose();
@@ -182,33 +162,12 @@ export function FreePracticeSession({
             <span>
               Fråga {index + 1} av {total}
             </span>
-            {remainingSeconds !== null ? (
-              <span
-                className={`rounded px-2 py-0.5 text-xs font-medium tabular-nums ${
-                  warning
-                    ? "bg-[var(--energy-soft)] text-[var(--energy-ink)]"
-                    : "bg-[var(--mist)] text-[var(--ink-soft)]"
-                }`}
-              >
-                Tid kvar: {formatCountdown(remainingSeconds)}
+            {timed ? (
+              <span className="rounded bg-[var(--mist)] px-2 py-0.5 text-xs font-medium tabular-nums text-[var(--ink-soft)]">
+                Tid: {formatClock(timer.seconds)}
               </span>
-            ) : (
-              <span className="rounded bg-[var(--mist)] px-2 py-0.5 text-xs font-medium text-[var(--ink-soft)]">
-                Tid: {formatClock(elapsedSeconds)}
-              </span>
-            )}
+            ) : null}
           </div>
-
-          {warning ? (
-            <p
-              role="status"
-              className="text-sm font-medium text-[var(--energy-ink)]"
-            >
-              {warning === "final"
-                ? "1 minut kvar — övningen avslutas automatiskt."
-                : "5 minuter kvar."}
-            </p>
-          ) : null}
 
           <QuizProgress current={answeredCount} total={total} />
 
@@ -246,13 +205,13 @@ export function FreePracticeSession({
       {phase === "review" ? (
         <div className="mt-5 space-y-5">
           <ResultScene label="Resultat" correct={score.correct} total={score.total}>
-            {kindBadge(subtest)} · Tid: {formatClock(elapsedSeconds)}
+            {kindBadge(subtest)}
+            {durationMs !== null ? ` · Tid: ${formatClock(Math.floor(durationMs / 1000))}` : null}
           </ResultScene>
-          {timedOut ? (
-            <p className="text-sm text-[var(--ink)]">
-              Tiden tog slut — besvarade frågor rättades och obesvarade räknades som fel.
-            </p>
-          ) : null}
+          <PaceNotice
+            verdict={durationMs !== null ? paceVerdict(durationMs, score.total, [subtest]) : null}
+            kinds={[subtest]}
+          />
 
           <QuestionReviewList questions={questions} answers={finalAnswers ?? {}} />
 

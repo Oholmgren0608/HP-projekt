@@ -160,6 +160,9 @@ If a task seems to need one of these, stop and ask.
 
 ## 6. Domain rules
 - Full test: 40 questions in 55 min (80 min with extended time). Quick test: 24 questions in 20 min.
+- Practice never has a time limit (Marcus, 2026-12-30): the 55 and 80 minutes belong to a full test. A practice session can have a timer that
+  counts up and stands still while the marking is read (`use-answer-timer.ts`); the result shows the average per question next to the
+  delprov's test pace. The question counts are in `questionCounts()` (`practice-options.ts`), shared by the website and the iPhone app.
 - Every question has an explanation. DTK questions have real tables, charts and maps.
 - New questions: automatic checks → solved by a second AI without the key → saved as **draft** → published only after a human spot check.
   Never publish questions directly. One exception (Oscar, 2026-11-12): the 1,948 UHR questions where the AI matched UHR's facit

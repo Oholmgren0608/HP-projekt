@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { answersOnLeave, primaryLabel, sessionSeconds } from "./practice-flow";
+import { answersOnLeave, primaryLabel, Stopwatch } from "./practice-flow";
 
 describe("övningspassets flöde", () => {
   it("lämnar inte in ett svar som eleven inte har tryckt Svara på", () => {
@@ -16,9 +16,20 @@ describe("övningspassets flöde", () => {
     expect(primaryLabel({ isLast: true, immediate: false, graded: false })).toBe("Visa resultat");
   });
 
-  it("visar den verkliga tiden även när klockan inte har tickat (pass med tidsgräns)", () => {
-    const start = 1_000_000;
-    expect(sessionSeconds(start, start, start + 83_500)).toBe(83);
-    expect(sessionSeconds(start, start + 5_000, null)).toBe(5);
+  it("räknar inte tiden medan rättningen läses", () => {
+    const watch = new Stopwatch();
+    expect(watch.read(500)).toBe(0);
+    watch.start(1_000);
+    watch.pause(31_000);
+    expect(watch.read(500_000)).toBe(30_000);
+    watch.start(500_000);
+    expect(watch.read(512_500)).toBe(42_500);
+  });
+
+  it("tappar ingen tid om timern startas två gånger", () => {
+    const watch = new Stopwatch();
+    watch.start(1_000);
+    watch.start(5_000);
+    expect(watch.read(11_000)).toBe(10_000);
   });
 });

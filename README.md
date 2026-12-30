@@ -20,7 +20,7 @@ För lokal utveckling med hot reload: `npm run dev` (samma port).
 - **Sherpan** (AI-läraren, `/larare`) — kartlägger vad du kan och undervisar ett steg i taget med frågor före och efter varje steg,
   eller ger dig övningsuppgifter med ledtrådar i steg. Kräver konto och har ett dagligt tak (Claude Haiku 5.5)
 - **Resultatformulär** — spara normpoäng, delprovspoäng, timmar/vecka och provdatum; prioriteringarna per delprov räknas om lokalt
-- Övningshubbar per delprov med valfritt antal frågor, tidtaget mini-prov och daglig repetition (SRS)
+- Övningshubbar per delprov med upp till 50 frågor och valfri timer med snitt per fråga, tidtaget mini-prov och daglig repetition (SRS)
 - Flashcards, läsbibliotek och officiella gamla HP-prov (PDF från UHR)
 - **Duell** — frågedueller mot andra spelare (PvP) eller en bot, med
   ELO-ranking, matchmaking-kö, privata matcher via kod, matchhistorik och

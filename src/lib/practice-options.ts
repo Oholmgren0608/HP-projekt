@@ -86,3 +86,18 @@ export const PRACTICE_OPTIONS: SubTestInfo[] = [
     isReading: false,
   },
 ];
+
+const COUNTS = [5, 10, 15, 20, 30, 40, 50];
+/** LÄS och ELF har en lång text till varje fråga. */
+const READING_COUNTS = [1, 2, 3, 4, 5];
+
+/** Valbara antal frågor. Aldrig fler än delprovet har i frågebanken. */
+export function questionCounts(isReading: boolean, available: number): number[] {
+  const counts = (isReading ? READING_COUNTS : COUNTS).filter((n) => n <= available);
+  return counts.length === 0 && available > 0 ? [available] : counts;
+}
+
+/** Det önskade antalet, eller det största som går om delprovet inte har så många. */
+export function chosenCount(counts: readonly number[], wanted: number): number {
+  return counts.includes(wanted) ? wanted : (counts[counts.length - 1] ?? 0);
+}

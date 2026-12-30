@@ -153,21 +153,21 @@ describe("synk mellan två enheter", () => {
     const a = world.device("A", 24 * HOUR);
     await world.openApp(a);
     await world.login(a, UID);
-    a.mods.modes.savePracticeModeSettings({ timeLimit: "normal", reveal: "immediate" });
+    a.mods.modes.savePracticeModeSettings({ timed: false, reveal: "immediate" });
     await world.settle(a);
 
     world.advance(HOUR);
     const b = world.device("B");
     await world.openApp(b);
     await world.login(b, UID);
-    b.mods.modes.savePracticeModeSettings({ timeLimit: "extended", reveal: "after" });
+    b.mods.modes.savePracticeModeSettings({ timed: true, reveal: "after" });
     await world.settle(b);
 
     world.advance(HOUR);
     await world.openApp(a);
 
-    expect(JSON.parse(world.cloud(UID, PRACTICE_MODE) ?? "{}")).toMatchObject({ timeLimit: "extended" });
-    expect(JSON.parse(a.storage.getItem(PRACTICE_MODE) ?? "{}")).toMatchObject({ timeLimit: "extended" });
+    expect(JSON.parse(world.cloud(UID, PRACTICE_MODE) ?? "{}")).toMatchObject({ timed: true });
+    expect(JSON.parse(a.storage.getItem(PRACTICE_MODE) ?? "{}")).toMatchObject({ timed: true });
   });
 
   it("T8: data som synkades med den äldre koden räknas inte dubbelt", async () => {
