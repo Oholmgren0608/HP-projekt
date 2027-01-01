@@ -6,10 +6,13 @@ import { loadQuestions } from "@/lib/content/questions-provider";
 import { recordEvent } from "@/lib/gamification/engine";
 import { kindBadge, type PracticeKind } from "@/lib/practice";
 import {
+  SRS_BATCH_SIZE,
   SRS_EVENT,
   dueCards,
   reviewSrsCard,
+  srsBatch,
   type SrsCard,
+  type SrsGrade,
 } from "@/lib/error-srs";
 import { findQuestionById } from "@/lib/practice";
 import { AnswerFeedback, Explanation } from "@/components/answer-feedback";
@@ -26,6 +29,7 @@ export function DailySrsReview() {
   const [revealed, setRevealed] = useState(false);
   const [selected, setSelected] = useState<number | null>(null);
   const [done, setDone] = useState(0);
+  const [limit, setLimit] = useState(SRS_BATCH_SIZE);
 
   function refresh() {
     setCards(dueCards());
@@ -59,13 +63,31 @@ export function DailySrsReview() {
           Dagens repetition
         </p>
         <p className="mt-3 text-[var(--ink-muted)]">
-          Inga felkort idag. Missade quizfrågor kommer tillbaka med nästa repetitionsdatum.
+          Inga felkort i dag. Frågor du svarar fel på kommer tillbaka i morgon.
         </p>
         {done > 0 ? (
           <p className="mt-2 text-sm font-medium text-[var(--ink)]">
             Bra — {done} kort repetade den här sessionen.
           </p>
         ) : null}
+      </div>
+    );
+  }
+
+  const { left, paused } = srsBatch(cards.length, done, limit);
+
+  if (paused) {
+    return (
+      <div className="kort p-5 sm:p-6">
+        <p className="text-xs font-medium text-[var(--ink-muted)]">
+          Dagens repetition
+        </p>
+        <p className="mt-3 text-[var(--ink)]">
+          Klart för nu: {done} kort. Du har {cards.length} kort kvar i dag.
+        </p>
+        <button type="button" onClick={() => setLimit(done + SRS_BATCH_SIZE)} className="fjall-btn mt-4">
+          Fortsätt med fler
+        </button>
       </div>
     );
   }
@@ -85,10 +107,11 @@ export function DailySrsReview() {
     figureUrl: findQuestionById(card.id)?.figureUrl,
   };
   const pickedCorrect = selected !== null && selected === question.correctIndex;
+  const pickedWrong = selected !== null && !pickedCorrect;
 
-  function grade(remembered: boolean) {
+  function grade(result: SrsGrade) {
     recordEvent({ type: "srs_review", count: 1 });
-    reviewSrsCard(card.id, remembered);
+    reviewSrsCard(card.id, result);
     setDone((n) => n + 1);
     setRevealed(false);
     setSelected(null);
@@ -114,7 +137,7 @@ export function DailySrsReview() {
               Dagens repetition
             </p>
             <h3 className="mt-1 font-[family-name:var(--font-display)] font-semibold text-2xl text-[var(--ink)]">
-              {cards.length} felkort att repetera
+              {left} felkort att repetera
             </h3>
           </div>
           <span className="rounded bg-[var(--mist)] px-2 py-0.5 text-xs font-medium text-[var(--ink-soft)]">
@@ -123,8 +146,8 @@ export function DailySrsReview() {
         </div>
         <p className="mt-2 text-sm text-[var(--ink-muted)]">
           {hasOptions
-            ? "Välj det alternativ du tror är rätt. Sedan: kommer du ihåg, eller behöver du se kortet igen i morgon."
-            : "Visa svaret, sedan om du kommer ihåg eller behöver se kortet igen i morgon."}
+            ? "Välj det alternativ du tror är rätt. Vid rätt svar väljer du om du kunde den eller gissade. Vid fel kommer kortet igen i morgon."
+            : "Visa svaret och välj om du kunde den eller vill se kortet igen i morgon."}
         </p>
 
         <div className="mt-5">
@@ -149,12 +172,26 @@ export function DailySrsReview() {
                   </>
                 )}
                 <div className="flex flex-wrap gap-3 pt-2">
-                  <button type="button" onClick={() => grade(false)} className="fjall-btn">
-                    Glömt — igen i morgon
-                  </button>
-                  <button type="button" onClick={() => grade(true)} className="fjall-btn fjall-btn-primary">
-                    Kommer ihåg
-                  </button>
+                  {pickedWrong ? (
+                    <button type="button" onClick={() => grade("fel")} className="fjall-btn fjall-btn-primary">
+                      Igen i morgon
+                    </button>
+                  ) : (
+                    <>
+                      {pickedCorrect ? (
+                        <button type="button" onClick={() => grade("gissade")} className="fjall-btn">
+                          Gissade
+                        </button>
+                      ) : (
+                        <button type="button" onClick={() => grade("fel")} className="fjall-btn">
+                          Igen i morgon
+                        </button>
+                      )}
+                      <button type="button" onClick={() => grade("kunde")} className="fjall-btn fjall-btn-primary">
+                        Kunde den
+                      </button>
+                    </>
+                  )}
                 </div>
               </>
             ) : (

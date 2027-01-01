@@ -13,6 +13,11 @@ export const SRS_EVENT = "hp-lift-srs-changed";
 
 const DATE_KEY = /^\d{4}-\d{2}-\d{2}$/;
 
+/** Så många kort repeteras innan det blir paus. */
+export const SRS_BATCH_SIZE = 15;
+
+export type SrsGrade = "fel" | "gissade" | "kunde";
+
 export type SrsCard = {
   id: string;
   front: string;
@@ -141,12 +146,21 @@ export function dueCards(map = loadCountedSrs()): SrsCard[] {
     .sort((a, b) => toLocalDateKey(a.due).localeCompare(toLocalDateKey(b.due)));
 }
 
+/**
+ * Omgången under ett besök: `graded` är antalet rättade kort och `limit` hur
+ * många som får rättas före nästa paus.
+ */
+export function srsBatch(due: number, graded: number, limit: number): { left: number; paused: boolean } {
+  return { left: Math.max(0, Math.min(due, limit - graded)), paused: due > 0 && graded >= limit };
+}
+
+/** Felsvar blir kort till i morgon. Obesvarade frågor räknas inte. */
 export function recordMissedQuestions(questions: ChoiceQuestion[], answers: Record<string, number>) {
   const map = loadSrs();
   const today = todayKey();
   const restart = loadRestart();
   for (const q of questions) {
-    if (isCorrect(q, answers)) continue;
+    if (answers[q.id] === undefined || isCorrect(q, answers)) continue;
     const old = map[q.id];
     const existing = old && countsCard(old, restart) ? old : undefined;
     map[q.id] = {
@@ -157,7 +171,7 @@ export function recordMissedQuestions(questions: ChoiceQuestion[], answers: Reco
       kind: q.kind,
       passage: q.passage,
       options: q.options,
-      due: today,
+      due: addDays(today, 1),
       interval: 1,
       ease: existing?.ease ?? 2.3,
       reps: 0,
@@ -168,12 +182,14 @@ export function recordMissedQuestions(questions: ChoiceQuestion[], answers: Reco
   saveSrs(map);
 }
 
-export function reviewSrsCard(id: string, remembered: boolean) {
+export function reviewSrsCard(id: string, grade: SrsGrade) {
   const map = loadSrs();
   const card = map[id];
   if (!card) return;
   const today = todayKey();
-  if (!remembered) {
+  if (grade === "gissade") {
+    map[id] = { ...card, due: addDays(today, 1), interval: 1, reps: 0 };
+  } else if (grade === "fel") {
     map[id] = {
       ...card,
       due: addDays(today, 1),

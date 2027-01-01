@@ -105,11 +105,13 @@ describe("Börja om mätningen", () => {
     const wrong = { [q.id]: (q.correctIndex + 1) % q.options.length };
     app.srs.recordMissedQuestions([q], wrong);
     app.srs.recordMissedQuestions([q], wrong);
-    world.advance(1000);
+    world.advance(DAY);
     world.activate(a);
     await app.results.restartResults("allt", true);
     expect(app.srs.dueCards()).toEqual([]);
     app.srs.recordMissedQuestions([q], wrong);
+    world.advance(DAY);
+    world.activate(a);
     expect(app.srs.dueCards()).toMatchObject([{ id: q.id, lapses: 1 }]);
   });
 
