@@ -7,7 +7,8 @@ import { createAdminClient } from "@/lib/supabase/server";
  * uppladdningar som aldrig bekräftades och filer i bucketen som saknar en rad.
  * Därefter gamla ansökningar och revisionsloggen (0031): avslagna och
  * tillbakadragna efter 12 månader, orörda utkast efter 6 månader, loggen
- * efter 24 månader.
+ * efter 24 månader. Sist profilbilder som saknar en rad (0046); före den
+ * migrationen hoppas steget över.
  *
  * Kräver miljövariabeln CRON_SECRET; scheduled() i src/worker.ts skickar den som Bearer-token.
  * Utan den svarar routen 503 och gör ingenting.
@@ -55,10 +56,23 @@ export async function GET(request: Request) {
     return Response.json({ error: retention.error.message, purged, orphansRemoved: names.length }, { status: 500 });
   }
 
-  return Response.json({
+  const done = {
     purged,
     orphansRemoved: names.length,
     applicationsRemoved: retention.data?.applications ?? 0,
     auditLogRowsRemoved: retention.data?.audit_log_rows ?? 0,
-  });
+  };
+
+  const avatars = await admin.rpc("avatar_storage_orphans", { p_limit: 500 });
+  // Koden kan vara driftsatt före migrationen.
+  if (avatars.error && !["PGRST202", "42883"].includes(avatars.error.code ?? "")) {
+    return Response.json({ error: avatars.error.message, ...done }, { status: 500 });
+  }
+  const pictures = (avatars.data ?? []).map((o) => o.name);
+  if (pictures.length > 0) {
+    const removed = await admin.storage.from("avatars").remove(pictures);
+    if (removed.error) return Response.json({ error: removed.error.message, ...done }, { status: 500 });
+  }
+
+  return Response.json({ ...done, avatarsRemoved: pictures.length });
 }
