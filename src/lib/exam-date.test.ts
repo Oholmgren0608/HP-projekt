@@ -6,6 +6,7 @@ import {
   formatWeekRange,
   isDateKey,
   mondayOf,
+  nextExamInfo,
   planStartFor,
   planWeekCount,
   planWeekRange,
@@ -92,5 +93,50 @@ describe("format och provtillfällen", () => {
   it("visar bara kommande prov, provdagen inräknad", () => {
     expect(upcomingExamDates("2027-04-10").map((e) => e.date)).toContain("2027-04-10");
     expect(upcomingExamDates("2027-04-11").map((e) => e.date)).not.toContain("2027-04-10");
+  });
+});
+
+describe("nästa prov och anmälan", () => {
+  const at = (y: number, m: number, d: number, h = 12, min = 0) =>
+    nextExamInfo(new Date(y, m - 1, d, h, min));
+  const opens = "Anmälan till vårprovet öppnar 7 januari kl. 08.00.";
+  const open = "Anmälan till vårprovet är öppen till och med 14 januari kl. 23.59.";
+
+  it("visar när anmälan öppnar", () => {
+    expect(at(2027, 1, 1)).toEqual({ countdown: "99 dagar till provet", registration: opens });
+    expect(at(2027, 1, 6, 23, 59)?.registration).toBe(opens);
+  });
+
+  it("öppnar klockan 08.00 på öppningsdagen", () => {
+    expect(at(2027, 1, 7, 7, 59)?.registration).toBe(opens);
+    expect(at(2027, 1, 7, 8, 0)?.registration).toBe(open);
+  });
+
+  it("är öppen hela sista dagen och tyst dagen efter", () => {
+    expect(at(2027, 1, 14, 23, 59)?.registration).toBe(open);
+    expect(at(2027, 1, 15, 0, 0)).toEqual({ countdown: "85 dagar till provet", registration: null });
+  });
+
+  it("räknar ned till provdagen", () => {
+    expect(at(2027, 4, 9)?.countdown).toBe("1 dag till provet");
+    expect(at(2027, 4, 10, 23, 59)).toEqual({ countdown: "Provet är i dag", registration: null });
+  });
+
+  it("går vidare till höstprovet dagen efter", () => {
+    expect(at(2027, 4, 11)).toEqual({
+      countdown: "196 dagar till provet",
+      registration: "Anmälan till höstprovet öppnar 17 augusti.",
+    });
+  });
+
+  it("visar höstens anmälan utan klockslag", () => {
+    const autumnOpen = "Anmälan till höstprovet är öppen till och med 24 augusti.";
+    expect(at(2027, 8, 17, 0, 0)?.registration).toBe(autumnOpen);
+    expect(at(2027, 8, 24, 23, 59)?.registration).toBe(autumnOpen);
+    expect(at(2027, 8, 25)?.registration).toBeNull();
+  });
+
+  it("ger inget efter det sista provet", () => {
+    expect(at(2027, 10, 25)).toBeNull();
   });
 });

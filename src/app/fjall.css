@@ -401,6 +401,16 @@
     transform: scaleX(-1);
   }
 }
+/* Här står texten ovanför geten och skyltarna: de ger plats åt raden om provet. */
+@container fjall-hero (min-width: 760px) and (max-width: 999.98px) {
+  .fjall-land-wide {
+    height: clamp(600px, 74vh, 680px);
+  }
+  .fjall-hero-goat {
+    bottom: 10%;
+    height: 140px;
+  }
+}
 @container fjall-hero (min-width: 1000px) {
   .fjall-hero-goat {
     right: clamp(8px, 1cqw, 24px);
