@@ -50,7 +50,8 @@ tidigare gäller inte längre.
    underbiträdeslistan som DPA:n länkar till.
 3. Lägg in hemligheterna under *Workers → hp-lift → Settings → Variables and Secrets*: `SUPABASE_SERVICE_ROLE_KEY`,
    `ANTHROPIC_API_KEY`, `REVIEW_ALLOWED_EMAILS` och `CRON_SECRET`.
-4. När appen fungerar på Cloudflare: ta bort Vercel-projektet, så att inga personuppgifter längre går dit.
+4. **Klart 2027-01-01:** Vercel-projektet är borttaget. Det låg kvar och svarade på sin gamla adress fram till dess.
+   Vercel-adresserna är också borttagna i Supabase Auth, och Vercels GitHub-app är avinstallerad.
 
 ## 2b. Anthropic: kontroll av profilbilder (sedan 2026-11-07) och AI-läraren (sedan 2026-12-19)
 
