@@ -171,6 +171,25 @@ HP Topp does not use.
 delete the `satori` entry from `overrides`, run `npm install` and check that
 `npm audit` still finds nothing.
 
+## ws override under Cloudflare's vite plugin and miniflare
+
+**Status:** open, worked around on 2027-01-01 with two `overrides` entries in
+`package.json`. Remove them when both packages depend on ws 8.23.4 or newer.
+
+`@cloudflare/vite-plugin` and `miniflare` pin `ws` to exactly 8.23.1, also in their
+latest versions (2.2.3 and 5.20261217.1). npm audit reports ws below 8.23.4
+(GHSA-rx28-c24h-x234, GHSA-w7p6-25gg-jppr, GHSA-8862-65x6-997w and GHSA-25qv-j4h4-x525,
+all denial of service), and audit's own fix is a downgrade to @cloudflare/vite-plugin
+0.1.1. The overrides give both packages ws `~8.23.4`, a patch release in the same line.
+
+**Impact:** our own code does not import `ws`. It comes from the tools that build the
+Worker and run it locally.
+
+**To remove it:** when `npm view @cloudflare/vite-plugin dependencies.ws` and
+`npm view miniflare dependencies.ws` both show 8.23.4 or newer, update the packages,
+delete the two entries from `overrides`, run `npm install` and check that
+`npm audit --omit=dev` still finds nothing.
+
 ## npm 12 refuses `npm audit fix --dry-run`
 
 **Status:** open, npm bug (seen with npm 12.0.2 on 2026-11-20).
