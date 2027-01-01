@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 };
 
 const CONTACT = "oholmgren32@gmail.com";
-const UPDATED = "22 december 2026";
+const UPDATED = "1 januari 2027";
 
 function Section({ id, title, children }: { id: string; title: string; children: ReactNode }) {
   return (
@@ -307,7 +307,7 @@ export default function IntegritetspolicyPage() {
             {
               title: "Cloudflare, Inc.",
               fields: [
-                ["Vad", "Webbhotell, serverfunktioner och schemalagda jobb. Tar emot IP-adress och teknisk information när du besöker sidan."],
+                ["Vad", "Webbhotell, serverfunktioner och schemalagda jobb, till exempel den automatiska raderingen av expertunderlag. Tar emot IP-adress och teknisk information när du besöker sidan. Förminskar också profilbilder du laddar upp: då skickas originalbilden dit, och den kan innehålla uppgifter om till exempel plats. Vi sparar bara den förminskade bilden, utan de uppgifterna. Databasen och dina filer lagras hos Supabase, inte hos Cloudflare."],
                 ["Var", "Cloudflares globala nätverk: sidan körs i det datacenter som ligger närmast dig, vilket kan vara utanför EU. Cloudflare omfattas av EU–US Data Privacy Framework, och standardavtalsklausuler i Cloudflares personuppgiftsbiträdesavtal gäller om det ramverket upphör."],
               ],
             },
