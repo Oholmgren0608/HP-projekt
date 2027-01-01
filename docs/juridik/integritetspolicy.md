@@ -4,7 +4,7 @@
 > Texten beskriver hur appen faktiskt fungerar den 1 november 2026 (migration `0031`). När något ändras måste policyn också uppdateras, till exempel annonser, betalning eller nya tjänster.
 > Punkterna märkta **Kontrollera** är interna anteckningar och visas inte på sidan. Låt gärna en jurist läsa texten.
 
-**Senast uppdaterad:** 22 december 2026
+**Senast uppdaterad:** 1 januari 2027
 
 Den här policyn förklarar vilka personuppgifter HP Topp behandlar, varför vi gör det och vilka rättigheter du har.
 
@@ -98,7 +98,7 @@ Vi säljer aldrig dina uppgifter. Vi använder följande leverantörer, som beha
 |---|---|---|
 | Supabase Pte. Ltd. (Singapore, del av amerikanska Supabase Inc.) | Databas, inloggning, lagring av filer, e-post vid inloggning och lösenordsåterställning | Data lagras inom EU (Irland). Överföring utanför EU skyddas av EU-kommissionens standardavtalsklausuler, som ingår i Supabases personuppgiftsbiträdesavtal. [**Kontrollera:** se `a6-personuppgiftsbitraden.md`] |
 | Anthropic, PBC | Två saker: kontrollerar automatiskt profilbilder du laddar upp innan andra ser dem (bara den förminskade bilden skickas, inte ditt namn eller din e-post), och skriver Sherpans svar (då skickas lektionen och underlaget som beskrivs i avsnitt 3, men inte ditt namn eller din e-post). Anthropic använder inte uppgifterna för att träna sina modeller. | USA. Överföringen skyddas av standardavtalsklausuler i Anthropics villkor för personuppgiftsbiträden. [**Kontrollera:** se `a6-personuppgiftsbitraden.md`] |
-| Cloudflare, Inc. | Webbhotell, serverfunktioner och schemalagda jobb. Tar emot IP-adress och teknisk information när du besöker sidan. | Cloudflares globala nätverk: sidan körs i det datacenter som ligger närmast dig, vilket kan vara utanför EU. Cloudflare omfattas av EU–US Data Privacy Framework, och standardavtalsklausuler i Cloudflares personuppgiftsbiträdesavtal gäller om det ramverket upphör. [**Kontrollera:** se `a6-personuppgiftsbitraden.md`] |
+| Cloudflare, Inc. | Webbhotell, serverfunktioner och schemalagda jobb, till exempel den automatiska raderingen av expertunderlag. Tar emot IP-adress och teknisk information när du besöker sidan. Förminskar också profilbilder du laddar upp: då skickas originalbilden dit, och den kan innehålla uppgifter om till exempel plats. Vi sparar bara den förminskade bilden, utan de uppgifterna. Databasen och dina filer lagras hos Supabase, inte hos Cloudflare. | Cloudflares globala nätverk: sidan körs i det datacenter som ligger närmast dig, vilket kan vara utanför EU. Cloudflare omfattas av EU–US Data Privacy Framework, och standardavtalsklausuler i Cloudflares personuppgiftsbiträdesavtal gäller om det ramverket upphör. [**Kontrollera:** se `a6-personuppgiftsbitraden.md`] |
 
 Om du väljer att logga in med Google får vi ditt namn, din e-postadress och eventuellt din profilbild från Google. Google behandlar då uppgifter enligt sin egen integritetspolicy.
 
@@ -115,6 +115,8 @@ HP Topp använder inga cookies för spårning, statistik eller reklam. Vi lagrar
 Den lagringen är nödvändig för funktioner du själv har bett om, och kräver därför inget samtycke.
 
 Om vi i framtiden visar annonser eller använder statistikverktyg frågar vi först om ditt samtycke, och då uppdaterar vi den här policyn.
+
+[**Kontrollera:** Cloudflare Web Analytics och bot-skydd som sätter cookies (`__cf_bm`, `cf_clearance`) ska vara avstängda (beslutat av Oscar 2026-11-21). Ska något av dem slås på måste avsnittet uppdateras först.]
 
 ## 9. Dina rättigheter
 
