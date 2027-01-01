@@ -118,7 +118,8 @@ If a task seems to need one of these, stop and ask.
   `plan-store.ts` (key `hp-lift-larare-plan-v1`, synced). Sherpan never changes a saved plan without the student's yes.
   `/alla-mot-alla` is the multiplayer game (migration 0038, `ama_*` RPCs; the server owns timing and scoring),
   `/review` is where questions are spot-checked and published (and moved between practice and the game pool), `/studiehjalp` is the staff-only pilot, and
-  `api/cron/studiehjalp-purge` is its cleanup job (a Cron Trigger in `cloudflare.config.ts`). `api/profilbild` uploads profile pictures
+  `api/cron/studiehjalp-purge` is its cleanup job (a Cron Trigger in `cloudflare.config.ts`), which also removes ownerless
+  profile pictures (migration 0046). `api/profilbild` uploads profile pictures
   (re-encoded with `sharp`, checked by Claude Opus 5.5 in `src/lib/avatar/moderation.ts`, needs `ANTHROPIC_API_KEY` on the server)
   and `/admin/profilbilder` is the staff review queue (admin/moderator roles, migration 0039, `docs/profilbild/plan.md`).
 - `src/components/` — shared UI. `ui/` holds the shadcn primitives; `app-shell.tsx` is the sidebar (desktop) and tab bar (mobile).
@@ -165,6 +166,9 @@ If a task seems to need one of these, stop and ask.
   Never publish questions directly. One exception (Oscar, 2026-11-12): the 1,948 UHR questions where the AI matched UHR's facit
   and the transcription had no note were published in one go (`fragebank:upload -- --uhr --publicera`); the rest go through /review.
 - Missed questions become error cards in "Dagens repetition" (also quantitative UHR questions; verbal UHR ids are always dropped).
+  Only wrong answers count: unanswered questions make no card. A new card is due the next day, and a wrong answer in the
+  repetition always returns the next day, max 15 cards at a time (Oscar, 2027-01-01). An interrupted practice session saves the
+  answered questions.
 - UHR questions first: in practice, prov and the AI-lärare's practice questions `buildQuiz` puts UHR questions before our own within each tier (unseen before
   seen). In the games, XYZ, KVA and NOG come only from the published UHR questions (`pool_pick_questions`, migration 0041; our own
   questions only as long as a delprov has no published UHR question), and ORD from the closed pool. A duel has 2 ORD and 8 UHR
