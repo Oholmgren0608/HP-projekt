@@ -1,10 +1,11 @@
 import { X } from "~/components/icons";
-import { useMemo, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { View, type ScrollViewInstance } from "react-native";
 import { formatCountdown } from "@/lib/countdown";
 import { recordEvent } from "@/lib/gamification/engine";
 import { buildMixedQuiz, kindBadge, tally, type PracticeKind } from "@/lib/practice";
-import { recordQuizOutcome } from "@/lib/quiz-outcome";
+import { answersOnLeave } from "@/lib/practice-flow";
+import { recordInterruptedQuiz, recordQuizOutcome } from "@/lib/quiz-outcome";
 import { useHoldReload } from "@/lib/sync/use-hold-reload";
 import type { RevealMode } from "@/lib/practice-modes";
 import { useQuiz } from "@/lib/use-quiz";
@@ -30,6 +31,9 @@ export function PracticeSession({
   reveal: RevealMode;
   onClose: () => void;
 }) {
+  const saveOnLeave = useRef<() => void>(() => {});
+  // Före useHoldReload: cleanup körs i deklarationsordning, och passet ska sparas innan en väntande omladdning släpps.
+  useEffect(() => () => saveOnLeave.current(), []);
   useHoldReload(true);
   const [startedAt] = useState(() => Date.now());
   const [timedOut, setTimedOut] = useState(false);
@@ -39,6 +43,7 @@ export function PracticeSession({
 
   const quiz = useQuiz({
     questions,
+    keepUnsubmitted: reveal !== "immediate",
     onFinish: (answers) => {
       if (logged.current) return;
       logged.current = true;
@@ -49,6 +54,15 @@ export function PracticeSession({
   });
   const { index, total, answers, selected, current, phase } = quiz;
   useScrollToTop(scroll, `${phase}:${index}`);
+
+  // "Avsluta" och navigering bort avmonterar passet: spara det som hunnit besvaras.
+  useEffect(() => {
+    saveOnLeave.current = () => {
+      if (logged.current) return;
+      const left = current ? answersOnLeave(answers, current.id, selected, reveal !== "immediate") : answers;
+      logged.current = recordInterruptedQuiz({ source: "free", questions, answers: left, kinds: [subtest] });
+    };
+  });
 
   const { remainingSeconds, warning } = useQuizCountdown({
     deadline: seconds ? startedAt + seconds * 1000 : null,

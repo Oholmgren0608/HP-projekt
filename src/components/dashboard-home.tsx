@@ -6,6 +6,8 @@ import { WelcomeBack } from "@/components/restart-results";
 import { useScores } from "@/components/scores-context";
 import { ProgressPanel } from "@/components/progress-panel";
 import { useHydrated } from "@/lib/use-hydrated";
+import { useAuth } from "@/lib/supabase/auth-context";
+import { nextExamInfo } from "@/lib/exam-date";
 import { formatNorm } from "@/lib/hp-scores";
 import { Goat } from "@/components/fjall/goat";
 import { HeroLandscape } from "@/components/fjall/landscape";
@@ -20,6 +22,10 @@ export function DashboardHome() {
   const { profile: plan, ready } = useScores();
   const mounted = useHydrated();
   const loaded = ready && mounted;
+  const { user, loading: authLoading } = useAuth();
+  // Utan resultat beror texten på inloggningen: platsen hålls tom tills den är läst.
+  const authPending = !plan && authLoading ? " invisible" : "";
+  const exam = loaded ? nextExamInfo(new Date()) : null;
 
   const profile = plan?.profile ?? null;
   const focusIds = plan?.focusIds ?? [];
@@ -34,32 +40,48 @@ export function DashboardHome() {
               <h1 className="text-balance text-4xl leading-[1.08] text-[var(--hero-ink)] sm:text-5xl xl:text-6xl">
                 {plan ? "Vad vill du träna i dag?" : "Kom igång med HP Topp"}
               </h1>
-              <p className="mb-5 mt-3 max-w-[38ch] text-lg font-semibold leading-snug text-[var(--hero-soft)]">
+              <p
+                className={`mb-5 mt-3 max-w-[38ch] text-lg font-semibold leading-snug text-[var(--hero-soft)]${authPending}`}
+              >
                 {profile
                   ? `Ditt snitt är ${formatNorm(profile.overall)}. Öva på dina fokusdelprov eller lär dig nytt med Sherpan.`
-                  : "Börja med en lektion hos Sherpan, din AI-lärare, eller mata in ditt resultat och se vad du ska fokusera på."}
+                  : user
+                    ? "Börja öva på ett delprov, eller träffa Sherpan, din AI-lärare, som lär ut och hjälper dig att planera."
+                    : "Du kan öva gratis utan konto. Mata in ett tidigare resultat så ser du vad du ska lägga tid på."}
               </p>
               <div className="flex flex-wrap gap-3">
-                {plan ? (
-                  <>
-                    <Link href="/ova" className="fjall-btn fjall-btn-primary">
-                      Börja öva
-                    </Link>
-                    <Link href="/larare" className="fjall-btn">
-                      Träffa Sherpan
-                    </Link>
-                  </>
+                <Link href="/ova" className="fjall-btn fjall-btn-primary">
+                  Börja öva
+                </Link>
+                {plan || user ? (
+                  <Link href="/larare" className={`fjall-btn${authPending}`}>
+                    Träffa Sherpan
+                  </Link>
                 ) : (
-                  <>
-                    <Link href="/larare" className="fjall-btn fjall-btn-primary">
-                      Träffa Sherpan
-                    </Link>
-                    <Link href="/resultat" className="fjall-btn">
-                      Mata in resultat
-                    </Link>
-                  </>
+                  <Link href="/resultat" className={`fjall-btn${authPending}`}>
+                    Mata in resultat
+                  </Link>
                 )}
               </div>
+              {exam ? (
+                <p className="mt-3 w-fit max-w-[36ch] rounded-lg border-2 border-[var(--line-strong)] bg-card px-3 py-1.5 text-sm font-semibold leading-snug text-[var(--ink-soft)]">
+                  {exam.countdown}.
+                  {exam.registration ? (
+                    <>
+                      {" "}
+                      {exam.registration}{" "}
+                      <a
+                        href="https://www.hogskoleprov.nu/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="font-bold text-[var(--brand)] underline underline-offset-2"
+                      >
+                        Anmäl dig på hogskoleprov.nu
+                      </a>
+                    </>
+                  ) : null}
+                </p>
+              ) : null}
             </>
           ) : null}
         </div>

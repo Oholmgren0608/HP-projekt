@@ -15,13 +15,45 @@
 export const MAX_PLAN_WEEKS = 16;
 
 /**
+ * Anmälan till ett prov. Datumen är "YYYY-MM-DD" och klockslagen "HH:MM";
+ * klockslaget utelämnas när inget är publicerat.
+ */
+export type ExamRegistration = {
+  /** "vårprovet" eller "höstprovet" */
+  exam: string;
+  opens: string;
+  opensAt?: string;
+  closes: string;
+  closesAt?: string;
+};
+
+export type ExamDate = { date: string; label: string; registration?: ExamRegistration };
+
+/**
  * Kommande högskoleprov, bekräftade av Oscar 2026-11-06 (vårprovet 2027 även
  * mot Örebro universitets sida). Lägg till nya datum när UHR publicerar dem;
  * passerade datum visas inte.
+ *
+ * Anmälan våren 2027: https://www.hogskoleprov.nu/ (läst 2027-01-01).
+ * Anmälan hösten 2027: UHR:s kalender, som inte anger någon öppningstid.
  */
-export const HP_EXAM_DATES: ReadonlyArray<{ date: string; label: string }> = [
-  { date: "2027-04-10", label: "Våren 2027" },
-  { date: "2027-10-24", label: "Hösten 2027" },
+export const HP_EXAM_DATES: ReadonlyArray<ExamDate> = [
+  {
+    date: "2027-04-10",
+    label: "Våren 2027",
+    registration: {
+      exam: "vårprovet",
+      opens: "2027-01-07",
+      opensAt: "08:00",
+      closes: "2027-01-14",
+      closesAt: "23:59",
+    },
+  },
+  {
+    date: "2027-10-24",
+    label: "Hösten 2027",
+    registration: { exam: "höstprovet", opens: "2027-08-17", closes: "2027-08-24" },
+  },
 ];
 
 const DAY_MS = 86_400_000;
@@ -115,6 +147,12 @@ function parts(date: string): { y: number; m: number; d: number } {
   return { y, m, d };
 }
 
+/** "7 januari" */
+function formatDayMonth(date: string): string {
+  const { m, d } = parts(date);
+  return `${d} ${MONTHS_LONG[m - 1]}`;
+}
+
 /** "10 april 2027" */
 export function formatDateLong(date: string): string {
   const { y, m, d } = parts(date);
@@ -130,6 +168,41 @@ export function formatWeekRange(range: { start: string; end: string }): string {
 }
 
 /** Kommande prov (provdagen idag räknas), i datumordning. */
-export function upcomingExamDates(today: string): Array<{ date: string; label: string }> {
+export function upcomingExamDates(today: string): ExamDate[] {
   return HP_EXAM_DATES.filter((e) => e.date >= today).sort((a, b) => a.date.localeCompare(b.date));
+}
+
+export type NextExamInfo = {
+  /** "99 dagar till provet" */
+  countdown: string;
+  /** Om anmälan, så länge den inte har stängt. */
+  registration: string | null;
+};
+
+/** Vad som ska visas om nästa prov just nu, eller null om inget datum är känt. */
+export function nextExamInfo(now: Date): NextExamInfo | null {
+  const today = todayKey(now);
+  const next = upcomingExamDates(today)[0];
+  if (!next) return null;
+
+  const days = daysBetween(today, next.date);
+  const countdown =
+    days === 0 ? "Provet är i dag" : `${days} ${days === 1 ? "dag" : "dagar"} till provet`;
+
+  return { countdown, registration: registrationText(next.registration, now) };
+}
+
+function registrationText(reg: ExamRegistration | undefined, now: Date): string | null {
+  if (!reg) return null;
+  const today = todayKey(now);
+  const time = `${String(now.getHours()).padStart(2, "0")}:${String(now.getMinutes()).padStart(2, "0")}`;
+  const clock = (value?: string) => (value ? ` kl. ${value.replace(":", ".")}` : "");
+
+  if (today < reg.opens || (today === reg.opens && reg.opensAt && time < reg.opensAt)) {
+    const when = `${formatDayMonth(reg.opens)}${clock(reg.opensAt)}`;
+    return `Anmälan till ${reg.exam} öppnar ${when}.`;
+  }
+  if (today > reg.closes) return null;
+  const until = `${formatDayMonth(reg.closes)}${clock(reg.closesAt)}`;
+  return `Anmälan till ${reg.exam} är öppen till och med ${until}.`;
 }

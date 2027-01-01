@@ -77,6 +77,15 @@ Mastered questions are stored as a streak per id, without a time (`src/lib/quest
 **Impact:** the question is shown a little later or a little earlier in practice than it should be. The forecast, Sherpan and the error
 cards are not affected. A fix needs a time per streak, which changes the stored format.
 
+## "Gissade" on an error card can be undone by sync
+
+**Status:** open, small. Found in review 2027-01-01.
+
+`mergeSrs` in `src/lib/sync/merge.ts` ranks two copies of a card by `missad`, then `lapses`, then `reps`. "Gissade" keeps the first
+two and sets `reps` to 0, so if two devices both changed the cards since the last sync, an older copy with more `reps` can win.
+
+**Impact:** the card comes back later than tomorrow. A fix needs a last-reviewed time on the card.
+
 ## Expired sessions, full storage and reloads during a test
 
 **Status:** fixed 2026-12-27. Tests: T12–T17 in `src/lib/sync/storage-sync.test.ts`.

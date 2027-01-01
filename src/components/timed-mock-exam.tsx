@@ -166,7 +166,7 @@ export function TimedMockExam({
       <ResultScene label="Snabbprov: resultat" correct={score.correct} total={score.total} />
       <p className="mt-4 text-sm text-[var(--ink-muted)]">
         Uppskattad normerad poäng {estimated.toFixed(1).replace(".", ",")}, inte UHR:s officiella tabell.
-        Resultatet är sparat i historiken. Missade frågor blir felkort.
+        Resultatet är sparat i historiken. Frågor du svarat fel på blir felkort.
       </p>
       <div className="mt-3">
         <PaceNotice

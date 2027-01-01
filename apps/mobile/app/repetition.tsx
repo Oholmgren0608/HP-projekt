@@ -3,7 +3,7 @@ import { X } from "~/components/icons";
 import { useMemo, useRef, useState } from "react";
 import { View, type ScrollViewInstance } from "react-native";
 import { useQuestions } from "@/lib/content/use-questions";
-import { dueCards, reviewSrsCard } from "@/lib/error-srs";
+import { dueCards, reviewSrsCard, SRS_BATCH_SIZE, srsBatch, type SrsGrade } from "@/lib/error-srs";
 import { recordEvent } from "@/lib/gamification/engine";
 import { kindBadge, type ChoiceQuestion } from "@/lib/practice";
 import { useHoldReload } from "@/lib/sync/use-hold-reload";
@@ -24,6 +24,7 @@ function Cards() {
   useHoldReload(true);
   const [cards, setCards] = useState(dueCards);
   const [done, setDone] = useState(0);
+  const [limit, setLimit] = useState(SRS_BATCH_SIZE);
   const [selected, setSelected] = useState<number | null>(null);
   const [revealed, setRevealed] = useState(false);
   const scroll = useRef<ScrollViewInstance>(null);
@@ -47,9 +48,31 @@ function Cards() {
     );
   }
 
-  function grade(remembered: boolean) {
+  const { left, paused } = srsBatch(cards.length, done, limit);
+  if (paused) {
+    return (
+      <Screen
+        bottom={
+          <View style={styles.row}>
+            <Button label="Fortsätt med fler" onPress={() => setLimit(done + SRS_BATCH_SIZE)} style={{ flex: 1 }} />
+            <Button kind="primary" label="Klar" onPress={leave} style={{ flex: 1 }} />
+          </View>
+        }
+      >
+        <Txt variant="title">Dagens repetition</Txt>
+        <Txt tone="inkSoft">
+          Klart för nu: {done} kort. Du har {cards.length} kort kvar i dag.
+        </Txt>
+      </Screen>
+    );
+  }
+
+  const pickedCorrect = selected !== null && selected === question.correctIndex;
+  const pickedWrong = selected !== null && !pickedCorrect;
+
+  function grade(result: SrsGrade) {
     recordEvent({ type: "srs_review", count: 1 });
-    reviewSrsCard(card.id, remembered);
+    reviewSrsCard(card.id, result);
     setDone((n) => n + 1);
     setRevealed(false);
     setSelected(null);
@@ -64,19 +87,25 @@ function Cards() {
     <Screen
       ref={scroll}
       bottom={
-        revealed ? (
-          <View style={styles.row}>
-            <Button label="Glömt" hint="Kortet kommer tillbaka i morgon" onPress={() => grade(false)} style={{ flex: 1 }} />
-            <Button kind="primary" label="Kommer ihåg" onPress={() => grade(true)} style={{ flex: 1 }} />
-          </View>
-        ) : (
+        !revealed ? (
           <Button kind="primary" label="Visa svar" onPress={() => reveal(null)} />
+        ) : pickedWrong ? (
+          <Button kind="primary" label="Igen i morgon" onPress={() => grade("fel")} />
+        ) : (
+          <View style={styles.row}>
+            {pickedCorrect ? (
+              <Button label="Gissade" hint="Kortet kommer tillbaka i morgon" onPress={() => grade("gissade")} style={{ flex: 1 }} />
+            ) : (
+              <Button label="Igen i morgon" onPress={() => grade("fel")} style={{ flex: 1 }} />
+            )}
+            <Button kind="primary" label="Kunde den" onPress={() => grade("kunde")} style={{ flex: 1 }} />
+          </View>
         )
       }
     >
       <View style={styles.between}>
         <Txt variant="smallBold" tone="inkMuted">
-          {kindBadge(question.kind)} · {cards.length} kvar
+          {kindBadge(question.kind)} · {left} kvar
         </Txt>
         <Button kind="plain" label="Avsluta" icon={X} onPress={leave} />
       </View>

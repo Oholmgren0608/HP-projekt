@@ -10,9 +10,9 @@ import { QuestionReviewList } from "@/components/question-review";
 import { formatClock } from "@/lib/practice-timer";
 import { formatCountdown } from "@/lib/countdown";
 import { useQuizCountdown } from "@/lib/use-quiz-countdown";
-import { recordQuizOutcome } from "@/lib/quiz-outcome";
+import { recordInterruptedQuiz, recordQuizOutcome } from "@/lib/quiz-outcome";
 import { useQuiz } from "@/lib/use-quiz";
-import { primaryLabel, sessionSeconds } from "@/lib/practice-flow";
+import { answersOnLeave, primaryLabel, sessionSeconds } from "@/lib/practice-flow";
 import { useHoldReload } from "@/lib/sync/use-hold-reload";
 import { QuizOptions } from "@/components/quiz/quiz-options";
 import { QuizProgress } from "@/components/quiz/quiz-progress";
@@ -37,6 +37,9 @@ export function FreePracticeSession({
   reveal = "after",
   onClose,
 }: Props) {
+  const saveOnLeaveRef = useRef<() => void>(() => {});
+  // Före useHoldReload: cleanup körs i deklarationsordning, och passet ska sparas innan en väntande omladdning släpps.
+  useEffect(() => () => saveOnLeaveRef.current(), []);
   useHoldReload(true);
   const [sessionStartTime] = useState(() => Date.now());
   const [now, setNow] = useState(() => Date.now());
@@ -96,6 +99,17 @@ export function FreePracticeSession({
     commitAnswer,
     goPrevious,
   } = quiz;
+
+  // "Stäng" och navigering bort avmonterar passet: spara det som hunnit besvaras.
+  useEffect(() => {
+    saveOnLeaveRef.current = () => {
+      if (loggedRef.current) return;
+      const left = current
+        ? answersOnLeave(answers, current.id, selected, reveal !== "immediate")
+        : answers;
+      loggedRef.current = recordInterruptedQuiz({ source: "free", questions, answers: left, kinds: [subtest] });
+    };
+  });
 
   // Nedräkning, varningar och avslut delas med provpasset.
   const { remainingSeconds, warning } = useQuizCountdown({

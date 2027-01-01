@@ -270,7 +270,7 @@ export function ProvpassSession({
       <p className="mt-3 max-w-2xl text-sm leading-relaxed text-[var(--ink-muted)]">
         Uppskattningen bygger på andelen rätt och är inte UHR:s normeringstabell, som ändras
         från prov till prov. På provdagen räknas {blockPart} på två pass. Resultatet är sparat i
-        din historik och missade frågor blir felkort.
+        din historik och frågor du svarat fel på blir felkort.
       </p>
       {timedOut ? (
         <p className="mt-2 text-sm text-[var(--ink)]">
