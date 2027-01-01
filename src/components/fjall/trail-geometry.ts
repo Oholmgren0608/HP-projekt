@@ -70,12 +70,50 @@ export function trailPath(points: readonly Point[]): string {
   }, "");
 }
 
-/**
- * Hur långt längs leden (0–1) markören ska stå när läsaren har kommit till
- * höjden `y`. `samples` är jämnt fördelade punkter längs leden.
- */
+/** Hur långt längs leden (0–1) höjden `y` ligger. `samples` är jämnt fördelade punkter längs leden. */
 export function progressAt(samples: readonly Point[], y: number): number {
   if (samples.length < 2 || y <= samples[0][1]) return 0;
   const i = samples.findIndex((point) => point[1] >= y);
-  return i < 0 ? 1 : i / (samples.length - 1);
+  if (i < 0) return 1;
+  const above = samples[i - 1][1];
+  return (i - 1 + (y - above) / (samples[i][1] - above)) / (samples.length - 1);
+}
+
+/** En hållpunkt på leden: dess höjd och hur långt längs leden (0–1) den ligger. */
+export type Stop = readonly [height: number, progress: number];
+
+/**
+ * Hur långt längs leden markören ska stå när läsaren är vid höjden `y`. Farten är jämn mellan hållpunkterna: i kurvorna går
+ * leden nästan vågrätt, så en markör som höll exakt läsarens höjd skulle rusa genom dem. `lowest` är den höjd där sidan tar
+ * slut. Ligger den ovanför toppen går markören lite fortare hela vägen, så att den ändå kommer fram.
+ */
+export function markerGoal(stops: readonly Stop[], y: number, lowest: number): number {
+  const start = stops[0][0];
+  const end = stops[stops.length - 1][0];
+  if (y >= Math.min(lowest, end)) return 1;
+  if (y <= start) return 0;
+  const height = start + (y - start) * Math.max(1, (end - start) / (lowest - start));
+  const i = stops.findIndex((stop) => stop[0] > height);
+  if (i < 0) return 1;
+  const [above, from] = stops[i - 1];
+  const [below, to] = stops[i];
+  return from + ((to - from) * (height - above)) / (below - above);
+}
+
+/** Punkten vid `progress` (0–1), även mellan två mätpunkter. */
+export function pointAt(samples: readonly Point[], progress: number): Point {
+  const position = progress * (samples.length - 1);
+  const i = Math.min(Math.floor(position), samples.length - 2);
+  const [x, y] = samples[i];
+  const [nextX, nextY] = samples[i + 1];
+  return [x + (nextX - x) * (position - i), y + (nextY - y) * (position - i)];
+}
+
+/**
+ * Nästa läge på väg mot `goal` efter `ms` millisekunder. Tiden styr farten, så att den är lika på 60 och 120 Hz, och efter
+ * cirka en tredjedels sekund är markören framme.
+ */
+export function follow(current: number, goal: number, ms: number): number {
+  const next = goal + (current - goal) * Math.exp(-ms / 70);
+  return Math.abs(goal - next) < 0.0001 ? goal : next;
 }
