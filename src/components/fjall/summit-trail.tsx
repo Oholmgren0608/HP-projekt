@@ -5,7 +5,16 @@ import { useEffect, useRef, type ReactNode } from "react";
 import { BarChart3, BookOpen, FileText, RotateCcw, Sparkles, type LucideIcon } from "lucide-react";
 import { Goat, GoatPortrait } from "@/components/fjall/goat";
 import { Scene, SummitPeak, type SceneSky } from "@/components/fjall/landscape";
-import { follow, pointAt, progressAt, trailPath, trailPoints, type Point } from "@/components/fjall/trail-geometry";
+import {
+  follow,
+  markerGoal,
+  pointAt,
+  progressAt,
+  trailPath,
+  trailPoints,
+  type Point,
+  type Stop,
+} from "@/components/fjall/trail-geometry";
 
 /** Ett föremål framför fjället i ledens kort. */
 function Item({ children }: { children: ReactNode }) {
@@ -156,6 +165,7 @@ export function SummitTrail() {
 
     let samples: Point[] = [];
     let nodeHeights: number[] = [];
+    let stops: Stop[] = [];
     let length = 0;
     let frame = 0;
     let progress = 0;
@@ -163,8 +173,9 @@ export function SummitTrail() {
     const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 
     const goal = () => {
-      const atBottom = window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 60;
-      return atBottom ? 1 : progressAt(samples, window.innerHeight * 0.6 - root.getBoundingClientRect().top);
+      const left = document.documentElement.scrollHeight - 60 - window.innerHeight - window.scrollY;
+      const y = window.innerHeight * 0.6 - root.getBoundingClientRect().top;
+      return markerGoal(stops, y, y + left);
     };
     const draw = () => {
       const [x, y] = pointAt(samples, progress);
@@ -208,6 +219,7 @@ export function SummitTrail() {
         return [point.x, point.y] as const;
       });
       nodeHeights = nodeIndex.map((i) => points[i][1]);
+      stops = [points[0][1], ...nodeHeights, points[points.length - 1][1]].map((y) => [y, progressAt(samples, y)]);
       nodes.forEach((node, i) => {
         const [x, y] = points[nodeIndex[i]];
         node.style.transform = `translate(${x}px, ${y}px)`;
@@ -232,6 +244,9 @@ export function SummitTrail() {
       <svg aria-hidden="true">
         <path data-trail stroke="var(--line)" strokeWidth={20} />
         <path data-trail stroke="var(--trail-dots)" strokeWidth={5} strokeDasharray="0.1 16" />
+      </svg>
+      {/* Guldet växer i varje bildruta. I ett eget lager ritas inte resten av leden om, vilket märks i Safari. */}
+      <svg aria-hidden="true" className="will-change-transform">
         <path data-trail data-glow stroke="var(--gold-glow)" strokeWidth={20} />
         <path data-trail data-walked stroke="var(--gold)" strokeWidth={9} />
       </svg>

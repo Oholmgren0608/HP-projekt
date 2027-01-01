@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { follow, pointAt, progressAt, trailPath, trailPoints, type Point } from "./trail-geometry";
+import { follow, markerGoal, pointAt, progressAt, trailPath, trailPoints, type Point } from "./trail-geometry";
 
 const steps = [0, 1, 2].map((i) => ({ top: 200 + i * 400, height: 260 }));
 const input = { width: 1000, start: 60, end: 1500, steps };
@@ -53,6 +53,31 @@ describe("markörens läge", () => {
   it("når ledens båda ändar", () => {
     expect(pointAt(samples, 0)).toEqual(samples[0]);
     expect(pointAt(samples, 1)).toEqual(samples.at(-1));
+  });
+});
+
+describe("markörens mål när man skrollar", () => {
+  // Lika långt mellan punkterna längs leden, men mellan 200 och 203 går den nästan vågrätt.
+  const samples = [0, 100, 200, 201, 202, 203, 303, 403].map((y): Point => [0, y]);
+  const stops = [0, 100, 403].map((y) => [y, progressAt(samples, y)] as const);
+  const biggestStep = (lowest: number) => {
+    const goals = Array.from({ length: 404 }, (_, y) => markerGoal(stops, y, lowest));
+    return Math.max(...goals.slice(1).map((goal, i) => goal - goals[i]));
+  };
+  it("rusar inte genom kurvorna", () => {
+    expect(progressAt(samples, 201) - progressAt(samples, 200)).toBeGreaterThan(0.1);
+    expect(biggestStep(1000)).toBeLessThan(0.004);
+  });
+  it("är framme vid varje nod när läsaren är det", () => {
+    for (const [height, progress] of stops) expect(markerGoal(stops, height, 1000)).toBeCloseTo(progress);
+  });
+  it("når toppen utan hopp när sidan tar slut före leden", () => {
+    expect(markerGoal(stops, 300, 300)).toBe(1);
+    expect(biggestStep(300)).toBeLessThan(0.006);
+  });
+  it("står på toppen när hela leden syns och sidan är slut", () => {
+    expect(markerGoal(stops, -50, -50)).toBe(1);
+    expect(markerGoal(stops, -50, 1000)).toBe(0);
   });
 });
 
