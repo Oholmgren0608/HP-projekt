@@ -53,3 +53,14 @@ export function recordQuizOutcome(opts: QuizOutcomeOptions) {
   if (trackMastery) recordMasteryAnswers([...questions], answers);
   if (rememberShown) rememberShownQuestions([...questions]);
 }
+
+/**
+ * Ett avbrutet pass: bara besvarade frågor loggas, så obesvarade varken räknas
+ * som fel, blir felkort eller markeras som visade. Returnerar false utan svar.
+ */
+export function recordInterruptedQuiz(opts: QuizOutcomeOptions): boolean {
+  const questions = opts.questions.filter((q) => opts.answers[q.id] !== undefined);
+  if (questions.length === 0) return false;
+  recordQuizOutcome({ ...opts, questions });
+  return true;
+}
