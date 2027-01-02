@@ -29,6 +29,10 @@ export function TipsView() {
           <a
             key={tip.id}
             href={`#${tip.id}`}
+            onClick={() => {
+              const el = document.getElementById(tip.id);
+              if (el instanceof HTMLDetailsElement) el.open = true;
+            }}
             className={`rounded-lg border px-3 py-1.5 text-sm font-medium ${
               highlight === tip.id
                 ? "border-[var(--brand)] bg-[var(--accent-soft)] text-[var(--ink)]"
